@@ -1934,5 +1934,548 @@
       ],
       "note": "Solid arrows show the working sequence. Dashed arrows show gaps, redesign or later review. The analysis does not execute external commitments or create a recurring task."
     }
+  },
+  "strategy-check-in": {
+    "listingOnly": true
+  },
+  "management-action-register": {
+    "listingOnly": true
+  },
+  "risk-review-brief": {
+    "listingOnly": true
+  },
+  "budget-scenario-planner": {
+    "listingOnly": true
+  },
+  "delegation-brief": {
+    "listingOnly": true
+  },
+  "business-continuity-pack": {
+    "listingOnly": true
+  },
+  "leave-coverage-planner": {
+    "listingOnly": true
+  },
+  "training-needs-brief": {
+    "listingOnly": true
+  },
+  "recruitment-coordination": {
+    "listingOnly": true
+  },
+  "offboarding-checklist": {
+    "listingOnly": true
+  },
+  "hr-policy-navigator": {
+    "listingOnly": true
+  },
+  "people-records-check": {
+    "listingOnly": true
+  },
+  "payroll-change-pack": {
+    "listingOnly": true
+  },
+  "content-repurposing": {
+    "listingOnly": true
+  },
+  "newsletter-assembly": {
+    "listingOnly": true
+  },
+  "seo-content-refresh": {
+    "listingOnly": true
+  },
+  "campaign-results-review": {
+    "listingOnly": true
+  },
+  "customer-research-synthesis": {
+    "listingOnly": true
+  },
+  "asset-production-tracker": {
+    "listingOnly": true
+  },
+  "market-watch-brief": {
+    "listingOnly": true
+  },
+  "opportunity-qualification-brief": {
+    "listingOnly": true
+  },
+  "discovery-call-preparation": {
+    "listingOnly": true
+  },
+  "crm-record-tidy-up": {
+    "listingOnly": true
+  },
+  "quote-preparation": {
+    "listingOnly": true
+  },
+  "sales-handover-pack": {
+    "listingOnly": true
+  },
+  "renewal-preparation": {
+    "listingOnly": true
+  },
+  "win-loss-review": {
+    "listingOnly": true
+  },
+  "bank-reconciliation-review": {
+    "listingOnly": true
+  },
+  "receivables-review": {
+    "listingOnly": true
+  },
+  "payment-run-preparation": {
+    "listingOnly": true
+  },
+  "budget-variance-brief": {
+    "listingOnly": true
+  },
+  "month-end-close-checklist": {
+    "listingOnly": true
+  },
+  "purchase-order-match": {
+    "listingOnly": true
+  },
+  "financial-document-pack": {
+    "listingOnly": true
+  },
+  "inventory-replenishment-brief": {
+    "listingOnly": true
+  },
+  "maintenance-planner": {
+    "listingOnly": true
+  },
+  "order-exception-tracker": {
+    "listingOnly": true
+  },
+  "capacity-planning-brief": {
+    "listingOnly": true
+  },
+  "delivery-schedule-coordinator": {
+    "listingOnly": true
+  },
+  "process-bottleneck-review": {
+    "listingOnly": true
+  },
+  "purchase-request-preparation": {
+    "listingOnly": true
+  },
+  "controlled-document-review": {
+    "listingOnly": true
+  },
+  "complaint-evidence-pack": {
+    "listingOnly": true
+  },
+  "supplier-quality-review": {
+    "listingOnly": true
+  },
+  "control-evidence-tracker": {
+    "listingOnly": true
+  },
+  "training-compliance-register": {
+    "listingOnly": true
+  },
+  "change-impact-checklist": {
+    "listingOnly": true
+  },
+  "audit-finding-response-pack": {
+    "listingOnly": true
+  },
+  "literature-evidence-map": {
+    "listingOnly": true
+  },
+  "grant-application-checklist": {
+    "listingOnly": true
+  },
+  "prototype-test-planner": {
+    "listingOnly": true
+  },
+  "technology-comparison-brief": {
+    "listingOnly": true
+  },
+  "research-data-handover": {
+    "listingOnly": true
+  },
+  "r-d-milestone-review": {
+    "listingOnly": true
+  },
+  "innovation-opportunity-brief": {
+    "listingOnly": true
+  },
+  "contract-renewal-review": {
+    "listingOnly": true
+  },
+  "signature-readiness-pack": {
+    "listingOnly": true
+  },
+  "legal-request-register": {
+    "listingOnly": true
+  },
+  "data-request-preparation": {
+    "listingOnly": true
+  },
+  "authority-and-approval-check": {
+    "listingOnly": true
+  },
+  "legal-matter-cost-brief": {
+    "listingOnly": true
+  },
+  "contract-deviation-register": {
+    "listingOnly": true
+  },
+  "joiner-mover-leaver-review": {
+    "listingOnly": true
+  },
+  "it-incident-handover": {
+    "listingOnly": true
+  },
+  "asset-inventory-review": {
+    "listingOnly": true
+  },
+  "backup-evidence-check": {
+    "listingOnly": true
+  },
+  "software-request-brief": {
+    "listingOnly": true
+  },
+  "it-change-preparation": {
+    "listingOnly": true
+  },
+  "knowledge-base-gap-review": {
+    "listingOnly": true
+  },
+  "client-bank-reconciliation": {
+    "listingOnly": true
+  },
+  "tax-notice-intake": {
+    "listingOnly": true
+  },
+  "client-payroll-input-check": {
+    "listingOnly": true
+  },
+  "quarter-end-preparation-pack": {
+    "listingOnly": true
+  },
+  "client-query-register": {
+    "listingOnly": true
+  },
+  "client-ledger-exception-review": {
+    "listingOnly": true
+  },
+  "annual-accounts-document-pack": {
+    "listingOnly": true
+  },
+  "audit-planning-pack": {
+    "listingOnly": true
+  },
+  "confirmation-request-preparation": {
+    "listingOnly": true
+  },
+  "audit-sample-preparation": {
+    "listingOnly": true
+  },
+  "audit-exception-register": {
+    "listingOnly": true
+  },
+  "roll-forward-checklist": {
+    "listingOnly": true
+  },
+  "engagement-milestone-tracker": {
+    "listingOnly": true
+  },
+  "audit-file-completion-check": {
+    "listingOnly": true
+  },
+  "party-details-check": {
+    "listingOnly": true
+  },
+  "authority-document-checklist": {
+    "listingOnly": true
+  },
+  "deed-version-comparison": {
+    "listingOnly": true
+  },
+  "signing-day-readiness": {
+    "listingOnly": true
+  },
+  "post-signing-task-register": {
+    "listingOnly": true
+  },
+  "notary-billing-preparation": {
+    "listingOnly": true
+  },
+  "deed-archive-index": {
+    "listingOnly": true
+  },
+  "valuation-assignment-coordinator": {
+    "listingOnly": true
+  },
+  "comparable-evidence-pack": {
+    "listingOnly": true
+  },
+  "property-record-cross-check": {
+    "listingOnly": true
+  },
+  "valuation-report-consistency": {
+    "listingOnly": true
+  },
+  "valuation-delivery-tracker": {
+    "listingOnly": true
+  },
+  "valuation-revision-log": {
+    "listingOnly": true
+  },
+  "valuation-billing-pack": {
+    "listingOnly": true
+  },
+  "coverage-needs-checklist": {
+    "listingOnly": true
+  },
+  "policy-document-check": {
+    "listingOnly": true
+  },
+  "endorsement-request-preparation": {
+    "listingOnly": true
+  },
+  "claims-progress-brief": {
+    "listingOnly": true
+  },
+  "broker-commission-reconciliation": {
+    "listingOnly": true
+  },
+  "insurer-submission-pack": {
+    "listingOnly": true
+  },
+  "brokerage-compliance-evidence": {
+    "listingOnly": true
+  },
+  "client-onboarding-pack": {
+    "listingOnly": true
+  },
+  "conflict-check-preparation": {
+    "listingOnly": true
+  },
+  "court-bundle-index": {
+    "listingOnly": true
+  },
+  "legal-research-brief": {
+    "listingOnly": true
+  },
+  "time-entry-preparation": {
+    "listingOnly": true
+  },
+  "matter-status-brief": {
+    "listingOnly": true
+  },
+  "matter-closing-checklist": {
+    "listingOnly": true
+  },
+  "rent-reconciliation-review": {
+    "listingOnly": true
+  },
+  "lease-renewal-tracker": {
+    "listingOnly": true
+  },
+  "property-budget-brief": {
+    "listingOnly": true
+  },
+  "contractor-quote-comparison": {
+    "listingOnly": true
+  },
+  "building-inspection-follow-up": {
+    "listingOnly": true
+  },
+  "service-charge-pack": {
+    "listingOnly": true
+  },
+  "tenancy-handover-checklist": {
+    "listingOnly": true
+  },
+  "design-brief-checklist": {
+    "listingOnly": true
+  },
+  "technical-query-register": {
+    "listingOnly": true
+  },
+  "drawing-issue-check": {
+    "listingOnly": true
+  },
+  "design-coordination-brief": {
+    "listingOnly": true
+  },
+  "specification-consistency-review": {
+    "listingOnly": true
+  },
+  "design-fee-preparation": {
+    "listingOnly": true
+  },
+  "project-submission-pack": {
+    "listingOnly": true
+  },
+  "site-progress-brief": {
+    "listingOnly": true
+  },
+  "materials-delivery-tracker": {
+    "listingOnly": true
+  },
+  "construction-variation-pack": {
+    "listingOnly": true
+  },
+  "site-resource-planner": {
+    "listingOnly": true
+  },
+  "construction-payment-evidence": {
+    "listingOnly": true
+  },
+  "site-safety-action-tracker": {
+    "listingOnly": true
+  },
+  "project-closeout-checklist": {
+    "listingOnly": true
+  },
+  "carrier-quote-comparison": {
+    "listingOnly": true
+  },
+  "dispatch-readiness-check": {
+    "listingOnly": true
+  },
+  "proof-of-delivery-register": {
+    "listingOnly": true
+  },
+  "customs-document-preparation": {
+    "listingOnly": true
+  },
+  "freight-capacity-brief": {
+    "listingOnly": true
+  },
+  "detention-charge-review": {
+    "listingOnly": true
+  },
+  "carrier-service-review": {
+    "listingOnly": true
+  },
+  "weekly-personal-review": {
+    "listingOnly": true
+  },
+  "calendar-capacity-check": {
+    "listingOnly": true
+  },
+  "waiting-for-tracker": {
+    "listingOnly": true
+  },
+  "deadline-preparation": {
+    "listingOnly": true
+  },
+  "reading-queue-brief": {
+    "listingOnly": true
+  },
+  "travel-preparation-pack": {
+    "listingOnly": true
+  },
+  "workload-reset": {
+    "listingOnly": true
+  },
+  "recurring-meeting-review": {
+    "listingOnly": true
+  },
+  "decision-meeting-pack": {
+    "listingOnly": true
+  },
+  "cross-team-action-register": {
+    "listingOnly": true
+  },
+  "stakeholder-update-draft": {
+    "listingOnly": true
+  },
+  "one-to-one-preparation": {
+    "listingOnly": true
+  },
+  "workshop-preparation": {
+    "listingOnly": true
+  },
+  "meeting-source-check": {
+    "listingOnly": true
+  },
+  "document-version-reconciliation": {
+    "listingOnly": true
+  },
+  "knowledge-answer-brief": {
+    "listingOnly": true
+  },
+  "document-extraction-review": {
+    "listingOnly": true
+  },
+  "knowledge-freshness-review": {
+    "listingOnly": true
+  },
+  "document-redaction-preparation": {
+    "listingOnly": true
+  },
+  "knowledge-handover-pack": {
+    "listingOnly": true
+  },
+  "template-consistency-review": {
+    "listingOnly": true
+  },
+  "assumption-register": {
+    "listingOnly": true
+  },
+  "premortem-review": {
+    "listingOnly": true
+  },
+  "experiment-decision-brief": {
+    "listingOnly": true
+  },
+  "trade-off-workshop": {
+    "listingOnly": true
+  },
+  "decision-revisit": {
+    "listingOnly": true
+  },
+  "commitment-check": {
+    "listingOnly": true
+  },
+  "portfolio-priority-review": {
+    "listingOnly": true
+  },
+  "dependency-map": {
+    "listingOnly": true
+  },
+  "resource-availability-plan": {
+    "listingOnly": true
+  },
+  "project-risk-register": {
+    "listingOnly": true
+  },
+  "weekly-project-brief": {
+    "listingOnly": true
+  },
+  "project-change-request": {
+    "listingOnly": true
+  },
+  "delivery-readiness-review": {
+    "listingOnly": true
+  },
+  "project-retrospective": {
+    "listingOnly": true
+  },
+  "metric-definition-register": {
+    "listingOnly": true
+  },
+  "data-import-check": {
+    "listingOnly": true
+  },
+  "dashboard-refresh-brief": {
+    "listingOnly": true
+  },
+  "survey-results-brief": {
+    "listingOnly": true
+  },
+  "report-reconciliation": {
+    "listingOnly": true
+  },
+  "reporting-anomaly-review": {
+    "listingOnly": true
+  },
+  "data-request-brief": {
+    "listingOnly": true
   }
 }

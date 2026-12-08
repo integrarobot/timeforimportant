@@ -72,6 +72,8 @@ class SiteBuild(unittest.TestCase):
         cls.stats = build.build(cls.out, os.path.join(ROOT, "content"))
         with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:
             cls.catalog = json.load(f)
+        with open(os.path.join(ROOT, "content", "agent-details.json"), encoding="utf-8") as f:
+            cls.details = json.load(f)
         cls.pages = {}
         for dp, _, files in os.walk(cls.out):
             for fn in files:
@@ -146,7 +148,14 @@ class SiteBuild(unittest.TestCase):
             text = self.pages[rel]
             if not agent.get("package"):
                 self.assertNotIn("/downloads/", text, rel)
-                self.assertIn("Package in development", text, rel)
+                self.assertIn('status--in-development', text, rel)
+                if self.details[agent['id']].get('listingOnly'):
+                    self.assertIn('page-concept', text, rel)
+                    self.assertNotIn('How the workflow runs', text, rel)
+                    self.assertNotIn('Setup steps', text, rel)
+                    self.assertNotIn('Package details', text, rel)
+                else:
+                    self.assertIn('Package in development', text, rel)
             else:
                 filename = os.path.basename(agent["package"]["file"])
                 url = "/downloads/%s/%s" % (agent["id"], filename)
@@ -166,6 +175,9 @@ class SiteBuild(unittest.TestCase):
         sources = set()
         for agent in self.catalog["agents"]:
             page = self.pages[os.path.join("agents", agent["id"], "index.html")]
+            if self.details[agent['id']].get('listingOnly'):
+                self.assertNotIn('data-workflow-feature', page)
+                continue
             self.assertIn('data-workflow-feature', page)
             self.assertIn('data-workflow-fullscreen', page)
             self.assertIn('data-workflow-zoom="fit"', page)

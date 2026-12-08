@@ -41,6 +41,10 @@ def asset_path(url, root):
     return path
 
 def validate_workflow(agent,details,root):
+    if details.get('listingOnly'):
+        if agent.get('package') or agent['status'] != 'in-development':
+            return ['listing-only agent '+agent['id']+' must remain in development without a package']
+        return []
     errors=[]
     steps=details.get('workflow')
     if not isinstance(steps,list) or not steps or any(not isinstance(s,str) or not s.strip() for s in steps):
@@ -92,6 +96,8 @@ def prepare_workflows(out,agents,details,root):
     font=(Path(root)/'src/assets/fonts/Average-Regular.woff').read_bytes()
     for agent in agents.values():
         entry=details[agent['id']]
+        if entry.get('listingOnly'):
+            continue
         diagram=entry.get('workflowDiagram')
         if diagram:
             diagram=dict(diagram)

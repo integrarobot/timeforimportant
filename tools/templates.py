@@ -394,7 +394,36 @@ def _list(items, cls="plain-list"):
     return '<ul class="%s">%s</ul>' % (cls, "".join("<li>%s</li>" % e(x) for x in items))
 
 
+def concept(ctx, a):
+    primary = ctx.cats[a["_categories"][0]]
+    group = ctx.groups[primary["group"]]
+    body = """
+<article class="wrap agent-page">
+  <header class="agent-head">
+    {icon}
+    <div>
+      <p class="eyebrow"><a href="{category_url}">{category}</a></p>
+      <h1>{name}</h1>
+      <p class="lede">{summary}</p>
+      {badge}
+    </div>
+  </header>
+  <p><a href="{category_url}">Explore {category}</a></p>
+</article>
+""".format(icon=agent_img(a, 112, "agent-icon agent-icon--lg", "Illustration of %s" % a["iconObject"]),
+           category_url=cat_url(primary), category=e(primary["name"]), name=e(a["name"]),
+           summary=e(a["summary"]), badge=status_badge(ctx, a))
+    crumbs = [("Home", "/"), ("The library", "/library/"),
+              (group["name"], "/library/#%s" % GROUP_ANCHOR[group["id"]]),
+              (primary["name"], cat_url(primary)), (a["name"], None)]
+    return page(ctx, path=agent_url(a), title="%s agent" % a["name"],
+                description="%s In development." % a["summary"], body=body,
+                crumbs=crumbs, page_class="page-agent page-concept")
+
+
 def agent(ctx, a):
+    if ctx.details[a["id"]].get("listingOnly"):
+        return concept(ctx, a)
     d = ctx.details[a["id"]]
     s = ctx.site
     st = s["statusCopy"][a["status"]]

@@ -28,6 +28,7 @@ from engraving import Drawing  # noqa: E402
 import objects_a  # noqa: E402,F401
 import objects_b  # noqa: E402,F401
 from objects_a import OBJECTS  # noqa: E402
+from concept_icons import draw_concept  # noqa: E402
 import templates as T  # noqa: E402
 from workflow_diagrams import validate_workflow, prepare_workflows  # noqa: E402
 
@@ -166,7 +167,10 @@ def render_art(out, cats, agents):
         write(out, "assets/art/categories/%s.svg" % c["id"], D.svg("Illustration of %s" % c["iconObject"]))
     for a in agents.values():
         D = Drawing(seed_for("agent:" + a["id"]), "small")
-        OBJECTS[a["art"]["object"]](D, **a["art"].get("options", {}))
+        if a["art"].get("motif"):
+            draw_concept(D, a["art"]["object"], a["art"]["motif"])
+        else:
+            OBJECTS[a["art"]["object"]](D, **a["art"].get("options", {}))
         write(out, "assets/art/agents/%s.svg" % a["id"], D.svg("Illustration of %s" % a["iconObject"]))
     D = Drawing(seed_for("favicon"), "small")
     OBJECTS["pocket-watch"](D)

@@ -28,7 +28,13 @@
         "taleb-decision-coach",
         "okr",
         "weekly-business-review",
-        "decision-brief"
+        "decision-brief",
+        "strategy-check-in",
+        "management-action-register",
+        "risk-review-brief",
+        "budget-scenario-planner",
+        "delegation-brief",
+        "business-continuity-pack"
       ],
       "art": {
         "object": "antique-compass"
@@ -43,7 +49,14 @@
       "agentIds": [
         "performance-reviews",
         "variable-pay-goals",
-        "onboarding-checklist"
+        "onboarding-checklist",
+        "leave-coverage-planner",
+        "training-needs-brief",
+        "recruitment-coordination",
+        "offboarding-checklist",
+        "hr-policy-navigator",
+        "people-records-check",
+        "payroll-change-pack"
       ],
       "art": {
         "object": "people-team"
@@ -58,7 +71,14 @@
       "agentIds": [
         "content-calendar",
         "campaign-brief",
-        "brand-consistency-review"
+        "brand-consistency-review",
+        "content-repurposing",
+        "newsletter-assembly",
+        "seo-content-refresh",
+        "campaign-results-review",
+        "customer-research-synthesis",
+        "asset-production-tracker",
+        "market-watch-brief"
       ],
       "art": {
         "object": "megaphone"
@@ -73,7 +93,14 @@
       "agentIds": [
         "proposal-builder",
         "pipeline-review",
-        "follow-up-drafts"
+        "follow-up-drafts",
+        "opportunity-qualification-brief",
+        "discovery-call-preparation",
+        "crm-record-tidy-up",
+        "quote-preparation",
+        "sales-handover-pack",
+        "renewal-preparation",
+        "win-loss-review"
       ],
       "art": {
         "object": "rotary-telephone"
@@ -88,7 +115,14 @@
       "agentIds": [
         "invoice-intake",
         "expense-review",
-        "cash-flow-brief"
+        "cash-flow-brief",
+        "bank-reconciliation-review",
+        "receivables-review",
+        "payment-run-preparation",
+        "budget-variance-brief",
+        "month-end-close-checklist",
+        "purchase-order-match",
+        "financial-document-pack"
       ],
       "art": {
         "object": "adding-machine"
@@ -103,7 +137,14 @@
       "agentIds": [
         "work-order-intake",
         "supplier-comparison",
-        "shift-planner"
+        "shift-planner",
+        "inventory-replenishment-brief",
+        "maintenance-planner",
+        "order-exception-tracker",
+        "capacity-planning-brief",
+        "delivery-schedule-coordinator",
+        "process-bottleneck-review",
+        "purchase-request-preparation"
       ],
       "art": {
         "object": "gears"
@@ -118,7 +159,14 @@
       "agentIds": [
         "nonconformity-log",
         "audit-readiness",
-        "corrective-action-tracker"
+        "corrective-action-tracker",
+        "controlled-document-review",
+        "complaint-evidence-pack",
+        "supplier-quality-review",
+        "control-evidence-tracker",
+        "training-compliance-register",
+        "change-impact-checklist",
+        "audit-finding-response-pack"
       ],
       "art": {
         "object": "magnifying-glass"
@@ -133,7 +181,14 @@
       "agentIds": [
         "research-digest",
         "experiment-log",
-        "idea-triage"
+        "idea-triage",
+        "literature-evidence-map",
+        "grant-application-checklist",
+        "prototype-test-planner",
+        "technology-comparison-brief",
+        "research-data-handover",
+        "r-d-milestone-review",
+        "innovation-opportunity-brief"
       ],
       "art": {
         "object": "flask"
@@ -148,7 +203,14 @@
       "agentIds": [
         "contract-intake",
         "obligations-calendar",
-        "clause-comparison"
+        "clause-comparison",
+        "contract-renewal-review",
+        "signature-readiness-pack",
+        "legal-request-register",
+        "data-request-preparation",
+        "authority-and-approval-check",
+        "legal-matter-cost-brief",
+        "contract-deviation-register"
       ],
       "art": {
         "object": "balance-scales"
@@ -163,7 +225,14 @@
       "agentIds": [
         "access-request-intake",
         "software-renewal-review",
-        "it-request-triage"
+        "it-request-triage",
+        "joiner-mover-leaver-review",
+        "it-incident-handover",
+        "asset-inventory-review",
+        "backup-evidence-check",
+        "software-request-brief",
+        "it-change-preparation",
+        "knowledge-base-gap-review"
       ],
       "art": {
         "object": "desktop-computer"
@@ -178,7 +247,14 @@
       "agentIds": [
         "client-document-checklist",
         "monthly-close-pack",
-        "filing-preparation-tracker"
+        "filing-preparation-tracker",
+        "client-bank-reconciliation",
+        "tax-notice-intake",
+        "client-payroll-input-check",
+        "quarter-end-preparation-pack",
+        "client-query-register",
+        "client-ledger-exception-review",
+        "annual-accounts-document-pack"
       ],
       "art": {
         "object": "stack-of-ledgers"
@@ -193,7 +269,14 @@
       "agentIds": [
         "evidence-request-tracker",
         "working-paper-index",
-        "review-notes-tracker"
+        "review-notes-tracker",
+        "audit-planning-pack",
+        "confirmation-request-preparation",
+        "audit-sample-preparation",
+        "audit-exception-register",
+        "roll-forward-checklist",
+        "engagement-milestone-tracker",
+        "audit-file-completion-check"
       ],
       "art": {
         "object": "magnifier-over-ledger"
@@ -208,7 +291,14 @@
       "agentIds": [
         "deed-file-checklist",
         "appointment-preparation",
-        "registry-follow-up"
+        "registry-follow-up",
+        "party-details-check",
+        "authority-document-checklist",
+        "deed-version-comparison",
+        "signing-day-readiness",
+        "post-signing-task-register",
+        "notary-billing-preparation",
+        "deed-archive-index"
       ],
       "art": {
         "object": "fountain-pen"
@@ -223,7 +313,14 @@
       "agentIds": [
         "valuation-file-intake",
         "missing-document-review",
-        "inspection-preparation"
+        "inspection-preparation",
+        "valuation-assignment-coordinator",
+        "comparable-evidence-pack",
+        "property-record-cross-check",
+        "valuation-report-consistency",
+        "valuation-delivery-tracker",
+        "valuation-revision-log",
+        "valuation-billing-pack"
       ],
       "art": {
         "object": "ruler-and-house"
@@ -238,7 +335,14 @@
       "agentIds": [
         "policy-renewal-brief",
         "claims-document-checklist",
-        "quote-comparison"
+        "quote-comparison",
+        "coverage-needs-checklist",
+        "policy-document-check",
+        "endorsement-request-preparation",
+        "claims-progress-brief",
+        "broker-commission-reconciliation",
+        "insurer-submission-pack",
+        "brokerage-compliance-evidence"
       ],
       "art": {
         "object": "open-umbrella"
@@ -253,7 +357,14 @@
       "agentIds": [
         "matter-intake",
         "case-chronology",
-        "deadline-register"
+        "deadline-register",
+        "client-onboarding-pack",
+        "conflict-check-preparation",
+        "court-bundle-index",
+        "legal-research-brief",
+        "time-entry-preparation",
+        "matter-status-brief",
+        "matter-closing-checklist"
       ],
       "art": {
         "object": "briefcase"
@@ -268,7 +379,14 @@
       "agentIds": [
         "maintenance-request-intake",
         "meeting-minutes-pack",
-        "supplier-invoice-register"
+        "supplier-invoice-register",
+        "rent-reconciliation-review",
+        "lease-renewal-tracker",
+        "property-budget-brief",
+        "contractor-quote-comparison",
+        "building-inspection-follow-up",
+        "service-charge-pack",
+        "tenancy-handover-checklist"
       ],
       "art": {
         "object": "ring-of-keys"
@@ -283,7 +401,14 @@
       "agentIds": [
         "project-document-register",
         "permit-checklist",
-        "design-change-log"
+        "design-change-log",
+        "design-brief-checklist",
+        "technical-query-register",
+        "drawing-issue-check",
+        "design-coordination-brief",
+        "specification-consistency-review",
+        "design-fee-preparation",
+        "project-submission-pack"
       ],
       "art": {
         "object": "drafting-compass"
@@ -298,7 +423,14 @@
       "agentIds": [
         "site-report-draft",
         "subcontractor-document-tracker",
-        "tender-pack-checklist"
+        "tender-pack-checklist",
+        "site-progress-brief",
+        "materials-delivery-tracker",
+        "construction-variation-pack",
+        "site-resource-planner",
+        "construction-payment-evidence",
+        "site-safety-action-tracker",
+        "project-closeout-checklist"
       ],
       "art": {
         "object": "hard-hat"
@@ -313,7 +445,14 @@
       "agentIds": [
         "shipment-document-checklist",
         "delivery-exception-brief",
-        "freight-invoice-check"
+        "freight-invoice-check",
+        "carrier-quote-comparison",
+        "dispatch-readiness-check",
+        "proof-of-delivery-register",
+        "customs-document-preparation",
+        "freight-capacity-brief",
+        "detention-charge-review",
+        "carrier-service-review"
       ],
       "art": {
         "object": "delivery-truck"
@@ -328,7 +467,14 @@
       "agentIds": [
         "inbox-zero",
         "daily-focus",
-        "task-capture"
+        "task-capture",
+        "weekly-personal-review",
+        "calendar-capacity-check",
+        "waiting-for-tracker",
+        "deadline-preparation",
+        "reading-queue-brief",
+        "travel-preparation-pack",
+        "workload-reset"
       ],
       "art": {
         "object": "kitchen-timer"
@@ -343,7 +489,14 @@
       "agentIds": [
         "meeting-prep",
         "minutes-actions",
-        "action-follow-through"
+        "action-follow-through",
+        "recurring-meeting-review",
+        "decision-meeting-pack",
+        "cross-team-action-register",
+        "stakeholder-update-draft",
+        "one-to-one-preparation",
+        "workshop-preparation",
+        "meeting-source-check"
       ],
       "art": {
         "object": "alarm-clock"
@@ -358,7 +511,14 @@
       "agentIds": [
         "document-tidy-up",
         "knowledge-index",
-        "procedure-builder"
+        "procedure-builder",
+        "document-version-reconciliation",
+        "knowledge-answer-brief",
+        "document-extraction-review",
+        "knowledge-freshness-review",
+        "document-redaction-preparation",
+        "knowledge-handover-pack",
+        "template-consistency-review"
       ],
       "art": {
         "object": "bookcase"
@@ -373,7 +533,14 @@
       "agentIds": [
         "options-comparison",
         "priority-sorter",
-        "decision-record"
+        "decision-record",
+        "assumption-register",
+        "premortem-review",
+        "experiment-decision-brief",
+        "trade-off-workshop",
+        "decision-revisit",
+        "commitment-check",
+        "portfolio-priority-review"
       ],
       "art": {
         "object": "crossroads-sign"
@@ -388,7 +555,14 @@
       "agentIds": [
         "project-kick-off",
         "handoff-pack",
-        "milestone-check-in"
+        "milestone-check-in",
+        "dependency-map",
+        "resource-availability-plan",
+        "project-risk-register",
+        "weekly-project-brief",
+        "project-change-request",
+        "delivery-readiness-review",
+        "project-retrospective"
       ],
       "art": {
         "object": "folding-map"
@@ -403,7 +577,14 @@
       "agentIds": [
         "weekly-numbers",
         "spreadsheet-quality-check",
-        "report-assembly"
+        "report-assembly",
+        "metric-definition-register",
+        "data-import-check",
+        "dashboard-refresh-brief",
+        "survey-results-brief",
+        "report-reconciliation",
+        "reporting-anomaly-review",
+        "data-request-brief"
       ],
       "art": {
         "object": "barograph"
@@ -1779,6 +1960,2902 @@
       "verifiedCompatibility": [],
       "art": {
         "object": "printing-press"
+      }
+    },
+    {
+      "id": "strategy-check-in",
+      "name": "Strategy Check-in",
+      "summary": "Bring strategic commitments, progress and changed assumptions into one leadership review.",
+      "iconObject": "antique compass with chart symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-compass",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "management-action-register",
+      "name": "Management Action Register",
+      "summary": "Keep leadership decisions connected to owners, deadlines and follow-through.",
+      "iconObject": "clipboard with check symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "risk-review-brief",
+      "name": "Risk Review Brief",
+      "summary": "Prepare a source-linked view of business risks and the controls needing attention.",
+      "iconObject": "aneroid barometer with warning symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "aneroid-barometer",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "budget-scenario-planner",
+      "name": "Budget Scenario Planner",
+      "summary": "Compare resource choices using explicit assumptions and spending limits.",
+      "iconObject": "adding machine with branch symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "adding-machine",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "delegation-brief",
+      "name": "Delegation Brief",
+      "summary": "Turn a recurring responsibility into a clear handover with decision boundaries.",
+      "iconObject": "baton ribbon with arrow symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "baton-ribbon",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "business-continuity-pack",
+      "name": "Business Continuity Pack",
+      "summary": "Organise critical activities, dependencies and recovery contacts for a disruption.",
+      "iconObject": "ring of keys with shield symbol",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-of-keys",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "leave-coverage-planner",
+      "name": "Leave Coverage Planner",
+      "summary": "Compare leave requests with agreed staffing and coverage rules.",
+      "iconObject": "desk calendar with people symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-calendar",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "training-needs-brief",
+      "name": "Training Needs Brief",
+      "summary": "Turn agreed role requirements and development evidence into a learning plan.",
+      "iconObject": "scientific book with people symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "recruitment-coordination",
+      "name": "Recruitment Coordination",
+      "summary": "Keep hiring steps, interview logistics and missing records organised.",
+      "iconObject": "rotary telephone with calendar symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "rotary-telephone",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "offboarding-checklist",
+      "name": "Offboarding Checklist",
+      "summary": "Coordinate the records, equipment and access reviews needed when someone leaves.",
+      "iconObject": "antique key with arrow symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-key",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "hr-policy-navigator",
+      "name": "HR Policy Navigator",
+      "summary": "Find the relevant passage in approved people policies and show what remains unclear.",
+      "iconObject": "open ledger with question symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-ledger",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "people-records-check",
+      "name": "People Records Check",
+      "summary": "Flag incomplete or inconsistent staff administration records for correction.",
+      "iconObject": "filing cabinet with search symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "filing-cabinet",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "payroll-change-pack",
+      "name": "Payroll Change Pack",
+      "summary": "Assemble approved payroll changes and flag missing supporting evidence.",
+      "iconObject": "paper invoice with coins symbol",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paper-invoice",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "content-repurposing",
+      "name": "Content Repurposing",
+      "summary": "Adapt an approved source into channel-specific drafts with its meaning intact.",
+      "iconObject": "paintbrush with branch symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paintbrush",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "newsletter-assembly",
+      "name": "Newsletter Assembly",
+      "summary": "Bring approved stories and links into a consistent newsletter draft.",
+      "iconObject": "envelope stack with pen symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "envelope-stack",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "seo-content-refresh",
+      "name": "SEO Content Refresh",
+      "summary": "Identify useful updates to existing pages from supplied search and content evidence.",
+      "iconObject": "scientific book with search symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "campaign-results-review",
+      "name": "Campaign Results Review",
+      "summary": "Explain campaign results against agreed goals and identify questions for the next test.",
+      "iconObject": "barograph with chart symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "barograph",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "customer-research-synthesis",
+      "name": "Customer Research Synthesis",
+      "summary": "Turn authorised interview notes into sourced themes and unanswered questions.",
+      "iconObject": "notebook spectacles with people symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "notebook-spectacles",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "asset-production-tracker",
+      "name": "Asset Production Tracker",
+      "summary": "Keep marketing deliverables, versions and approvals ready for launch.",
+      "iconObject": "document tray with check symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "market-watch-brief",
+      "name": "Market Watch Brief",
+      "summary": "Summarise changes in selected public sources for a marketing review.",
+      "iconObject": "telescope with search symbol",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "telescope",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "opportunity-qualification-brief",
+      "name": "Opportunity Qualification Brief",
+      "summary": "Organise discovery evidence against the qualification criteria your team uses.",
+      "iconObject": "target arrow with question symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "target-arrow",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "discovery-call-preparation",
+      "name": "Discovery Call Preparation",
+      "summary": "Prepare relevant account context and focused questions before a sales conversation.",
+      "iconObject": "pocket notebook with people symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-notebook",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "crm-record-tidy-up",
+      "name": "CRM Record Tidy-up",
+      "summary": "Propose corrections to duplicate, incomplete or stale sales records.",
+      "iconObject": "index cards with search symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "index-cards",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "quote-preparation",
+      "name": "Quote Preparation",
+      "summary": "Assemble a draft quote from approved pricing and scope.",
+      "iconObject": "paper invoice with pen symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paper-invoice",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "sales-handover-pack",
+      "name": "Sales Handover Pack",
+      "summary": "Transfer agreed commitments and open questions from sales to delivery.",
+      "iconObject": "baton ribbon with folder symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "baton-ribbon",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "renewal-preparation",
+      "name": "Renewal Preparation",
+      "summary": "Bring contract dates, usage evidence and account history together before renewal.",
+      "iconObject": "hourglass with arrow symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "win-loss-review",
+      "name": "Win-Loss Review",
+      "summary": "Find recurring sales patterns in documented outcomes and feedback.",
+      "iconObject": "crossroads sign with chart symbol",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "crossroads-sign",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "bank-reconciliation-review",
+      "name": "Bank Reconciliation Review",
+      "summary": "Propose matches between bank movements and ledger entries for review.",
+      "iconObject": "bound ledger with link symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bound-ledger",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "receivables-review",
+      "name": "Receivables Review",
+      "summary": "Organise outstanding invoices, payment evidence and collection questions.",
+      "iconObject": "hourglass on book with coins symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass-on-book",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "payment-run-preparation",
+      "name": "Payment Run Preparation",
+      "summary": "Assemble eligible invoices and exceptions before payment approval.",
+      "iconObject": "sealed envelope with coins symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "sealed-envelope",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "budget-variance-brief",
+      "name": "Budget Variance Brief",
+      "summary": "Explain differences between approved budgets and recorded results.",
+      "iconObject": "adding machine with chart symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "adding-machine",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "month-end-close-checklist",
+      "name": "Month-End Close Checklist",
+      "summary": "Coordinate close tasks, dependencies and outstanding evidence.",
+      "iconObject": "desk calendar with check symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-calendar",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "purchase-order-match",
+      "name": "Purchase Order Match",
+      "summary": "Compare invoices with purchase orders and receipt records.",
+      "iconObject": "paper invoice with link symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paper-invoice",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "financial-document-pack",
+      "name": "Financial Document Pack",
+      "summary": "Index the records requested by a lender, investor or accountant.",
+      "iconObject": "briefcase with folder symbol",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "inventory-replenishment-brief",
+      "name": "Inventory Replenishment Brief",
+      "summary": "Prepare stock replenishment proposals from inventory and demand assumptions.",
+      "iconObject": "shipping crate with arrow symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "maintenance-planner",
+      "name": "Maintenance Planner",
+      "summary": "Organise recurring equipment maintenance and outstanding service work.",
+      "iconObject": "spanner tag with calendar symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "spanner-tag",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "order-exception-tracker",
+      "name": "Order Exception Tracker",
+      "summary": "Identify missing information and blocked steps in open operational orders.",
+      "iconObject": "clipboard with warning symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "capacity-planning-brief",
+      "name": "Capacity Planning Brief",
+      "summary": "Compare planned workload with available capacity and known constraints.",
+      "iconObject": "gears with chart symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "gears",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "delivery-schedule-coordinator",
+      "name": "Delivery Schedule Coordinator",
+      "summary": "Draft a delivery plan from confirmed orders and operating constraints.",
+      "iconObject": "delivery truck with calendar symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "process-bottleneck-review",
+      "name": "Process Bottleneck Review",
+      "summary": "Locate recurring delays in process records and prepare improvement questions.",
+      "iconObject": "hourglass with search symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "purchase-request-preparation",
+      "name": "Purchase Request Preparation",
+      "summary": "Turn an internal need into a complete request for purchasing approval.",
+      "iconObject": "document tray with pen symbol",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "controlled-document-review",
+      "name": "Controlled Document Review",
+      "summary": "Identify outdated procedures and missing approvals in the document register.",
+      "iconObject": "ring binder with clock symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-binder",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "complaint-evidence-pack",
+      "name": "Complaint Evidence Pack",
+      "summary": "Organise complaint records and supporting evidence for the responsible person.",
+      "iconObject": "document folder with search symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-folder",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "supplier-quality-review",
+      "name": "Supplier Quality Review",
+      "summary": "Bring supplier defects, agreed standards and corrective actions into one review.",
+      "iconObject": "shipping crate with check symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "control-evidence-tracker",
+      "name": "Control Evidence Tracker",
+      "summary": "Track whether required control evidence has been collected and reviewed.",
+      "iconObject": "padlock with check symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "padlock",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "training-compliance-register",
+      "name": "Training Compliance Register",
+      "summary": "Identify required training records that are missing, expired or awaiting review.",
+      "iconObject": "scientific book with check symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "change-impact-checklist",
+      "name": "Change Impact Checklist",
+      "summary": "Prepare the quality checks needed before a proposed process change.",
+      "iconObject": "gears with branch symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "gears",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "audit-finding-response-pack",
+      "name": "Audit Finding Response Pack",
+      "summary": "Assemble evidence and proposed responses to documented audit findings.",
+      "iconObject": "wax seal with pen symbol",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "wax-seal",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "literature-evidence-map",
+      "name": "Literature Evidence Map",
+      "summary": "Compare research findings, methods and limitations around a defined question.",
+      "iconObject": "scientific book with link symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "grant-application-checklist",
+      "name": "Grant Application Checklist",
+      "summary": "Organise an R&D funding application around the published call requirements.",
+      "iconObject": "flask with folder symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "flask",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "prototype-test-planner",
+      "name": "Prototype Test Planner",
+      "summary": "Turn a prototype hypothesis into a measurable test proposal.",
+      "iconObject": "lab notebook with flag symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "lab-notebook",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "technology-comparison-brief",
+      "name": "Technology Comparison Brief",
+      "summary": "Compare technical alternatives against project requirements and documented evidence.",
+      "iconObject": "desktop computer with search symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desktop-computer",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "research-data-handover",
+      "name": "Research Data Handover",
+      "summary": "Prepare an indexed research dataset pack with provenance and usage limits.",
+      "iconObject": "index cards with arrow symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "index-cards",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "r-d-milestone-review",
+      "name": "R&D Milestone Review",
+      "summary": "Compare project evidence with agreed research milestones.",
+      "iconObject": "milestone marker with check symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "milestone-marker",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "innovation-opportunity-brief",
+      "name": "Innovation Opportunity Brief",
+      "summary": "Frame a proposed innovation around evidence, user need and a testable next step.",
+      "iconObject": "light bulb with question symbol",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "light-bulb",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "contract-renewal-review",
+      "name": "Contract Renewal Review",
+      "summary": "Bring notice periods, renewal clauses and open contract questions together.",
+      "iconObject": "parchment scroll with clock symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parchment-scroll",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "signature-readiness-pack",
+      "name": "Signature Readiness Pack",
+      "summary": "Check that an agreement has the versions, attachments and approvals needed for signature.",
+      "iconObject": "fountain pen with check symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "fountain-pen",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "legal-request-register",
+      "name": "Legal Request Register",
+      "summary": "Structure incoming internal legal requests and the information a reviewer needs.",
+      "iconObject": "document tray with question symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "data-request-preparation",
+      "name": "Data Request Preparation",
+      "summary": "Assemble an internal pack for reviewing a personal-data request.",
+      "iconObject": "padlock with search symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "padlock",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "authority-and-approval-check",
+      "name": "Authority and Approval Check",
+      "summary": "Flag missing signing authority or approval evidence in a proposed transaction.",
+      "iconObject": "signet stamp with search symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "signet-stamp",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "legal-matter-cost-brief",
+      "name": "Legal Matter Cost Brief",
+      "summary": "Compare recorded legal spending and agreed budgets for open matters.",
+      "iconObject": "briefcase with coins symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "contract-deviation-register",
+      "name": "Contract Deviation Register",
+      "summary": "Track departures from an approved contract playbook for qualified review.",
+      "iconObject": "quill inkwell with warning symbol",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "quill-inkwell",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "joiner-mover-leaver-review",
+      "name": "Joiner-Mover-Leaver Review",
+      "summary": "Assemble access and equipment changes for authorised IT review.",
+      "iconObject": "antique key with people symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-key",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "it-incident-handover",
+      "name": "IT Incident Handover",
+      "summary": "Structure incident evidence, attempted steps and unresolved questions for the next responder.",
+      "iconObject": "switchboard with arrow symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "switchboard",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "asset-inventory-review",
+      "name": "Asset Inventory Review",
+      "summary": "Identify missing owners, conflicting records and review dates in the IT inventory.",
+      "iconObject": "desktop computer with box symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desktop-computer",
+        "motif": "box"
+      }
+    },
+    {
+      "id": "backup-evidence-check",
+      "name": "Backup Evidence Check",
+      "summary": "Review backup reports and flag missing success or restore-test evidence.",
+      "iconObject": "filing cabinet with shield symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "filing-cabinet",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "software-request-brief",
+      "name": "Software Request Brief",
+      "summary": "Compare a proposed tool with requirements, existing licences and purchasing constraints.",
+      "iconObject": "light bulb with search symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "light-bulb",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "it-change-preparation",
+      "name": "IT Change Preparation",
+      "summary": "Prepare a change request with dependencies, verification steps and rollback questions.",
+      "iconObject": "gears with pen symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "gears",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "knowledge-base-gap-review",
+      "name": "Knowledge Base Gap Review",
+      "summary": "Find recurring internal support questions that lack an approved answer.",
+      "iconObject": "bookcase with question symbol",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bookcase",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "client-bank-reconciliation",
+      "name": "Client Bank Reconciliation",
+      "summary": "Prepare proposed bank-to-ledger matches for each assigned client.",
+      "iconObject": "open ledger with link symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-ledger",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "tax-notice-intake",
+      "name": "Tax Notice Intake",
+      "summary": "Extract source facts from received tax notices for professional review.",
+      "iconObject": "envelope stack with warning symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "envelope-stack",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "client-payroll-input-check",
+      "name": "Client Payroll Input Check",
+      "summary": "Flag incomplete or unapproved payroll inputs before the monthly cut-off.",
+      "iconObject": "abacus with check symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "abacus",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "quarter-end-preparation-pack",
+      "name": "Quarter-End Preparation Pack",
+      "summary": "Coordinate the source records and checks needed before quarterly filing work.",
+      "iconObject": "stack of ledgers with calendar symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "stack-of-ledgers",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "client-query-register",
+      "name": "Client Query Register",
+      "summary": "Keep unresolved accounting questions connected to records and next steps.",
+      "iconObject": "pocket notebook with question symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-notebook",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "client-ledger-exception-review",
+      "name": "Client Ledger Exception Review",
+      "summary": "Identify unusual ledger entries against rules supplied by the accountant.",
+      "iconObject": "magnifier over ledger with warning symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "magnifier-over-ledger",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "annual-accounts-document-pack",
+      "name": "Annual Accounts Document Pack",
+      "summary": "Assemble the approved records needed for year-end accounts preparation.",
+      "iconObject": "bound ledger with folder symbol",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bound-ledger",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "audit-planning-pack",
+      "name": "Audit Planning Pack",
+      "summary": "Organise engagement context and source records for the audit planning meeting.",
+      "iconObject": "magnifier over ledger with folder symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "magnifier-over-ledger",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "confirmation-request-preparation",
+      "name": "Confirmation Request Preparation",
+      "summary": "Prepare the source details and tracking register for external confirmations.",
+      "iconObject": "sealed envelope with pen symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "sealed-envelope",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "audit-sample-preparation",
+      "name": "Audit Sample Preparation",
+      "summary": "Prepare a traceable population file and sample candidates under auditor-supplied rules.",
+      "iconObject": "ruled spreadsheet with search symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruled-spreadsheet",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "audit-exception-register",
+      "name": "Audit Exception Register",
+      "summary": "Keep exceptions, source records and unresolved explanations organised.",
+      "iconObject": "red pencil with warning symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "red-pencil",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "roll-forward-checklist",
+      "name": "Roll-Forward Checklist",
+      "summary": "Identify prior-period working papers and assumptions needing current evidence.",
+      "iconObject": "ring binder with arrow symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-binder",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "engagement-milestone-tracker",
+      "name": "Engagement Milestone Tracker",
+      "summary": "Coordinate audit deliverables, reviewer availability and unresolved dependencies.",
+      "iconObject": "pocket watch with flag symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-watch",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "audit-file-completion-check",
+      "name": "Audit File Completion Check",
+      "summary": "Check the file against the team's approved completion checklist.",
+      "iconObject": "ink stamp with check symbol",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ink-stamp",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "party-details-check",
+      "name": "Party Details Check",
+      "summary": "Compare party information across case documents and flag inconsistencies.",
+      "iconObject": "spectacles with people symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "spectacles",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "authority-document-checklist",
+      "name": "Authority Document Checklist",
+      "summary": "Organise representation documents for review before an appointment.",
+      "iconObject": "signet stamp with key symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "signet-stamp",
+        "motif": "key"
+      }
+    },
+    {
+      "id": "deed-version-comparison",
+      "name": "Deed Version Comparison",
+      "summary": "Highlight wording and attachment changes between deed drafts.",
+      "iconObject": "parchment scroll with branch symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parchment-scroll",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "signing-day-readiness",
+      "name": "Signing Day Readiness",
+      "summary": "Bring documents, attendee details and open preparation tasks into one internal checklist.",
+      "iconObject": "desk bell with check symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-bell",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "post-signing-task-register",
+      "name": "Post-Signing Task Register",
+      "summary": "Track office-approved steps after a deed has been signed.",
+      "iconObject": "minute book with arrow symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "minute-book",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "notary-billing-preparation",
+      "name": "Notary Billing Preparation",
+      "summary": "Assemble recorded services and approved fees for billing review.",
+      "iconObject": "adding machine with pen symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "adding-machine",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "deed-archive-index",
+      "name": "Deed Archive Index",
+      "summary": "Prepare a searchable internal index of authorised deed records.",
+      "iconObject": "card catalogue with folder symbol",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "card-catalogue",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "valuation-assignment-coordinator",
+      "name": "Valuation Assignment Coordinator",
+      "summary": "Propose assignment options from declared availability and case requirements.",
+      "iconObject": "ruler and house with people symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruler-and-house",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "comparable-evidence-pack",
+      "name": "Comparable Evidence Pack",
+      "summary": "Organise selected comparable records and their documented limitations.",
+      "iconObject": "house blueprint with search symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "house-blueprint",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "property-record-cross-check",
+      "name": "Property Record Cross-Check",
+      "summary": "Flag inconsistent property details across authorised case records.",
+      "iconObject": "measuring tape with link symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "measuring-tape",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "valuation-report-consistency",
+      "name": "Valuation Report Consistency",
+      "summary": "Check draft report figures and references for internal consistency.",
+      "iconObject": "red pencil with check symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "red-pencil",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "valuation-delivery-tracker",
+      "name": "Valuation Delivery Tracker",
+      "summary": "Keep review stages, due dates and missing sign-offs visible across assignments.",
+      "iconObject": "pocket watch with arrow symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-watch",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "valuation-revision-log",
+      "name": "Valuation Revision Log",
+      "summary": "Track requested changes and their supporting evidence across report versions.",
+      "iconObject": "document folder with pen symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-folder",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "valuation-billing-pack",
+      "name": "Valuation Billing Pack",
+      "summary": "Match completed assignments and agreed terms for invoicing review.",
+      "iconObject": "paper invoice with check symbol",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paper-invoice",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "coverage-needs-checklist",
+      "name": "Coverage Needs Checklist",
+      "summary": "Prepare missing-information questions from a broker-approved needs assessment.",
+      "iconObject": "open umbrella with question symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-umbrella",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "policy-document-check",
+      "name": "Policy Document Check",
+      "summary": "Compare issued policy details with the broker's confirmed placement records.",
+      "iconObject": "closed umbrella with check symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "closed-umbrella",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "endorsement-request-preparation",
+      "name": "Endorsement Request Preparation",
+      "summary": "Assemble the information needed for a broker to review a policy change.",
+      "iconObject": "fountain pen with arrow symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "fountain-pen",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "claims-progress-brief",
+      "name": "Claims Progress Brief",
+      "summary": "Summarise recorded claim milestones and missing evidence for the broker.",
+      "iconObject": "document folder with clock symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-folder",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "broker-commission-reconciliation",
+      "name": "Broker Commission Reconciliation",
+      "summary": "Propose matches between insurer statements and brokerage records.",
+      "iconObject": "abacus with link symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "abacus",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "insurer-submission-pack",
+      "name": "Insurer Submission Pack",
+      "summary": "Assemble a complete risk submission from broker-approved records.",
+      "iconObject": "open umbrella with folder symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-umbrella",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "brokerage-compliance-evidence",
+      "name": "Brokerage Compliance Evidence",
+      "summary": "Organise required advice and disclosure records against the firm's checklist.",
+      "iconObject": "ink stamp with shield symbol",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ink-stamp",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "client-onboarding-pack",
+      "name": "Client Onboarding Pack",
+      "summary": "Organise the records and approvals needed to open a legal matter.",
+      "iconObject": "briefcase with people symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "conflict-check-preparation",
+      "name": "Conflict Check Preparation",
+      "summary": "Assemble party names and relationships for the firm's conflict review.",
+      "iconObject": "spectacles with link symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "spectacles",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "court-bundle-index",
+      "name": "Court Bundle Index",
+      "summary": "Prepare an ordered index of approved case documents and page references.",
+      "iconObject": "briefcase with book symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "book"
+      }
+    },
+    {
+      "id": "legal-research-brief",
+      "name": "Legal Research Brief",
+      "summary": "Summarise selected current legal sources around a question defined by a lawyer.",
+      "iconObject": "balance scales with book symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "motif": "book"
+      }
+    },
+    {
+      "id": "time-entry-preparation",
+      "name": "Time Entry Preparation",
+      "summary": "Turn authorised work notes into draft time entries for review.",
+      "iconObject": "pocket watch with pen symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-watch",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "matter-status-brief",
+      "name": "Matter Status Brief",
+      "summary": "Bring documented case developments and next steps into an internal review.",
+      "iconObject": "ribbon timeline with arrow symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ribbon-timeline",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "matter-closing-checklist",
+      "name": "Matter Closing Checklist",
+      "summary": "Coordinate closing records, retention decisions and outstanding administrative work.",
+      "iconObject": "antique key with folder symbol",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-key",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "rent-reconciliation-review",
+      "name": "Rent Reconciliation Review",
+      "summary": "Compare expected rent with receipts and flag unresolved differences.",
+      "iconObject": "house blueprint with coins symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "house-blueprint",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "lease-renewal-tracker",
+      "name": "Lease Renewal Tracker",
+      "summary": "Bring lease dates and notice clauses into a review calendar.",
+      "iconObject": "ring of keys with clock symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-of-keys",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "property-budget-brief",
+      "name": "Property Budget Brief",
+      "summary": "Compare property spending and receipts with the approved budget.",
+      "iconObject": "ruler and house with chart symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruler-and-house",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "contractor-quote-comparison",
+      "name": "Contractor Quote Comparison",
+      "summary": "Compare maintenance quotations against the same documented scope.",
+      "iconObject": "tool chest with search symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "tool-chest",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "building-inspection-follow-up",
+      "name": "Building Inspection Follow-up",
+      "summary": "Organise recorded inspection issues and evidence of agreed repairs.",
+      "iconObject": "hard hat with check symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hard-hat",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "service-charge-pack",
+      "name": "Service Charge Pack",
+      "summary": "Assemble approved costs and allocation evidence for service-charge review.",
+      "iconObject": "open ledger with people symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-ledger",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "tenancy-handover-checklist",
+      "name": "Tenancy Handover Checklist",
+      "summary": "Prepare move-in or move-out records for a property manager to verify.",
+      "iconObject": "key tag with arrow symbol",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "key-tag",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "design-brief-checklist",
+      "name": "Design Brief Checklist",
+      "summary": "Compare project inputs with the requirements needed to begin design work.",
+      "iconObject": "drafting compass with question symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "drafting-compass",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "technical-query-register",
+      "name": "Technical Query Register",
+      "summary": "Keep design queries, responses and affected drawings connected.",
+      "iconObject": "rolled blueprint with question symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "rolled-blueprint",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "drawing-issue-check",
+      "name": "Drawing Issue Check",
+      "summary": "Flag missing revisions, references and approvals before a drawing issue.",
+      "iconObject": "parallel ruler with check symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parallel-ruler",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "design-coordination-brief",
+      "name": "Design Coordination Brief",
+      "summary": "Bring unresolved interface issues across disciplines into one meeting pack.",
+      "iconObject": "people team with link symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "people-team",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "specification-consistency-review",
+      "name": "Specification Consistency Review",
+      "summary": "Flag conflicting requirements across project specifications and schedules.",
+      "iconObject": "folding rule with search symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-rule",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "design-fee-preparation",
+      "name": "Design Fee Preparation",
+      "summary": "Assemble scope, assumptions and resource estimates for a fee proposal.",
+      "iconObject": "drafting compass with coins symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "drafting-compass",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "project-submission-pack",
+      "name": "Project Submission Pack",
+      "summary": "Organise approved drawings and documents for a planned submission.",
+      "iconObject": "rolled blueprint with folder symbol",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "rolled-blueprint",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "site-progress-brief",
+      "name": "Site Progress Brief",
+      "summary": "Compare recorded site progress with the approved work programme.",
+      "iconObject": "hard hat with chart symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hard-hat",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "materials-delivery-tracker",
+      "name": "Materials Delivery Tracker",
+      "summary": "Track required site materials against orders and recorded deliveries.",
+      "iconObject": "shipping crate with clock symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "construction-variation-pack",
+      "name": "Construction Variation Pack",
+      "summary": "Assemble scope changes, instructions and cost evidence for commercial review.",
+      "iconObject": "measuring tape with pen symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "measuring-tape",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "site-resource-planner",
+      "name": "Site Resource Planner",
+      "summary": "Draft resource allocations from the programme and confirmed availability.",
+      "iconObject": "tool chest with people symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "tool-chest",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "construction-payment-evidence",
+      "name": "Construction Payment Evidence",
+      "summary": "Organise measured work and supporting records for payment review.",
+      "iconObject": "folding rule with coins symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-rule",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "site-safety-action-tracker",
+      "name": "Site Safety Action Tracker",
+      "summary": "Track recorded safety actions and evidence requested by the safety team.",
+      "iconObject": "hard hat with shield symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hard-hat",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "project-closeout-checklist",
+      "name": "Project Closeout Checklist",
+      "summary": "Coordinate as-built records, warranties and handover documents.",
+      "iconObject": "ring binder with check symbol",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-binder",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "carrier-quote-comparison",
+      "name": "Carrier Quote Comparison",
+      "summary": "Compare carrier offers on the same shipment and cost basis.",
+      "iconObject": "delivery truck with coins symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "dispatch-readiness-check",
+      "name": "Dispatch Readiness Check",
+      "summary": "Flag missing shipment information before a dispatcher releases a load.",
+      "iconObject": "delivery truck with shield symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "proof-of-delivery-register",
+      "name": "Proof of Delivery Register",
+      "summary": "Match delivery evidence to shipments and flag missing or disputed records.",
+      "iconObject": "ink stamp with box symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ink-stamp",
+        "motif": "box"
+      }
+    },
+    {
+      "id": "customs-document-preparation",
+      "name": "Customs Document Preparation",
+      "summary": "Assemble supplied customs records for an authorised specialist to review.",
+      "iconObject": "document tray with shield symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "freight-capacity-brief",
+      "name": "Freight Capacity Brief",
+      "summary": "Compare confirmed shipment demand with available carrier capacity.",
+      "iconObject": "delivery truck with chart symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "detention-charge-review",
+      "name": "Detention Charge Review",
+      "summary": "Organise timestamp evidence and agreed terms for detention-charge review.",
+      "iconObject": "pocket watch with coins symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-watch",
+        "motif": "coins"
+      }
+    },
+    {
+      "id": "carrier-service-review",
+      "name": "Carrier Service Review",
+      "summary": "Summarise carrier delivery evidence against agreed service measures.",
+      "iconObject": "delivery truck with check symbol",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "weekly-personal-review",
+      "name": "Weekly Personal Review",
+      "summary": "Bring unfinished work, upcoming commitments and deferred choices into one review.",
+      "iconObject": "pocket notebook with calendar symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-notebook",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "calendar-capacity-check",
+      "name": "Calendar Capacity Check",
+      "summary": "Find scheduling conflicts and overcommitted days before plans are finalised.",
+      "iconObject": "desk calendar with clock symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-calendar",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "waiting-for-tracker",
+      "name": "Waiting-for Tracker",
+      "summary": "Keep delegated requests and expected replies visible.",
+      "iconObject": "knotted handkerchief with clock symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "knotted-handkerchief",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "deadline-preparation",
+      "name": "Deadline Preparation",
+      "summary": "Work backwards from a confirmed due date to a practical preparation checklist.",
+      "iconObject": "hourglass with flag symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "reading-queue-brief",
+      "name": "Reading Queue Brief",
+      "summary": "Turn saved reading into a short, source-linked queue aligned with current questions.",
+      "iconObject": "scientific book with clock symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "travel-preparation-pack",
+      "name": "Travel Preparation Pack",
+      "summary": "Organise confirmed business-trip details and outstanding preparation tasks.",
+      "iconObject": "folding map with check symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-map",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "workload-reset",
+      "name": "Workload Reset",
+      "summary": "Prepare realistic options when your task list exceeds available time.",
+      "iconObject": "kitchen timer with branch symbol",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "kitchen-timer",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "recurring-meeting-review",
+      "name": "Recurring Meeting Review",
+      "summary": "Identify recurring meetings that lack a clear purpose or recent outcome.",
+      "iconObject": "alarm clock with search symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "alarm-clock",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "decision-meeting-pack",
+      "name": "Decision Meeting Pack",
+      "summary": "Prepare the options, evidence and decision rights needed for a specific meeting.",
+      "iconObject": "balance scales with people symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "cross-team-action-register",
+      "name": "Cross-Team Action Register",
+      "summary": "Bring shared meeting actions into one register without losing ownership.",
+      "iconObject": "knotted handkerchief with people symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "knotted-handkerchief",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "stakeholder-update-draft",
+      "name": "Stakeholder Update Draft",
+      "summary": "Turn approved meeting outcomes into a relevant update for each internal audience.",
+      "iconObject": "sealed envelope with people symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "sealed-envelope",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "one-to-one-preparation",
+      "name": "One-to-One Preparation",
+      "summary": "Organise agreed goals, previous commitments and discussion topics before a one-to-one.",
+      "iconObject": "notebook spectacles with question symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "notebook-spectacles",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "workshop-preparation",
+      "name": "Workshop Preparation",
+      "summary": "Assemble an agenda, exercises and materials around a defined workshop outcome.",
+      "iconObject": "light bulb with people symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "light-bulb",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "meeting-source-check",
+      "name": "Meeting Source Check",
+      "summary": "Flag decisions and action claims in draft minutes that lack support in the source notes.",
+      "iconObject": "shorthand notebook with check symbol",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shorthand-notebook",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "document-version-reconciliation",
+      "name": "Document Version Reconciliation",
+      "summary": "Identify competing versions and prepare a reviewable consolidation plan.",
+      "iconObject": "ring binder with branch symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-binder",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "knowledge-answer-brief",
+      "name": "Knowledge Answer Brief",
+      "summary": "Answer an internal question using approved reference material and visible sources.",
+      "iconObject": "bookcase with search symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bookcase",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "document-extraction-review",
+      "name": "Document Extraction Review",
+      "summary": "Turn selected document fields into a structured draft with source references.",
+      "iconObject": "document tray with arrow symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "knowledge-freshness-review",
+      "name": "Knowledge Freshness Review",
+      "summary": "Identify reference pages whose claims or ownership need a new review.",
+      "iconObject": "scientific book with calendar symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "document-redaction-preparation",
+      "name": "Document Redaction Preparation",
+      "summary": "Flag information that may need removal before a document is shared.",
+      "iconObject": "red pencil with shield symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "red-pencil",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "knowledge-handover-pack",
+      "name": "Knowledge Handover Pack",
+      "summary": "Capture approved process knowledge before a role or project changes hands.",
+      "iconObject": "card catalogue with arrow symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "card-catalogue",
+        "motif": "arrow"
+      }
+    },
+    {
+      "id": "template-consistency-review",
+      "name": "Template Consistency Review",
+      "summary": "Compare working templates with approved fields, wording and version rules.",
+      "iconObject": "typewriter with check symbol",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "typewriter",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "assumption-register",
+      "name": "Assumption Register",
+      "summary": "Keep the assumptions behind a plan connected to evidence and review triggers.",
+      "iconObject": "pocket notebook with flag symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-notebook",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "premortem-review",
+      "name": "Premortem Review",
+      "summary": "Explore plausible failure paths before a significant commitment.",
+      "iconObject": "hourglass with warning symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "experiment-decision-brief",
+      "name": "Experiment Decision Brief",
+      "summary": "Compare a limited test with the decision it is meant to inform.",
+      "iconObject": "flask with question symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "flask",
+        "motif": "question"
+      }
+    },
+    {
+      "id": "trade-off-workshop",
+      "name": "Trade-Off Workshop",
+      "summary": "Make conflicting criteria and stakeholder preferences explicit before choosing.",
+      "iconObject": "balance scales with branch symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "decision-revisit",
+      "name": "Decision Revisit",
+      "summary": "Compare a past decision's assumptions with new evidence and review triggers.",
+      "iconObject": "antique compass with clock symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-compass",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "commitment-check",
+      "name": "Commitment Check",
+      "summary": "Identify irreversible consequences and dependencies before approving an option.",
+      "iconObject": "padlock with warning symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "padlock",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "portfolio-priority-review",
+      "name": "Portfolio Priority Review",
+      "summary": "Compare initiatives competing for the same resources using agreed criteria.",
+      "iconObject": "crossroads sign with people symbol",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "crossroads-sign",
+        "motif": "people"
+      }
+    },
+    {
+      "id": "dependency-map",
+      "name": "Dependency Map",
+      "summary": "Connect project tasks to prerequisites, owners and unresolved handoffs.",
+      "iconObject": "baton ribbon with link symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "baton-ribbon",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "resource-availability-plan",
+      "name": "Resource Availability Plan",
+      "summary": "Compare project needs with the availability people have confirmed.",
+      "iconObject": "people team with calendar symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "people-team",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "project-risk-register",
+      "name": "Project Risk Register",
+      "summary": "Organise project risks, supporting evidence and proposed review triggers.",
+      "iconObject": "milestone marker with warning symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "milestone-marker",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "weekly-project-brief",
+      "name": "Weekly Project Brief",
+      "summary": "Prepare a compact project update from documented progress and blockers.",
+      "iconObject": "ribbon timeline with calendar symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ribbon-timeline",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "project-change-request",
+      "name": "Project Change Request",
+      "summary": "Turn a requested scope or schedule change into a reviewable decision pack.",
+      "iconObject": "parallel ruler with branch symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parallel-ruler",
+        "motif": "branch"
+      }
+    },
+    {
+      "id": "delivery-readiness-review",
+      "name": "Delivery Readiness Review",
+      "summary": "Check that evidence and approvals are in place before a planned delivery.",
+      "iconObject": "shipping crate with flag symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "project-retrospective",
+      "name": "Project Retrospective",
+      "summary": "Turn documented outcomes and team observations into focused improvement proposals.",
+      "iconObject": "minute book with search symbol",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "minute-book",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "metric-definition-register",
+      "name": "Metric Definition Register",
+      "summary": "Keep business measures connected to formulas, sources and owners.",
+      "iconObject": "abacus with book symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "abacus",
+        "motif": "book"
+      }
+    },
+    {
+      "id": "data-import-check",
+      "name": "Data Import Check",
+      "summary": "Flag schema changes and invalid records before a data import.",
+      "iconObject": "punched tape with check symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "punched-tape",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "dashboard-refresh-brief",
+      "name": "Dashboard Refresh Brief",
+      "summary": "Explain the latest supplied dashboard snapshot and flag freshness problems.",
+      "iconObject": "barograph with clock symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "barograph",
+        "motif": "clock"
+      }
+    },
+    {
+      "id": "survey-results-brief",
+      "name": "Survey Results Brief",
+      "summary": "Summarise survey responses with sample limits and missing-answer patterns visible.",
+      "iconObject": "index cards with chart symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "index-cards",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "report-reconciliation",
+      "name": "Report Reconciliation",
+      "summary": "Identify inconsistent totals and definitions across reports for the same period.",
+      "iconObject": "ruled spreadsheet with link symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruled-spreadsheet",
+        "motif": "link"
+      }
+    },
+    {
+      "id": "reporting-anomaly-review",
+      "name": "Reporting Anomaly Review",
+      "summary": "Flag unusual values using explicit comparison rules and traceable records.",
+      "iconObject": "magnifier over ledger with chart symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "magnifier-over-ledger",
+        "motif": "chart"
+      }
+    },
+    {
+      "id": "data-request-brief",
+      "name": "Data Request Brief",
+      "summary": "Turn an internal reporting question into a precise and reviewable data request.",
+      "iconObject": "clipboard with question symbol",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard",
+        "motif": "question"
       }
     }
   ]
