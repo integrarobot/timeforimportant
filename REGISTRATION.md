@@ -28,6 +28,6 @@ The exporter follows pagination and refuses to save personal data inside this pu
 
 ## Validation and deployment
 
-Run `npm test` (Python catalogue checks and Node SQLite-backed Worker tests), `npm run build`, then `wrangler deploy --dry-run`. Use `wrangler dev` for a functional local preview; the static Python preview cannot process registration forms. Push reviewed source to the configured production branch to deploy through the existing Workers Builds pipeline. Preserve the Durable Object namespace/migration on subsequent deployments. Do not remove its binding or downgrade to a static-only configuration.
+Run `npm test` (Python catalogue checks and Node SQLite-backed Worker tests), `npm run build`, then `wrangler deploy --dry-run`. Use `wrangler dev` for a functional local preview; the static Python preview cannot process registration forms. Push reviewed source to the configured production branch to deploy through the existing GitHub Actions pipeline. Preserve the Durable Object namespace/migration on subsequent deployments. Do not remove its binding or downgrade to a static-only configuration.
 
 The Inbox 0 snapshot incorporated alongside registration is the version already being served when this change started. Its ZIP SHA-256 is `dc37cc1f3411bfd31bc48aa2c9e35d3431de9404429322904019a11ca5b0e44d`. Pending local document revisions were not substituted into it.
