@@ -27,6 +27,7 @@ export class PackageOutbox {
     return {status:'queued'};
   }
   status(registrationId,agentId,version) {return this.sql.exec('SELECT status FROM package_emails WHERE registration_id = ? AND agent_id = ? AND version = ?',registrationId,agentId,version).toArray()[0]?.status || 'none';}
+  details(registrationId,agentId,version) {return this.sql.exec('SELECT status,attempts,last_error,next_attempt_at,sent_at FROM package_emails WHERE registration_id = ? AND agent_id = ? AND version = ?',registrationId,agentId,version).toArray()[0] || {status:'none'};}
   async flush(now=Date.now()) {
     if(this.sending||!emailEnabled(this.env))return;
     this.sending=true;

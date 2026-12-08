@@ -123,6 +123,15 @@ export default {
         const data = await res.json();
         return new Response(csv(data.rows), { headers: { ...noStore, 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="timeforimportant-registrations.csv"', ...(data.next ? { 'X-Next-Cursor': data.next } : {}) } });
       }
+      if (url.pathname === '/api/registration/email-status') {
+        if (request.method !== 'GET') return json({error: 'Method not allowed'}, 405);
+        const session = await registered(request, env);
+        if (!session) return json({error: 'Registration required'}, 401);
+        const agent = agentPackage(downloadPath(url.searchParams.get('next')));
+        if (!agent) return json({error: 'Unknown package'}, 404);
+        const result = await store(env, '/mail/status', {registrationId: session.id, agentId: agent.id, version: agent.version});
+        return json(await result.json());
+      }
       if (url.pathname.startsWith('/api/')) {
         if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
         if (request.headers.get('Origin') !== url.origin) return json({ error: 'Please submit the form from this website.' }, 403);
@@ -209,6 +218,7 @@ export class RegistrationStore {
   async fetch(request) {
     const path = new URL(request.url).pathname; const d = await request.json();
     if (path === '/mail/enqueue') return json(await this.mail.enqueue(d));
+    if (path === '/mail/status') return json(this.mail.details(d.registrationId, d.agentId, d.version));
     if (path === '/mail/flush') { await this.mail.flush(d.now); return json({ok:true}); }
     if (path === '/register') {
       let allowed = true;

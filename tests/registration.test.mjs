@@ -172,3 +172,11 @@ test('registration deletion removes unsent email jobs and cleanup removes orphan
 test('email configuration does not backfill older registrations',async()=>{
   const {env,db,obj}=environment();await register(env,{next:actualPackage});env.PACKAGE_EMAIL_ENABLED='true';env.PACKAGE_SMTP_PASSWORD='synthetic';obj.mail.env=env;let sends=0;obj.mail.deliver=async()=>{sends++};await obj.mail.flush();assert.equal(sends,0);assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,0);
 });
+
+test('email status is scoped to the current browser and excludes recipient data',async()=>{
+  const {env}=mailEnvironment();const url='/api/registration/email-status?next='+encodeURIComponent(actualPackage);
+  assert.equal((await worker.fetch(req(url),env)).status,401);
+  const first=await register(env,{next:actualPackage});
+  const status=await worker.fetch(req(url,{headers:{Cookie:sessionCookie(first)}}),env);assert.equal(status.status,200);const data=await status.json();assert.equal(data.status,'queued');assert.equal(data.attempts,0);assert.ok(!JSON.stringify(data).includes('visitor@example.test'));
+  const second=await register(env,{email:'other@example.test',next:''});const other=await worker.fetch(req(url,{headers:{Cookie:sessionCookie(second)}}),env);assert.equal((await other.json()).status,'none');
+});
