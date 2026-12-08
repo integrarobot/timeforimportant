@@ -1,0 +1,29 @@
+{
+  "id": "taleb-decision-coach",
+  "name": "Taleb Decision Coach",
+  "version": "0.1.0",
+  "date": "2026-12-08",
+  "category": "management",
+  "status": "supervised-pilot-package",
+  "language": "en",
+  "response_language": "user-language",
+  "skills": [
+    "taleb-decision-frame",
+    "taleb-decision-exposure",
+    "taleb-decision-options",
+    "taleb-decision-review"
+  ],
+  "execution_mode": "on-request",
+  "minimum_capabilities": [
+    "load-instructions",
+    "reason-over-authorised-evidence"
+  ],
+  "optional_capabilities": [
+    "private-state-read-write",
+    "python-3.9+"
+  ],
+  "verified_platform_compatibility": [],
+  "production_accepted": false,
+  "ai_behavioural_validation": "synthetic cases supplied; independent model execution not verified",
+  "license": "CC BY 4.0 for original content; MIT for original software"
+}

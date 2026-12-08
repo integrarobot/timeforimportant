@@ -13,6 +13,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -69,6 +70,8 @@ class SiteBuild(unittest.TestCase):
     def setUpClass(cls):
         cls.out = tempfile.mkdtemp(prefix="tfi-test-")
         cls.stats = build.build(cls.out, os.path.join(ROOT, "content"))
+        with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:
+            cls.catalog = json.load(f)
         cls.pages = {}
         for dp, _, files in os.walk(cls.out):
             for fn in files:
@@ -83,9 +86,9 @@ class SiteBuild(unittest.TestCase):
 
     def test_counts(self):
         self.assertEqual(self.stats["categories"], 26)
-        self.assertEqual(self.stats["agents"], 78)
-        self.assertEqual(self.stats["available"], 1)
-        self.assertEqual(self.stats["pages"], 111)
+        self.assertEqual(self.stats["agents"], len(self.catalog["agents"]))
+        self.assertEqual(self.stats["available"], sum(a["status"] == "available" for a in self.catalog["agents"]))
+        self.assertEqual(self.stats["pages"], 7 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
 
     def test_required_examples_preserved(self):
         with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:
@@ -94,7 +97,7 @@ class SiteBuild(unittest.TestCase):
             self.assertIn(n, names)
 
     def test_every_agent_and_category_has_art(self):
-        for kind, n in (("categories", 26), ("agents", 78)):
+        for kind, n in (("categories", len(self.catalog["categories"])), ("agents", len(self.catalog["agents"]))):
             d = os.path.join(self.out, "assets", "art", kind)
             files = [f for f in os.listdir(d) if f.endswith(".svg")]
             self.assertEqual(len(files), n)
@@ -137,24 +140,33 @@ class SiteBuild(unittest.TestCase):
         self.assertEqual([v for v in titles.values() if len(v) > 1], [])
         self.assertEqual([v for v in descs.values() if len(v) > 1], [])
 
-    def test_no_download_links_without_packages(self):
-        for rel, text in self.pages.items():
-            if rel != os.path.join("agents", "inbox-zero", "index.html"):
+    def test_downloads_match_package_availability(self):
+        for agent in self.catalog["agents"]:
+            rel = os.path.join("agents", agent["id"], "index.html")
+            text = self.pages[rel]
+            if not agent.get("package"):
                 self.assertNotIn(" download>", text, rel)
                 self.assertNotIn("/downloads/", text, rel)
-        self.assertTrue(os.path.isfile(os.path.join(self.out, "downloads", "inbox-zero", "Inbox-0-v0.2.0.zip")))
-
-    def test_agent_pages_state_development(self):
-        agent_pages = [r for r in self.pages if r.startswith("agents" + os.sep)]
-        self.assertEqual(len(agent_pages), 78)
-        for rel in agent_pages:
-            text = self.pages[rel]
-            if rel == os.path.join("agents", "inbox-zero", "index.html"):
-                self.assertIn("Pilot package", text)
-                self.assertIn("Set up Inbox 0 with your AI", text)
-            else:
                 self.assertIn("Package in development", text, rel)
-                self.assertIn("In development", text, rel)
+            else:
+                filename = os.path.basename(agent["package"]["file"])
+                url = "/downloads/%s/%s" % (agent["id"], filename)
+                self.assertIn('href="/register/?next=%s"' % quote(url, safe=""), text, rel)
+                self.assertTrue(os.path.isfile(os.path.join(self.out, url.lstrip("/"))))
+                self.assertNotIn("Package in development", text, rel)
+
+    def test_management_features_taleb_with_honest_testing_limits(self):
+        text = self.pages[os.path.join("categories", "management", "index.html")]
+        self.assertIn("Taleb Decision Coach", text)
+        text = self.pages[os.path.join("agents", "taleb-decision-coach", "index.html")]
+        self.assertIn("0.1.0", text)
+        self.assertIn("Not yet tested with a specific AI app.", text)
+        self.assertIn("SHA-256", text)
+
+    def test_inbox_guide_preserved(self):
+        text = self.pages[os.path.join("agents", "inbox-zero", "index.html")]
+        self.assertIn("Set up Inbox 0 with your AI", text)
+        self.assertIn("Inbox-0.pdf", text)
 
     def test_no_fake_ratings_or_metrics(self):
         joined = "\n".join(self.pages.values()).lower()
@@ -202,7 +214,7 @@ class PackagePath(unittest.TestCase):
         self._set_package(self._pkg(rel))
         out = os.path.join(self.tmp, "dist")
         stats = build.build(out, self.content)
-        self.assertEqual(stats["available"], 1)
+        self.assertEqual(stats["available"], sum(a["status"] == "available" for a in self.catalog["agents"]))
         with open(os.path.join(out, "agents", "inbox-zero", "index.html"), encoding="utf-8") as f:
             page = f.read()
         self.assertIn('href="/register/?next=%2Fdownloads%2Finbox-zero%2Finbox-zero-test.zip"', page)

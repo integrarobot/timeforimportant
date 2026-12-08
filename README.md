@@ -8,7 +8,9 @@ A free-to-access library of AI workflow packages for small businesses and indepe
 
 ## Availability
 
-The initial repository snapshot contains **78 concepts across 26 categories**. All are marked **In development**. There are **no completed downloadable packages in this snapshot**. A concept page describes intended behaviour, not a tested agent. New packages are published as they are completed and reviewed.
+[Taleb Decision Coach](agents/taleb-decision-coach/START.md) is available in **Management** as a supervised pilot package: framing, exposure analysis, bounded alternatives and outcome review. Its four procedures, optional journal helper and synthetic cases are included. Named-platform compatibility and production acceptance are unverified.
+
+The catalogue contains **79 workflows across 26 categories**: Inbox 0 and Taleb Decision Coach have downloadable supervised pilot packages; the other 77 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
 
 The package files are intended to be free to download. Running them may require a paid AI subscription or other services. GitHub hosts the source files; it does not run the workflows or provide the user's private memory, connectors or scheduled tasks.
 
