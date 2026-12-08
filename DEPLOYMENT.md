@@ -16,7 +16,11 @@ Authoritative nameservers are `elaine.ns.cloudflare.com` and `gabriel.ns.cloudfl
 
 HTTPS checks against authoritative Cloudflare addresses returned 200 for the home page, library and Inbox Zero concept page, 404 for a missing route, and 301 for HTTP and www, preserving paths and query strings. The Mac's system resolver still returned the old destination during verification.
 
-Automatic GitHub-to-Cloudflare builds remain pending the GitHub authorization and repository connection. A successful GitHub validation run alone does not publish the site.
+Workers Builds is connected to `integrarobot/timeforimportant`, with `main` as the production branch. Every push to `main` triggers `npm ci && npm test && npm run build`, followed by `npx wrangler deploy` only if validation and generation succeed. The repository root is `/`; the trigger watches all paths. Other branches do not match this production trigger.
+
+The deployment credential is restricted to the `timeforimportant` Worker and its domain routes and is stored in Cloudflare Builds. No deployment credential is committed to this repository or copied into GitHub secrets. The GitHub Actions workflow remains validation only, avoiding a second deployment pipeline.
+
+Trigger name: `Timeforimportant production (main)`. Build and deployment status can be inspected in the existing Worker's Cloudflare dashboard. A successful GitHub validation run alone does not prove that the Cloudflare deployment succeeded.
 
 ## Initial connection
 
