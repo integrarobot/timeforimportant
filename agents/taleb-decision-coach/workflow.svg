@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1430" viewBox="0 0 1000 1430" role="img" aria-labelledby="title desc">
+<title id="title">Taleb Decision Coach workflow</title><desc id="desc">Seven stages from frame to review. Unknown or uncontained terminal exposure returns to redesign; a recommendation never implies a human decision or permission to execute.</desc>
+<rect width="1000" height="1430" fill="#f4f0e5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#526a56"/></marker></defs>
+<g font-family="Georgia,serif" fill="#262c2b">
+<text x="70" y="72" font-size="36">Taleb Decision Coach</text><text x="70" y="112" font-size="21">Management · On request · Human decision</text>
+<rect x="70" y="155" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="195" font-size="26">1. Frame</text><text x="100" y="233" font-size="20">Decision, owner, horizon and realistic alternatives.</text>
+<path d="M500 271v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="310" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="350" font-size="26">2. Evidence</text><text x="100" y="388" font-size="20">Facts, hypotheses, source dates and material gaps.</text>
+<path d="M500 426v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="465" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="505" font-size="26">3. Exposure</text><text x="100" y="543" font-size="20">Ruin, repeated cost, shared buffers and third parties.</text>
+<path d="M500 581v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="620" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="660" font-size="26">4. Options</text><text x="100" y="698" font-size="20">Contain losses; select, retain and expand useful results.</text>
+<path d="M500 736v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="775" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="815" font-size="26">5. Recommendation</text><text x="100" y="853" font-size="20">Reason, objection, loss limit and review trigger.</text>
+<path d="M500 891v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="930" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="970" font-size="26">6. Human decision</text><text x="100" y="1008" font-size="20">Owner chooses; execution is a separate action.</text>
+<path d="M500 1046v36" fill="none" stroke="#526a56" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="1085" width="860" height="115" rx="8" fill="white" stroke="#526a56" stroke-width="2"/><text x="100" y="1125" font-size="26">7. Record and review</text><text x="100" y="1163" font-size="20">Keep the original; compare outcome and process.</text>
+<rect x="70" y="1280" width="860" height="105" rx="8" fill="#e9e1d2"/>
+<text x="100" y="1318" font-size="20">Unresolved terminal exposure → redesign or obtain evidence.</text>
+<text x="100" y="1354" font-size="20">No additive safety score. No implied external execution.</text>
+</g></svg>

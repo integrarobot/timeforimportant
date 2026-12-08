@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "auto",
+  "process_owner": null,
+  "decision_owner": null,
+  "organisation": null,
+  "objectives": [],
+  "protected_unit": null,
+  "survival_horizon": null,
+  "currency": null,
+  "cumulative_loss_limit": null,
+  "non_negotiable_constraints": [],
+  "authorised_sources": [],
+  "private_record_location": null,
+  "persistence_mode": "manual-export-until-tested",
+  "review_triggers": [],
+  "execution_mode": "on-request",
+  "external_actions_authorised": [],
+  "time_zone": null,
+  "configuration_status": "needs-material-gaps-resolved"
+}

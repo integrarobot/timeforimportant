@@ -1812,5 +1812,37 @@
     "review": [
       "The report owner approves the final version."
     ]
+  },
+  "taleb-decision-coach": {
+    "cadence": "On request, with outcome reviews at a recorded date or event. No scheduler is configured.",
+    "workflow": [
+      "Frame the decision, owner, horizon and realistic alternatives using authorised context.",
+      "Separate facts, hypotheses and unknowns; examine terminal loss, repeated costs and shared dependencies.",
+      "Compare options and design a separately bounded test when useful.",
+      "Prepare a source-linked recommendation, strongest objection, loss limits and stop or expansion conditions.",
+      "You decide. Preserve the original analysis and review outcomes without rewriting it."
+    ],
+    "inputs": [
+      "Decision question, owner, deadline and objectives",
+      "Authorised source documents, contracts and relevant operational evidence",
+      "Protected unit, horizon, constraints and available reserves"
+    ],
+    "outputs": [
+      "Decision brief with options, evidence and a clear recommendation",
+      "Bounded next step, cumulative loss limit and review triggers",
+      "Private decision and outcome record, with manual export if persistence is unavailable"
+    ],
+    "connections": [
+      "No mandatory external connection: supplied decision evidence is sufficient to begin",
+      "Optional read access to authorised documents and private record read/write",
+      "Optional Python 3.9+ for the included journal helper; no dependencies"
+    ],
+    "review": [
+      "The manager decides; the package does not execute commitments.",
+      "Unknown or uncontained terminal exposure cannot be offset by a score. A smaller test needs its own assessment.",
+      "Based on an independent interpretation of Taleb, without affiliation or endorsement.",
+      "Ten deterministic record tests passed. Fourteen fictional AI cases are supplied; target-platform and model behaviour still need testing.",
+      "No books, scans, private company data or credentials are included."
+    ]
   }
 }

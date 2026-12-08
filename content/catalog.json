@@ -2,7 +2,7 @@
   "brand": "Time for Important",
   "language": "en",
   "domain": "timeforimportant.com",
-  "contentStatus": "Inbox 0 v0.2.0 pilot package in English; 77 other concepts in development; no verified AI-platform compatibility.",
+  "contentStatus": "Downloadable supervised pilot packages are distinguished from concepts in development. No platform compatibility is inferred from instructions alone.",
   "groups": [
     {
       "id": "departments",
@@ -25,6 +25,7 @@
       "description": "Make room for direction, priorities and the people you lead.",
       "iconObject": "antique compass",
       "agentIds": [
+        "taleb-decision-coach",
         "okr",
         "weekly-business-review",
         "decision-brief"
@@ -457,6 +458,63 @@
           "tilt": -10,
           "left_item": "paper"
         }
+      }
+    },
+    {
+      "id": "taleb-decision-coach",
+      "name": "Taleb Decision Coach",
+      "summary": "Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
+      "iconObject": "antique compass",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "available",
+      "package": {
+        "file": "packages/taleb-decision-coach/Taleb-Decision-Coach-v0.1.0.zip",
+        "version": "0.1.0",
+        "startFile": "START.md",
+        "includedFiles": [
+          "AGENTS.md",
+          "LICENSE.md",
+          "LICENSES/CC-BY-4.0.txt",
+          "LICENSES/MIT.txt",
+          "README.md",
+          "acceptance.md",
+          "adapters/platforms.md",
+          "checklist.csv",
+          "config.example.json",
+          "manifest.json",
+          "references/framework.md",
+          "references/sources.md",
+          "requirements.md",
+          "scripts/README.md",
+          "scripts/journal.py",
+          "skills/taleb-decision-exposure/SKILL.md",
+          "skills/taleb-decision-exposure/assets/icon.svg",
+          "skills/taleb-decision-frame/SKILL.md",
+          "skills/taleb-decision-frame/assets/icon.svg",
+          "skills/taleb-decision-options/SKILL.md",
+          "skills/taleb-decision-options/assets/icon.svg",
+          "skills/taleb-decision-review/SKILL.md",
+          "skills/taleb-decision-review/assets/icon.svg",
+          "templates/analysis-event.json",
+          "templates/decision-brief.md",
+          "templates/review.md",
+          "tests/RESULTS.md",
+          "tests/cases.json",
+          "tests/expected.json",
+          "tests/test_journal.py",
+          "workflow.svg"
+        ],
+        "requiredTools": [
+          "AI with access to authorised decision evidence",
+          "Private record storage or manual export"
+        ],
+        "launchInstruction": "Read START.md and AGENTS.md from the Taleb Decision Coach package. Set it up for my management decisions using current authorised context. Ask one question at a time for material gaps. Define the decision owner, protected unit, horizon, evidence sources and a private record location. Load the four skills through a supported native mechanism or as explicit procedures, saying which. Analyse terminal exposure before comparing benefits; never use an additive safety score. Evaluate any smaller test separately. Prepare a sourced recommendation with loss limits, stop and expansion conditions and a review trigger. Keep your recommendation, my actual decision and outcomes separate. Verify private save and recovery or use manual export. Do not execute commitments or schedule tasks from this setup request. Respond in my language."
+      },
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-compass"
       }
     },
     {

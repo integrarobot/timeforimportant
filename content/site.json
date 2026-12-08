@@ -23,7 +23,7 @@
   },
   "catalogIntro": {
     "heading": "Start with one job you want off your desk.",
-    "body": "One library, three ways in: by department, business type or everyday need. Explore the concepts and download the first supervised pilot package, Inbox 0."
+    "body": "One library, three ways in: by department, business type or everyday need. Explore the workflows, download available pilot packages and check the testing limits on each page."
   },
   "steps": [
     {
@@ -112,7 +112,7 @@
     "available": {
       "label": "Pilot package",
       "action": "Download pilot package",
-      "body": "A versioned package for supervised setup and evaluation. Live mailbox connections, AI platform compatibility and recurring execution still need testing in your own environment."
+      "body": "A reviewed package is available for supervised setup and evaluation. Check the stated testing limits before routine use."
     }
   },
   "purpose": {

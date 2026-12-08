@@ -99,7 +99,7 @@ def footer(ctx):
     <div>
       <p class="wordmark wordmark--footer">Time for Important</p>
       <p class="muted small">AI agent packages for small businesses and independent professionals.</p>
-      <p class="muted small">Inbox 0 has a downloadable pilot package. Other workflows remain in development. Each package states its testing limits.</p>
+      <p class="muted small">Download available pilot packages from their agent pages. Other workflows remain in development; each page states its testing limits.</p>
     </div>
     <nav aria-label="Footer">
       <ul>
@@ -279,7 +279,7 @@ def library(ctx):
     body = """
 <div class="wrap page-head">
   <h1>The library</h1>
-  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Inbox 0 has a downloadable pilot package. Other descriptions show intended workflows in development.</p>
+  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Downloadable pilot packages and concepts in development are clearly distinguished on each page.</p>
   {search}
   <nav class="jump" aria-label="Browse by"><ul>{nav}</ul></nav>
 </div>
@@ -335,7 +335,7 @@ def how_it_works(ctx):
   </section>
   <section aria-labelledby="status-h">
     <h2 id="status-h">Where the library is today</h2>
-    <p>Inbox 0 now has a downloadable pilot package. Other agents remain proposed workflows in development. Each agent page states what you can download, what it requires and which capabilities still need testing.</p>
+    <p>The library includes concepts in development and downloadable packages for supervised evaluation. Each page states what you can download, what it requires and which capabilities still need testing.</p>
     <p><a class="button" href="/library/">Explore the agents</a></p>
   </section>
 </div>
