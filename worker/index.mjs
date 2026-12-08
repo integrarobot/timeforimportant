@@ -1,3 +1,5 @@
+import catalog from '../content/catalog.json' with { type: 'json' };
+import { PackageOutbox, emailEnabled } from './outbox.mjs';
 // Original software: MIT. Registration data never belongs in the public repository.
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -33,7 +35,26 @@ async function registered(request, env) {
   if (!res.ok) throw new Error('registration storage unavailable');
   return res.json();
 }
-function form(next, message = '', values = {}) {
+function agentPackage(path) {
+  for (const agent of catalog.agents) {
+    if (!agent.package || agent.status !== 'available') continue;
+    const file = '/downloads/' + agent.id + '/' + agent.package.file.split('/').pop();
+    if (path === file || path.startsWith('/assets/packages/' + agent.id + '/')) return { id: agent.id, name: agent.name, version: agent.package.version, path: file };
+  }
+  return null;
+}
+async function queuePackage(env, registrationId, path, context) {
+  if (!emailEnabled(env)) return 'disabled';
+  const agent = agentPackage(path); if (!agent) return 'none';
+  try {
+    const res = await store(env, '/mail/enqueue', { id: crypto.randomUUID(), registrationId, agent, now: Date.now() });
+    if (!res.ok) return 'unavailable';
+    const state = (await res.json()).status;
+    if (state === 'queued' && context?.waitUntil) context.waitUntil(store(env, '/mail/flush', {now: Date.now()}).catch(()=>{}));
+    return state;
+  } catch { return 'unavailable'; }
+}
+function form(next, message = '', values = {}, mail = false) {
   return `<p class="lede">Register with your name and email to download our free agent packages.</p>
 ${message ? `<p class="registration-error" role="alert">${escape(message)}</p>` : ''}
 <form action="/api/register" method="post" class="registration-form">
@@ -41,14 +62,16 @@ ${message ? `<p class="registration-error" role="alert">${escape(message)}</p>` 
 <label for="registration-name">Name</label><input id="registration-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" value="${escape(values.name || '')}">
 <label for="registration-email">Email</label><input id="registration-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" value="${escape(values.email || '')}">
 <div class="registration-trap" aria-hidden="true"><label for="registration-website">Leave this field empty</label><input id="registration-website" name="website" tabindex="-1" autocomplete="off"></div>
-<p class="small muted">By registering, you acknowledge our <a href="/privacy/">privacy notice</a>. We use your details to provide downloads. This does not subscribe you to marketing emails.</p>
+<p class="small muted">By registering, you acknowledge our <a href="/privacy/">privacy notice</a>. We use your details to provide downloads. ${mail ? 'We also email the requested agent package to this address. ' : ''}This does not subscribe you to marketing emails.</p>
 <button class="button" type="submit">${next ? 'Register and download' : 'Register for free'}</button>
 <p class="small muted">No password needed. This browser will remember your registration for 30 days.</p>
 </form>`;
 }
-function success(next, automatic = false) {
+function success(next, automatic = false, mail = 'disabled') {
+  const emailNote = mail === 'sent' ? 'A copy of this agent package has been sent to your email address. Check your inbox and spam folder.' : ['queued','sending'].includes(mail) ? 'We’re sending a copy of the agent ZIP to your email address. Your web download is ready now.' : ['failed','limited','unavailable'].includes(mail) ? 'We couldn’t send the email. You can still download your package here.' : '';
   return `<p class="lede">You’re registered. Your free agent packages are ready to download.</p>
 ${next ? `<p><a class="button" href="${escape(next)}" download ${automatic ? 'data-auto-download' : ''}>Download ${escape(next.split('/').pop())}</a></p>${automatic ? '<p class="small muted" role="status">Your download should start automatically. If it doesn’t, use the button above.</p>' : ''}` : '<p><a class="button" href="/library/">Explore the library</a></p>'}
+${emailNote ? `<p class="email-delivery-note" role="status">${escape(emailNote)}</p>` : ''}
 <p class="small muted">This browser can download packages without filling in the form again for 30 days.</p>
 <div class="registration-controls"><form action="/api/registration/logout" method="post"><button class="button button--quiet" type="submit">Forget this browser</button></form>
 <form action="/api/registration/delete" method="post"><button class="button button--quiet" type="submit">Delete my registration</button></form></div>
@@ -84,7 +107,7 @@ function csv(rows) {
   return [fields.join(','), ...rows.map(row => fields.map(key => cell(row[key])).join(','))].join('\r\n') + '\r\n';
 }
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     const url = new URL(request.url);
     try {
       // Reject encoded paths rather than letting an asset router decode a protected path.
@@ -108,13 +131,15 @@ export default {
           const next = downloadPath(data.get('next'));
           const name = (data.get('name') || '').trim().replace(/ +/g, ' ');
           const email = (data.get('email') || '').trim().toLowerCase();
-          if (data.get('website') || !validDetails(name, email)) return registrationPage(request, env, form(next, 'Please enter your name and a valid email address.', { name: name.slice(0,100), email: email.slice(0,254) }), 400);
+          if (data.get('website') || !validDetails(name, email)) return registrationPage(request, env, form(next, 'Please enter your name and a valid email address.', { name: name.slice(0,100), email: email.slice(0,254) }, emailEnabled(env)), 400);
           const value = token(); const now = Date.now();
           const ip = request.headers.get('CF-Connecting-IP') || 'local';
           const rateKey = await hash(`${url.host}:${ip}:${Math.floor(now / 3600000)}`);
-          const result = await store(env, '/register', { id: crypto.randomUUID(), name, email, sessionHash: await hash(value), now, next, rateKey, privacyVersion: PRIVACY_VERSION });
-          if (result.status === 429) return registrationPage(request, env, form(next, 'Too many registration attempts. Please try again in an hour.'), 429);
+          const registrationId = crypto.randomUUID();
+          const result = await store(env, '/register', { id: registrationId, name, email, sessionHash: await hash(value), now, next, rateKey, privacyVersion: PRIVACY_VERSION });
+          if (result.status === 429) return registrationPage(request, env, form(next, 'Too many registration attempts. Please try again in an hour.', {}, emailEnabled(env)), 429);
           if (!result.ok) throw new Error('registration storage failed');
+          if (next) await queuePackage(env, registrationId, next, context);
           return redirect(`/register/?success=1${next ? '&next=' + encodeURIComponent(next) : ''}`, cookie(value));
         }
         if (url.pathname === '/api/registration/logout') return redirect('/register/?forgotten=1', cookie('', 0));
@@ -133,7 +158,8 @@ export default {
         const next = downloadPath(url.searchParams.get('next'));
         const session = await registered(request, env);
         const message = url.searchParams.has('deleted') ? 'Your registration has been deleted.' : url.searchParams.has('forgotten') ? 'This browser has forgotten your registration.' : '';
-        return registrationPage(request, env, session ? success(next, url.searchParams.get('success') === '1') : `${message ? `<p role="status">${message}</p>` : ''}${form(next)}`);
+        const mail = session && next ? await queuePackage(env, session.id, next, context) : 'disabled';
+        return registrationPage(request, env, session ? success(next, url.searchParams.get('success') === '1', mail) : `${message ? `<p role="status">${message}</p>` : ''}${form(next, '', {}, emailEnabled(env))}`);
       }
       const protectedFile = url.pathname.startsWith('/downloads/') || (url.pathname.startsWith('/assets/packages/') && /\.(zip|pdf|pptx)$/i.test(url.pathname));
       if (protectedFile) {
@@ -147,7 +173,10 @@ export default {
         for (const [k,v] of Object.entries(noStore)) headers.set(k,v);
         if (asset.ok) {
           headers.set('Content-Disposition', `attachment; filename="${path.split('/').pop()}"`);
-          if (request.method === 'GET') await store(env, '/download', { id: session.id, now: Date.now() });
+          if (request.method === 'GET') {
+            await store(env, '/download', { id: session.id, now: Date.now() });
+            await queuePackage(env, session.id, path, context);
+          }
         }
         return new Response(asset.body, { status: asset.status, headers });
       }
@@ -161,7 +190,8 @@ export default {
 
 // A single private SQLite store. Only this Worker can call its internal endpoints.
 export class RegistrationStore {
-  constructor(ctx) {
+  constructor(ctx, env = {}) {
+    this.mail = new PackageOutbox(ctx, env);
     this.ctx = ctx; this.sql = ctx.storage.sql;
     ctx.blockConcurrencyWhile(async () => {
       this.sql.exec(`CREATE TABLE IF NOT EXISTS registrations (
@@ -172,11 +202,14 @@ export class RegistrationStore {
         download_count INTEGER NOT NULL DEFAULT 0, last_download_at INTEGER
       ); CREATE INDEX IF NOT EXISTS registrations_expiry ON registrations(expires_at);
       CREATE TABLE IF NOT EXISTS registration_rate_limits (key TEXT PRIMARY KEY, attempts INTEGER NOT NULL, expires_at INTEGER NOT NULL);`);
+      this.mail.init();
       if (await ctx.storage.getAlarm() === null) await ctx.storage.setAlarm(Date.now() + 3600000);
     });
   }
   async fetch(request) {
     const path = new URL(request.url).pathname; const d = await request.json();
+    if (path === '/mail/enqueue') return json(await this.mail.enqueue(d));
+    if (path === '/mail/flush') { await this.mail.flush(d.now); return json({ok:true}); }
     if (path === '/register') {
       let allowed = true;
       this.ctx.storage.transactionSync(() => {
@@ -193,6 +226,8 @@ export class RegistrationStore {
     }
     if (path === '/download') { this.sql.exec('UPDATE registrations SET download_count = download_count + 1, last_download_at = ? WHERE id = ?', d.now,d.id); return json({ ok: true }); }
     if (path === '/delete') {
+      const registration = this.sql.exec('SELECT id FROM registrations WHERE session_hash = ? AND session_expires_at > ?',d.sessionHash,d.now).toArray()[0];
+      if (registration) this.mail.remove(registration.id);
       this.sql.exec('DELETE FROM registrations WHERE session_hash = ? AND session_expires_at > ?', d.sessionHash,d.now);
       return json({ ok: true });
     }
@@ -207,6 +242,8 @@ export class RegistrationStore {
     const now = Date.now();
     this.sql.exec('DELETE FROM registrations WHERE expires_at <= ?', now);
     this.sql.exec('DELETE FROM registration_rate_limits WHERE expires_at <= ?', now);
-    await this.ctx.storage.setAlarm(now + 3600000);
+    this.mail.cleanup(now);
+    await this.mail.flush(now);
+    await this.mail.schedule();
   }
 }

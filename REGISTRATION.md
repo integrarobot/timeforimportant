@@ -6,7 +6,7 @@ Website downloads require a name and email. No password or email ownership check
 
 A download button opens `/register/?next=…`. A valid form stores the registration privately, sets a random 30-day Secure/HttpOnly/SameSite=Lax cookie, and returns to a confirmation page that automatically starts the selected attachment download. A manual link remains available when scripting or automatic downloads are disabled. Returning browsers can download other packages without registering again. ZIP, PDF and PowerPoint attachment URLs are checked server-side, including direct requests. Public diagrams in SVG/PNG and catalogue pages remain accessible.
 
-The registration page lets visitors forget this browser or delete the current registration. Re-registering an existing email creates a separate record and cannot change an earlier registration. There are no marketing subscriptions or verification emails.
+The registration page lets visitors forget this browser or delete the current registration. Re-registering an existing email creates a separate record and cannot change an earlier registration. There are no marketing subscriptions or verification emails. The prepared optional transactional package delivery is described in [EMAIL_DELIVERY.md](EMAIL_DELIVERY.md); it remains disabled until its sending mailbox is provisioned.
 
 ## Private storage
 

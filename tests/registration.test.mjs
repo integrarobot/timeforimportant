@@ -119,3 +119,56 @@ test('storage errors fail closed and do not claim registration or release files'
 test('configuration runs Worker before assets and creates SQLite storage automatically',async()=>{
   const config=JSON.parse(await readFile(new URL('../wrangler.jsonc',import.meta.url))); assert.equal(config.assets.run_worker_first,true); assert.ok(config.migrations[0].new_sqlite_classes.includes('RegistrationStore'));
 });
+
+const actualPackage = '/downloads/inbox-zero/Inbox-0-v0.2.0.zip';
+function mailEnvironment() {
+  const state=environment();const {env,obj}=state;
+  env.PACKAGE_EMAIL_ENABLED='true';env.PACKAGE_SMTP_PASSWORD='synthetic-test-password';obj.mail.env=env;
+  const original=env.ASSETS.fetch;
+  env.ASSETS.fetch=async request=>new URL(request.url).pathname===actualPackage?new Response(new Uint8Array([80,75,3,4])):original(request);
+  return state;
+}
+test('email is explicitly disabled until a real mailbox is configured',async()=>{
+  const {env,db}=environment();await register(env,{next:actualPackage});
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,0);
+});
+test('new registration queues the canonical ZIP once, including when a manual was requested',async()=>{
+  const {env,db}=mailEnvironment();const r=await register(env,{next:'/assets/packages/inbox-zero/Inbox-0.pdf'});const c=sessionCookie(r);
+  const page=await worker.fetch(req(r.headers.get('Location'),{headers:{Cookie:c}}),env);
+  assert.match(await page.text(),/sending a copy of the agent ZIP/);
+  assert.equal(db.prepare('SELECT path FROM package_emails').get().path,actualPackage);
+  await worker.fetch(req(actualPackage,{headers:{Cookie:c}}),env);
+  await worker.fetch(req(actualPackage,{headers:{Cookie:c}}),env);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,1);
+});
+test('outbox sends the requested ZIP and records SMTP acceptance without a duplicate send',async()=>{
+  const {env,db,obj}=mailEnvironment();const r=await register(env,{next:actualPackage});const deliveries=[];
+  obj.mail.deliver=async(_env,job,registration)=>{deliveries.push({path:job.path,email:registration.email});return{accepted:true}};
+  await obj.mail.flush();await obj.mail.flush();assert.equal(deliveries.length,1);assert.equal(deliveries[0].path,actualPackage);
+  assert.equal(db.prepare('SELECT status,attempts FROM package_emails').get().status,'sent');
+  const page=await worker.fetch(req(r.headers.get('Location'),{headers:{Cookie:sessionCookie(r)}}),env);assert.match(await page.text(),/has been sent to your email/);
+});
+test('transient SMTP failure retries later while the web download stays available',async()=>{
+  const {env,db,obj}=mailEnvironment();const r=await register(env,{next:actualPackage});obj.mail.deliver=async()=>{throw new Error('test network failure')};
+  await obj.mail.flush();const job=db.prepare('SELECT * FROM package_emails').get();assert.equal(job.status,'queued');assert.equal(job.attempts,1);assert.equal(job.last_error,'delivery_unavailable');assert.ok(job.next_attempt_at>Date.now());
+  assert.equal((await worker.fetch(req(actualPackage,{headers:{Cookie:sessionCookie(r)}}),env)).status,200);
+});
+test('permanent SMTP rejection stops retries and does not claim the email was sent',async()=>{
+  const {MailFailure}=await import('../worker/mail.mjs');const {env,db,obj}=mailEnvironment();const r=await register(env,{next:actualPackage});obj.mail.deliver=async()=>{throw new MailFailure('smtp_550',false)};
+  await obj.mail.flush();assert.equal(db.prepare('SELECT status FROM package_emails').get().status,'failed');
+  const page=await worker.fetch(req(r.headers.get('Location'),{headers:{Cookie:sessionCookie(r)}}),env);assert.match(await page.text(),/couldn’t send the email/);
+});
+test('email attempts per destination are limited across fresh registrations',async()=>{
+  const {env,db}=mailEnvironment();for(let i=0;i<4;i++)await register(env,{next:actualPackage});
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,3);
+});
+test('registration deletion removes unsent email jobs and cleanup removes orphaned jobs',async()=>{
+  const {env,db,obj}=mailEnvironment();const r=await register(env,{next:actualPackage});
+  await worker.fetch(post('/api/registration/delete',{}, {Cookie:sessionCookie(r)}),env);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,0);
+  await register(env,{next:actualPackage});db.prepare('DELETE FROM registrations').run();obj.mail.cleanup(Date.now());
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,0);
+});
+test('email configuration does not backfill older registrations',async()=>{
+  const {env,db,obj}=environment();await register(env,{next:actualPackage});env.PACKAGE_EMAIL_ENABLED='true';env.PACKAGE_SMTP_PASSWORD='synthetic';obj.mail.env=env;let sends=0;obj.mail.deliver=async()=>{sends++};await obj.mail.flush();assert.equal(sends,0);assert.equal(db.prepare('SELECT COUNT(*) AS n FROM package_emails').get().n,0);
+});
