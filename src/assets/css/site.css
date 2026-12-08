@@ -89,6 +89,7 @@ main:focus { outline: none; }
 }
 .wordmark { font-size: 1.35rem; text-decoration: none; letter-spacing: 0.01em; margin: 0; }
 .wordmark:hover { text-decoration: underline; }
+.wordmark--header { margin-right: auto; }
 .site-header nav ul, .site-footer nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 3vw, 2.25rem); flex-wrap: wrap; }
 .site-header nav a { text-decoration: none; font-size: 1.1rem; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }

@@ -82,13 +82,15 @@ def header(ctx, path):
     def nav(href, label):
         cur = ' aria-current="page"' if path == href or (href != "/" and path.startswith(href)) else ""
         return '<li><a href="%s"%s>%s</a></li>' % (href, cur, e(label))
+    brand = '<a class="wordmark wordmark--header" href="/">Time for important ...</a>' if path != "/" else ""
     return """<header class="site-header">
   <div class="wrap header-inner">
+    {brand}
     <nav aria-label="Main">
       <ul>{a}{b}{c}</ul>
     </nav>
   </div>
-</header>""".format(a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
+</header>""".format(brand=brand, a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
 
 
 def footer(ctx):
