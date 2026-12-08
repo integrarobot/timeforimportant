@@ -36,32 +36,39 @@ class SMTP {
 }
 
 export async function sendSMTP({username,password,email,message}, connector) {
-  // Fixed provider, port and sender: no visitor-supplied network destinations.
   if(username!==FROM || !password)throw new MailFailure('smtp_not_configured',false);
   if(!headerSafe(email)||!headerSafe(username)||!headerSafe(password))throw new MailFailure('invalid_smtp_fields',false);
   const connect=connector || (await import('cloudflare:sockets')).connect;
-  let socket;let client;let timer;let phase='connect';
-  const work=async()=>{
-    socket=connect({hostname:'smtp.ionos.es',port:465},{secureTransport:'on'});
-    phase='socket_open';
-    socket.closed.catch(()=>{});
-    await socket.opened;
-    phase='greeting';
-    client=new SMTP(socket);
-    await client.reply([220]);phase='ehlo';await client.command('EHLO timeforimportant.com',[250]);
-    phase='auth';
-    await client.command('AUTH PLAIN '+base64(utf8('\0'+username+'\0'+password)),[235]);
-    phase='envelope';
-    await client.command('MAIL FROM:<'+FROM+'>',[250]);await client.command('RCPT TO:<'+email+'>',[250,251]);await client.command('DATA',[354]);
-    phase='data';
-    const data=message.replace(/(^|\r\n)\./g,'$1..');
-    await client.writer.write(utf8(data+'\r\n.\r\n'));await client.reply([250]);
-    // The final 250 means the SMTP provider accepted it, not confirmed inbox delivery.
-    return {accepted:true};
-  };
-  try {return await Promise.race([work(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(new MailFailure('smtp_timeout')),20000);})]);}
-  catch(error) {if(error instanceof MailFailure)throw error;const type=['TypeError','RangeError','AbortError'].includes(error?.name)?error.name:'Error';throw new MailFailure('smtp_'+phase+'_'+type);}
-  finally {clearTimeout(timer);try{client?.release();}catch{}try{await socket?.close();}catch{}}
+  const transports=[{port:465,mode:'on',timeout:12000},{port:587,mode:'starttls',timeout:16000}];
+  for(let index=0;index<transports.length;index++) {
+    const transport=transports[index];let socket,client,timer;let phase='connect';
+    const work=async()=>{
+      socket=connect({hostname:'smtp.ionos.es',port:transport.port},{secureTransport:transport.mode});
+      phase='socket_open';socket.closed.catch(()=>{});await socket.opened;
+      phase='greeting';client=new SMTP(socket);await client.reply([220]);
+      phase='ehlo';await client.command('EHLO timeforimportant.com',[250]);
+      if(transport.mode==='starttls') {
+        phase='starttls';await client.command('STARTTLS',[220]);client.release();client=null;
+        socket=socket.startTls();socket.closed.catch(()=>{});await socket.opened;
+        client=new SMTP(socket);await client.command('EHLO timeforimportant.com',[250]);
+      }
+      // Authentication is reached only after implicit TLS or mandatory STARTTLS.
+      phase='auth';await client.command('AUTH PLAIN '+base64(utf8('\0'+username+'\0'+password)),[235]);
+      phase='envelope';await client.command('MAIL FROM:<'+FROM+'>',[250]);await client.command('RCPT TO:<'+email+'>',[250,251]);await client.command('DATA',[354]);
+      phase='data';const data=message.replace(/(^|\r\n)\./g,'$1..');
+      await client.writer.write(utf8(data+'\r\n.\r\n'));await client.reply([250]);
+      return {accepted:true};
+    };
+    try {return await Promise.race([work(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(new MailFailure('smtp_'+phase+'_timeout')),transport.timeout);})]);}
+    catch(error) {
+      const type=['TypeError','RangeError','AbortError'].includes(error?.name)?error.name:'Error';
+      const failure=error instanceof MailFailure?error:new MailFailure('smtp_'+phase+'_'+type);
+      // Try the alternate provider port only before authentication or submission.
+      // Once DATA may have been accepted, changing transport could duplicate mail.
+      if(index===transports.length-1||!failure.retryable||['auth','envelope','data'].includes(phase))throw failure;
+    }
+    finally {clearTimeout(timer);try{client?.release();}catch{}try{await socket?.close();}catch{}}
+  }
 }
 
 export async function sendPackageEmail(env, job, registration, connector) {
