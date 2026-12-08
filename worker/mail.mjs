@@ -40,22 +40,27 @@ export async function sendSMTP({username,password,email,message}, connector) {
   if(username!==FROM || !password)throw new MailFailure('smtp_not_configured',false);
   if(!headerSafe(email)||!headerSafe(username)||!headerSafe(password))throw new MailFailure('invalid_smtp_fields',false);
   const connect=connector || (await import('cloudflare:sockets')).connect;
-  let socket;let client;let timer;
+  let socket;let client;let timer;let phase='connect';
   const work=async()=>{
     socket=connect({hostname:'smtp.ionos.es',port:465},{secureTransport:'on'});
+    phase='socket_open';
     socket.closed.catch(()=>{});
     await socket.opened;
+    phase='greeting';
     client=new SMTP(socket);
-    await client.reply([220]);await client.command('EHLO timeforimportant.com',[250]);
+    await client.reply([220]);phase='ehlo';await client.command('EHLO timeforimportant.com',[250]);
+    phase='auth';
     await client.command('AUTH PLAIN '+base64(utf8('\0'+username+'\0'+password)),[235]);
+    phase='envelope';
     await client.command('MAIL FROM:<'+FROM+'>',[250]);await client.command('RCPT TO:<'+email+'>',[250,251]);await client.command('DATA',[354]);
+    phase='data';
     const data=message.replace(/(^|\r\n)\./g,'$1..');
     await client.writer.write(utf8(data+'\r\n.\r\n'));await client.reply([250]);
     // The final 250 means the SMTP provider accepted it, not confirmed inbox delivery.
     return {accepted:true};
   };
   try {return await Promise.race([work(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(new MailFailure('smtp_timeout')),20000);})]);}
-  catch(error) {if(error instanceof MailFailure)throw error;throw new MailFailure('smtp_connection');}
+  catch(error) {if(error instanceof MailFailure)throw error;const type=['TypeError','RangeError','AbortError'].includes(error?.name)?error.name:'Error';throw new MailFailure('smtp_'+phase+'_'+type);}
   finally {clearTimeout(timer);try{client?.release();}catch{}try{await socket?.close();}catch{}}
 }
 
