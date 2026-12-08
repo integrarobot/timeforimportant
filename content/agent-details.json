@@ -138,7 +138,8 @@
         "Hold the conversation and hear the employee account. Preserve disagreement and factual corrections.",
         "Record only explicit human agreements as agreed, with owner, support, due date and outcome evidence.",
         "Save and read back a new private revision. Recover open actions in a new session. A new annual case references prior open actions without copying its assessment."
-      ]
+      ],
+      "note": "Keep source gaps and disagreements visible. A changed source invalidates review of a materially changed draft. If saving fails, retain the previous valid revision and use manual export."
     }
   },
   "variable-pay-goals": {
@@ -1487,6 +1488,28 @@
           "url": "https://support.google.com/gemini/answer/16316416?hl=en"
         }
       ]
+    },
+    "workflowDiagram": {
+      "title": "See how Inbox 0 works",
+      "src": "/assets/packages/inbox-zero/Inbox-0-workflow.svg",
+      "summary": "From your email to a reviewed reply, with every unfinished action kept for the next run.",
+      "alt": "Inbox 0 workflow: recover rules and open actions; read authorised incoming and sent threads; choose reply, plan, delegate, wait, reference or discard proposal; prepare sourced drafts; obtain human review; the person sends; save and verify state. Missing access or a failed save stops dependent work.",
+      "downloads": [
+        {
+          "href": "/assets/packages/inbox-zero/Inbox-0-workflow.pdf",
+          "label": "Download the workflow (PDF)"
+        }
+      ],
+      "textSteps": [
+        "Start: your request or a verified scheduled task, using the authorised account and scope.",
+        "Recover: response rules, tone, permissions, open commitments and the last safe checkpoint.",
+        "Read: current incoming and sent threads, read messages and archived material within scope. Declare inaccessible attachments and partial coverage.",
+        "Decide: split each request and choose reply, plan, delegate, wait, reference or discard proposal. An opportunity is an additional signal with a next action.",
+        "Prepare and review: give the person sourced priorities and drafts, with recipients and missing facts. Correct the draft or keep the case pending if it is not ready.",
+        "Reply: the person decides and sends. Check the actual outcome; a response can leave a promised delivery or meeting open.",
+        "Save and verify: preserve owners, next actions, review dates and receipts. Advance the cursor only through fully persisted coverage. Recover open work in the next run."
+      ],
+      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution."
     }
   },
   "daily-focus": {
@@ -1886,6 +1909,30 @@
       "Based on an independent interpretation of Taleb, without affiliation or endorsement.",
       "Ten deterministic record tests passed. Fourteen fictional AI cases are supplied; target-platform and model behaviour still need testing.",
       "No books, scans, private company data or credentials are included."
-    ]
+    ],
+    "workflowDiagram": {
+      "title": "See how Taleb Decision Coach works",
+      "src": "/assets/packages/taleb-decision-coach/Taleb-Decision-Coach-workflow.svg",
+      "summary": "From a management question to a bounded next step, with an explicit exposure gate, human decision and a record you can revisit.",
+      "alt": "Taleb Decision Coach workflow: frame the decision; examine evidence and resolve gaps; map exposure; withhold execution if terminal exposure is unknown or uncontained; compare options and separately assess a smaller test; check responsibility; recommend; the person decides; record, read back and review without rewriting the original.",
+      "downloads": [
+        {
+          "href": "/assets/packages/taleb-decision-coach/Taleb-Decision-Coach-workflow.pdf",
+          "label": "Download the workflow (PDF)"
+        }
+      ],
+      "textSteps": [
+        "Frame the question, owner, objectives, protected unit and horizon.",
+        "Examine authorised sources. Resolve material gaps and keep unknowns visible.",
+        "Map irreversible loss, guarantees, cumulative costs, shared reserves and third parties.",
+        "If material terminal exposure is unknown or uncontained, redesign or obtain evidence before recommending execution.",
+        "Compare options and intervention costs. Assess a smaller test separately with its own limit, stop and expansion conditions.",
+        "Check who benefits, who bears losses, their timing and effective control.",
+        "Prepare a sourced recommendation and its strongest objection. The person makes and authorises the actual decision.",
+        "Preserve the analysis, actual human statement and execution evidence as separate events. Read back saved records or use manual export.",
+        "Review outcomes against the original rationale. Append new evidence and revisions; do not rewrite the past."
+      ],
+      "note": "Solid arrows show the working sequence. Dashed arrows show gaps, redesign or later review. The analysis does not execute external commitments or create a recurring task."
+    }
   }
 }

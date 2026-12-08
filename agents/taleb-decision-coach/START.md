@@ -1,5 +1,5 @@
 # Taleb Decision Coach
-Version 0.1.0 · Management · Supervised pilot package.
+Version 0.1.1 · Management · Supervised pilot package.
 
 Prepare a decision you can review: realistic options, evidence, survival constraints, a bounded next step and a record you can revisit. Based on ideas developed by Nassim Nicholas Taleb; an independent interpretation by Time for Important, with no endorsement or affiliation.
 
@@ -32,3 +32,7 @@ A review date is a trigger to record, not proof that a task has been scheduled. 
 ## Limits and licences
 
 The package is ready for supervised evaluation. Cross-platform operation, recurring execution and measured decision improvement have not been verified. See acceptance.md and adapters/platforms.md. Original content CC BY 4.0; original helper code MIT. Taleb's books retain their own copyrights and are not included.
+
+## Workflow graphic
+
+Open workflow.svg for a scalable map, or workflow.pdf for printing. The map shows information gaps, the terminal-exposure gate, bounded redesign, human decisions and outcome review. The same diagram is visible in the agent page with zoom, fit and full-size controls.

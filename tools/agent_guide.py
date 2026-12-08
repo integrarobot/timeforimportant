@@ -2,33 +2,33 @@
 from html import escape as e
 
 def render_feature(agent, details):
-    if agent["id"] == "performance-reviews":
-        from performance_guide import render_feature as annual_render_feature
-        return annual_render_feature(agent, details)
-    if not details.get('setupGuide'):return ''
+    diagram = details.get('_workflowDiagram') or details.get('workflowDiagram')
+    if not diagram:
+        raise ValueError('Every agent page needs a workflow diagram: ' + agent['id'])
+    title = diagram.get('title') or ('See how ' + agent['name'] + (' works' if agent['status'] == 'available' else ' is intended to work'))
+    steps = ''.join('<li>' + e(step) + '</li>' for step in diagram['textSteps'])
+    resources = ''.join('<a href="' + e(item['href'], quote=True) + '" download>' + e(item['label']) + '</a>' for item in diagram.get('downloads', []))
+    note = '<p>' + e(diagram['note']) + '</p>' if diagram.get('note') else ''
     return '''
 <section class="workflow-feature" aria-labelledby="workflow-map-title" data-workflow-feature>
   <div class="workflow-feature-heading">
-    <div><p class="eyebrow">The complete workflow</p><h2 id="workflow-map-title">See how Inbox 0 works</h2></div>
-    <p>From your email to a reviewed reply, with every unfinished action kept for the next run.</p>
+    <div><p class="eyebrow">The complete workflow</p><h2 id="workflow-map-title">{title}</h2></div>
+    <p>{summary}</p>
   </div>
   <div class="workflow-controls" aria-label="Diagram controls">
     <button type="button" class="button button--quiet" data-workflow-zoom="in" aria-label="Zoom in on the workflow">Zoom in</button>
     <button type="button" class="button button--quiet" data-workflow-zoom="out" aria-label="Zoom out of the workflow">Zoom out</button>
     <button type="button" class="button button--quiet" data-workflow-zoom="fit">Fit diagram</button>
     <button type="button" class="button button--quiet" data-workflow-fullscreen>Full screen</button>
-    <a href="/assets/packages/inbox-zero/Inbox-0-workflow.svg" target="_blank" rel="noopener">Open full size</a>
+    <a href="{src}" target="_blank" rel="noopener">Open full size</a>
   </div>
   <p class="workflow-hint small muted">Explore the map at full width. On a small screen, swipe to read each stage or use Fit diagram for an overview.</p>
   <div class="workflow-canvas" tabindex="0" aria-label="Detailed workflow. Scroll to explore the diagram." data-workflow-canvas>
-    <img class="workflow-art" data-workflow-image src="/assets/packages/inbox-zero/Inbox-0-workflow.svg" width="1600" height="1460" fetchpriority="high" alt="Inbox 0 workflow: start a review; recover rules, permissions and open actions; read incoming and sent threads; choose reply, plan, delegate, wait, reference or discard proposal; prepare sourced drafts; obtain human review; the person sends; save and verify state. Missing access or a failed save stops dependent work. Opportunities and unresolved commitments remain visible between runs.">
+    <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
   </div>
-  <p class="resource-links small"><a href="/assets/packages/inbox-zero/Inbox-0-workflow.pdf" download>Download the workflow (PDF)</a><a href="/assets/packages/inbox-zero/Inbox-0-workflow.svg" download>Download the scalable diagram (SVG)</a></p>
-  <details class="workflow-text"><summary>Read the workflow as text</summary>
-    <ol class="numbered"><li><strong>Start:</strong> your request or a verified scheduled task, using the authorised account and scope.</li><li><strong>Recover:</strong> response rules, tone, permissions, open commitments and the last safe checkpoint.</li><li><strong>Read:</strong> current incoming and sent threads, read messages and archived material within scope. Declare inaccessible attachments and partial coverage.</li><li><strong>Decide:</strong> split each request and choose reply, plan, delegate, wait, reference or a discard proposal. An opportunity is an additional signal with a next action.</li><li><strong>Prepare and review:</strong> give the person sourced priorities and drafts, with recipients and missing facts. Correct the draft or keep the case pending if it is not ready.</li><li><strong>Reply:</strong> the person decides and sends. Check the actual outcome; a response can leave a promised delivery or meeting open.</li><li><strong>Save and verify:</strong> preserve owners, next actions, review dates and receipts. Advance the cursor only through fully persisted coverage. Recover open work in the next run.</li></ol>
-    <p>If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution.</p>
-  </details>
-</section>'''
+  <p class="resource-links small">{resources}<a href="{src}" download>Download the scalable diagram (SVG)</a></p>
+  <details class="workflow-text"><summary>Read the workflow as text</summary><ol class="numbered">{steps}</ol>{note}</details>
+</section>'''.format(title=e(title), summary=e(diagram['summary']), src=e(diagram['src'], quote=True), width=int(diagram['width']), height=int(diagram['height']), alt=e(diagram['alt'], quote=True), resources=resources, steps=steps, note=note)
 
 def render_guide(agent, details):
     if agent["id"] == "performance-reviews":

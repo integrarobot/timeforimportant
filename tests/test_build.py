@@ -145,7 +145,6 @@ class SiteBuild(unittest.TestCase):
             rel = os.path.join("agents", agent["id"], "index.html")
             text = self.pages[rel]
             if not agent.get("package"):
-                self.assertNotIn(" download>", text, rel)
                 self.assertNotIn("/downloads/", text, rel)
                 self.assertIn("Package in development", text, rel)
             else:
@@ -159,9 +158,29 @@ class SiteBuild(unittest.TestCase):
         text = self.pages[os.path.join("categories", "management", "index.html")]
         self.assertIn("Taleb Decision Coach", text)
         text = self.pages[os.path.join("agents", "taleb-decision-coach", "index.html")]
-        self.assertIn("0.1.0", text)
+        self.assertIn("0.1.1", text)
         self.assertIn("Not yet tested with a specific AI app.", text)
         self.assertIn("SHA-256", text)
+
+    def test_all_agents_have_distinct_workflow_art_and_controls(self):
+        sources = set()
+        for agent in self.catalog["agents"]:
+            page = self.pages[os.path.join("agents", agent["id"], "index.html")]
+            self.assertIn('data-workflow-feature', page)
+            self.assertIn('data-workflow-fullscreen', page)
+            self.assertIn('data-workflow-zoom="fit"', page)
+            self.assertIn('Read the workflow as text', page)
+            parser = LinkParser()
+            parser.feed(page)
+            diagrams = [x for x in parser.refs if x.endswith('.svg') and ('/workflows/' in x or '-workflow.svg' in x)]
+            self.assertTrue(diagrams, agent['id'])
+            self.assertEqual(len(set(diagrams)), 1, agent['id'])
+            src = diagrams[0]
+            self.assertNotIn(src, sources, agent['id'])
+            sources.add(src)
+            if agent['status'] == 'in-development':
+                self.assertIn('Illustrated intended workflow. This agent is still in development.', page)
+                self.assertIn('In development', page)
 
     def test_inbox_guide_preserved(self):
         text = self.pages[os.path.join("agents", "inbox-zero", "index.html")]
@@ -231,6 +250,26 @@ class PackagePath(unittest.TestCase):
         self._set_package(self._pkg("packages/inbox-zero/missing.zip"))
         with self.assertRaises(build.BuildError):
             build.build(os.path.join(self.tmp, "dist"), self.content)
+
+    def test_available_agent_requires_reviewed_diagram(self):
+        path = os.path.join(self.content, 'agent-details.json')
+        with open(path, encoding='utf-8') as f:
+            details = json.load(f)
+        details['taleb-decision-coach'].pop('workflowDiagram')
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(details, f)
+        with self.assertRaisesRegex(build.BuildError, 'reviewed workflowDiagram'):
+            build.build(os.path.join(self.tmp, 'dist'), self.content)
+
+    def test_missing_workflow_cannot_silently_hide_graph(self):
+        path = os.path.join(self.content, 'agent-details.json')
+        with open(path, encoding='utf-8') as f:
+            details = json.load(f)
+        details['okr']['workflow'] = []
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(details, f)
+        with self.assertRaisesRegex(build.BuildError, 'actual workflow steps'):
+            build.build(os.path.join(self.tmp, 'dist'), self.content)
 
     def test_available_without_package_fails(self):
         self._set_package(None, status="available")

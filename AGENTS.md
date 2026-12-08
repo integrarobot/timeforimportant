@@ -9,3 +9,14 @@ This repository contains public Time for Important content and website source. G
 - Never claim compatibility, saved time, successful publication or a live domain without evidence from the owning source.
 - Deploy with the configuration in DEPLOYMENT.md; do not introduce a paid service unless it has been authorised.
 - Publish original agent content and guides under CC BY 4.0 and original code under MIT, as authorised by the owner. Include the relevant licences in downloadable bundles and preserve third-party licences.
+
+
+## Required workflow graphic for every agent
+
+Every agent page must show an accessible, zoomable diagram of its own functioning, using the shared workflow viewer (zoom, fit, full screen, full-size view, SVG download and equivalent text). This is a product requirement from Javier, 8 December 2026.
+
+Concepts in development receive an intended-workflow diagram generated from their actual inputs, steps, outputs and human-review rules. Keep the development label; a diagram does not establish operational readiness. Do not copy another agent's diagram or invent tools and autonomous actions.
+
+Available packages require an explicitly reviewed `workflowDiagram` in `content/agent-details.json` and a matching original SVG in `src/assets/packages/<agent-id>/`. Illustrate branching, exceptions, human authority and continuity where they affect the real process. Include the diagram in the downloadable package and offer PDF where supplied. Attribute any embedded font under its own licence.
+
+Build validation rejects missing workflow content, missing reviewed graphics for available agents and unresolved diagram assets. Inspect the page and graphic at desktop and mobile widths, and exercise the shared controls. A `setupGuide` is not a prerequisite for showing a workflow diagram.

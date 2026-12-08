@@ -6,3 +6,5 @@ Original instructions, skills, checklists, configuration and record templates, e
 Original software in scripts/ and tests/test_*.py: MIT. Preserve the notice in LICENSES/MIT.txt. No third-party software dependency is bundled.
 
 Books and ideas are attributed to Nassim Nicholas Taleb. The books themselves and third-party marks retain their rights and are not distributed or relicensed. This is an independent interpretation with no endorsement or affiliation.
+
+The workflow graphic embeds Average under the SIL Open Font License. See LICENSES/Average-OFL.txt. This font retains its licence and is not relicensed as CC BY or MIT.

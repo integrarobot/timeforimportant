@@ -29,6 +29,7 @@ import objects_a  # noqa: E402,F401
 import objects_b  # noqa: E402,F401
 from objects_a import OBJECTS  # noqa: E402
 import templates as T  # noqa: E402
+from workflow_diagrams import validate_workflow, prepare_workflows  # noqa: E402
 
 
 class BuildError(Exception):
@@ -74,6 +75,7 @@ def validate_and_link(catalog, details, content_dir):
         if a["status"] not in ("in-development", "available"):
             errors.append("agent %s has unknown status %s" % (a["id"], a["status"]))
         errors.extend(validate_package(a, content_dir))
+        errors.extend(validate_workflow(a, details.get(a["id"], {}), ROOT))
 
     # Many-to-many membership: a category's members are the union of the
     # agents it features (agentIds, in order) and agents that list it.
@@ -216,6 +218,7 @@ def build(out, content_dir):
     version = copy_assets(out)
     copy_packages(out, agents, content_dir)
     render_art(out, cats, agents)
+    prepare_workflows(out, agents, details, ROOT)
 
     ctx = T.Context(site=site, catalog=catalog, groups=groups, cats=cats,
                     agents=agents, details=details, version=version)

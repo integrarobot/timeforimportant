@@ -470,12 +470,13 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/taleb-decision-coach/Taleb-Decision-Coach-v0.1.0.zip",
-        "version": "0.1.0",
+        "file": "packages/taleb-decision-coach/Taleb-Decision-Coach-v0.1.1.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           "AGENTS.md",
           "LICENSE.md",
+          "LICENSES/Average-OFL.txt",
           "LICENSES/CC-BY-4.0.txt",
           "LICENSES/MIT.txt",
           "README.md",
@@ -504,6 +505,7 @@
           "tests/cases.json",
           "tests/expected.json",
           "tests/test_journal.py",
+          "workflow.pdf",
           "workflow.svg"
         ],
         "requiredTools": [

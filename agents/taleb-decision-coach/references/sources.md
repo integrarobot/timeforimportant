@@ -11,4 +11,6 @@ The package is an independent synthesis and implementation by Time for Important
 
 Protocol labels, templates, configuration, event schemas, test cases and software are original adaptations. They are not methods or probability models published by Taleb. There is no affiliation, endorsement or claim to reproduce his personality.
 
-No books, scans, extracted pages, fonts, private decisions, client records or credentials are distributed. The package licence applies only to original package material, not to Taleb's books or third-party trademarks.
+No books, scans, extracted pages, private decisions, client records or credentials are distributed. The package licence applies only to original package material, not to Taleb's books or third-party trademarks.
+
+The workflow graphic embeds the Average font, distributed under the included SIL OFL notice. The artwork and original text retain the package content licence.

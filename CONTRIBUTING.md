@@ -10,3 +10,14 @@ Keep concepts marked `in-development` until a real, reviewed bundle exists. Do n
 6. Commit the public source and bundle. Use a new filename and version for subsequent releases. If a GitHub Release is added, link the exact matching bundle and version.
 
 Free package access does not imply free execution. Explain required AI subscriptions or external tools on the package page. Use GitHub for public reusable materials and version control, Cloudflare for the published site, and the user's authorised tools for execution.
+
+
+## Required workflow graphic for every agent
+
+Every agent page must show an accessible, zoomable diagram of its own functioning, using the shared workflow viewer (zoom, fit, full screen, full-size view, SVG download and equivalent text). This is a product requirement from Javier, 8 December 2026.
+
+Concepts in development receive an intended-workflow diagram generated from their actual inputs, steps, outputs and human-review rules. Keep the development label; a diagram does not establish operational readiness. Do not copy another agent's diagram or invent tools and autonomous actions.
+
+Available packages require an explicitly reviewed `workflowDiagram` in `content/agent-details.json` and a matching original SVG in `src/assets/packages/<agent-id>/`. Illustrate branching, exceptions, human authority and continuity where they affect the real process. Include the diagram in the downloadable package and offer PDF where supplied. Attribute any embedded font under its own licence.
+
+Build validation rejects missing workflow content, missing reviewed graphics for available agents and unresolved diagram assets. Inspect the page and graphic at desktop and mobile widths, and exercise the shared controls. A `setupGuide` is not a prerequisite for showing a workflow diagram.
