@@ -49,3 +49,7 @@ Original agent content and documentation use **CC BY 4.0**; original software us
 ## Registered website downloads
 
 Visitors register with name and email before downloading packages from the website. Registration data is private; source files remain public. See [REGISTRATION.md](REGISTRATION.md) for the Worker, retention, owner exports and local preview requirements.
+
+## Annual performance review package
+
+[Performance Reviews](agents/performance-reviews/START.md) prepares annual evidence and the manager conversation for any company. It includes a 41-slide guide, five procedures, private continuity design, 84 checklist criteria, 22 fictional AI scenarios and an optional audit helper. The manager makes every assessment. Named-platform compatibility and production acceptance remain unverified.

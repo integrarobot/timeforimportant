@@ -2,6 +2,9 @@
 from html import escape as e
 
 def render_feature(agent, details):
+    if agent["id"] == "performance-reviews":
+        from performance_guide import render_feature as annual_render_feature
+        return annual_render_feature(agent, details)
     if not details.get('setupGuide'):return ''
     return '''
 <section class="workflow-feature" aria-labelledby="workflow-map-title" data-workflow-feature>
@@ -28,6 +31,9 @@ def render_feature(agent, details):
 </section>'''
 
 def render_guide(agent, details):
+    if agent["id"] == "performance-reviews":
+        from performance_guide import render_guide as annual_render_guide
+        return annual_render_guide(agent, details)
     guide=details.get('setupGuide')
     if not guide:return ''
     platforms=''.join('<details><summary>'+e(x['name'])+'</summary><ol class="numbered">'+''.join('<li>'+e(y)+'</li>' for y in x['steps'])+'</ol></details>' for x in guide['platforms'])

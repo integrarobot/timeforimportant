@@ -1,0 +1,70 @@
+{
+  "case_id": "DEMO-ANNUAL-2025-01",
+  "company_id": "FICTITIOUS-CO",
+  "employee_id": "FICTITIOUS-E01",
+  "role": "Project coordinator",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "evidence_cutoff": "2026-01-10",
+  "criteria_version": "DEMO-2025-v1",
+  "criteria": [
+    {
+      "id": "delivery-2025",
+      "text": "Track agreed milestone delivery and explain changes against the agreed plan.",
+      "source": "fictional://policy/2025/v1#delivery",
+      "effective_from": "2025-01-01",
+      "effective_to": "2025-12-31"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01",
+      "company_id": "FICTITIOUS-CO",
+      "employee_id": "FICTITIOUS-E01",
+      "criterion_id": "delivery-2025",
+      "event_date": "2025-06-30",
+      "recorded_date": "2025-07-01",
+      "kind": "metric",
+      "status": "documented",
+      "source": "fictional://milestones/2025/H1",
+      "source_version": "v1",
+      "author": "FICTITIOUS-MANAGER",
+      "statement": "The fictional H1 log records 18 of 20 agreed milestones delivered by the recorded due dates. The two remaining items need context.",
+      "metric": {
+        "definition": "Milestones delivered by agreed deadline / milestones due in H1.",
+        "numerator": 18,
+        "denominator": 20,
+        "unit": "milestones",
+        "period": "2025-01-01/2025-06-30"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "kind": "fact",
+      "text": "The H1 log records 18 of 20 milestones delivered by their recorded deadlines.",
+      "evidence_ids": [
+        "E01"
+      ]
+    }
+  ],
+  "employee_perspective_source": null,
+  "coverage_gaps": [
+    "H2 records have not yet been supplied.",
+    "Employee perspective is pending."
+  ],
+  "actions": [
+    {
+      "id": "A01",
+      "description": "Discuss whether a milestone review routine would help.",
+      "status": "proposed",
+      "outcome": "Choose an observable follow-up measure at the conversation.",
+      "owner": "FICTITIOUS-MANAGER",
+      "support": "Time to review workload and dependencies.",
+      "due_date": "2026-02-01"
+    }
+  ]
+}

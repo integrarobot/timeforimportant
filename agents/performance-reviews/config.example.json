@@ -1,0 +1,48 @@
+{
+  "package_id": "performance-reviews",
+  "package_version": "0.1.0",
+  "company_id": null,
+  "company_context_source": null,
+  "process_owner": null,
+  "manager_id": null,
+  "employee_reference_rule": null,
+  "review_cycle": {
+    "start": null,
+    "end": null,
+    "evidence_cutoff": null
+  },
+  "criteria": {
+    "version": null,
+    "source": null,
+    "effective_from": null,
+    "role_segments": []
+  },
+  "sources": [],
+  "private_root": null,
+  "access_policy": null,
+  "retention_policy": null,
+  "timezone": null,
+  "execution_mode": "on-request",
+  "scheduler": {
+    "enabled": false,
+    "task_id": null,
+    "next_run": null
+  },
+  "installation": {
+    "skills_mode": "unverified",
+    "state_recovery": "unverified",
+    "ai_behaviour": "unverified"
+  },
+  "setup": {
+    "resolved": [],
+    "pending": [],
+    "next_question": null
+  },
+  "authority": {
+    "generate_ratings": false,
+    "rank_employees": false,
+    "send_messages": false,
+    "write_hr_system": false,
+    "decide_pay_or_promotion": false
+  }
+}

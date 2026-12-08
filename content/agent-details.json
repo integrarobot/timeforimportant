@@ -75,28 +75,71 @@
     ]
   },
   "performance-reviews": {
-    "cadence": "Per review cycle",
+    "cadence": "Per annual review cycle, with optional action follow-up",
     "workflow": [
-      "Gather the goals, notes and examples a manager selects for each person.",
-      "Organise evidence against the agreed criteria and point out gaps.",
-      "Draft conversation notes and questions for the manager to adapt."
+      "Recover the company, employee, review period, cutoff and the criteria versions that applied during the year.",
+      "Gather only authorised source records, preserve dates and versions, and declare missing or inaccessible material.",
+      "Organise observations and attributed accounts by the agreed criteria. Keep conflicts, context and coverage gaps visible.",
+      "Prepare a source-linked evidence brief and questions. The manager checks originals and makes every assessment.",
+      "Support the manager conversation, hear the employee account and record explicit development agreements and any disagreement.",
+      "Save versioned private records, read them back and recover open actions for follow-up or the next annual cycle."
     ],
     "inputs": [
-      "Review criteria and goals",
-      "Manager notes and examples",
-      "Previous review, if relevant"
+      "Company review criteria and goals with effective dates",
+      "Role history, review period and evidence cutoff",
+      "Manager-selected authorised source records and the employee’s account",
+      "Previous open actions, if relevant"
     ],
     "outputs": [
-      "Evidence summary per person",
-      "Draft conversation guide"
+      "Source-linked annual evidence brief and coverage gaps",
+      "Draft manager conversation guide",
+      "Development plan distinguishing proposals from explicit human agreements",
+      "Versioned private case and pending actions"
     ],
     "connections": [
-      "Documents or HR records the manager is authorised to use (read)"
+      "Documents or HR records the manager is authorised to use (read)",
+      "Private case storage (write only where authorised), or manual exports"
     ],
     "review": [
-      "Managers make every assessment; the agent does not rate or rank people.",
-      "Drafts are checked for fairness and accuracy before any conversation."
-    ]
+      "Managers make every assessment. The agent does not assign ratings, rank people or decide pay, promotion or disciplinary action.",
+      "The manager checks facts against original records before the conversation.",
+      "Keep the employee account, acknowledgment, agreement and disagreement separate."
+    ],
+    "setupGuide": {
+      "launch": "Read START.md and AGENTS.md from the Performance Reviews package. Help me set up our annual performance review process. Reuse relevant, current company information I have authorised you to use. Ask one question at a time only for material gaps. Confirm the review period, employee identity, agreed objectives, criteria and versions, authorised sources, reviewer and private destination. Create a private Performance-Reviews folder only where you can actually read and write, without overwriting existing files. Load the five skills through a supported installer, or as explicit procedures if native installation is unavailable. Organise evidence from the whole review period, keep employee and manager accounts separate, identify missing and conflicting information, and draft a sourced review brief and conversation guide. The manager makes all assessments. Do not assign ratings, rank people or decide pay, promotion or disciplinary action. Record agreed development actions only from explicit human decisions. Test with the fictional cases before real use and demonstrate recovery in a new session before claiming persistent operation. Scheduling is optional and requires a working scheduler and a checked execution. Respond in my language.",
+      "sources": [
+        {
+          "title": "Acas: reviews and appraisals",
+          "url": "https://www.acas.org.uk/performance-management",
+          "use": "General review practice: discuss work and support, keep a record, use agreed objectives. UK-specific guidance, not a legal conclusion for other jurisdictions."
+        },
+        {
+          "title": "CIPD: performance feedback evidence review",
+          "url": "https://www.cipd.org/uk/knowledge/evidence-reviews/performance-feedback",
+          "use": "Research reference for feedback. No claim that this package itself improves performance."
+        }
+      ]
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/performance-reviews/Performance-Reviews-workflow.svg",
+      "alt": "Annual review workflow: recover scope and criteria, read authorised sources, organise evidence, draft, obtain manager assessment, hold the employee conversation, record explicit agreements and save private revisions. Exceptions preserve missing access, identity uncertainty, source corrections and disagreement.",
+      "summary": "From annual evidence to a manager conversation and an agreed development plan, with private continuity and open questions preserved.",
+      "downloads": [
+        {
+          "href": "/assets/packages/performance-reviews/Performance-Reviews-workflow.pdf",
+          "label": "Download the workflow (PDF)"
+        }
+      ],
+      "textSteps": [
+        "Confirm the company, unique employee, role periods, annual dates, cutoff and criteria versions.",
+        "Read selected authorised sources. Record original locators, dates and versions. Missing access leaves partial coverage.",
+        "Organise facts, attributed accounts and inferences against applicable criteria. Keep disputes and context visible.",
+        "Draft the brief and questions without ratings. The manager checks originals, corrects the draft and supplies the assessment.",
+        "Hold the conversation and hear the employee account. Preserve disagreement and factual corrections.",
+        "Record only explicit human agreements as agreed, with owner, support, due date and outcome evidence.",
+        "Save and read back a new private revision. Recover open actions in a new session. A new annual case references prior open actions without copying its assessment."
+      ]
+    }
   },
   "variable-pay-goals": {
     "cadence": "Per incentive period",
