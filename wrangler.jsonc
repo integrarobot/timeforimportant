@@ -11,7 +11,7 @@
   "routes": [
     {
       "pattern": "timeforimportant.com/*",
-      "zone_name": "timeforimportant.com"
+      "zone_id": "568048c9eb002dc702c2fb180ccbf4e5"
     }
   ]
 }

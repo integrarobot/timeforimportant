@@ -16,21 +16,23 @@ Authoritative nameservers are `elaine.ns.cloudflare.com` and `gabriel.ns.cloudfl
 
 HTTPS checks against authoritative Cloudflare addresses returned 200 for the home page, library and Inbox Zero concept page, 404 for a missing route, and 301 for HTTP and www, preserving paths and query strings. The Mac's system resolver still returned the old destination during verification.
 
-Automatic publication is not active yet. The currently committed GitHub Actions workflow validates the catalogue and generated website; publication uses the Cloudflare CLI.
+GitHub Actions publishes the website after validation on each push to `main`. Pull requests run validation and generation without deployment credentials. The workflow is `.github/workflows/validate.yml`: Python tests and the static build run first, then Node.js 22 installs the locked Wrangler version and runs `npx wrangler deploy` only for pushes to `main`.
 
-A production workflow for GitHub Actions has been prepared, with deployment restricted to pushes to `main` after validation. Activation is pending configuration of the encrypted repository secrets. The failed Workers Builds trigger has been removed; it rejected the account-owned credential scoped to this Worker. Do not enable a second production deployment pipeline.
+The `CLOUDFLARE_API_TOKEN` repository secret is an account-owned token restricted to the `timeforimportant` Worker and its domain routes. `CLOUDFLARE_ACCOUNT_ID` is also stored as a repository secret. Secret values are available only in the deployment step; they are not committed to source files. The route uses the zone ID to avoid requiring permission to list other zones.
+
+The earlier Workers Builds trigger was removed after its build-token validation rejected the account-owned credential. There is only one production deployment pipeline: GitHub Actions. A passed validation run proves publication only when its `Publish to Cloudflare` step also succeeds.
 
 ## Initial connection
 
 1. The public source is https://github.com/integrarobot/timeforimportant, using `main`. The initial site is https://timeforimportant.javier-198.workers.dev. Continue with the one-time Git connection below to automate future deployments.
-2. In Cloudflare, connect only that repository through Workers Builds. Use the repository root as the root directory and `main` as the production branch.
+2. Configure the two repository secrets described above. The GitHub Actions workflow uses the repository root and publishes pushes to `main`. Do not enable a second deployment pipeline for the same branch.
 3. Use Node.js 22 or later. Install locked dependencies with `npm ci`.
 4. Build command: `npm ci && npm test && npm run build`.
 5. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` serves `dist/`, preserves directory-style URLs and uses the generated 404 page. There is no Worker script or runtime secret.
 6. First verify the generated `workers.dev` address. Check the home page, a category, an agent, search, a missing route and each available package download.
 7. Add `timeforimportant.com` only after verifying the preview. Configure `www` and a canonical redirect through the actual Cloudflare account. Preserve any IONOS MX, SPF, DKIM and DMARC records. Do not copy guessed IP addresses or change nameservers until the existing DNS zone has been checked and copied where required.
 
-Cloudflare manages the Git connection, build commands and production branch in its account. These settings are **not** created by committing `wrangler.jsonc`.
+GitHub Actions manages the production trigger and build commands in `.github/workflows/validate.yml`. Wrangler manages the Worker assets and domain route in `wrangler.jsonc`. The canonical redirect is managed separately in Cloudflare.
 
 ## CLI verification and deployment
 
@@ -42,11 +44,11 @@ npm run deploy:check
 npm run deploy
 ```
 
-Do not enable both a second deployment workflow and Workers Builds for the same branch. The GitHub workflow in this repository only validates; it does not deploy or need Cloudflare credentials.
+Do not enable Workers Builds or another production deployment workflow for the same branch. Pull-request runs never execute the deployment step.
 
 ## Updates and rollback
 
-Edit the sources, validate, and commit reviewed changes. Workers Builds deploys successful production builds from `main`. Revert the relevant commit to restore earlier content and let the normal build run. Keep versioned package filenames and package checksums so readers can identify exactly what they downloaded.
+Edit the sources, validate, and commit reviewed changes. GitHub Actions deploys successful production builds from `main`. Revert the relevant commit to restore earlier content and let the normal build run. Keep versioned package filenames and package checksums so readers can identify exactly what they downloaded.
 
 ## Official references
 
