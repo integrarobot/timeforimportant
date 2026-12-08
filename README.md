@@ -2,6 +2,8 @@
 
 Less admin. More time for what matters.
 
+[Browse the live catalogue](https://timeforimportant.javier-198.workers.dev) · [Licences](LICENSE.md)
+
 A free-to-access library of AI workflow packages for small businesses and independent professionals. Each completed package guides the user's own AI through configuring a specific workflow with their tools, context and review rules.
 
 ## Availability
@@ -36,7 +38,7 @@ Open http://127.0.0.1:8000/. The output directory `dist/` is generated and is no
 
 GitHub is the source of truth for public content and package versions. The website is designed to deploy to Cloudflare Workers Static Assets from this repository. See [DEPLOYMENT.md](DEPLOYMENT.md) for the setup and [CONTRIBUTING.md](CONTRIBUTING.md) for package publication.
 
-The repository preparation alone does not mean the website or custom domain is live. Publication status must be checked against the actual GitHub repository and Cloudflare deployment.
+The initial catalogue is live at the Cloudflare address above. Automatic GitHub-to-Cloudflare builds and the custom domain are not connected yet. The initial deployment was made through the Cloudflare CLI; the static source in this repository matches that catalogue.
 
 ## Reuse and third-party material
 

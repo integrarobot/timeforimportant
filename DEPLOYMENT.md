@@ -8,7 +8,7 @@ Use **Cloudflare Workers Static Assets** for this new project. Cloudflare recomm
 
 ## Initial connection
 
-1. Publish this directory as a public GitHub repository, preferably `integrarobot/timeforimportant`, with `main` as its default branch. Confirm the intended owner before creating it.
+1. The public source is https://github.com/integrarobot/timeforimportant, using `main`. The initial site is https://timeforimportant.javier-198.workers.dev. Continue with the one-time Git connection below to automate future deployments.
 2. In Cloudflare, connect only that repository through Workers Builds. Use the repository root as the root directory and `main` as the production branch.
 3. Use Node.js 22 or later. Install locked dependencies with `npm ci`.
 4. Build command: `npm ci && npm test && npm run build`.
