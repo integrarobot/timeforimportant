@@ -1,10 +1,8 @@
 # Transactional agent delivery from clients@timeforimportant.com
 
-## Current state
+## Configuration
 
-Implementation is prepared and tested locally. It is not enabled in production. The IONOS mailbox has not been purchased or created. Enabling delivery requires approval for the recurring mailbox fee, mailbox provisioning, a successful SMTP authentication test and a controlled delivery test.
-
-The observed IONOS offer on 8 December 2026 is one Correo Basic licence with a 2 GB mailbox: EUR 1.50/month excluding VAT, EUR 0.32 VAT, EUR 1.82/month total; minimum term one month. Antivirus, archive and AI extras are unselected. The order terms have not been accepted and the order has not been confirmed. The initial EUR 2.50/month offer was a preselected five-licence bundle; it is not the selected one-mailbox quote.
+Transactional delivery uses the IONOS mailbox `clients@timeforimportant.com` over authenticated TLS SMTP on `smtp.ionos.es:465`. The mailbox password belongs in the Worker secret `PACKAGE_SMTP_PASSWORD`; it must never be committed. `PACKAGE_EMAIL_ENABLED=true` enables the feature. Both settings are required before messages can be queued.
 
 ## Visitor behaviour
 
@@ -20,9 +18,9 @@ The confirmation page distinguishes queued, accepted-by-SMTP and failed states. 
 
 A Durable Object alarm and request lifetime extension process queued messages. Transient errors retry with backoff, to a maximum of four attempts. Permanent SMTP errors stop retries. A stale sending lease is released after five minutes. Jobs are deleted after 30 days or when their registration is deleted; already-sent messages cannot be recalled.
 
-## Provision and enable after approval
+## Provisioning and maintenance
 
-1. Purchase exactly one Basic mailbox licence in the existing timeforimportant.com IONOS contract, with optional extras disabled. Create `clients@timeforimportant.com` with a randomly generated password.
+1. Ensure the domain has an active mailbox licence. Any new paid licence requires the owner’s approval. Create `clients@timeforimportant.com` with a randomly generated password.
 2. Save its password to the owner's macOS Keychain under service `timeforimportant.clients.smtp`, account `clients@timeforimportant.com`. Never save it to source files or print it.
 3. Verify IONOS MX, SPF, DKIM and DMARC DNS records without changing the existing web routes. Check SMTP authentication over TLS against `smtp.ionos.es:465`. A connection/EHLO preflight already succeeded and advertised PLAIN and LOGIN, without authentication or message delivery.
 4. Store the password as the Cloudflare Worker secret `PACKAGE_SMTP_PASSWORD`, passed through stdin. Set `PACKAGE_EMAIL_ENABLED` to `true` in Wrangler vars only after provisioning. The code keeps sending disabled unless both values are present.
@@ -31,8 +29,8 @@ A Durable Object alarm and request lifetime extension process queued messages. T
 
 ## Checks completed
 
-- 12 catalogue/build tests and 26 Worker/mail tests passed.
+- Catalogue/build checks and Worker/mail tests cover both available agent packages and transactional delivery.
 - Real MIME construction, exact ZIP bytes, fixed sender/recipient SMTP commands, TLS mode, post-DATA acceptance, injection rejection, transient/permanent failures, retry/deduplication, deletion and no-backfill behaviour covered with synthetic data.
 - Wrangler production bundle dry-run succeeded, preserving existing route and SQLite namespace.
 - Live IONOS TLS/EHLO preflight succeeded, with no login and no email sent.
-- Actual authenticated sending and inbox delivery remain untested until the mailbox exists.
+- Production delivery evidence is kept in the owner’s private task outputs; code tests alone do not prove inbox delivery.

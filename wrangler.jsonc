@@ -32,5 +32,8 @@
         "RegistrationStore"
       ]
     }
-  ]
+  ],
+  "vars": {
+    "PACKAGE_EMAIL_ENABLED": "true"
+  }
 }
