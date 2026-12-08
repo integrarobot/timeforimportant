@@ -14,6 +14,8 @@ import hashlib
 import html
 import json
 import os
+import re
+from urllib.parse import quote
 import shutil
 import sys
 import zipfile
@@ -223,14 +225,24 @@ def build(out, content_dir):
     pages["how-it-works/index.html"] = T.how_it_works(ctx)
     pages["search/index.html"] = T.search(ctx)
     pages["404.html"] = T.not_found(ctx)
+    pages["register/index.html"] = T.registration(ctx)
+    pages["privacy/index.html"] = T.privacy(ctx)
     for c in cats.values():
         pages["categories/%s/index.html" % c["id"]] = T.category(ctx, c)
     for a in agents.values():
         pages["agents/%s/index.html" % a["id"]] = T.agent(ctx, a)
     for rel, text in pages.items():
+        # Every package attachment enters through registration, including guide links.
+        def gate(match):
+            path = match.group(3)
+            if not path.lower().endswith((".zip", ".pdf", ".pptx")):
+                return match.group(0)
+            tail = re.sub(r"\s+download(?:=[\"'][^\"']*[\"'])?", "", match.group(4))
+            return match.group(1) + match.group(2) + "/register/?next=" + quote(path, safe="") + match.group(2) + tail
+        text = re.sub(r"(<a\b[^>]*\bhref=)([\"'])(/(?:downloads/|assets/packages/)[^\"']+)\2([^>]*>)", gate, text)
         write(out, rel, text)
 
-    urls = [p[:-len("index.html")] for p in pages if p.endswith("index.html")]
+    urls = [p[:-len("index.html")] for p in pages if p.endswith("index.html") and p != "register/index.html"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in sorted(urls):

@@ -84,10 +84,10 @@ def header(ctx, path):
     return """<header class="site-header">
   <div class="wrap header-inner">
     <nav aria-label="Main">
-      <ul>{a}{b}</ul>
+      <ul>{a}{b}{c}</ul>
     </nav>
   </div>
-</header>""".format(a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"))
+</header>""".format(a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
 
 
 def footer(ctx):
@@ -103,6 +103,8 @@ def footer(ctx):
         <li><a href="/library/">The library</a></li>
         <li><a href="/how-it-works/">How it works</a></li>
         <li><a href="/search/">Search the library</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/register/">Your registration</a></li>
       </ul>
     </nav>
   </div>
@@ -578,3 +580,25 @@ def not_found(ctx):
 """
     return page(ctx, path="/404.html", title="Page not found", description="The page could not be found.", body=body,
                 page_class="page-404")
+
+
+def registration(ctx):
+    return page(ctx, title="Register to download", path="/register/",
+                description="Register with your name and email to download free Time for Important agent packages.",
+                body='<section class="wrap registration-page"><p class="eyebrow">Free agent packages</p><h1>Make time for what matters.</h1><div id="registration-content"><!--REGISTRATION_CONTENT--></div></section>',
+                extra_head='<meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/assets/css/registration.css"><script src="/assets/js/registration.js" defer></script>')
+
+
+def privacy(ctx):
+    return page(ctx, title="Privacy", path="/privacy/",
+                description="How Time for Important handles your download registration and essential browser cookie.",
+                body='''<article class="wrap prose registration-page"><p class="eyebrow">Time for Important</p><h1>Your registration and privacy</h1>
+<p>Updated 8 December 2026.</p>
+<h2>Who handles your data</h2><p>Javier Martín, Time for Important, Toledo, Spain. For questions or to request access, correction or deletion, email <a href="mailto:javier@liderarmente.com">javier@liderarmente.com</a>. We may ask you to verify control of your email before acting on a request.</p>
+<h2>What we collect and why</h2><p>When you register we store your name, email, registration date, the file you requested, download count and last download date. We use these details to provide registered downloads, maintain the registration and understand which agent packages are downloaded. The legal basis is providing the download service you request. Registration does not subscribe you to a newsletter or marketing emails.</p>
+<p>Names and emails are supplied by visitors. We do not verify email ownership, and registration is not a verified user account. Registering again with the same email does not expose or change an earlier registration.</p>
+<h2>Essential cookie</h2><p>We set one essential cookie, <code>__Host-tfi_registration</code>, for 30 days. It contains a random token and lets this browser download packages without filling in the form again. It contains no name or email, is sent only over HTTPS, and cannot be read by page scripts. We store a hash of the token on the server. No advertising or analytics cookie is set by this registration feature.</p>
+<h2>Storage and retention</h2><p>Cloudflare processes and stores registration data on our behalf using its Workers and Durable Objects services. We request European placement, which is a location preference rather than an EU-only storage guarantee. Cloudflare may process data internationally under its applicable data protection terms. We retain registration details for up to 12 months, then automatically delete them. Expired session tokens cannot be used after 30 days. Short-lived hashed network identifiers help limit automated registrations and are removed within two hours; we do not store raw IP addresses in registration records. Cloudflare may independently retain infrastructure security logs under its own terms.</p>
+<h2>Your choices</h2><p>Visit <a href="/register/">your registration</a> to forget this browser or delete the current registration. Forgetting removes the browser cookie; deletion removes the associated name, email and download details from active storage. Cloudflare recovery copies may persist for up to 30 days. Email us to exercise access, correction, erasure, restriction or objection rights. You can also contact the Spanish Data Protection Agency at <a href="https://www.aepd.es/">aepd.es</a>.</p>
+<h2>Public agent files</h2><p>Agent source files remain public on <a href="https://github.com/integrarobot/timeforimportant">GitHub</a> under the stated open licences. Registration applies to downloads served by this website. Your registration details are private and are never included in the repository or agent packages.</p></article>''',
+                extra_head='<link rel="stylesheet" href="/assets/css/registration.css">')

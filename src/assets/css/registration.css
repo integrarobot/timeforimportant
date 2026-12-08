@@ -1,0 +1,11 @@
+.registration-page { max-width: 760px; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(4rem, 8vw, 6rem); }
+.registration-form { max-width: 34rem; margin-top: 2rem; }
+.registration-form label { display: block; margin: 1.25rem 0 .4rem; }
+.registration-form input:not([type=hidden]) { display: block; width: 100%; padding: .8rem 1rem; border: 1px solid var(--muted); border-radius: 0; background: var(--paper); color: var(--ink); font: inherit; }
+.registration-form .button { margin: .5rem 0 1rem; }
+.registration-form .small { margin-top: 1.25rem; }
+.registration-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.registration-error { border-left: 3px solid #912d23; padding: .8rem 1rem; color: #71241b; }
+.registration-controls { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.registration-page h2 { margin-top: 2rem; }
+.registration-page .button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }

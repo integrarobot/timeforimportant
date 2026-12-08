@@ -85,7 +85,7 @@ class SiteBuild(unittest.TestCase):
         self.assertEqual(self.stats["categories"], 26)
         self.assertEqual(self.stats["agents"], 78)
         self.assertEqual(self.stats["available"], 0)
-        self.assertEqual(self.stats["pages"], 109)
+        self.assertEqual(self.stats["pages"], 111)
 
     def test_required_examples_preserved(self):
         with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:
@@ -200,7 +200,7 @@ class PackagePath(unittest.TestCase):
         self.assertEqual(stats["available"], 1)
         with open(os.path.join(out, "agents", "inbox-zero", "index.html"), encoding="utf-8") as f:
             page = f.read()
-        self.assertIn('href="/downloads/inbox-zero/inbox-zero-test.zip" download', page)
+        self.assertIn('href="/register/?next=%2Fdownloads%2Finbox-zero%2Finbox-zero-test.zip"', page)
         self.assertIn("Copy instruction", page)
         self.assertTrue(os.path.isfile(os.path.join(out, "downloads", "inbox-zero", "inbox-zero-test.zip")))
 
