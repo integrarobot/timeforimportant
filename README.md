@@ -43,3 +43,7 @@ The initial catalogue is live at the Cloudflare address above. Automatic GitHub-
 ## Reuse and third-party material
 
 Original agent content and documentation use **CC BY 4.0**; original software uses **MIT**. Reuse, adaptation and commercial use are permitted under those licences. Credit Time for Important — Javier Martín and follow [LICENSE.md](LICENSE.md). Third-party components retain their own licences. Average is distributed under the SIL Open Font License 1.1 included in `src/assets/fonts/Average-OFL.txt`. Times New Roman font files are not included.
+
+## Registered website downloads
+
+Visitors register with name and email before downloading packages from the website. Registration data is private; source files remain public. See [REGISTRATION.md](REGISTRATION.md) for the Worker, retention, owner exports and local preview requirements.

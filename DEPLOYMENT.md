@@ -2,7 +2,7 @@
 
 ## Roles
 
-GitHub stores the public catalogue, agent packages, editable sources and version history. Cloudflare serves the generated website and ordinary static downloads. No backend, database, AI execution or paid service is required by this static site.
+GitHub stores the public catalogue, agent packages, editable sources and version history. Cloudflare serves the generated website. A small Worker and private SQLite-backed Durable Object handle download registration; see [REGISTRATION.md](REGISTRATION.md). Agent execution is not hosted here.
 
 Use **Cloudflare Workers Static Assets** for this new project. Cloudflare recommends Workers for new Git-connected sites. Static asset requests are currently free and unlimited; account, build, file-size and file-count limits still apply. Large video/audio files should use a suitable media service instead of being committed to Git. GitHub Releases can hold versioned downloadable bundles when they outgrow ordinary repository assets.
 
@@ -28,7 +28,7 @@ Trigger name: `Timeforimportant production (main)`. Build and deployment status 
 2. In Cloudflare, connect only that repository through Workers Builds. Use the repository root as the root directory and `main` as the production branch.
 3. Use Node.js 22 or later. Install locked dependencies with `npm ci`.
 4. Build command: `npm ci && npm test && npm run build`.
-5. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` serves `dist/`, preserves directory-style URLs and uses the generated 404 page. There is no Worker script or runtime secret.
+5. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` serves `dist/`, preserves directory-style URLs and uses the generated 404 page. The Worker enforces registration before package attachments; its private storage binding and migrations must be preserved. The optional owner export requires the `REGISTRATION_ADMIN_TOKEN` secret.
 6. First verify the generated `workers.dev` address. Check the home page, a category, an agent, search, a missing route and each available package download.
 7. Add `timeforimportant.com` only after verifying the preview. Configure `www` and a canonical redirect through the actual Cloudflare account. Preserve any IONOS MX, SPF, DKIM and DMARC records. Do not copy guessed IP addresses or change nameservers until the existing DNS zone has been checked and copied where required.
 
@@ -57,3 +57,7 @@ Edit the sources, validate, and commit reviewed changes. Workers Builds deploys 
 - https://developers.cloudflare.com/workers/ci-cd/builds/configuration/
 - https://developers.cloudflare.com/pages/get-started/git-integration/
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+
+## Registration runtime
+
+As of 8 December 2026, package downloads run through the Worker before static asset serving. See [registration operations](REGISTRATION.md) for private storage, retention, owner CSV export and the distinction between website registration and public GitHub access. A static-only rollback would remove the registration gate.

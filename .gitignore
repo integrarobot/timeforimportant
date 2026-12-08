@@ -10,3 +10,6 @@ node_modules/
 .dev.vars
 .dev.vars.*
 *.log
+
+# Visitor data must never be published
+*registrations*.csv
