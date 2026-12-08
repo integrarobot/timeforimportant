@@ -2,7 +2,7 @@
   "brand": "Time for Important",
   "language": "en",
   "domain": "timeforimportant.com",
-  "contentStatus": "Editorial seed: proposed workflows, not implemented packages",
+  "contentStatus": "Inbox 0 v0.2.0 pilot package in English; 77 other concepts in development; no verified AI-platform compatibility.",
   "groups": [
     {
       "id": "departments",
@@ -203,14 +203,14 @@
       "group": "businesses",
       "name": "Notary Offices",
       "description": "Organise the preparation around each appointment and document file.",
-      "iconObject": "embossing seal",
+      "iconObject": "fountain pen",
       "agentIds": [
         "deed-file-checklist",
         "appointment-preparation",
         "registry-follow-up"
       ],
       "art": {
-        "object": "embossing-seal"
+        "object": "fountain-pen"
       }
     },
     {
@@ -1350,13 +1350,50 @@
     {
       "id": "inbox-zero",
       "name": "Inbox Zero",
-      "summary": "See which messages need your attention and why.",
+      "summary": "Prepare better replies and keep commitments, waiting items and opportunities in view.",
       "iconObject": "letter tray",
       "categoryIds": [
         "productivity"
       ],
-      "status": "in-development",
-      "package": null,
+      "status": "available",
+      "package": {
+        "file": "packages/inbox-zero/Inbox-0-v0.2.0.zip",
+        "version": "0.2.0",
+        "startFile": "START.md",
+        "includedFiles": [
+          "AGENTS.md",
+          "Inbox-0.pdf",
+          "Inbox-0.pptx",
+          "config.example.json",
+          "checklist.csv",
+          "adapters/platforms.md",
+          "schedules/README.md",
+          "acceptance.md",
+          "manifest.json",
+          "references/method.md",
+          "references/sources.md",
+          "scripts/state.py",
+          "templates/report.md",
+          "tests/cases.json",
+          "tests/expected.json",
+          "skills/triage/SKILL.md",
+          "skills/commitments/SKILL.md",
+          "skills/replies/SKILL.md",
+          "skills/review/SKILL.md",
+          "skills/continuity/SKILL.md",
+          "Inbox-0-workflow.svg",
+          "Inbox-0-workflow.pdf",
+          "Inbox-0-workflow.png",
+          "LICENSE.md",
+          "LICENSES/CC-BY-4.0.txt",
+          "LICENSES/MIT.txt"
+        ],
+        "requiredTools": [
+          "Authorised email read access",
+          "Private state read/write or manual state export"
+        ],
+        "launchInstruction": "Read START.md from the Inbox 0 package and help me set it up. First reuse current, authorised information about my work. Ask one question at a time only for the gaps that matter. Check what this environment can read, save and schedule. Create a private Inbox-0 folder for configuration, skills and persistent state without overwriting existing files. If you cannot write files, explain the limit and give me the files to save. Install the five skills using my platform's real mechanism, or load them as procedures and say which you did. Begin with fictional cases, then review a batch of email I authorise and prepare the report and drafts. Do not send email. Before scheduling, prove that a new execution can recover and update the state and access the same sources. Register tasks only with the agreed times, time zone and permissions, then check a later execution. Do not claim a capability is installed or running without evidence."
+      },
       "verifiedCompatibility": [],
       "art": {
         "object": "letter-tray"

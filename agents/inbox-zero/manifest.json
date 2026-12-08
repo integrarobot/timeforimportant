@@ -1,0 +1,26 @@
+{
+  "name": "Inbox 0",
+  "version": "0.2.0",
+  "date": "2026-12-08",
+  "status": "supervised-pilot-package",
+  "verified_platform_compatibility": [],
+  "skills": [
+    "inbox-zero-triage",
+    "inbox-zero-commitments",
+    "inbox-zero-replies",
+    "inbox-zero-review",
+    "inbox-zero-continuity"
+  ],
+  "minimum_capabilities": [
+    "authorized_email_read",
+    "private_state_read_write",
+    "load_procedures"
+  ],
+  "optional_capabilities": [
+    "mail_draft_write",
+    "recurring_execution"
+  ],
+  "production_accepted": false,
+  "license": "CC BY 4.0 for original content; MIT for original software; third-party licences retained",
+  "language": "en"
+}

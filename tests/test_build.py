@@ -84,7 +84,7 @@ class SiteBuild(unittest.TestCase):
     def test_counts(self):
         self.assertEqual(self.stats["categories"], 26)
         self.assertEqual(self.stats["agents"], 78)
-        self.assertEqual(self.stats["available"], 0)
+        self.assertEqual(self.stats["available"], 1)
         self.assertEqual(self.stats["pages"], 109)
 
     def test_required_examples_preserved(self):
@@ -139,17 +139,22 @@ class SiteBuild(unittest.TestCase):
 
     def test_no_download_links_without_packages(self):
         for rel, text in self.pages.items():
-            self.assertNotIn(" download>", text, rel)
-            self.assertNotIn("/downloads/", text, rel)
-        self.assertFalse(os.path.exists(os.path.join(self.out, "downloads")))
+            if rel != os.path.join("agents", "inbox-zero", "index.html"):
+                self.assertNotIn(" download>", text, rel)
+                self.assertNotIn("/downloads/", text, rel)
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "downloads", "inbox-zero", "Inbox-0-v0.2.0.zip")))
 
     def test_agent_pages_state_development(self):
         agent_pages = [r for r in self.pages if r.startswith("agents" + os.sep)]
         self.assertEqual(len(agent_pages), 78)
         for rel in agent_pages:
             text = self.pages[rel]
-            self.assertIn("Package in development", text, rel)
-            self.assertIn("In development", text, rel)
+            if rel == os.path.join("agents", "inbox-zero", "index.html"):
+                self.assertIn("Pilot package", text)
+                self.assertIn("Set up Inbox 0 with your AI", text)
+            else:
+                self.assertIn("Package in development", text, rel)
+                self.assertIn("In development", text, rel)
 
     def test_no_fake_ratings_or_metrics(self):
         joined = "\n".join(self.pages.values()).lower()
@@ -201,7 +206,7 @@ class PackagePath(unittest.TestCase):
         with open(os.path.join(out, "agents", "inbox-zero", "index.html"), encoding="utf-8") as f:
             page = f.read()
         self.assertIn('href="/downloads/inbox-zero/inbox-zero-test.zip" download', page)
-        self.assertIn("Copy instruction", page)
+        self.assertIn("Copy setup instruction", page)
         self.assertTrue(os.path.isfile(os.path.join(out, "downloads", "inbox-zero", "inbox-zero-test.zip")))
 
     def test_incomplete_package_fails_build(self):

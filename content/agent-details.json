@@ -2,626 +2,1815 @@
   "_note": "Intended workflow descriptions for proposed agents. These describe what a future package is designed to do; they are not tested behaviour.",
   "okr": {
     "cadence": "Quarterly set-up, with monthly check-ins",
-    "workflow": ["Collect the priorities and context leadership has already agreed.", "Draft objectives with measurable key results and a proposed owner for each.", "Prepare a short check-in note each month from the progress information you supply."],
-    "inputs": ["Company or team priorities", "Last period's results, if available", "Names and roles of possible owners"],
-    "outputs": ["Draft objectives and key results", "Owner and review-date table", "Monthly check-in notes"],
-    "connections": ["Documents or shared drive (read)", "Spreadsheet for tracking (read and write)"],
-    "review": ["Leaders approve objectives, targets and owners before anything is shared.", "Check-in notes are reviewed before they go to the team."]
+    "workflow": [
+      "Collect the priorities and context leadership has already agreed.",
+      "Draft objectives with measurable key results and a proposed owner for each.",
+      "Prepare a short check-in note each month from the progress information you supply."
+    ],
+    "inputs": [
+      "Company or team priorities",
+      "Last period's results, if available",
+      "Names and roles of possible owners"
+    ],
+    "outputs": [
+      "Draft objectives and key results",
+      "Owner and review-date table",
+      "Monthly check-in notes"
+    ],
+    "connections": [
+      "Documents or shared drive (read)",
+      "Spreadsheet for tracking (read and write)"
+    ],
+    "review": [
+      "Leaders approve objectives, targets and owners before anything is shared.",
+      "Check-in notes are reviewed before they go to the team."
+    ]
   },
   "weekly-business-review": {
     "cadence": "Weekly",
-    "workflow": ["Gather this week's figures and notes from the sources you choose.", "Compare them with last week and with agreed targets.", "Assemble a one-page review with highlights, open issues and questions for the meeting."],
-    "inputs": ["Agreed weekly metrics", "Team updates or notes", "Targets or plan for the period"],
-    "outputs": ["One-page weekly review draft", "List of open issues and questions"],
-    "connections": ["Spreadsheet or reporting export (read)", "Documents or notes (read)"],
-    "review": ["The owner checks figures against sources before circulating the review."]
+    "workflow": [
+      "Gather this week's figures and notes from the sources you choose.",
+      "Compare them with last week and with agreed targets.",
+      "Assemble a one-page review with highlights, open issues and questions for the meeting."
+    ],
+    "inputs": [
+      "Agreed weekly metrics",
+      "Team updates or notes",
+      "Targets or plan for the period"
+    ],
+    "outputs": [
+      "One-page weekly review draft",
+      "List of open issues and questions"
+    ],
+    "connections": [
+      "Spreadsheet or reporting export (read)",
+      "Documents or notes (read)"
+    ],
+    "review": [
+      "The owner checks figures against sources before circulating the review."
+    ]
   },
   "decision-brief": {
     "cadence": "On request",
-    "workflow": ["Capture the decision to be made, who decides and by when.", "Collect relevant evidence and lay out the realistic options.", "List trade-offs, risks and the open questions that still need answers."],
-    "inputs": ["The decision question and deadline", "Relevant documents and data", "Constraints the decision must respect"],
-    "outputs": ["Two-page decision brief", "Open questions list"],
-    "connections": ["Documents or shared drive (read)"],
-    "review": ["The brief informs the decision; the decision-maker decides.", "Sources are cited so any claim can be checked."]
+    "workflow": [
+      "Capture the decision to be made, who decides and by when.",
+      "Collect relevant evidence and lay out the realistic options.",
+      "List trade-offs, risks and the open questions that still need answers."
+    ],
+    "inputs": [
+      "The decision question and deadline",
+      "Relevant documents and data",
+      "Constraints the decision must respect"
+    ],
+    "outputs": [
+      "Two-page decision brief",
+      "Open questions list"
+    ],
+    "connections": [
+      "Documents or shared drive (read)"
+    ],
+    "review": [
+      "The brief informs the decision; the decision-maker decides.",
+      "Sources are cited so any claim can be checked."
+    ]
   },
   "performance-reviews": {
     "cadence": "Per review cycle",
-    "workflow": ["Gather the goals, notes and examples a manager selects for each person.", "Organise evidence against the agreed criteria and point out gaps.", "Draft conversation notes and questions for the manager to adapt."],
-    "inputs": ["Review criteria and goals", "Manager notes and examples", "Previous review, if relevant"],
-    "outputs": ["Evidence summary per person", "Draft conversation guide"],
-    "connections": ["Documents or HR records the manager is authorised to use (read)"],
-    "review": ["Managers make every assessment; the agent does not rate or rank people.", "Drafts are checked for fairness and accuracy before any conversation."]
+    "workflow": [
+      "Gather the goals, notes and examples a manager selects for each person.",
+      "Organise evidence against the agreed criteria and point out gaps.",
+      "Draft conversation notes and questions for the manager to adapt."
+    ],
+    "inputs": [
+      "Review criteria and goals",
+      "Manager notes and examples",
+      "Previous review, if relevant"
+    ],
+    "outputs": [
+      "Evidence summary per person",
+      "Draft conversation guide"
+    ],
+    "connections": [
+      "Documents or HR records the manager is authorised to use (read)"
+    ],
+    "review": [
+      "Managers make every assessment; the agent does not rate or rank people.",
+      "Drafts are checked for fairness and accuracy before any conversation."
+    ]
   },
   "variable-pay-goals": {
     "cadence": "Per incentive period",
-    "workflow": ["Translate agreed business goals into measurable incentive objectives.", "Model calculation scenarios using the rules you provide.", "Prepare a proposal pack for the people who approve pay."],
-    "inputs": ["Business goals for the period", "Incentive rules and limits", "Roles in scope"],
-    "outputs": ["Proposed goals with measures", "Calculation scenarios", "Approval pack"],
-    "connections": ["Spreadsheet for scenarios (read and write)"],
-    "review": ["Pay decisions are made and approved by authorised people only.", "Scenarios are checked against policy and employment terms."]
+    "workflow": [
+      "Translate agreed business goals into measurable incentive objectives.",
+      "Model calculation scenarios using the rules you provide.",
+      "Prepare a proposal pack for the people who approve pay."
+    ],
+    "inputs": [
+      "Business goals for the period",
+      "Incentive rules and limits",
+      "Roles in scope"
+    ],
+    "outputs": [
+      "Proposed goals with measures",
+      "Calculation scenarios",
+      "Approval pack"
+    ],
+    "connections": [
+      "Spreadsheet for scenarios (read and write)"
+    ],
+    "review": [
+      "Pay decisions are made and approved by authorised people only.",
+      "Scenarios are checked against policy and employment terms."
+    ]
   },
   "onboarding-checklist": {
     "cadence": "For each new starter",
-    "workflow": ["Start from your onboarding steps and the new colleague's role.", "Create a dated checklist of documents, access requests and introductions.", "Prepare reminders for the people responsible for each step."],
-    "inputs": ["Your onboarding steps", "Role, start date and manager", "Equipment and access needed"],
-    "outputs": ["Personalised onboarding checklist", "Reminder drafts for task owners"],
-    "connections": ["Task list or calendar (write, with approval)", "Documents (read)"],
-    "review": ["HR or the manager confirms the checklist before reminders are sent."]
+    "workflow": [
+      "Start from your onboarding steps and the new colleague's role.",
+      "Create a dated checklist of documents, access requests and introductions.",
+      "Prepare reminders for the people responsible for each step."
+    ],
+    "inputs": [
+      "Your onboarding steps",
+      "Role, start date and manager",
+      "Equipment and access needed"
+    ],
+    "outputs": [
+      "Personalised onboarding checklist",
+      "Reminder drafts for task owners"
+    ],
+    "connections": [
+      "Task list or calendar (write, with approval)",
+      "Documents (read)"
+    ],
+    "review": [
+      "HR or the manager confirms the checklist before reminders are sent."
+    ]
   },
   "content-calendar": {
     "cadence": "Monthly planning",
-    "workflow": ["Take your agreed themes, channels and key dates.", "Propose a realistic schedule with formats and owners.", "Keep the calendar updated as items are approved or moved."],
-    "inputs": ["Themes and campaign dates", "Channels and publishing capacity", "Owners"],
-    "outputs": ["Draft publishing calendar", "List of items needing a brief"],
-    "connections": ["Calendar or spreadsheet (read and write)"],
-    "review": ["The marketing owner approves the calendar and every published piece."]
+    "workflow": [
+      "Take your agreed themes, channels and key dates.",
+      "Propose a realistic schedule with formats and owners.",
+      "Keep the calendar updated as items are approved or moved."
+    ],
+    "inputs": [
+      "Themes and campaign dates",
+      "Channels and publishing capacity",
+      "Owners"
+    ],
+    "outputs": [
+      "Draft publishing calendar",
+      "List of items needing a brief"
+    ],
+    "connections": [
+      "Calendar or spreadsheet (read and write)"
+    ],
+    "review": [
+      "The marketing owner approves the calendar and every published piece."
+    ]
   },
   "campaign-brief": {
     "cadence": "Per campaign",
-    "workflow": ["Ask for the objective, audience and timing of the campaign.", "Collect existing assets, constraints and approvals needed.", "Assemble a one-page brief and a list of missing decisions."],
-    "inputs": ["Campaign objective", "Audience description", "Budget range and dates", "Existing assets"],
-    "outputs": ["Campaign brief draft", "Missing-information list"],
-    "connections": ["Documents or shared drive (read)"],
-    "review": ["The campaign owner approves the brief before work starts."]
+    "workflow": [
+      "Ask for the objective, audience and timing of the campaign.",
+      "Collect existing assets, constraints and approvals needed.",
+      "Assemble a one-page brief and a list of missing decisions."
+    ],
+    "inputs": [
+      "Campaign objective",
+      "Audience description",
+      "Budget range and dates",
+      "Existing assets"
+    ],
+    "outputs": [
+      "Campaign brief draft",
+      "Missing-information list"
+    ],
+    "connections": [
+      "Documents or shared drive (read)"
+    ],
+    "review": [
+      "The campaign owner approves the brief before work starts."
+    ]
   },
   "brand-consistency-review": {
     "cadence": "On request",
-    "workflow": ["Load your brand guide and the material to check.", "Compare tone, terms, names and visual rules mentioned in the guide.", "Return a list of suggested corrections with references to the guide."],
-    "inputs": ["Brand guide", "Copy or materials to review"],
-    "outputs": ["Consistency report with suggested edits"],
-    "connections": ["Documents (read)"],
-    "review": ["A person accepts or rejects each suggestion."]
+    "workflow": [
+      "Load your brand guide and the material to check.",
+      "Compare tone, terms, names and visual rules mentioned in the guide.",
+      "Return a list of suggested corrections with references to the guide."
+    ],
+    "inputs": [
+      "Brand guide",
+      "Copy or materials to review"
+    ],
+    "outputs": [
+      "Consistency report with suggested edits"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "A person accepts or rejects each suggestion."
+    ]
   },
   "proposal-builder": {
     "cadence": "Per proposal",
-    "workflow": ["Gather the agreed scope, terms and client context.", "Assemble a proposal draft from your approved templates and source material.", "Flag assumptions and anything not yet agreed."],
-    "inputs": ["Scope notes", "Approved templates and terms", "Pricing provided by you"],
-    "outputs": ["Proposal draft", "Assumptions and open points list"],
-    "connections": ["Documents or shared drive (read)", "CRM record (read)"],
-    "review": ["A salesperson reviews, edits and sends the proposal. The agent never sends it."]
+    "workflow": [
+      "Gather the agreed scope, terms and client context.",
+      "Assemble a proposal draft from your approved templates and source material.",
+      "Flag assumptions and anything not yet agreed."
+    ],
+    "inputs": [
+      "Scope notes",
+      "Approved templates and terms",
+      "Pricing provided by you"
+    ],
+    "outputs": [
+      "Proposal draft",
+      "Assumptions and open points list"
+    ],
+    "connections": [
+      "Documents or shared drive (read)",
+      "CRM record (read)"
+    ],
+    "review": [
+      "A salesperson reviews, edits and sends the proposal. The agent never sends it."
+    ]
   },
   "pipeline-review": {
     "cadence": "Weekly",
-    "workflow": ["Read open opportunities from your CRM or tracking sheet.", "Identify missing fields, stale deals and agreed next steps.", "Prepare a short review for the sales meeting."],
-    "inputs": ["Opportunity list or CRM export", "Stage definitions"],
-    "outputs": ["Pipeline summary", "Missing-information list", "Suggested agenda for the review"],
-    "connections": ["CRM or spreadsheet (read)"],
-    "review": ["The sales lead confirms the summary; forecasts stay a human judgement."]
+    "workflow": [
+      "Read open opportunities from your CRM or tracking sheet.",
+      "Identify missing fields, stale deals and agreed next steps.",
+      "Prepare a short review for the sales meeting."
+    ],
+    "inputs": [
+      "Opportunity list or CRM export",
+      "Stage definitions"
+    ],
+    "outputs": [
+      "Pipeline summary",
+      "Missing-information list",
+      "Suggested agenda for the review"
+    ],
+    "connections": [
+      "CRM or spreadsheet (read)"
+    ],
+    "review": [
+      "The sales lead confirms the summary; forecasts stay a human judgement."
+    ]
   },
   "follow-up-drafts": {
     "cadence": "Daily or on request",
-    "workflow": ["Check recent conversations and agreed next steps.", "Draft follow-up notes in your voice for the relevant contacts.", "Place the drafts in a review queue."],
-    "inputs": ["Meeting or call notes", "Contact records", "Your preferred tone"],
-    "outputs": ["Follow-up drafts ready for review"],
-    "connections": ["Email (draft only)", "CRM (read)"],
-    "review": ["A salesperson reviews and sends every message. Nothing is sent automatically."]
+    "workflow": [
+      "Check recent conversations and agreed next steps.",
+      "Draft follow-up notes in your voice for the relevant contacts.",
+      "Place the drafts in a review queue."
+    ],
+    "inputs": [
+      "Meeting or call notes",
+      "Contact records",
+      "Your preferred tone"
+    ],
+    "outputs": [
+      "Follow-up drafts ready for review"
+    ],
+    "connections": [
+      "Email (draft only)",
+      "CRM (read)"
+    ],
+    "review": [
+      "A salesperson reviews and sends every message. Nothing is sent automatically."
+    ]
   },
   "invoice-intake": {
     "cadence": "Daily or weekly",
-    "workflow": ["Collect incoming invoices from the mailbox or folder you choose.", "Extract key fields and check for missing data or likely duplicates.", "Prepare a register of invoices ready for review."],
-    "inputs": ["Invoices (PDF or email)", "Supplier list", "Required fields"],
-    "outputs": ["Invoice register", "Exceptions list"],
-    "connections": ["Email or shared folder (read)", "Spreadsheet (write)"],
-    "review": ["Finance approves invoices for payment; the agent does not pay or post entries."]
+    "workflow": [
+      "Collect incoming invoices from the mailbox or folder you choose.",
+      "Extract key fields and check for missing data or likely duplicates.",
+      "Prepare a register of invoices ready for review."
+    ],
+    "inputs": [
+      "Invoices (PDF or email)",
+      "Supplier list",
+      "Required fields"
+    ],
+    "outputs": [
+      "Invoice register",
+      "Exceptions list"
+    ],
+    "connections": [
+      "Email or shared folder (read)",
+      "Spreadsheet (write)"
+    ],
+    "review": [
+      "Finance approves invoices for payment; the agent does not pay or post entries."
+    ]
   },
   "expense-review": {
     "cadence": "Per expense period",
-    "workflow": ["Gather submitted expenses and receipts.", "Compare each item with your expense policy.", "List items that need clarification or approval."],
-    "inputs": ["Expense submissions and receipts", "Expense policy"],
-    "outputs": ["Review table with policy notes", "Questions for submitters"],
-    "connections": ["Expense tool export or shared folder (read)"],
-    "review": ["An approver decides on every flagged item."]
+    "workflow": [
+      "Gather submitted expenses and receipts.",
+      "Compare each item with your expense policy.",
+      "List items that need clarification or approval."
+    ],
+    "inputs": [
+      "Expense submissions and receipts",
+      "Expense policy"
+    ],
+    "outputs": [
+      "Review table with policy notes",
+      "Questions for submitters"
+    ],
+    "connections": [
+      "Expense tool export or shared folder (read)"
+    ],
+    "review": [
+      "An approver decides on every flagged item."
+    ]
   },
   "cash-flow-brief": {
     "cadence": "Weekly or monthly",
-    "workflow": ["Read approved balances, receivables and payables.", "Project the near-term cash position from those records.", "Summarise key movements and points to watch."],
-    "inputs": ["Bank balances", "Receivables and payables lists", "Known upcoming payments"],
-    "outputs": ["Short cash outlook", "Points to watch"],
-    "connections": ["Accounting export or spreadsheet (read)"],
-    "review": ["The owner or finance lead checks the outlook before acting on it."]
+    "workflow": [
+      "Read approved balances, receivables and payables.",
+      "Project the near-term cash position from those records.",
+      "Summarise key movements and points to watch."
+    ],
+    "inputs": [
+      "Bank balances",
+      "Receivables and payables lists",
+      "Known upcoming payments"
+    ],
+    "outputs": [
+      "Short cash outlook",
+      "Points to watch"
+    ],
+    "connections": [
+      "Accounting export or spreadsheet (read)"
+    ],
+    "review": [
+      "The owner or finance lead checks the outlook before acting on it."
+    ]
   },
   "work-order-intake": {
     "cadence": "As requests arrive",
-    "workflow": ["Read incoming requests from the channel you choose.", "Turn each one into a structured work order with location, priority and details.", "Ask for missing information and queue orders for review."],
-    "inputs": ["Requests by email or form", "Work order template", "Priority rules"],
-    "outputs": ["Draft work orders", "Missing-information questions"],
-    "connections": ["Email or form responses (read)", "Task tool or spreadsheet (write)"],
-    "review": ["A coordinator confirms priority and assignment."]
+    "workflow": [
+      "Read incoming requests from the channel you choose.",
+      "Turn each one into a structured work order with location, priority and details.",
+      "Ask for missing information and queue orders for review."
+    ],
+    "inputs": [
+      "Requests by email or form",
+      "Work order template",
+      "Priority rules"
+    ],
+    "outputs": [
+      "Draft work orders",
+      "Missing-information questions"
+    ],
+    "connections": [
+      "Email or form responses (read)",
+      "Task tool or spreadsheet (write)"
+    ],
+    "review": [
+      "A coordinator confirms priority and assignment."
+    ]
   },
   "supplier-comparison": {
     "cadence": "Per purchase",
-    "workflow": ["Collect the offers received and your requirements.", "Normalise prices, terms and delivery conditions.", "Prepare a side-by-side comparison with gaps highlighted."],
-    "inputs": ["Supplier offers", "Requirements and criteria"],
-    "outputs": ["Comparison table", "Questions for suppliers"],
-    "connections": ["Documents or email attachments (read)"],
-    "review": ["The buyer chooses the supplier."]
+    "workflow": [
+      "Collect the offers received and your requirements.",
+      "Normalise prices, terms and delivery conditions.",
+      "Prepare a side-by-side comparison with gaps highlighted."
+    ],
+    "inputs": [
+      "Supplier offers",
+      "Requirements and criteria"
+    ],
+    "outputs": [
+      "Comparison table",
+      "Questions for suppliers"
+    ],
+    "connections": [
+      "Documents or email attachments (read)"
+    ],
+    "review": [
+      "The buyer chooses the supplier."
+    ]
   },
   "shift-planner": {
     "cadence": "Weekly",
-    "workflow": ["Read availability, required coverage and your rota rules.", "Draft a rota that meets coverage where possible.", "List conflicts and gaps that need a decision."],
-    "inputs": ["Staff availability", "Coverage needs", "Rota rules and constraints"],
-    "outputs": ["Draft rota", "Conflicts list"],
-    "connections": ["Spreadsheet or scheduling export (read and write)"],
-    "review": ["A manager approves the rota before it is published to staff."]
+    "workflow": [
+      "Read availability, required coverage and your rota rules.",
+      "Draft a rota that meets coverage where possible.",
+      "List conflicts and gaps that need a decision."
+    ],
+    "inputs": [
+      "Staff availability",
+      "Coverage needs",
+      "Rota rules and constraints"
+    ],
+    "outputs": [
+      "Draft rota",
+      "Conflicts list"
+    ],
+    "connections": [
+      "Spreadsheet or scheduling export (read and write)"
+    ],
+    "review": [
+      "A manager approves the rota before it is published to staff."
+    ]
   },
   "nonconformity-log": {
     "cadence": "As issues are reported",
-    "workflow": ["Capture the reported issue and its evidence.", "Record it in a consistent format with owner and severity proposal.", "Suggest next steps from your procedure."],
-    "inputs": ["Issue reports and photos", "Your nonconformity procedure"],
-    "outputs": ["Log entry draft", "Proposed next steps"],
-    "connections": ["Form or email (read)", "Quality log (write)"],
-    "review": ["The quality lead confirms classification and actions."]
+    "workflow": [
+      "Capture the reported issue and its evidence.",
+      "Record it in a consistent format with owner and severity proposal.",
+      "Suggest next steps from your procedure."
+    ],
+    "inputs": [
+      "Issue reports and photos",
+      "Your nonconformity procedure"
+    ],
+    "outputs": [
+      "Log entry draft",
+      "Proposed next steps"
+    ],
+    "connections": [
+      "Form or email (read)",
+      "Quality log (write)"
+    ],
+    "review": [
+      "The quality lead confirms classification and actions."
+    ]
   },
   "audit-readiness": {
     "cadence": "Before each audit",
-    "workflow": ["Map the audit requirements you provide to existing records.", "Locate evidence and note where it lives.", "List missing or outdated records."],
-    "inputs": ["Audit scope or checklist", "Access to existing records"],
-    "outputs": ["Evidence index", "Gaps list"],
-    "connections": ["Shared drive or document system (read)"],
-    "review": ["Responsible staff confirm evidence; the agent does not certify compliance."]
+    "workflow": [
+      "Map the audit requirements you provide to existing records.",
+      "Locate evidence and note where it lives.",
+      "List missing or outdated records."
+    ],
+    "inputs": [
+      "Audit scope or checklist",
+      "Access to existing records"
+    ],
+    "outputs": [
+      "Evidence index",
+      "Gaps list"
+    ],
+    "connections": [
+      "Shared drive or document system (read)"
+    ],
+    "review": [
+      "Responsible staff confirm evidence; the agent does not certify compliance."
+    ]
   },
   "corrective-action-tracker": {
     "cadence": "Weekly",
-    "workflow": ["Read the agreed corrective actions and due dates.", "Check status and closure evidence.", "Prepare reminders and an overdue summary."],
-    "inputs": ["Action list", "Owners and due dates"],
-    "outputs": ["Status summary", "Reminder drafts"],
-    "connections": ["Spreadsheet or task tool (read)", "Email (draft only)"],
-    "review": ["The quality lead decides when an action is closed."]
+    "workflow": [
+      "Read the agreed corrective actions and due dates.",
+      "Check status and closure evidence.",
+      "Prepare reminders and an overdue summary."
+    ],
+    "inputs": [
+      "Action list",
+      "Owners and due dates"
+    ],
+    "outputs": [
+      "Status summary",
+      "Reminder drafts"
+    ],
+    "connections": [
+      "Spreadsheet or task tool (read)",
+      "Email (draft only)"
+    ],
+    "review": [
+      "The quality lead decides when an action is closed."
+    ]
   },
   "research-digest": {
     "cadence": "Weekly or on request",
-    "workflow": ["Search the sources you approve for a defined topic.", "Summarise relevant findings with references.", "List unresolved questions and conflicting evidence."],
-    "inputs": ["Research question", "Approved sources"],
-    "outputs": ["Source-linked digest", "Open questions"],
-    "connections": ["Web search or research databases you are entitled to use (read)"],
-    "review": ["A researcher checks sources before findings are used."]
+    "workflow": [
+      "Search the sources you approve for a defined topic.",
+      "Summarise relevant findings with references.",
+      "List unresolved questions and conflicting evidence."
+    ],
+    "inputs": [
+      "Research question",
+      "Approved sources"
+    ],
+    "outputs": [
+      "Source-linked digest",
+      "Open questions"
+    ],
+    "connections": [
+      "Web search or research databases you are entitled to use (read)"
+    ],
+    "review": [
+      "A researcher checks sources before findings are used."
+    ]
   },
   "experiment-log": {
     "cadence": "Per experiment",
-    "workflow": ["Take raw notes, settings and results.", "Structure them into a consistent record of method, conditions and outcome.", "Flag missing parameters."],
-    "inputs": ["Experiment notes", "Your log template"],
-    "outputs": ["Structured experiment record", "Missing-data list"],
-    "connections": ["Notes or documents (read)", "Log or spreadsheet (write)"],
-    "review": ["The experimenter confirms the record is accurate."]
+    "workflow": [
+      "Take raw notes, settings and results.",
+      "Structure them into a consistent record of method, conditions and outcome.",
+      "Flag missing parameters."
+    ],
+    "inputs": [
+      "Experiment notes",
+      "Your log template"
+    ],
+    "outputs": [
+      "Structured experiment record",
+      "Missing-data list"
+    ],
+    "connections": [
+      "Notes or documents (read)",
+      "Log or spreadsheet (write)"
+    ],
+    "review": [
+      "The experimenter confirms the record is accurate."
+    ]
   },
   "idea-triage": {
     "cadence": "Monthly or on request",
-    "workflow": ["Collect submitted ideas.", "Score each one against the criteria your team agrees.", "Note the evidence needed before any decision."],
-    "inputs": ["Idea submissions", "Evaluation criteria"],
-    "outputs": ["Triage table", "Evidence gaps per idea"],
-    "connections": ["Form responses or documents (read)"],
-    "review": ["The team decides which ideas to pursue."]
+    "workflow": [
+      "Collect submitted ideas.",
+      "Score each one against the criteria your team agrees.",
+      "Note the evidence needed before any decision."
+    ],
+    "inputs": [
+      "Idea submissions",
+      "Evaluation criteria"
+    ],
+    "outputs": [
+      "Triage table",
+      "Evidence gaps per idea"
+    ],
+    "connections": [
+      "Form responses or documents (read)"
+    ],
+    "review": [
+      "The team decides which ideas to pursue."
+    ]
   },
   "contract-intake": {
     "cadence": "As agreements arrive",
-    "workflow": ["Read the incoming agreement.", "Extract parties, dates, value, term and key obligations.", "List questions for the person who will review it."],
-    "inputs": ["Agreement document", "Your intake checklist"],
-    "outputs": ["Contract summary sheet", "Questions for review"],
-    "connections": ["Email or shared folder (read)"],
-    "review": ["A qualified person reviews the contract; the summary is not legal advice."]
+    "workflow": [
+      "Read the incoming agreement.",
+      "Extract parties, dates, value, term and key obligations.",
+      "List questions for the person who will review it."
+    ],
+    "inputs": [
+      "Agreement document",
+      "Your intake checklist"
+    ],
+    "outputs": [
+      "Contract summary sheet",
+      "Questions for review"
+    ],
+    "connections": [
+      "Email or shared folder (read)"
+    ],
+    "review": [
+      "A qualified person reviews the contract; the summary is not legal advice."
+    ]
   },
   "obligations-calendar": {
     "cadence": "Per contract, then monthly",
-    "workflow": ["Read signed contracts you provide.", "List dated obligations such as notices, renewals and reports.", "Draft calendar entries for confirmation."],
-    "inputs": ["Signed contracts", "Responsible people"],
-    "outputs": ["Obligations list", "Draft calendar entries"],
-    "connections": ["Documents (read)", "Calendar (write after approval)"],
-    "review": ["A qualified person confirms each obligation and date."]
+    "workflow": [
+      "Read signed contracts you provide.",
+      "List dated obligations such as notices, renewals and reports.",
+      "Draft calendar entries for confirmation."
+    ],
+    "inputs": [
+      "Signed contracts",
+      "Responsible people"
+    ],
+    "outputs": [
+      "Obligations list",
+      "Draft calendar entries"
+    ],
+    "connections": [
+      "Documents (read)",
+      "Calendar (write after approval)"
+    ],
+    "review": [
+      "A qualified person confirms each obligation and date."
+    ]
   },
   "clause-comparison": {
     "cadence": "On request",
-    "workflow": ["Load two versions of an agreement.", "Align clauses and highlight wording differences.", "Summarise the changes for review."],
-    "inputs": ["Two contract versions"],
-    "outputs": ["Clause-by-clause comparison", "Summary of changes"],
-    "connections": ["Documents (read)"],
-    "review": ["A qualified person interprets the changes."]
+    "workflow": [
+      "Load two versions of an agreement.",
+      "Align clauses and highlight wording differences.",
+      "Summarise the changes for review."
+    ],
+    "inputs": [
+      "Two contract versions"
+    ],
+    "outputs": [
+      "Clause-by-clause comparison",
+      "Summary of changes"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "A qualified person interprets the changes."
+    ]
   },
   "access-request-intake": {
     "cadence": "As requests arrive",
-    "workflow": ["Read access requests.", "Check they include system, role, reason and approver.", "Prepare complete requests for authorised approval."],
-    "inputs": ["Access requests", "Access policy and approvers"],
-    "outputs": ["Complete request drafts", "Missing-information questions"],
-    "connections": ["Email or ticket tool (read)"],
-    "review": ["Authorised approvers decide; the agent never grants access."]
+    "workflow": [
+      "Read access requests.",
+      "Check they include system, role, reason and approver.",
+      "Prepare complete requests for authorised approval."
+    ],
+    "inputs": [
+      "Access requests",
+      "Access policy and approvers"
+    ],
+    "outputs": [
+      "Complete request drafts",
+      "Missing-information questions"
+    ],
+    "connections": [
+      "Email or ticket tool (read)"
+    ],
+    "review": [
+      "Authorised approvers decide; the agent never grants access."
+    ]
   },
   "software-renewal-review": {
     "cadence": "Ahead of each renewal",
-    "workflow": ["List upcoming renewals from contracts and invoices.", "Bring usage, cost and terms together.", "Prepare a renewal note with questions."],
-    "inputs": ["Subscription list", "Invoices and terms", "Usage information if available"],
-    "outputs": ["Renewal brief per tool", "Renewal calendar"],
-    "connections": ["Spreadsheet or documents (read)"],
-    "review": ["The budget owner decides to renew, renegotiate or cancel."]
+    "workflow": [
+      "List upcoming renewals from contracts and invoices.",
+      "Bring usage, cost and terms together.",
+      "Prepare a renewal note with questions."
+    ],
+    "inputs": [
+      "Subscription list",
+      "Invoices and terms",
+      "Usage information if available"
+    ],
+    "outputs": [
+      "Renewal brief per tool",
+      "Renewal calendar"
+    ],
+    "connections": [
+      "Spreadsheet or documents (read)"
+    ],
+    "review": [
+      "The budget owner decides to renew, renegotiate or cancel."
+    ]
   },
   "it-request-triage": {
     "cadence": "As requests arrive",
-    "workflow": ["Read internal IT requests.", "Categorise them and add relevant context.", "Suggest the right person or queue."],
-    "inputs": ["Requests by email, chat or form", "Categories and responsible people"],
-    "outputs": ["Categorised request list", "Context notes"],
-    "connections": ["Email or ticket tool (read)"],
-    "review": ["IT staff confirm routing and handle the request."]
+    "workflow": [
+      "Read internal IT requests.",
+      "Categorise them and add relevant context.",
+      "Suggest the right person or queue."
+    ],
+    "inputs": [
+      "Requests by email, chat or form",
+      "Categories and responsible people"
+    ],
+    "outputs": [
+      "Categorised request list",
+      "Context notes"
+    ],
+    "connections": [
+      "Email or ticket tool (read)"
+    ],
+    "review": [
+      "IT staff confirm routing and handle the request."
+    ]
   },
   "client-document-checklist": {
     "cadence": "Per client period",
-    "workflow": ["Start from your confirmed checklist for each client.", "Compare received records against it.", "Draft a request for missing items for your review."],
-    "inputs": ["Client checklist", "Received documents"],
-    "outputs": ["Received / missing table", "Draft request to client"],
-    "connections": ["Shared folder or client portal export (read)", "Email (draft only)"],
-    "review": ["Staff review and send any client request."]
+    "workflow": [
+      "Start from your confirmed checklist for each client.",
+      "Compare received records against it.",
+      "Draft a request for missing items for your review."
+    ],
+    "inputs": [
+      "Client checklist",
+      "Received documents"
+    ],
+    "outputs": [
+      "Received / missing table",
+      "Draft request to client"
+    ],
+    "connections": [
+      "Shared folder or client portal export (read)",
+      "Email (draft only)"
+    ],
+    "review": [
+      "Staff review and send any client request."
+    ]
   },
   "monthly-close-pack": {
     "cadence": "Monthly",
-    "workflow": ["Start from your close checklist.", "Check which records are available for the period.", "Prepare a structured close pack and a list of outstanding items."],
-    "inputs": ["Close checklist", "Period records"],
-    "outputs": ["Close pack index", "Outstanding items list"],
-    "connections": ["Shared folder or accounting export (read)"],
-    "review": ["The accountant performs and signs off the close."]
+    "workflow": [
+      "Start from your close checklist.",
+      "Check which records are available for the period.",
+      "Prepare a structured close pack and a list of outstanding items."
+    ],
+    "inputs": [
+      "Close checklist",
+      "Period records"
+    ],
+    "outputs": [
+      "Close pack index",
+      "Outstanding items list"
+    ],
+    "connections": [
+      "Shared folder or accounting export (read)"
+    ],
+    "review": [
+      "The accountant performs and signs off the close."
+    ]
   },
   "filing-preparation-tracker": {
     "cadence": "Weekly during filing periods",
-    "workflow": ["Read the preparation tasks and dates you have agreed.", "Track status per client.", "Prepare a summary for professional review."],
-    "inputs": ["Client list", "Preparation tasks", "Agreed dates"],
-    "outputs": ["Status tracker", "Upcoming-dates summary"],
-    "connections": ["Spreadsheet (read and write)"],
-    "review": ["Professionals confirm deadlines and are responsible for filings."]
+    "workflow": [
+      "Read the preparation tasks and dates you have agreed.",
+      "Track status per client.",
+      "Prepare a summary for professional review."
+    ],
+    "inputs": [
+      "Client list",
+      "Preparation tasks",
+      "Agreed dates"
+    ],
+    "outputs": [
+      "Status tracker",
+      "Upcoming-dates summary"
+    ],
+    "connections": [
+      "Spreadsheet (read and write)"
+    ],
+    "review": [
+      "Professionals confirm deadlines and are responsible for filings."
+    ]
   },
   "evidence-request-tracker": {
     "cadence": "During each engagement",
-    "workflow": ["Load the evidence request list.", "Match received files to requests.", "Summarise outstanding items and draft follow-ups."],
-    "inputs": ["Request list", "Received files"],
-    "outputs": ["Tracker", "Follow-up drafts"],
-    "connections": ["Shared folder (read)", "Email (draft only)"],
-    "review": ["The engagement team reviews and sends follow-ups."]
+    "workflow": [
+      "Load the evidence request list.",
+      "Match received files to requests.",
+      "Summarise outstanding items and draft follow-ups."
+    ],
+    "inputs": [
+      "Request list",
+      "Received files"
+    ],
+    "outputs": [
+      "Tracker",
+      "Follow-up drafts"
+    ],
+    "connections": [
+      "Shared folder (read)",
+      "Email (draft only)"
+    ],
+    "review": [
+      "The engagement team reviews and sends follow-ups."
+    ]
   },
   "working-paper-index": {
     "cadence": "During each engagement",
-    "workflow": ["Read the working paper folder.", "Index each paper with its references and sources.", "Flag papers without a source reference."],
-    "inputs": ["Working paper files", "Indexing convention"],
-    "outputs": ["Working paper index", "Missing-reference list"],
-    "connections": ["Shared folder (read)"],
-    "review": ["The audit team confirms the index."]
+    "workflow": [
+      "Read the working paper folder.",
+      "Index each paper with its references and sources.",
+      "Flag papers without a source reference."
+    ],
+    "inputs": [
+      "Working paper files",
+      "Indexing convention"
+    ],
+    "outputs": [
+      "Working paper index",
+      "Missing-reference list"
+    ],
+    "connections": [
+      "Shared folder (read)"
+    ],
+    "review": [
+      "The audit team confirms the index."
+    ]
   },
   "review-notes-tracker": {
     "cadence": "During review",
-    "workflow": ["Collect reviewer comments.", "Track responses and status.", "List unresolved points before sign-off."],
-    "inputs": ["Review notes", "Responses"],
-    "outputs": ["Review notes tracker", "Unresolved points list"],
-    "connections": ["Documents or spreadsheet (read and write)"],
-    "review": ["Reviewers decide when a point is cleared."]
+    "workflow": [
+      "Collect reviewer comments.",
+      "Track responses and status.",
+      "List unresolved points before sign-off."
+    ],
+    "inputs": [
+      "Review notes",
+      "Responses"
+    ],
+    "outputs": [
+      "Review notes tracker",
+      "Unresolved points list"
+    ],
+    "connections": [
+      "Documents or spreadsheet (read and write)"
+    ],
+    "review": [
+      "Reviewers decide when a point is cleared."
+    ]
   },
   "deed-file-checklist": {
     "cadence": "Per file",
-    "workflow": ["Start from the office-approved checklist for the case type.", "Compare received documents.", "Prepare a missing-documents note."],
-    "inputs": ["Case checklist", "Received documents"],
-    "outputs": ["File checklist status", "Missing-documents note"],
-    "connections": ["Shared folder (read)"],
-    "review": ["Office staff and the notary verify every document."]
+    "workflow": [
+      "Start from the office-approved checklist for the case type.",
+      "Compare received documents.",
+      "Prepare a missing-documents note."
+    ],
+    "inputs": [
+      "Case checklist",
+      "Received documents"
+    ],
+    "outputs": [
+      "File checklist status",
+      "Missing-documents note"
+    ],
+    "connections": [
+      "Shared folder (read)"
+    ],
+    "review": [
+      "Office staff and the notary verify every document."
+    ]
   },
   "appointment-preparation": {
     "cadence": "Before each appointment",
-    "workflow": ["Gather the file and appointment details.", "Prepare an internal appointment pack.", "Flag missing information."],
-    "inputs": ["Appointment details", "Case file"],
-    "outputs": ["Internal appointment pack", "Missing-information list"],
-    "connections": ["Calendar (read)", "Shared folder (read)"],
-    "review": ["Staff confirm the pack before the appointment."]
+    "workflow": [
+      "Gather the file and appointment details.",
+      "Prepare an internal appointment pack.",
+      "Flag missing information."
+    ],
+    "inputs": [
+      "Appointment details",
+      "Case file"
+    ],
+    "outputs": [
+      "Internal appointment pack",
+      "Missing-information list"
+    ],
+    "connections": [
+      "Calendar (read)",
+      "Shared folder (read)"
+    ],
+    "review": [
+      "Staff confirm the pack before the appointment."
+    ]
   },
   "registry-follow-up": {
     "cadence": "Weekly",
-    "workflow": ["Read the list of registry submissions.", "Track recorded status and dates.", "Prepare follow-up tasks."],
-    "inputs": ["Submission list", "Status records"],
-    "outputs": ["Follow-up list", "Status summary"],
-    "connections": ["Spreadsheet (read and write)"],
-    "review": ["Staff carry out and confirm follow-ups."]
+    "workflow": [
+      "Read the list of registry submissions.",
+      "Track recorded status and dates.",
+      "Prepare follow-up tasks."
+    ],
+    "inputs": [
+      "Submission list",
+      "Status records"
+    ],
+    "outputs": [
+      "Follow-up list",
+      "Status summary"
+    ],
+    "connections": [
+      "Spreadsheet (read and write)"
+    ],
+    "review": [
+      "Staff carry out and confirm follow-ups."
+    ]
   },
   "valuation-file-intake": {
     "cadence": "Per case",
-    "workflow": ["Receive case documents.", "Organise them by type and case.", "Flag unclear or uncertain items."],
-    "inputs": ["Case documents", "File structure"],
-    "outputs": ["Organised case file index", "Uncertain items list"],
-    "connections": ["Email or shared folder (read)", "Shared folder (write)"],
-    "review": ["The valuer reviews all items; the agent draws no valuation conclusion."]
+    "workflow": [
+      "Receive case documents.",
+      "Organise them by type and case.",
+      "Flag unclear or uncertain items."
+    ],
+    "inputs": [
+      "Case documents",
+      "File structure"
+    ],
+    "outputs": [
+      "Organised case file index",
+      "Uncertain items list"
+    ],
+    "connections": [
+      "Email or shared folder (read)",
+      "Shared folder (write)"
+    ],
+    "review": [
+      "The valuer reviews all items; the agent draws no valuation conclusion."
+    ]
   },
   "missing-document-review": {
     "cadence": "Per case",
-    "workflow": ["Start from confirmed requirements for the case.", "Compare with records received.", "Prepare a missing-records list."],
-    "inputs": ["Case requirements", "Received records"],
-    "outputs": ["Missing-records list", "Draft request for review"],
-    "connections": ["Shared folder (read)"],
-    "review": ["Staff confirm and send any request."]
+    "workflow": [
+      "Start from confirmed requirements for the case.",
+      "Compare with records received.",
+      "Prepare a missing-records list."
+    ],
+    "inputs": [
+      "Case requirements",
+      "Received records"
+    ],
+    "outputs": [
+      "Missing-records list",
+      "Draft request for review"
+    ],
+    "connections": [
+      "Shared folder (read)"
+    ],
+    "review": [
+      "Staff confirm and send any request."
+    ]
   },
   "inspection-preparation": {
     "cadence": "Before each visit",
-    "workflow": ["Gather documents for the property.", "Prepare a visit checklist and logistics note.", "List questions to resolve on site."],
-    "inputs": ["Property documents", "Visit details"],
-    "outputs": ["Visit pack", "On-site questions"],
-    "connections": ["Calendar (read)", "Shared folder (read)"],
-    "review": ["The valuer confirms the pack."]
+    "workflow": [
+      "Gather documents for the property.",
+      "Prepare a visit checklist and logistics note.",
+      "List questions to resolve on site."
+    ],
+    "inputs": [
+      "Property documents",
+      "Visit details"
+    ],
+    "outputs": [
+      "Visit pack",
+      "On-site questions"
+    ],
+    "connections": [
+      "Calendar (read)",
+      "Shared folder (read)"
+    ],
+    "review": [
+      "The valuer confirms the pack."
+    ]
   },
   "policy-renewal-brief": {
     "cadence": "Ahead of each renewal",
-    "workflow": ["Read policy details and renewal dates.", "Summarise current terms and changes.", "List questions for the broker."],
-    "inputs": ["Policy documents", "Renewal notices"],
-    "outputs": ["Renewal brief", "Questions list"],
-    "connections": ["Documents (read)"],
-    "review": ["The broker advises the client."]
+    "workflow": [
+      "Read policy details and renewal dates.",
+      "Summarise current terms and changes.",
+      "List questions for the broker."
+    ],
+    "inputs": [
+      "Policy documents",
+      "Renewal notices"
+    ],
+    "outputs": [
+      "Renewal brief",
+      "Questions list"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "The broker advises the client."
+    ]
   },
   "claims-document-checklist": {
     "cadence": "Per claim",
-    "workflow": ["Start from the checklist for the claim type.", "Compare received documents.", "List missing items."],
-    "inputs": ["Claim checklist", "Received documents"],
-    "outputs": ["Checklist status", "Missing items list"],
-    "connections": ["Email or shared folder (read)"],
-    "review": ["The broker handles all client and insurer communication."]
+    "workflow": [
+      "Start from the checklist for the claim type.",
+      "Compare received documents.",
+      "List missing items."
+    ],
+    "inputs": [
+      "Claim checklist",
+      "Received documents"
+    ],
+    "outputs": [
+      "Checklist status",
+      "Missing items list"
+    ],
+    "connections": [
+      "Email or shared folder (read)"
+    ],
+    "review": [
+      "The broker handles all client and insurer communication."
+    ]
   },
   "quote-comparison": {
     "cadence": "Per placement",
-    "workflow": ["Read the quotations received.", "Align cover, limits, exclusions and price.", "Flag differences for the broker."],
-    "inputs": ["Quotations"],
-    "outputs": ["Comparison table", "Differences to check"],
-    "connections": ["Documents (read)"],
-    "review": ["The broker interprets and recommends."]
+    "workflow": [
+      "Read the quotations received.",
+      "Align cover, limits, exclusions and price.",
+      "Flag differences for the broker."
+    ],
+    "inputs": [
+      "Quotations"
+    ],
+    "outputs": [
+      "Comparison table",
+      "Differences to check"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "The broker interprets and recommends."
+    ]
   },
   "matter-intake": {
     "cadence": "Per new matter",
-    "workflow": ["Read new-matter information.", "Structure it in your intake format.", "List unanswered intake questions."],
-    "inputs": ["Enquiry details", "Intake form"],
-    "outputs": ["Structured intake record", "Open questions"],
-    "connections": ["Email or form (read)"],
-    "review": ["Lawyers decide on conflicts, acceptance and advice."]
+    "workflow": [
+      "Read new-matter information.",
+      "Structure it in your intake format.",
+      "List unanswered intake questions."
+    ],
+    "inputs": [
+      "Enquiry details",
+      "Intake form"
+    ],
+    "outputs": [
+      "Structured intake record",
+      "Open questions"
+    ],
+    "connections": [
+      "Email or form (read)"
+    ],
+    "review": [
+      "Lawyers decide on conflicts, acceptance and advice."
+    ]
   },
   "case-chronology": {
     "cadence": "On request",
-    "workflow": ["Read the case records you authorise.", "Extract dated events with source references.", "Draft a chronology."],
-    "inputs": ["Case documents"],
-    "outputs": ["Source-linked chronology draft"],
-    "connections": ["Document system (read)"],
-    "review": ["A lawyer checks the chronology against sources."]
+    "workflow": [
+      "Read the case records you authorise.",
+      "Extract dated events with source references.",
+      "Draft a chronology."
+    ],
+    "inputs": [
+      "Case documents"
+    ],
+    "outputs": [
+      "Source-linked chronology draft"
+    ],
+    "connections": [
+      "Document system (read)"
+    ],
+    "review": [
+      "A lawyer checks the chronology against sources."
+    ]
   },
   "deadline-register": {
     "cadence": "As documents arrive",
-    "workflow": ["Read documents that contain deadlines.", "Record each deadline with its source.", "Prepare entries for qualified confirmation."],
-    "inputs": ["Source documents"],
-    "outputs": ["Deadline register entries"],
-    "connections": ["Documents (read)", "Calendar (write after confirmation)"],
-    "review": ["A qualified person confirms every deadline."]
+    "workflow": [
+      "Read documents that contain deadlines.",
+      "Record each deadline with its source.",
+      "Prepare entries for qualified confirmation."
+    ],
+    "inputs": [
+      "Source documents"
+    ],
+    "outputs": [
+      "Deadline register entries"
+    ],
+    "connections": [
+      "Documents (read)",
+      "Calendar (write after confirmation)"
+    ],
+    "review": [
+      "A qualified person confirms every deadline."
+    ]
   },
   "maintenance-request-intake": {
     "cadence": "As requests arrive",
-    "workflow": ["Read maintenance messages.", "Create organised internal cases with property, issue and urgency proposal.", "Ask for missing details."],
-    "inputs": ["Messages", "Property list"],
-    "outputs": ["Internal case drafts", "Follow-up questions"],
-    "connections": ["Email or form (read)", "Task tool (write)"],
-    "review": ["Staff confirm priority and reply to residents."]
+    "workflow": [
+      "Read maintenance messages.",
+      "Create organised internal cases with property, issue and urgency proposal.",
+      "Ask for missing details."
+    ],
+    "inputs": [
+      "Messages",
+      "Property list"
+    ],
+    "outputs": [
+      "Internal case drafts",
+      "Follow-up questions"
+    ],
+    "connections": [
+      "Email or form (read)",
+      "Task tool (write)"
+    ],
+    "review": [
+      "Staff confirm priority and reply to residents."
+    ]
   },
   "meeting-minutes-pack": {
     "cadence": "Per meeting",
-    "workflow": ["Read meeting notes and supporting documents.", "Draft minutes, decisions and action list.", "Prepare a pack for review."],
-    "inputs": ["Meeting notes", "Agenda"],
-    "outputs": ["Draft minutes", "Action list"],
-    "connections": ["Documents (read)"],
-    "review": ["The responsible person approves minutes before circulation."]
+    "workflow": [
+      "Read meeting notes and supporting documents.",
+      "Draft minutes, decisions and action list.",
+      "Prepare a pack for review."
+    ],
+    "inputs": [
+      "Meeting notes",
+      "Agenda"
+    ],
+    "outputs": [
+      "Draft minutes",
+      "Action list"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "The responsible person approves minutes before circulation."
+    ]
   },
   "supplier-invoice-register": {
     "cadence": "Weekly",
-    "workflow": ["Collect supplier invoices.", "Assign them to properties.", "Flag discrepancies."],
-    "inputs": ["Supplier invoices", "Property list"],
-    "outputs": ["Invoice register by property", "Discrepancies list"],
-    "connections": ["Email or shared folder (read)", "Spreadsheet (write)"],
-    "review": ["Staff approve invoices."]
+    "workflow": [
+      "Collect supplier invoices.",
+      "Assign them to properties.",
+      "Flag discrepancies."
+    ],
+    "inputs": [
+      "Supplier invoices",
+      "Property list"
+    ],
+    "outputs": [
+      "Invoice register by property",
+      "Discrepancies list"
+    ],
+    "connections": [
+      "Email or shared folder (read)",
+      "Spreadsheet (write)"
+    ],
+    "review": [
+      "Staff approve invoices."
+    ]
   },
   "project-document-register": {
     "cadence": "Weekly",
-    "workflow": ["Read project folders.", "Index documents and revisions.", "List outstanding submissions."],
-    "inputs": ["Project folders", "Naming convention"],
-    "outputs": ["Document register", "Outstanding submissions list"],
-    "connections": ["Shared drive (read)"],
-    "review": ["The project lead confirms the register."]
+    "workflow": [
+      "Read project folders.",
+      "Index documents and revisions.",
+      "List outstanding submissions."
+    ],
+    "inputs": [
+      "Project folders",
+      "Naming convention"
+    ],
+    "outputs": [
+      "Document register",
+      "Outstanding submissions list"
+    ],
+    "connections": [
+      "Shared drive (read)"
+    ],
+    "review": [
+      "The project lead confirms the register."
+    ]
   },
   "permit-checklist": {
     "cadence": "Per project",
-    "workflow": ["Take the project-specific requirements a professional provides.", "Build a checklist.", "Track status."],
-    "inputs": ["Requirements list", "Project details"],
-    "outputs": ["Permit checklist", "Status summary"],
-    "connections": ["Spreadsheet (read and write)"],
-    "review": ["Professionals determine requirements; the agent does not interpret regulations."]
+    "workflow": [
+      "Take the project-specific requirements a professional provides.",
+      "Build a checklist.",
+      "Track status."
+    ],
+    "inputs": [
+      "Requirements list",
+      "Project details"
+    ],
+    "outputs": [
+      "Permit checklist",
+      "Status summary"
+    ],
+    "connections": [
+      "Spreadsheet (read and write)"
+    ],
+    "review": [
+      "Professionals determine requirements; the agent does not interpret regulations."
+    ]
   },
   "design-change-log": {
     "cadence": "As changes occur",
-    "workflow": ["Capture each design change.", "Record affected documents.", "Assign review owners."],
-    "inputs": ["Change descriptions", "Document list"],
-    "outputs": ["Change log entries", "Review assignments"],
-    "connections": ["Spreadsheet (write)"],
-    "review": ["Engineers approve changes."]
+    "workflow": [
+      "Capture each design change.",
+      "Record affected documents.",
+      "Assign review owners."
+    ],
+    "inputs": [
+      "Change descriptions",
+      "Document list"
+    ],
+    "outputs": [
+      "Change log entries",
+      "Review assignments"
+    ],
+    "connections": [
+      "Spreadsheet (write)"
+    ],
+    "review": [
+      "Engineers approve changes."
+    ]
   },
   "site-report-draft": {
     "cadence": "Daily or weekly",
-    "workflow": ["Collect site notes and photos.", "Organise them into a report draft.", "List open items."],
-    "inputs": ["Site notes", "Photos"],
-    "outputs": ["Site report draft", "Open items"],
-    "connections": ["Shared folder (read)"],
-    "review": ["The site manager approves the report."]
+    "workflow": [
+      "Collect site notes and photos.",
+      "Organise them into a report draft.",
+      "List open items."
+    ],
+    "inputs": [
+      "Site notes",
+      "Photos"
+    ],
+    "outputs": [
+      "Site report draft",
+      "Open items"
+    ],
+    "connections": [
+      "Shared folder (read)"
+    ],
+    "review": [
+      "The site manager approves the report."
+    ]
   },
   "subcontractor-document-tracker": {
     "cadence": "Weekly",
-    "workflow": ["List required records per subcontractor.", "Check what has been received.", "List missing items."],
-    "inputs": ["Required documents list", "Received documents"],
-    "outputs": ["Tracker", "Missing items list"],
-    "connections": ["Shared folder (read)"],
-    "review": ["Staff confirm compliance documents."]
+    "workflow": [
+      "List required records per subcontractor.",
+      "Check what has been received.",
+      "List missing items."
+    ],
+    "inputs": [
+      "Required documents list",
+      "Received documents"
+    ],
+    "outputs": [
+      "Tracker",
+      "Missing items list"
+    ],
+    "connections": [
+      "Shared folder (read)"
+    ],
+    "review": [
+      "Staff confirm compliance documents."
+    ]
   },
   "tender-pack-checklist": {
     "cadence": "Per tender",
-    "workflow": ["Read tender requirements.", "Compare with documents already prepared.", "List gaps."],
-    "inputs": ["Tender documents", "Prepared documents"],
-    "outputs": ["Requirement checklist", "Gaps list"],
-    "connections": ["Documents (read)"],
-    "review": ["The tender lead decides what to submit."]
+    "workflow": [
+      "Read tender requirements.",
+      "Compare with documents already prepared.",
+      "List gaps."
+    ],
+    "inputs": [
+      "Tender documents",
+      "Prepared documents"
+    ],
+    "outputs": [
+      "Requirement checklist",
+      "Gaps list"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "The tender lead decides what to submit."
+    ]
   },
   "shipment-document-checklist": {
     "cadence": "Per shipment",
-    "workflow": ["Start from the operator-approved checklist.", "Compare shipment records.", "List missing items."],
-    "inputs": ["Checklist", "Shipment records"],
-    "outputs": ["Checklist status", "Missing items list"],
-    "connections": ["Shared folder or email (read)"],
-    "review": ["The operator confirms documents."]
+    "workflow": [
+      "Start from the operator-approved checklist.",
+      "Compare shipment records.",
+      "List missing items."
+    ],
+    "inputs": [
+      "Checklist",
+      "Shipment records"
+    ],
+    "outputs": [
+      "Checklist status",
+      "Missing items list"
+    ],
+    "connections": [
+      "Shared folder or email (read)"
+    ],
+    "review": [
+      "The operator confirms documents."
+    ]
   },
   "delivery-exception-brief": {
     "cadence": "Daily",
-    "workflow": ["Read delivery exceptions.", "Collect evidence.", "Summarise for the operations team."],
-    "inputs": ["Exception reports", "Tracking information"],
-    "outputs": ["Exceptions brief"],
-    "connections": ["Email or tracking export (read)"],
-    "review": ["The operations team decides actions and customer communication."]
+    "workflow": [
+      "Read delivery exceptions.",
+      "Collect evidence.",
+      "Summarise for the operations team."
+    ],
+    "inputs": [
+      "Exception reports",
+      "Tracking information"
+    ],
+    "outputs": [
+      "Exceptions brief"
+    ],
+    "connections": [
+      "Email or tracking export (read)"
+    ],
+    "review": [
+      "The operations team decides actions and customer communication."
+    ]
   },
   "freight-invoice-check": {
     "cadence": "Weekly",
-    "workflow": ["Read freight invoices.", "Compare lines with agreed rates and records.", "Flag differences."],
-    "inputs": ["Freight invoices", "Rate agreements", "Shipment records"],
-    "outputs": ["Check table", "Differences list"],
-    "connections": ["Documents or spreadsheet (read)"],
-    "review": ["Finance approves payment."]
+    "workflow": [
+      "Read freight invoices.",
+      "Compare lines with agreed rates and records.",
+      "Flag differences."
+    ],
+    "inputs": [
+      "Freight invoices",
+      "Rate agreements",
+      "Shipment records"
+    ],
+    "outputs": [
+      "Check table",
+      "Differences list"
+    ],
+    "connections": [
+      "Documents or spreadsheet (read)"
+    ],
+    "review": [
+      "Finance approves payment."
+    ]
   },
   "inbox-zero": {
-    "cadence": "Daily",
-    "workflow": ["Read new messages in the mailbox you authorise.", "Sort them into reply, delegate, file and ignore.", "Draft replies and prepare an action queue."],
-    "inputs": ["Mailbox access", "Your sorting rules", "Your tone"],
-    "outputs": ["Action queue", "Reply drafts"],
-    "connections": ["Email (read and draft)"],
-    "review": ["You review and send every reply. Nothing is sent automatically."]
+    "cadence": "Manual batches first. Agreed recurring reviews after a successful setup test.",
+    "workflow": [
+      "Recover the authorised scope, rules and open commitments.",
+      "Read incoming and sent threads and identify every request, deadline and opportunity.",
+      "Prepare priorities, next actions and response drafts for you to review.",
+      "You decide and send. Save and verify the state so waiting items remain visible."
+    ],
+    "inputs": [
+      "Your own authorised email account and agreed date range",
+      "Your priorities, response rules and examples of your tone",
+      "A private location that supports state read/write, or manual state export"
+    ],
+    "outputs": [
+      "A prioritised report with source links and explicit coverage",
+      "Response drafts with missing information clearly identified",
+      "A persistent register of commitments, waiting items and opportunities"
+    ],
+    "connections": [
+      "Email read access, including sent mail within the authorised scope",
+      "Private state storage with verified read/write, or a manual import/export process",
+      "Optional draft creation and recurring scheduling, each with its own permission and test"
+    ],
+    "review": [
+      "You decide priorities and send each reply.",
+      "Drafts never close a commitment by themselves.",
+      "No automatic deletion, archiving, read-status changes or external commitments in this pilot."
+    ],
+    "setupGuide": {
+      "launch": "Read START.md from the Inbox 0 package and help me set it up. First reuse current, authorised information about my work. Ask one question at a time only for the gaps that matter. Check what this environment can read, save and schedule. Create a private Inbox-0 folder for configuration, skills and persistent state without overwriting existing files. If you cannot write files, explain the limit and give me the files to save. Install the five skills using my platform's real mechanism, or load them as procedures and say which you did. Begin with fictional cases, then review a batch of email I authorise and prepare the report and drafts. Do not send email. Before scheduling, prove that a new execution can recover and update the state and access the same sources. Register tasks only with the agreed times, time zone and permissions, then check a later execution. Do not claim a capability is installed or running without evidence.",
+      "platforms": [
+        {
+          "name": "ChatGPT",
+          "steps": [
+            "Use a dedicated project or workspace. Add START.md and the procedures, and connect your own supported email account. Use native skills only if they are available in your environment.",
+            "Connect a private store that can actually be updated. An attached state file is not an external writable memory system.",
+            "The current help says tasks created in a project cannot read files uploaded to that project. Make the required instructions and state accessible to the scheduled executor, then test them from a new run.",
+            "If the full circuit works, ask ChatGPT to create the agreed task or use Scheduled. Review its confirmation and settings, then verify the report and saved state after a later run. Otherwise keep manual mode."
+          ]
+        },
+        {
+          "name": "Claude",
+          "steps": [
+            "Use a dedicated workspace. In Cowork, grant access to the private Inbox-0 folder where supported. Connect your email and load the skills through the supported installer, or as procedures.",
+            "For cloud execution, make the resources available to that runtime. A folder on your computer is not automatically visible to a remote task.",
+            "Current documentation describes remote recurring tasks. Check Scheduled for existing tasks before adding another, review the name, instructions, approval mode and cadence, and complete the Schedule step where required.",
+            "Verify email access, state read/write and the destination from an actual scheduled run. Keep manual mode if a dependency is missing."
+          ]
+        },
+        {
+          "name": "Gemini",
+          "steps": [
+            "Use a Gem where it supports the required instructions and resources, or a dedicated conversation. Treat SKILL.md files as procedures unless your environment proves another installation mechanism.",
+            "Connect Google Workspace/Gmail if your account permits it. Test that the state location can be updated and recovered. Reading Drive alone is insufficient.",
+            "If Scheduled is available and the account meets its requirements, request the agreed recurring action and review the schedule summary and connected apps.",
+            "Gemini may prepare scheduled content before delivery time. Show the actual lookup time. If state cannot persist, use manual import/export and do not present a reminder as an autonomous agent."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Merlin Mann: Inbox Zero",
+          "url": "https://www.43folders.com/43-folders-series-inbox-zero"
+        },
+        {
+          "title": "David Allen: the two-minute rule",
+          "url": "https://gettingthingsdone.com/2011/06/when-to-use-gtds-two-minute-rule/"
+        },
+        {
+          "title": "Kushlev and Dunn: checking email and stress",
+          "url": "https://dunn.psych.ubc.ca/wp-content/uploads/2010/11/kushlev-dunn-email-and-stress-in-press1.pdf"
+        },
+        {
+          "title": "Mark et al.: email batching, productivity and stress",
+          "url": "https://www.microsoft.com/en-us/research/publication/email-duration-batching-and-self-interruption-patterns-of-email-use-on-productivity-and-stress/"
+        },
+        {
+          "title": "ChatGPT: scheduled tasks",
+          "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+        },
+        {
+          "title": "Claude: recurring tasks",
+          "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork"
+        },
+        {
+          "title": "Gemini: schedules",
+          "url": "https://support.google.com/gemini/answer/16316416?hl=en"
+        }
+      ]
+    }
   },
   "daily-focus": {
     "cadence": "Each morning",
-    "workflow": ["Read today's calendar and open tasks.", "Propose a realistic daily plan.", "Highlight what can wait."],
-    "inputs": ["Calendar", "Task list", "Priorities"],
-    "outputs": ["Daily plan"],
-    "connections": ["Calendar (read)", "Task tool (read)"],
-    "review": ["You adjust and accept the plan."]
+    "workflow": [
+      "Read today's calendar and open tasks.",
+      "Propose a realistic daily plan.",
+      "Highlight what can wait."
+    ],
+    "inputs": [
+      "Calendar",
+      "Task list",
+      "Priorities"
+    ],
+    "outputs": [
+      "Daily plan"
+    ],
+    "connections": [
+      "Calendar (read)",
+      "Task tool (read)"
+    ],
+    "review": [
+      "You adjust and accept the plan."
+    ]
   },
   "task-capture": {
     "cadence": "Daily",
-    "workflow": ["Collect loose requests from messages and notes.", "Structure them into tasks with owners and next steps.", "Queue them for confirmation."],
-    "inputs": ["Messages and notes"],
-    "outputs": ["Structured task list"],
-    "connections": ["Email or chat (read)", "Task tool (write after confirmation)"],
-    "review": ["You confirm tasks before they are assigned."]
+    "workflow": [
+      "Collect loose requests from messages and notes.",
+      "Structure them into tasks with owners and next steps.",
+      "Queue them for confirmation."
+    ],
+    "inputs": [
+      "Messages and notes"
+    ],
+    "outputs": [
+      "Structured task list"
+    ],
+    "connections": [
+      "Email or chat (read)",
+      "Task tool (write after confirmation)"
+    ],
+    "review": [
+      "You confirm tasks before they are assigned."
+    ]
   },
   "meeting-prep": {
     "cadence": "Before each meeting",
-    "workflow": ["Read the meeting invitation.", "Gather relevant documents and past notes.", "Draft a short agenda."],
-    "inputs": ["Calendar invitation", "Relevant documents"],
-    "outputs": ["Agenda draft", "Background pack"],
-    "connections": ["Calendar (read)", "Documents (read)"],
-    "review": ["The organiser approves the agenda."]
+    "workflow": [
+      "Read the meeting invitation.",
+      "Gather relevant documents and past notes.",
+      "Draft a short agenda."
+    ],
+    "inputs": [
+      "Calendar invitation",
+      "Relevant documents"
+    ],
+    "outputs": [
+      "Agenda draft",
+      "Background pack"
+    ],
+    "connections": [
+      "Calendar (read)",
+      "Documents (read)"
+    ],
+    "review": [
+      "The organiser approves the agenda."
+    ]
   },
   "minutes-actions": {
     "cadence": "After each meeting",
-    "workflow": ["Read the meeting notes you supply.", "Draft decisions and actions with owners.", "Prepare minutes for review."],
-    "inputs": ["Meeting notes or transcript"],
-    "outputs": ["Decisions and actions draft"],
-    "connections": ["Documents (read)"],
-    "review": ["Participants confirm the minutes."]
+    "workflow": [
+      "Read the meeting notes you supply.",
+      "Draft decisions and actions with owners.",
+      "Prepare minutes for review."
+    ],
+    "inputs": [
+      "Meeting notes or transcript"
+    ],
+    "outputs": [
+      "Decisions and actions draft"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "Participants confirm the minutes."
+    ]
   },
   "action-follow-through": {
     "cadence": "Weekly",
-    "workflow": ["Read agreed actions.", "Identify overdue items.", "Draft reminders."],
-    "inputs": ["Action list"],
-    "outputs": ["Overdue view", "Reminder drafts"],
-    "connections": ["Spreadsheet or task tool (read)", "Email (draft only)"],
-    "review": ["You decide which reminders to send."]
+    "workflow": [
+      "Read agreed actions.",
+      "Identify overdue items.",
+      "Draft reminders."
+    ],
+    "inputs": [
+      "Action list"
+    ],
+    "outputs": [
+      "Overdue view",
+      "Reminder drafts"
+    ],
+    "connections": [
+      "Spreadsheet or task tool (read)",
+      "Email (draft only)"
+    ],
+    "review": [
+      "You decide which reminders to send."
+    ]
   },
   "document-tidy-up": {
     "cadence": "One-off, then quarterly",
-    "workflow": ["Review an existing folder structure.", "Propose a consistent structure and naming scheme.", "Prepare a move plan."],
-    "inputs": ["Folder access", "Naming preferences"],
-    "outputs": ["Proposed structure", "Move plan"],
-    "connections": ["Shared drive (read; write only after approval)"],
-    "review": ["You approve any move or rename."]
+    "workflow": [
+      "Review an existing folder structure.",
+      "Propose a consistent structure and naming scheme.",
+      "Prepare a move plan."
+    ],
+    "inputs": [
+      "Folder access",
+      "Naming preferences"
+    ],
+    "outputs": [
+      "Proposed structure",
+      "Move plan"
+    ],
+    "connections": [
+      "Shared drive (read; write only after approval)"
+    ],
+    "review": [
+      "You approve any move or rename."
+    ]
   },
   "knowledge-index": {
     "cadence": "Monthly",
-    "workflow": ["Read approved reference material.", "Build a source-linked guide.", "Flag outdated documents."],
-    "inputs": ["Approved documents"],
-    "outputs": ["Knowledge index", "Outdated documents list"],
-    "connections": ["Shared drive (read)"],
-    "review": ["Owners confirm what is current."]
+    "workflow": [
+      "Read approved reference material.",
+      "Build a source-linked guide.",
+      "Flag outdated documents."
+    ],
+    "inputs": [
+      "Approved documents"
+    ],
+    "outputs": [
+      "Knowledge index",
+      "Outdated documents list"
+    ],
+    "connections": [
+      "Shared drive (read)"
+    ],
+    "review": [
+      "Owners confirm what is current."
+    ]
   },
   "procedure-builder": {
     "cadence": "On request",
-    "workflow": ["Interview you about the working method.", "Turn it into a step-by-step procedure draft.", "List unclear steps."],
-    "inputs": ["Description of the method", "Existing notes"],
-    "outputs": ["Procedure draft", "Questions list"],
-    "connections": ["Documents (read and write)"],
-    "review": ["The process owner approves the procedure."]
+    "workflow": [
+      "Interview you about the working method.",
+      "Turn it into a step-by-step procedure draft.",
+      "List unclear steps."
+    ],
+    "inputs": [
+      "Description of the method",
+      "Existing notes"
+    ],
+    "outputs": [
+      "Procedure draft",
+      "Questions list"
+    ],
+    "connections": [
+      "Documents (read and write)"
+    ],
+    "review": [
+      "The process owner approves the procedure."
+    ]
   },
   "options-comparison": {
     "cadence": "On request",
-    "workflow": ["List alternatives.", "Lay out trade-offs and evidence.", "Note evidence gaps."],
-    "inputs": ["Options", "Criteria", "Evidence"],
-    "outputs": ["Comparison view"],
-    "connections": ["Documents (read)"],
-    "review": ["The decision-maker chooses."]
+    "workflow": [
+      "List alternatives.",
+      "Lay out trade-offs and evidence.",
+      "Note evidence gaps."
+    ],
+    "inputs": [
+      "Options",
+      "Criteria",
+      "Evidence"
+    ],
+    "outputs": [
+      "Comparison view"
+    ],
+    "connections": [
+      "Documents (read)"
+    ],
+    "review": [
+      "The decision-maker chooses."
+    ]
   },
   "priority-sorter": {
     "cadence": "Weekly",
-    "workflow": ["Read the work list.", "Rank items against agreed criteria and constraints.", "Explain the ranking."],
-    "inputs": ["Work list", "Criteria"],
-    "outputs": ["Ranked list with reasons"],
-    "connections": ["Task tool or spreadsheet (read)"],
-    "review": ["The team agrees the final order."]
+    "workflow": [
+      "Read the work list.",
+      "Rank items against agreed criteria and constraints.",
+      "Explain the ranking."
+    ],
+    "inputs": [
+      "Work list",
+      "Criteria"
+    ],
+    "outputs": [
+      "Ranked list with reasons"
+    ],
+    "connections": [
+      "Task tool or spreadsheet (read)"
+    ],
+    "review": [
+      "The team agrees the final order."
+    ]
   },
   "decision-record": {
     "cadence": "After each decision",
-    "workflow": ["Capture the decision.", "Record rationale, owner and review trigger.", "File it in your decision log."],
-    "inputs": ["Decision details"],
-    "outputs": ["Decision record"],
-    "connections": ["Documents (write)"],
-    "review": ["The owner confirms the record."]
+    "workflow": [
+      "Capture the decision.",
+      "Record rationale, owner and review trigger.",
+      "File it in your decision log."
+    ],
+    "inputs": [
+      "Decision details"
+    ],
+    "outputs": [
+      "Decision record"
+    ],
+    "connections": [
+      "Documents (write)"
+    ],
+    "review": [
+      "The owner confirms the record."
+    ]
   },
   "project-kick-off": {
     "cadence": "Per project",
-    "workflow": ["Gather project goals and constraints.", "Draft a brief and initial tasks.", "List open questions."],
-    "inputs": ["Project description", "Team", "Dates"],
-    "outputs": ["Project brief", "Initial task list", "Open questions"],
-    "connections": ["Documents (write)", "Task tool (write after approval)"],
-    "review": ["The project lead approves the brief."]
+    "workflow": [
+      "Gather project goals and constraints.",
+      "Draft a brief and initial tasks.",
+      "List open questions."
+    ],
+    "inputs": [
+      "Project description",
+      "Team",
+      "Dates"
+    ],
+    "outputs": [
+      "Project brief",
+      "Initial task list",
+      "Open questions"
+    ],
+    "connections": [
+      "Documents (write)",
+      "Task tool (write after approval)"
+    ],
+    "review": [
+      "The project lead approves the brief."
+    ]
   },
   "handoff-pack": {
     "cadence": "At each handover",
-    "workflow": ["Gather context, status and files.", "Assemble a handoff pack.", "List open items."],
-    "inputs": ["Project or role context", "Files"],
-    "outputs": ["Handoff pack"],
-    "connections": ["Shared drive (read)"],
-    "review": ["Both people review the pack together."]
+    "workflow": [
+      "Gather context, status and files.",
+      "Assemble a handoff pack.",
+      "List open items."
+    ],
+    "inputs": [
+      "Project or role context",
+      "Files"
+    ],
+    "outputs": [
+      "Handoff pack"
+    ],
+    "connections": [
+      "Shared drive (read)"
+    ],
+    "review": [
+      "Both people review the pack together."
+    ]
   },
   "milestone-check-in": {
     "cadence": "Per milestone",
-    "workflow": ["Read project records.", "Summarise progress, dependencies and blockers.", "Prepare a check-in note."],
-    "inputs": ["Project plan", "Status updates"],
-    "outputs": ["Milestone check-in note"],
-    "connections": ["Task tool or documents (read)"],
-    "review": ["The project lead confirms the status."]
+    "workflow": [
+      "Read project records.",
+      "Summarise progress, dependencies and blockers.",
+      "Prepare a check-in note."
+    ],
+    "inputs": [
+      "Project plan",
+      "Status updates"
+    ],
+    "outputs": [
+      "Milestone check-in note"
+    ],
+    "connections": [
+      "Task tool or documents (read)"
+    ],
+    "review": [
+      "The project lead confirms the status."
+    ]
   },
   "weekly-numbers": {
     "cadence": "Weekly",
-    "workflow": ["Read agreed metrics from sources.", "Compare with prior weeks.", "Prepare a source-linked summary."],
-    "inputs": ["Metric definitions", "Data sources"],
-    "outputs": ["Weekly numbers summary"],
-    "connections": ["Spreadsheet or reporting export (read)"],
-    "review": ["The owner checks numbers before sharing."]
+    "workflow": [
+      "Read agreed metrics from sources.",
+      "Compare with prior weeks.",
+      "Prepare a source-linked summary."
+    ],
+    "inputs": [
+      "Metric definitions",
+      "Data sources"
+    ],
+    "outputs": [
+      "Weekly numbers summary"
+    ],
+    "connections": [
+      "Spreadsheet or reporting export (read)"
+    ],
+    "review": [
+      "The owner checks numbers before sharing."
+    ]
   },
   "spreadsheet-quality-check": {
     "cadence": "On request",
-    "workflow": ["Read the spreadsheet.", "Flag missing values, duplicates and inconsistencies.", "List suggested fixes."],
-    "inputs": ["Spreadsheet", "Field rules"],
-    "outputs": ["Quality report"],
-    "connections": ["Spreadsheet (read)"],
-    "review": ["You approve any correction."]
+    "workflow": [
+      "Read the spreadsheet.",
+      "Flag missing values, duplicates and inconsistencies.",
+      "List suggested fixes."
+    ],
+    "inputs": [
+      "Spreadsheet",
+      "Field rules"
+    ],
+    "outputs": [
+      "Quality report"
+    ],
+    "connections": [
+      "Spreadsheet (read)"
+    ],
+    "review": [
+      "You approve any correction."
+    ]
   },
   "report-assembly": {
     "cadence": "Per reporting period",
-    "workflow": ["Collect approved inputs.", "Assemble them into your report template.", "Flag missing sections."],
-    "inputs": ["Approved inputs", "Report template"],
-    "outputs": ["Report draft"],
-    "connections": ["Documents (read and write)"],
-    "review": ["The report owner approves the final version."]
+    "workflow": [
+      "Collect approved inputs.",
+      "Assemble them into your report template.",
+      "Flag missing sections."
+    ],
+    "inputs": [
+      "Approved inputs",
+      "Report template"
+    ],
+    "outputs": [
+      "Report draft"
+    ],
+    "connections": [
+      "Documents (read and write)"
+    ],
+    "review": [
+      "The report owner approves the final version."
+    ]
   }
 }

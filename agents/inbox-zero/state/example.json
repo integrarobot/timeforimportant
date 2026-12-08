@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "revision": 0,
+  "account": null,
+  "cursor": null,
+  "coverage": {
+    "since": null,
+    "until": null,
+    "complete": false,
+    "unread_only": false,
+    "sent_checked": false,
+    "remaining": null
+  },
+  "cases": [],
+  "operations": [],
+  "last_success": null,
+  "incidents": []
+}
