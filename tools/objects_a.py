@@ -145,9 +145,11 @@ def gears(D):
 @obj("magnifying-glass")
 def magnifying_glass(D, subject=None):
     D.shadow(56, 88, 34, 4)
-    D.push("rotate(40 62 66)")
-    D.shape(rect(57, 64, 10, 32, 4), dark=True)
-    D.shape(rect(56, 58, 12, 8, 1), 0.6)
+    # The grip and collar share the lens's radial axis. Paint them behind
+    # the rim so the joint reads as one continuous magnifying glass.
+    D.push("rotate(-40 40 40)")
+    D.shape(rect(35, 68, 10, 28, 4), dark=True)
+    D.shape(rect(34, 63, 12, 8, 1), 0.6)
     D.pop()
     D.shape(ell(40, 40, 28), 0.55)
     D.shape(ell(40, 40, 23), 0.05, ramp=0.6)
