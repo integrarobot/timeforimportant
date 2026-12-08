@@ -23,7 +23,7 @@
   },
   "catalogIntro": {
     "heading": "Start with one job you want off your desk.",
-    "body": "One library, three ways in: by department, business type or everyday need. Explore the workflows in development. Downloadable packages are not available yet."
+    "body": "One library, three ways in: by department, business type or everyday need. Explore the concepts and download the first supervised pilot package, Inbox 0."
   },
   "steps": [
     {
@@ -110,9 +110,9 @@
       "body": "This agent is a proposed workflow. There is no downloadable package yet, and it has not been tested with any AI app. This page describes what it is designed to do."
     },
     "available": {
-      "label": "Available",
-      "action": "Download package",
-      "body": "This package is complete and ready to download."
+      "label": "Pilot package",
+      "action": "Download pilot package",
+      "body": "A versioned package for supervised setup and evaluation. Live mailbox connections, AI platform compatibility and recurring execution still need testing in your own environment."
     }
   },
   "purpose": {

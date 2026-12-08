@@ -1,3 +1,4 @@
+from agent_guide import render_guide, render_feature
 """HTML templates. Content comes from /content; this file only arranges it."""
 
 import json
@@ -96,7 +97,7 @@ def footer(ctx):
     <div>
       <p class="wordmark wordmark--footer">Time for Important</p>
       <p class="muted small">AI agent packages for small businesses and independent professionals.</p>
-      <p class="muted small">Every agent listed is a proposed workflow in development. No packages are available to download yet.</p>
+      <p class="muted small">Inbox 0 has a downloadable pilot package. Other workflows remain in development. Each package states its testing limits.</p>
     </div>
     <nav aria-label="Footer">
       <ul>
@@ -276,7 +277,7 @@ def library(ctx):
     body = """
 <div class="wrap page-head">
   <h1>The library</h1>
-  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Every agent is in development; descriptions show what each workflow is designed to do.</p>
+  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Inbox 0 has a downloadable pilot package. Other descriptions show intended workflows in development.</p>
   {search}
   <nav class="jump" aria-label="Browse by"><ul>{nav}</ul></nav>
 </div>
@@ -332,7 +333,7 @@ def how_it_works(ctx):
   </section>
   <section aria-labelledby="status-h">
     <h2 id="status-h">Where the library is today</h2>
-    <p>The agents in the library are proposed workflows: we describe what each one is designed to do, but none has a downloadable package yet. When a package is complete, its page will show a download button, the files it contains, its requirements and the AI apps it has been tested with.</p>
+    <p>Inbox 0 now has a downloadable pilot package. Other agents remain proposed workflows in development. Each agent page states what you can download, what it requires and which capabilities still need testing.</p>
     <p><a class="button" href="/library/">Explore the agents</a></p>
   </section>
 </div>
@@ -369,7 +370,7 @@ def category(ctx, c):
     <p class="eyebrow">{group}</p>
     <h1>{name}</h1>
     <p class="lede">{desc}</p>
-    <p class="muted small">{n} proposed {agents} &middot; all in development</p>
+    <p class="muted small">{n} {agents} &middot; {availability_note}</p>
   </div>
 </div>
 <div class="wrap">
@@ -380,7 +381,7 @@ def category(ctx, c):
   </nav>
 </div>
 """.format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
-           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", rows="".join(rows), siblings=siblings)
+           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings)
     crumbs = [("Home", "/"), ("The library", "/library/"), (g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]), (c["name"], None)]
     return page(ctx, path=cat_url(c), title="%s agents" % c["name"],
                 description="%s Proposed AI agent workflows for %s, in development." % (c["description"], c["name"].lower() if c["group"] != "businesses" else c["name"]),
@@ -424,6 +425,9 @@ def agent(ctx, a):
         comps = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(c["name"]), e(c["body"])) for c in s["packageComponents"])
         contents = "<p>The package is not built yet. When it is, it is planned as a single ZIP containing the parts below that this workflow needs.</p><dl class=\"components components--compact\">%s</dl>" % comps
 
+    if d.get("setupGuide"):
+        launch = '<p><a href="/assets/packages/inbox-zero/Inbox-0.pdf" download>Download the slide manual (PDF)</a></p><p><a href="/assets/packages/inbox-zero/Inbox-0.pptx" download>Editable PowerPoint</a></p><p><a href="#start-agent-h">Set up with your AI</a></p>'
+
     facts_html = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(k), e(v)) for k, v in
                          [("Status", st["label"]), ("Intended rhythm", d["cadence"])] + facts)
 
@@ -447,6 +451,7 @@ def agent(ctx, a):
     </div>
   </header>
 
+  {workflow_feature}
   <div class="agent-layout">
     <div class="agent-main">
       <section aria-labelledby="wf-h">
@@ -465,6 +470,7 @@ def agent(ctx, a):
         {review}
       </section>
 
+      {agent_guide}
       <section aria-labelledby="det-h" class="details-group">
         <h2 id="det-h">Package details</h2>
         <details>
@@ -516,6 +522,8 @@ def agent(ctx, a):
 """.format(icon=agent_img(a, 112, "agent-icon agent-icon--lg", "Illustration of %s" % a["iconObject"]),
            purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
            dev_note="; not yet implemented as a package" if not pkg else "",
+           agent_guide=render_guide(a, d),
+           workflow_feature=render_feature(a, d),
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
            inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),
            setup=setup, first_check=e(s["firstResultCheck"]), contents=contents, connections=_list(d["connections"]), compat=compat_html,
@@ -523,7 +531,7 @@ def agent(ctx, a):
            launch=launch, related=related, more=more_html)
     crumbs = [("Home", "/"), ("The library", "/library/"), (g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]),
               (primary["name"], cat_url(primary)), (a["name"], None)]
-    desc = "%s %s agent for small businesses — in development." % (a["summary"], a["name"])
+    desc = "%s %s agent for small businesses. %s" % (a["summary"], a["name"], "Downloadable pilot package." if pkg else "In development.")
     return page(ctx, path=agent_url(a), title="%s agent" % a["name"], description=desc, body=body,
                 crumbs=crumbs, page_class="page-agent")
 

@@ -1,0 +1,54 @@
+{
+  "version": "0.2.0",
+  "status": "needs_setup",
+  "owner": null,
+  "language": "en",
+  "timezone": null,
+  "accounts": [],
+  "scope": {
+    "folders": [],
+    "initial_since": null,
+    "include_sent": true,
+    "include_read": true,
+    "include_archived_in_scope": true
+  },
+  "response_rules": {
+    "business_hours": null,
+    "holidays": [],
+    "agreed_response_targets": null,
+    "vip": [],
+    "opportunity_criteria": null
+  },
+  "permissions": {
+    "read_email": false,
+    "write_private_state": false,
+    "create_mail_draft": false,
+    "send_email": false,
+    "archive": false,
+    "mark_read": false,
+    "delete": false
+  },
+  "storage": {
+    "root": null,
+    "retention_days_closed_cases": null,
+    "keep_bodies": false
+  },
+  "runtime": {
+    "max_threads": 50,
+    "max_minutes": 15,
+    "max_read_retries": 1,
+    "max_write_blind_retries": 0,
+    "concurrency": 1
+  },
+  "schedules": [],
+  "budget": {
+    "monthly_limit": null,
+    "stop_when_unknown": true
+  },
+  "setup": {
+    "answers": [],
+    "gaps": [],
+    "resume_at": "owner_and_scope",
+    "last_verified": null
+  }
+}
