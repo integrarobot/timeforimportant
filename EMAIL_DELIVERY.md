@@ -2,7 +2,7 @@
 
 ## Configuration
 
-Transactional delivery uses the IONOS mailbox `clients@timeforimportant.com` over authenticated TLS SMTP on `smtp.ionos.es:465`. The mailbox password belongs in the Worker secret `PACKAGE_SMTP_PASSWORD`; it must never be committed. `PACKAGE_EMAIL_ENABLED=true` enables the feature. Both settings are required before messages can be queued.
+Replies are received in the IONOS mailbox `clients@timeforimportant.com`. Production delivery uses Resend over HTTPS with the same From and Reply-To address. `PACKAGE_EMAIL_ENABLED=true`, `PACKAGE_EMAIL_TRANSPORT=resend` and the domain-restricted Worker secret `PACKAGE_RESEND_API_KEY` enable delivery. API keys and mailbox passwords must never be committed. The existing Resend plan is preserved; no upgrade or second paid service was purchased. SMTP authentication works locally, but connections from Cloudflare failed on both provider ports, so production uses HTTPS.
 
 ## Visitor behaviour
 
@@ -23,7 +23,7 @@ A Durable Object alarm and request lifetime extension process queued messages. T
 1. Ensure the domain has an active mailbox licence. Any new paid licence requires the owner’s approval. Create `clients@timeforimportant.com` with a randomly generated password.
 2. Save its password to the owner's macOS Keychain under service `timeforimportant.clients.smtp`, account `clients@timeforimportant.com`. Never save it to source files or print it.
 3. Verify IONOS MX, SPF, DKIM and DMARC DNS records without changing the existing web routes. Check SMTP authentication over TLS against `smtp.ionos.es:465`. A connection/EHLO preflight already succeeded and advertised PLAIN and LOGIN, without authentication or message delivery.
-4. Store the password as the Cloudflare Worker secret `PACKAGE_SMTP_PASSWORD`, passed through stdin. Set `PACKAGE_EMAIL_ENABLED` to `true` in Wrangler vars only after provisioning. The code keeps sending disabled unless both values are present.
+4. Verify the Resend sending domain using the DKIM TXT and DNS-only `rsend`/`send` CNAMEs. Preserve IONOS apex MX, SPF, DKIM and DMARC. Keep receiving disabled in Resend. Create a Sending access API key restricted to timeforimportant.com, store it as `PACKAGE_RESEND_API_KEY` through stdin, and set the enable/transport vars above. Preserve the existing Resend plan and its quotas.
 5. Publish the reviewed branch through the existing GitHub Actions pipeline. Do not disturb the existing registration-admin secret, Durable Object namespace or pending document revisions in the older checkout.
 6. Request the Inbox 0 package using an owner-controlled email, verify the received ZIP/checksum and sender authentication, then delete the test registration. Do not read the full private registration export and do not send a backfill to earlier visitors.
 

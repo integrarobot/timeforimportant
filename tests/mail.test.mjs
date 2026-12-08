@@ -50,3 +50,16 @@ test('an unavailable implicit-TLS port falls back to mandatory STARTTLS before a
   const result=await sendSMTP({username:'clients@timeforimportant.com',password:'synthetic',email:messageInput.email,message:makeMessage(messageInput)},connector);
   assert.equal(result.accepted,true);assert.deepEqual(ports,[465,587]);assert.ok(server.commands.indexOf('STARTTLS')<server.commands.indexOf('AUTH [redacted]'));assert.equal(server.messages.length,1);
 });
+
+test('HTTPS delivery preserves sender, exact ZIP and a stable idempotency key',async()=>{
+  const job={id:messageInput.id,path:'/downloads/inbox-zero/Inbox-0.zip',agent_id:'inbox-zero',agent_name:'Inbox Zero'};let request;
+  const env={PACKAGE_EMAIL_ENABLED:'true',PACKAGE_EMAIL_TRANSPORT:'resend',PACKAGE_RESEND_API_KEY:'synthetic',ASSETS:{fetch:async()=>new Response(new Uint8Array([80,75,3,4]))}};
+  const fake=async(url,options)=>{request={url,options,body:JSON.parse(options.body)};return Response.json({id:'provider-receipt'})};
+  const result=await sendPackageEmail(env,job,{name:messageInput.name,email:messageInput.email},undefined,fake);
+  assert.equal(result.accepted,true);assert.equal(request.url,'https://api.resend.com/emails');assert.equal(request.body.from,'Time for Important <clients@timeforimportant.com>');assert.equal(request.body.reply_to,'clients@timeforimportant.com');assert.deepEqual([...Buffer.from(request.body.attachments[0].content,'base64')],[80,75,3,4]);assert.equal(request.options.headers['Idempotency-Key'],'tfi-agent-'+job.id);
+});
+test('HTTPS rate limits retry but permanent rejections stop without exposing response bodies',async()=>{
+  const {sendResend}=await import('../worker/mail.mjs');const env={PACKAGE_RESEND_API_KEY:'synthetic'};const job={id:'synthetic',agent_id:'inbox-zero',agent_name:'Inbox Zero',path:'/downloads/inbox-zero/a.zip'};const reg={name:'Test',email:'test@example.test'};
+  await assert.rejects(sendResend(env,job,reg,null,async()=>new Response('private provider text',{status:429})),e=>e.code==='resend_429'&&e.retryable);
+  await assert.rejects(sendResend(env,job,reg,null,async()=>new Response('private provider text',{status:403})),e=>e.code==='resend_403'&&!e.retryable);
+});

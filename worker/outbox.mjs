@@ -1,6 +1,6 @@
 import { sendPackageEmail, MailFailure } from './mail.mjs';
 const HOUR=3600000, DAY=24*HOUR;
-export const emailEnabled=env=>env.PACKAGE_EMAIL_ENABLED==='true' && Boolean(env.PACKAGE_SMTP_PASSWORD);
+export const emailEnabled=env=>env.PACKAGE_EMAIL_ENABLED==='true' && Boolean(env.PACKAGE_EMAIL_TRANSPORT==='resend'?env.PACKAGE_RESEND_API_KEY:env.PACKAGE_SMTP_PASSWORD);
 
 export class PackageOutbox {
   constructor(ctx,env) {this.ctx=ctx;this.env=env;this.sql=ctx.storage.sql;this.sending=false;this.deliver=sendPackageEmail;}

@@ -34,6 +34,7 @@
     }
   ],
   "vars": {
-    "PACKAGE_EMAIL_ENABLED": "true"
+    "PACKAGE_EMAIL_ENABLED": "true",
+    "PACKAGE_EMAIL_TRANSPORT": "resend"
   }
 }

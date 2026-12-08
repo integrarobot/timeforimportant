@@ -7,11 +7,13 @@ const encoded = value => '=?UTF-8?B?'+base64(utf8(value))+'?=';
 const headerSafe = value => !/[\r\n\x00]/.test(value);
 export class MailFailure extends Error { constructor(code, retryable=true) {super(code); this.code=code; this.retryable=retryable;} }
 
+export function packageText({name,agentName,agentUrl},attached=true) {return `Hi ${name},\n\n${attached ? 'Here is your '+agentName+' package from Time for Important. The ZIP is attached.' : 'Your '+agentName+' package from Time for Important is ready to download at the link below.'}\n\nUnzip it and open START.md to begin. The package explains its requirements and testing limits.\n\nYou can also find it on the website:\n${agentUrl}\n\nQuestions? Reply to this email.\n\nTime for Important\nhttps://timeforimportant.com\n\nYou received this email because this agent was requested using your address. This is not a newsletter subscription.\n`;}
+
 export function makeMessage({id, name, email, agentName, agentUrl, filename, attachment, date=new Date()}) {
   if(![id,email,filename,agentUrl].every(headerSafe) || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email) || !/^[a-zA-Z0-9._-]+$/.test(filename)) throw new MailFailure('invalid_mail_fields',false);
   const boundary='tfi-'+id;
   const attached=attachment!=null;
-  const text=`Hi ${name},\n\n${attached ? 'Here is your '+agentName+' package from Time for Important. The ZIP is attached.' : 'Your '+agentName+' package from Time for Important is ready to download at the link below.'}\n\nUnzip it and open START.md to begin. The package explains its requirements and testing limits.\n\nYou can also find it on the website:\n${agentUrl}\n\nQuestions? Reply to this email.\n\nTime for Important\nhttps://timeforimportant.com\n\nYou received this email because this agent was requested using your address. This is not a newsletter subscription.\n`;
+  const text=packageText({name,agentName,agentUrl},attached);
   if (!attached) return [`From: Time for Important <${FROM}>`,`To: <${email}>`,`Reply-To: ${FROM}`,`Subject: ${encoded('Your '+agentName+' agent package')}`,`Date: ${date.toUTCString()}`,`Message-ID: <${id}@timeforimportant.com>`,'MIME-Version: 1.0','Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64','',wrap64(base64(utf8(text))),''].join('\r\n');
   return [`From: Time for Important <${FROM}>`,`To: <${email}>`,`Reply-To: ${FROM}`,`Subject: ${encoded('Your '+agentName+' agent package')}`,`Date: ${date.toUTCString()}`,`Message-ID: <${id}@timeforimportant.com>`,'MIME-Version: 1.0',`Content-Type: multipart/mixed; boundary="${boundary}"`,'',`--${boundary}`,'Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64','',wrap64(base64(utf8(text))),`--${boundary}`,`Content-Type: application/zip; name="${filename}"`,`Content-Disposition: attachment; filename="${filename}"`,'Content-Transfer-Encoding: base64','',wrap64(base64(new Uint8Array(attachment))),`--${boundary}--`,''].join('\r\n');
 }
@@ -71,7 +73,21 @@ export async function sendSMTP({username,password,email,message}, connector) {
   }
 }
 
-export async function sendPackageEmail(env, job, registration, connector) {
+export async function sendResend(env, job, registration, attachment, fetcher=fetch) {
+  const payload={from:'Time for Important <'+FROM+'>',to:[registration.email],reply_to:FROM,
+    subject:'Your '+job.agent_name+' agent package',
+    text:packageText({name:registration.name,agentName:job.agent_name,agentUrl:'https://timeforimportant.com/agents/'+job.agent_id+'/'},attachment!=null),
+    headers:{'Message-ID':'<'+job.id+'@timeforimportant.com>'},
+    ...(attachment?{attachments:[{filename:job.path.split('/').pop(),content:base64(new Uint8Array(attachment))}]}:{})};
+  try {
+    const response=await fetcher('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+env.PACKAGE_RESEND_API_KEY,'Content-Type':'application/json','Idempotency-Key':'tfi-agent-'+job.id},body:JSON.stringify(payload),signal:AbortSignal.timeout(20000)});
+    if(!response.ok)throw new MailFailure('resend_'+response.status,response.status===429||response.status===409||response.status>=500);
+    const result=await response.json();if(typeof result.id!=='string')throw new MailFailure('resend_invalid_receipt');
+    return {accepted:true,providerId:result.id};
+  }catch(error){if(error instanceof MailFailure)throw error;throw new MailFailure('resend_connection');}
+}
+
+export async function sendPackageEmail(env, job, registration, connector, fetcher) {
   if(env.PACKAGE_EMAIL_ENABLED!=='true')throw new MailFailure('mail_disabled',false);
   const asset=await env.ASSETS.fetch(new Request('https://timeforimportant.com'+job.path));
   if(!asset.ok)throw new MailFailure('package_unavailable',false);
@@ -79,6 +95,7 @@ export async function sendPackageEmail(env, job, registration, connector) {
   // Larger packages are delivered as a website link rather than an oversized email.
   let attachment=size>5*1024*1024?null:await asset.arrayBuffer();
   if(attachment&&attachment.byteLength>5*1024*1024)attachment=null;
+  if(env.PACKAGE_EMAIL_TRANSPORT==='resend')return sendResend(env,job,registration,attachment,fetcher);
   const message=makeMessage({id:job.id,name:registration.name,email:registration.email,agentName:job.agent_name,agentUrl:'https://timeforimportant.com/agents/'+job.agent_id+'/',filename:job.path.split('/').pop(),attachment});
   return sendSMTP({username:FROM,password:env.PACKAGE_SMTP_PASSWORD,email:registration.email,message},connector);
 }
