@@ -6,6 +6,18 @@ GitHub stores the public catalogue, agent packages, editable sources and version
 
 Use **Cloudflare Workers Static Assets** for this new project. Cloudflare recommends Workers for new Git-connected sites. Static asset requests are currently free and unlimited; account, build, file-size and file-count limits still apply. Large video/audio files should use a suitable media service instead of being committed to Git. GitHub Releases can hold versioned downloadable bundles when they outgrow ordinary repository assets.
 
+## Live domain · 8 December 2026
+
+The catalogue is connected to https://timeforimportant.com with an active Cloudflare Universal SSL certificate. The existing Worker serves the exact route `timeforimportant.com/*`, recorded in `wrangler.jsonc`. The imported IONOS A and AAAA records were preserved; the Worker route serves the static site before the old origin.
+
+`www.timeforimportant.com` is a proxied CNAME to `timeforimportant.com`. The enabled Single Redirect rule `Canonical HTTPS and www` redirects HTTP requests on the apex and all requests on `www` to `https://timeforimportant.com`, preserving the path and query string. The rule is managed in the Cloudflare dashboard, independently of Wrangler.
+
+Authoritative nameservers are `elaine.ns.cloudflare.com` and `gabriel.ns.cloudflare.com`. IONOS MX, SPF, both DKIM CNAMEs, DMARC and autodiscover were preserved. All mail-related CNAMEs are DNS only. Registration and renewal remain with IONOS. Some recursive resolvers may temporarily retain the previous DNS answers.
+
+HTTPS checks against authoritative Cloudflare addresses returned 200 for the home page, library and Inbox Zero concept page, 404 for a missing route, and 301 for HTTP and www, preserving paths and query strings. The Mac's system resolver still returned the old destination during verification.
+
+Automatic GitHub-to-Cloudflare builds remain pending the GitHub authorization and repository connection. A successful GitHub validation run alone does not publish the site.
+
 ## Initial connection
 
 1. The public source is https://github.com/integrarobot/timeforimportant, using `main`. The initial site is https://timeforimportant.javier-198.workers.dev. Continue with the one-time Git connection below to automate future deployments.
