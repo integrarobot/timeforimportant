@@ -1,0 +1,43 @@
+# GitHub and Cloudflare deployment
+
+## Roles
+
+GitHub stores the public catalogue, agent packages, editable sources and version history. Cloudflare serves the generated website and ordinary static downloads. No backend, database, AI execution or paid service is required by this static site.
+
+Use **Cloudflare Workers Static Assets** for this new project. Cloudflare recommends Workers for new Git-connected sites. Static asset requests are currently free and unlimited; account, build, file-size and file-count limits still apply. Large video/audio files should use a suitable media service instead of being committed to Git. GitHub Releases can hold versioned downloadable bundles when they outgrow ordinary repository assets.
+
+## Initial connection
+
+1. Publish this directory as a public GitHub repository, preferably `integrarobot/timeforimportant`, with `main` as its default branch. Confirm the intended owner before creating it.
+2. In Cloudflare, connect only that repository through Workers Builds. Use the repository root as the root directory and `main` as the production branch.
+3. Use Node.js 22 or later. Install locked dependencies with `npm ci`.
+4. Build command: `npm ci && npm test && npm run build`.
+5. Deploy command: `npx wrangler deploy`. `wrangler.jsonc` serves `dist/`, preserves directory-style URLs and uses the generated 404 page. There is no Worker script or runtime secret.
+6. First verify the generated `workers.dev` address. Check the home page, a category, an agent, search, a missing route and each available package download.
+7. Add `timeforimportant.com` only after verifying the preview. Configure `www` and a canonical redirect through the actual Cloudflare account. Preserve any IONOS MX, SPF, DKIM and DMARC records. Do not copy guessed IP addresses or change nameservers until the existing DNS zone has been checked and copied where required.
+
+Cloudflare manages the Git connection, build commands and production branch in its account. These settings are **not** created by committing `wrangler.jsonc`.
+
+## CLI verification and deployment
+
+```sh
+npm ci
+npm test
+npm run deploy:check
+# Requires a signed-in Cloudflare account:
+npm run deploy
+```
+
+Do not enable both a second deployment workflow and Workers Builds for the same branch. The GitHub workflow in this repository only validates; it does not deploy or need Cloudflare credentials.
+
+## Updates and rollback
+
+Edit the sources, validate, and commit reviewed changes. Workers Builds deploys successful production builds from `main`. Revert the relevant commit to restore earlier content and let the normal build run. Keep versioned package filenames and package checksums so readers can identify exactly what they downloaded.
+
+## Official references
+
+- https://developers.cloudflare.com/workers/static-assets/
+- https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/
+- https://developers.cloudflare.com/workers/ci-cd/builds/configuration/
+- https://developers.cloudflare.com/pages/get-started/git-integration/
+- https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits

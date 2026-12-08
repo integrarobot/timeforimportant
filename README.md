@@ -1,0 +1,43 @@
+# Time for Important
+
+Less admin. More time for what matters.
+
+A free-to-access library of AI workflow packages for small businesses and independent professionals. Each completed package guides the user's own AI through configuring a specific workflow with their tools, context and review rules.
+
+## Availability
+
+The initial repository snapshot contains **78 concepts across 26 categories**. All are marked **In development**. There are **no completed downloadable packages in this snapshot**. A concept page describes intended behaviour, not a tested agent. New packages are published as they are completed and reviewed.
+
+The package files are intended to be free to download. Running them may require a paid AI subscription or other services. GitHub hosts the source files; it does not run the workflows or provide the user's private memory, connectors or scheduled tasks.
+
+## Browse the source
+
+- `content/catalog.json`: agent and category records, availability and package metadata.
+- `content/agent-details.json`: proposed workflows, inputs, outputs and review points.
+- `content/site.json`: website copy.
+- `content/packages/<agent-id>/`: completed downloadable packages, when available.
+- `src/assets/`: website styles, scripts, fonts and other assets.
+- `tools/`: static website generator using the Python standard library.
+- `tests/`: catalogue, package and website checks.
+
+## Build locally
+
+Python 3.9 or later is required. No Python dependencies are needed.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 tools/build.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
+
+Open http://127.0.0.1:8000/. The output directory `dist/` is generated and is not committed.
+
+## Publication
+
+GitHub is the source of truth for public content and package versions. The website is designed to deploy to Cloudflare Workers Static Assets from this repository. See [DEPLOYMENT.md](DEPLOYMENT.md) for the setup and [CONTRIBUTING.md](CONTRIBUTING.md) for package publication.
+
+The repository preparation alone does not mean the website or custom domain is live. Publication status must be checked against the actual GitHub repository and Cloudflare deployment.
+
+## Reuse and third-party material
+
+Original agent content and documentation use **CC BY 4.0**; original software uses **MIT**. Reuse, adaptation and commercial use are permitted under those licences. Credit Time for Important — Javier Martín and follow [LICENSE.md](LICENSE.md). Third-party components retain their own licences. Average is distributed under the SIL Open Font License 1.1 included in `src/assets/fonts/Average-OFL.txt`. Times New Roman font files are not included.

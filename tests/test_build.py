@@ -1,0 +1,225 @@
+"""Build and content checks. Run: python3 -m unittest discover -s tests -v
+
+Uses only the standard library. Package tests build into temporary
+directories with a temporary fixture ZIP; nothing is added to the real
+catalog or to dist/.
+"""
+
+import html.parser
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+import zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import build  # noqa: E402
+
+
+class LinkParser(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refs = []
+        self.ids = set()
+        self.anchor_depth = 0
+        self.nested = 0
+        self.lang = None
+        self.title = None
+        self._in_title = False
+        self.desc = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.add(a["id"])
+        if tag == "html":
+            self.lang = a.get("lang")
+        if tag == "a":
+            if self.anchor_depth:
+                self.nested += 1
+            self.anchor_depth += 1
+            if a.get("href"):
+                self.refs.append(a["href"])
+        if tag in ("img", "script") and a.get("src"):
+            self.refs.append(a["src"])
+        if tag == "link" and a.get("href") and a.get("rel") in ("stylesheet", "icon", "preload"):
+            self.refs.append(a["href"])
+        if tag == "title":
+            self._in_title = True
+        if tag == "meta" and a.get("name") == "description":
+            self.desc = a.get("content")
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.anchor_depth -= 1
+        if tag == "title":
+            self._in_title = False
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title = (self.title or "") + data
+
+
+class SiteBuild(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.out = tempfile.mkdtemp(prefix="tfi-test-")
+        cls.stats = build.build(cls.out, os.path.join(ROOT, "content"))
+        cls.pages = {}
+        for dp, _, files in os.walk(cls.out):
+            for fn in files:
+                if fn.endswith(".html"):
+                    p = os.path.join(dp, fn)
+                    with open(p, encoding="utf-8") as f:
+                        cls.pages[os.path.relpath(p, cls.out)] = f.read()
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.out)
+
+    def test_counts(self):
+        self.assertEqual(self.stats["categories"], 26)
+        self.assertEqual(self.stats["agents"], 78)
+        self.assertEqual(self.stats["available"], 0)
+        self.assertEqual(self.stats["pages"], 109)
+
+    def test_required_examples_preserved(self):
+        with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:
+            names = {a["name"] for a in json.load(f)["agents"]}
+        for n in ("Inbox Zero", "OKR", "Performance Reviews", "Variable Pay Goals"):
+            self.assertIn(n, names)
+
+    def test_every_agent_and_category_has_art(self):
+        for kind, n in (("categories", 26), ("agents", 78)):
+            d = os.path.join(self.out, "assets", "art", kind)
+            files = [f for f in os.listdir(d) if f.endswith(".svg")]
+            self.assertEqual(len(files), n)
+            for fn in files:
+                with open(os.path.join(d, fn), encoding="utf-8") as f:
+                    svg = f.read()
+                self.assertIn("<title>", svg)
+                self.assertGreater(len(svg), 2000, fn)
+
+    def test_internal_links_and_assets_resolve(self):
+        missing = []
+        for rel, text in self.pages.items():
+            p = LinkParser()
+            p.feed(text)
+            for ref in p.refs:
+                if ref.startswith(("http://", "https://", "mailto:")):
+                    continue
+                path, _, frag = ref.partition("#")
+                path = path.split("?")[0]
+                if not path:
+                    continue
+                target = os.path.join(self.out, path.lstrip("/"))
+                if path.endswith("/"):
+                    target = os.path.join(target, "index.html")
+                if not os.path.exists(target):
+                    missing.append("%s -> %s" % (rel, ref))
+        self.assertEqual(missing, [])
+
+    def test_no_nested_anchors_lang_titles_descriptions(self):
+        titles, descs = {}, {}
+        for rel, text in self.pages.items():
+            p = LinkParser()
+            p.feed(text)
+            self.assertEqual(p.nested, 0, rel)
+            self.assertEqual(p.lang, "en", rel)
+            self.assertTrue(p.title, rel)
+            self.assertTrue(p.desc, rel)
+            titles.setdefault(p.title, []).append(rel)
+            descs.setdefault(p.desc, []).append(rel)
+        self.assertEqual([v for v in titles.values() if len(v) > 1], [])
+        self.assertEqual([v for v in descs.values() if len(v) > 1], [])
+
+    def test_no_download_links_without_packages(self):
+        for rel, text in self.pages.items():
+            self.assertNotIn(" download>", text, rel)
+            self.assertNotIn("/downloads/", text, rel)
+        self.assertFalse(os.path.exists(os.path.join(self.out, "downloads")))
+
+    def test_agent_pages_state_development(self):
+        agent_pages = [r for r in self.pages if r.startswith("agents" + os.sep)]
+        self.assertEqual(len(agent_pages), 78)
+        for rel in agent_pages:
+            text = self.pages[rel]
+            self.assertIn("Package in development", text, rel)
+            self.assertIn("In development", text, rel)
+
+    def test_no_fake_ratings_or_metrics(self):
+        joined = "\n".join(self.pages.values()).lower()
+        for bad in ("aggregaterating", "ratingvalue", "testimonial", "hours saved", "€", "$/mo"):
+            self.assertNotIn(bad, joined)
+
+
+class PackagePath(unittest.TestCase):
+    """The download path exists in the data model: only a complete, real
+    artifact produces a Download button."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp(prefix="tfi-pkg-")
+        self.content = os.path.join(self.tmp, "content")
+        shutil.copytree(os.path.join(ROOT, "content"), self.content)
+        with open(os.path.join(self.content, "catalog.json"), encoding="utf-8") as f:
+            self.catalog = json.load(f)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def _set_package(self, pkg, status="available"):
+        for a in self.catalog["agents"]:
+            if a["id"] == "inbox-zero":
+                a["package"] = pkg
+                a["status"] = status
+        with open(os.path.join(self.content, "catalog.json"), "w", encoding="utf-8") as f:
+            json.dump(self.catalog, f)
+
+    def _zip(self, files):
+        os.makedirs(os.path.join(self.content, "packages", "inbox-zero"), exist_ok=True)
+        path = os.path.join(self.content, "packages", "inbox-zero", "inbox-zero-test.zip")
+        with zipfile.ZipFile(path, "w") as z:
+            for fn in files:
+                z.writestr(fn, "fixture: %s\n" % fn)
+        return "packages/inbox-zero/inbox-zero-test.zip"
+
+    def _pkg(self, rel):
+        return {"file": rel, "version": "0.0.0-test", "startFile": "START.md",
+                "includedFiles": ["instructions.md", "config/questions.md"],
+                "requiredTools": ["Email"], "launchInstruction": "Read START.md and guide me through setup."}
+
+    def test_complete_package_renders_download(self):
+        rel = self._zip(["START.md", "instructions.md", "config/questions.md"])
+        self._set_package(self._pkg(rel))
+        out = os.path.join(self.tmp, "dist")
+        stats = build.build(out, self.content)
+        self.assertEqual(stats["available"], 1)
+        with open(os.path.join(out, "agents", "inbox-zero", "index.html"), encoding="utf-8") as f:
+            page = f.read()
+        self.assertIn('href="/downloads/inbox-zero/inbox-zero-test.zip" download', page)
+        self.assertIn("Copy instruction", page)
+        self.assertTrue(os.path.isfile(os.path.join(out, "downloads", "inbox-zero", "inbox-zero-test.zip")))
+
+    def test_incomplete_package_fails_build(self):
+        rel = self._zip(["START.md"])
+        self._set_package(self._pkg(rel))
+        with self.assertRaises(build.BuildError):
+            build.build(os.path.join(self.tmp, "dist"), self.content)
+
+    def test_missing_file_fails_build(self):
+        self._set_package(self._pkg("packages/inbox-zero/missing.zip"))
+        with self.assertRaises(build.BuildError):
+            build.build(os.path.join(self.tmp, "dist"), self.content)
+
+    def test_available_without_package_fails(self):
+        self._set_package(None, status="available")
+        with self.assertRaises(build.BuildError):
+            build.build(os.path.join(self.tmp, "dist"), self.content)
+
+
+if __name__ == "__main__":
+    unittest.main()

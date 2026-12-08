@@ -1,0 +1,580 @@
+"""HTML templates. Content comes from /content; this file only arranges it."""
+
+import json
+from html import escape
+
+
+def e(s):
+    return escape(str(s), quote=True)
+
+
+class Context:
+    def __init__(self, **kw):
+        self.__dict__.update(kw)
+
+    def group_cats(self, gid):
+        return [c for c in self.catalog["categories"] if c["group"] == gid]
+
+
+GROUP_ANCHOR = {"departments": "by-department", "businesses": "by-business", "topics": "everyday-work"}
+GROUP_INTRO = {
+    "departments": "Workflows organised around the teams inside a business.",
+    "businesses": "Workflows shaped around the paperwork of particular kinds of firm.",
+    "topics": "Workflows for the everyday work that appears in every role.",
+}
+
+
+# ------------------------------------------------------------------ layout
+
+def page(ctx, *, path, title, description, body, crumbs=None, page_class="", extra_head=""):
+    site = ctx.site
+    full_title = title if title == site["brand"] else "%s — %s" % (title, site["brand"])
+    canonical = site["baseUrl"] + path
+    v = ctx.version
+    ld = ""
+    if crumbs:
+        items = []
+        for i, (name, href) in enumerate(crumbs, 1):
+            item = {"@type": "ListItem", "position": i, "name": name}
+            if href:
+                item["item"] = site["baseUrl"] + href
+            items.append(item)
+        ld = '<script type="application/ld+json">%s</script>' % json.dumps(
+            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items},
+            ensure_ascii=False).replace("</", "<\\/")
+    return """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{brand}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{canonical}">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Average-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v={v}">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/js/site.js?v={v}" defer></script>
+{ld}{extra_head}
+</head>
+<body class="{pc}">
+<a class="skip-link" href="#main">Skip to content</a>
+{header}
+<main id="main" tabindex="-1">
+{crumbs_html}{body}
+</main>
+{footer}
+</body>
+</html>
+""".format(title=e(full_title), desc=e(description), canonical=e(canonical), brand=e(site["brand"]),
+           v=v, ld=ld, extra_head=extra_head, pc=e(page_class), header=header(ctx, path),
+           crumbs_html=breadcrumbs(crumbs) if crumbs else "", body=body, footer=footer(ctx))
+
+
+def header(ctx, path):
+    def nav(href, label):
+        cur = ' aria-current="page"' if path == href or (href != "/" and path.startswith(href)) else ""
+        return '<li><a href="%s"%s>%s</a></li>' % (href, cur, e(label))
+    return """<header class="site-header">
+  <div class="wrap header-inner">
+    <nav aria-label="Main">
+      <ul>{a}{b}</ul>
+    </nav>
+  </div>
+</header>""".format(a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"))
+
+
+def footer(ctx):
+    return """<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="wordmark wordmark--footer">Time for Important</p>
+      <p class="muted small">AI agent packages for small businesses and independent professionals.</p>
+      <p class="muted small">Every agent listed is a proposed workflow in development. No packages are available to download yet.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/library/">The library</a></li>
+        <li><a href="/how-it-works/">How it works</a></li>
+        <li><a href="/search/">Search the library</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap"><p class="muted small colophon">&copy; 2026 Time for Important.</p></div>
+</footer>"""
+
+
+def breadcrumbs(crumbs):
+    items = []
+    for i, (name, href) in enumerate(crumbs):
+        last = i == len(crumbs) - 1
+        if last:
+            items.append('<li><span aria-current="page">%s</span></li>' % e(name))
+        else:
+            items.append('<li><a href="%s">%s</a></li>' % (e(href), e(name)))
+    return '<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><ol>%s</ol></nav>\n' % "".join(items)
+
+
+# ------------------------------------------------------------------ pieces
+
+def cat_url(c):
+    return "/categories/%s/" % c["id"]
+
+
+def agent_url(a):
+    return "/agents/%s/" % a["id"]
+
+
+def cat_img(c, size=128, cls="cat-art"):
+    return ('<img class="%s" src="/assets/art/categories/%s.svg" width="%d" height="%d" alt="" loading="lazy" decoding="async">'
+            % (cls, c["id"], size, size))
+
+
+def agent_img(a, size=48, cls="agent-icon", alt=""):
+    return ('<img class="%s" src="/assets/art/agents/%s.svg" width="%d" height="%d" alt="%s" loading="lazy" decoding="async">'
+            % (cls, a["id"], size, size, e(alt)))
+
+
+def status_badge(ctx, a):
+    s = ctx.site["statusCopy"][a["status"]]
+    return '<span class="status status--%s">%s</span>' % (e(a["status"]), e(s["label"]))
+
+
+def category_card(ctx, c, heading="h3"):
+    examples = []
+    for aid in c["_featured"]:
+        a = ctx.agents[aid]
+        examples.append(
+            '<li><a class="example" href="%s">%s<span class="example-name">%s</span></a></li>'
+            % (agent_url(a), agent_img(a, 44), e(a["name"])))
+    return """<article class="cat-card" id="cat-{id}">
+  <div class="cat-card-art">{img}</div>
+  <div class="cat-card-body">
+    <{h} class="cat-card-title"><a href="{url}">{name}</a></{h}>
+    <p class="cat-card-desc">{desc}</p>
+    <p class="examples-label" id="ex-{id}">Examples</p>
+    <ul class="examples" aria-labelledby="ex-{id}">{ex}</ul>
+    <p class="cat-card-more"><a href="{url}" aria-label="All agents in {name}">All agents in this category <span aria-hidden="true">&rarr;</span></a></p>
+  </div>
+</article>""".format(id=e(c["id"]), img=cat_img(c), h=heading, url=cat_url(c), name=e(c["name"]),
+                     desc=e(c["description"]), ex="".join(examples))
+
+
+def search_form(label_id, compact=False, value=""):
+    return """<form class="search-form{cls}" action="/search/" method="get" role="search">
+  <label for="{lid}">Search agents</label>
+  <div class="search-row">
+    <input id="{lid}" name="q" type="search" value="{val}" placeholder="Try invoices, meetings or contracts" autocomplete="off">
+    <button type="submit">Search</button>
+  </div>
+</form>""".format(cls=" search-form--compact" if compact else "", lid=e(label_id), val=e(value))
+
+
+def group_section(ctx, g, heading="h2", hide_heading=False):
+    cards = "".join(category_card(ctx, c, "h3") for c in ctx.group_cats(g["id"]))
+    hcls = "group-title visually-hidden-js" if hide_heading else "group-title"
+    return """<{h} class="{hcls}">{name}</{h}>
+<p class="group-intro muted">{intro}</p>
+<div class="cat-grid">{cards}</div>""".format(h=heading, hcls=hcls, name=e(g["name"]),
+                                               intro=e(GROUP_INTRO.get(g["id"], "")), cards=cards)
+
+
+# ------------------------------------------------------------------ pages
+
+def home(ctx):
+    s = ctx.site
+    h = s["hero"]
+    words = h["words"]
+    sizers = "".join('<span class="rotor-sizer">%s</span>' % e(w) for w in words + ["..."])
+    tabs = []
+    panels = []
+    for i, g in enumerate(ctx.catalog["groups"]):
+        anchor = GROUP_ANCHOR[g["id"]]
+        sel = i == 0
+        tabs.append(
+            '<button type="button" role="tab" id="tab-{a}" aria-controls="{a}" aria-selected="{s}" tabindex="{t}">'
+            '{n}<span class="tab-count">{c}</span></button>'.format(
+                a=anchor, s="true" if sel else "false", t="0" if sel else "-1", n=e(g["name"]),
+                c=len(ctx.group_cats(g["id"]))))
+        panels.append(
+            '<section class="tab-panel" id="{a}" role="tabpanel" aria-labelledby="tab-{a}" tabindex="0">{body}</section>'.format(
+                a=anchor, body=group_section(ctx, g, "h3", hide_heading=True)))
+    steps = "".join(
+        '<li class="step"><span class="step-num" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>'
+        % (i + 1, e(st["title"]), e(st["body"])) for i, st in enumerate(s["steps"]))
+    body = """
+<section class="hero wrap" aria-labelledby="hero-title">
+  <h1 class="hero-title" id="hero-title">
+    <span class="visually-hidden">{a11y}</span>
+    <span class="hero-visual" aria-hidden="true"><span class="hero-lead">{lead}</span> <span class="rotor" data-rotor data-words='{words}' data-static="{static}">{sizers}<span class="rotor-current is-word">{static}</span></span></span>
+  </h1>
+  <div class="hero-copy">
+    <p class="hero-sub">{sub}</p>
+    <p class="hero-body">{body}</p>
+    <div class="hero-actions">
+      <a class="button" href="#library">{cta}</a>
+      <a class="quiet-link" href="/how-it-works/">{cta2}</a>
+    </div>
+    <p class="hero-support muted">{support}</p>
+  </div>
+</section>
+
+<section class="catalog" id="library" aria-labelledby="catalog-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="catalog-title">{ch}</h2>
+      <p class="muted">{cb}</p>
+      {search}
+    </div>
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Browse the library">{tabs}</div>
+      {panels}
+    </div>
+  </div>
+</section>
+
+<section class="how wrap" id="how" aria-labelledby="how-title">
+  <h2 id="how-title">How it works</h2>
+  <p class="muted">{how_intro}</p>
+  <ol class="steps">{steps}</ol>
+  <p><a class="quiet-link" href="/how-it-works/">What a package contains, and what you will need</a></p>
+</section>
+
+<section class="statement wrap purpose-grid" aria-label="What matters">
+  <div><h2>{purpose_title}</h2><p>{purpose_body}</p></div>
+  <div><h2>{relationship_title}</h2><p>{relationship_body}</p></div>
+</section>
+""".format(a11y=e(h["accessibleHeading"]), lead=e(h["lead"]),
+           words=e(json.dumps(words)), static=e(h["staticWord"]), sizers=sizers,
+           sub=e(h["subheading"]), body=e(h["body"]), cta=e(h["primaryCta"]), cta2=e(h["secondaryCta"]),
+           support=e(h["supporting"]), ch=e(s["catalogIntro"]["heading"]), cb=e(s["catalogIntro"]["body"]),
+           search=search_form("home-search", compact=True), tabs="".join(tabs), panels="".join(panels),
+           steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
+           relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
+    return page(ctx, path="/", title=ctx.site["brand"],
+                description="Less admin. More time for what matters. Explore AI agent packages in development for small businesses and independent professionals.",
+                body=body, page_class="page-home")
+
+
+def library(ctx):
+    nav = "".join('<li><a href="#%s">%s</a></li>' % (GROUP_ANCHOR[g["id"]], e(g["name"]))
+                  for g in ctx.catalog["groups"])
+    sections = "".join(
+        '<section class="library-group" id="%s" aria-labelledby="h-%s">%s</section>' % (
+            GROUP_ANCHOR[g["id"]], GROUP_ANCHOR[g["id"]],
+            group_section(ctx, g, "h2").replace('<h2 class="group-title">', '<h2 class="group-title" id="h-%s">' % GROUP_ANCHOR[g["id"]], 1))
+        for g in ctx.catalog["groups"])
+    n_agents = len(ctx.agents)
+    body = """
+<div class="wrap page-head">
+  <h1>The library</h1>
+  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Every agent is in development; descriptions show what each workflow is designed to do.</p>
+  {search}
+  <nav class="jump" aria-label="Browse by"><ul>{nav}</ul></nav>
+</div>
+<div class="wrap">{sections}</div>
+""".format(n_cat=len(ctx.cats), n_ag=n_agents, search=search_form("library-search"), nav=nav, sections=sections)
+    return page(ctx, path="/library/", title="The library",
+                description="Browse every proposed Time for Important agent by department, by type of business or by everyday work.",
+                body=body, crumbs=[("Home", "/"), ("The library", None)], page_class="page-library")
+
+
+def how_it_works(ctx):
+    s = ctx.site
+    steps = "".join(
+        '<li class="step"><span class="step-num" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>'
+        % (i + 1, e(st["title"]), e(st["body"])) for i, st in enumerate(s["steps"]))
+    setup = "".join("<li>%s</li>" % e(x) for x in s["setupSteps"])
+    comps = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(c["name"]), e(c["body"])) for c in s["packageComponents"])
+    princ = "".join("<li><h3>%s</h3><p>%s</p></li>" % (e(p["title"]), e(p["body"])) for p in s["principles"])
+    body = """
+<div class="wrap page-head">
+  <h1>How it works</h1>
+  <p class="lede">{how_lead}</p>
+  <p>{how_body}</p>
+</div>
+<section class="wrap how" aria-labelledby="workflow-steps">
+  <h2 id="workflow-steps" class="visually-hidden">The intended workflow</h2>
+  <p class="muted">{how_intro}</p>
+  <ol class="steps">{steps}</ol>
+</section>
+<div class="wrap prose-grid">
+  <section aria-labelledby="setup-h">
+    <h2 id="setup-h">{setup_heading}</h2>
+    <p class="muted">{setup_intro}</p>
+    <ol class="numbered">{setup}</ol>
+  </section>
+  <section aria-labelledby="pkg-h">
+    <h2 id="pkg-h">What a package contains</h2>
+    <p class="muted">A single ZIP file. Each package includes what its workflow needs from this list.</p>
+    <dl class="components">{comps}</dl>
+  </section>
+  <section aria-labelledby="need-h">
+    <h2 id="need-h">What you will need</h2>
+    <p>An AI assistant you already use, and accounts for the tools the workflow touches, such as email, calendar, documents or a spreadsheet. Some workflows also need features that not every AI chat app offers: connectors to other tools, memory that persists between conversations, or the ability to run on a schedule.</p>
+    <p>Each package will state its requirements and the permissions it asks for. We will only list an AI app as compatible once we have tested the package with it.</p>
+  </section>
+  <section aria-labelledby="prin-h">
+    <h2 id="prin-h">Where people stay in charge</h2>
+    <ul class="principles">{princ}</ul>
+  </section>
+  <section aria-labelledby="measurement-h">
+    <h2 id="measurement-h">{measurement_title}</h2>
+    <p>{measurement_body}</p>
+  </section>
+  <section aria-labelledby="status-h">
+    <h2 id="status-h">Where the library is today</h2>
+    <p>The agents in the library are proposed workflows: we describe what each one is designed to do, but none has a downloadable package yet. When a package is complete, its page will show a download button, the files it contains, its requirements and the AI apps it has been tested with.</p>
+    <p><a class="button" href="/library/">Explore the agents</a></p>
+  </section>
+</div>
+""".format(steps=steps, setup=setup, comps=comps, princ=princ, how_lead=e(s["howLead"]), how_body=e(s["howBody"]),
+           how_intro=e(s["howIntro"]), setup_heading=e(s["setupHeading"]), setup_intro=e(s["setupIntro"]),
+           measurement_title=e(s["measurement"]["title"]), measurement_body=e(s["measurement"]["body"]))
+    return page(ctx, path="/how-it-works/", title="How it works",
+                description="How Time for Important agent packages are designed to work: find a workflow, give the package to your AI, and make it yours with your own tools and review.",
+                body=body, crumbs=[("Home", "/"), ("How it works", None)], page_class="page-how")
+
+
+def category(ctx, c):
+    g = ctx.groups[c["group"]]
+    rows = []
+    for aid in c["_members"]:
+        a = ctx.agents[aid]
+        rows.append("""<li class="agent-row">
+  {img}
+  <div class="agent-row-body">
+    <h2 class="agent-row-title"><a href="{url}">{name}</a></h2>
+    <p>{summary}</p>
+  </div>
+  {badge}
+</li>""".format(img=agent_img(a, 56), url=agent_url(a), name=e(a["name"]), summary=e(a["summary"]),
+                badge=status_badge(ctx, a)))
+    siblings = "".join(
+        '<li><a href="%s"%s>%s</a></li>' % (cat_url(o), ' aria-current="page"' if o["id"] == c["id"] else "", e(o["name"]))
+        for o in ctx.group_cats(c["group"]))
+    n = len(c["_members"])
+    body = """
+<div class="wrap cat-head">
+  <div class="cat-head-art">{img}</div>
+  <div>
+    <p class="eyebrow">{group}</p>
+    <h1>{name}</h1>
+    <p class="lede">{desc}</p>
+    <p class="muted small">{n} proposed {agents} &middot; all in development</p>
+  </div>
+</div>
+<div class="wrap">
+  <ul class="agent-list">{rows}</ul>
+  <nav class="siblings" aria-label="Other categories in {group}">
+    <h2 class="small-heading">Other categories: {group}</h2>
+    <ul>{siblings}</ul>
+  </nav>
+</div>
+""".format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
+           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", rows="".join(rows), siblings=siblings)
+    crumbs = [("Home", "/"), ("The library", "/library/"), (g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]), (c["name"], None)]
+    return page(ctx, path=cat_url(c), title="%s agents" % c["name"],
+                description="%s Proposed AI agent workflows for %s, in development." % (c["description"], c["name"].lower() if c["group"] != "businesses" else c["name"]),
+                body=body, crumbs=crumbs, page_class="page-category")
+
+
+def _list(items, cls="plain-list"):
+    return '<ul class="%s">%s</ul>' % (cls, "".join("<li>%s</li>" % e(x) for x in items))
+
+
+def agent(ctx, a):
+    d = ctx.details[a["id"]]
+    s = ctx.site
+    st = s["statusCopy"][a["status"]]
+    primary = ctx.cats[a["_categories"][0]]
+    g = ctx.groups[primary["group"]]
+    pkg = a.get("package")
+
+    if pkg:
+        size_kb = max(1, round(pkg["_size"] / 1024))
+        files = _list([pkg["startFile"]] + pkg["includedFiles"], "file-list")
+        compat = a.get("verifiedCompatibility") or []
+        compat_html = (_list(["%s (tested %s)%s" % (v["app"], v["testedOn"], (" — " + v["notes"]) if v.get("notes") else "") for v in compat])
+                       if compat else "<p>Not yet tested with a specific AI app.</p>")
+        action = """<a class="button button--block" href="{url}" download>{label}</a>
+<p class="small muted">{fn} &middot; version {ver} &middot; {kb} KB</p>""".format(
+            url=e(pkg["_url"]), label=e(st["action"]), fn=e(pkg["_filename"]), ver=e(pkg["version"]), kb=size_kb)
+        launch = """<div class="launch">
+  <p class="small-heading" id="launch-h">Launch instruction</p>
+  <pre id="launch-text" aria-labelledby="launch-h">{text}</pre>
+  <button type="button" class="button button--quiet" data-copy="#launch-text">Copy instruction</button>
+  <span class="copy-status small muted" role="status" aria-live="polite"></span>
+</div>""".format(text=e(pkg["launchInstruction"]))
+        facts = [("Version", pkg["version"]), ("Required tools", ", ".join(pkg["requiredTools"]))]
+        contents = "<h3>Files in this package</h3>%s<p class='small muted'>SHA-256: <code>%s</code></p>" % (files, e(pkg["_sha256"]))
+    else:
+        action = '<p class="action-unavailable">%s</p>' % e(st["action"])
+        launch = ""
+        compat_html = "<p>Not yet tested with any AI app. Compatibility will only be listed after a real package has been tested.</p>"
+        facts = [("Package", "Not yet released"), ("Version", "None yet")]
+        comps = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(c["name"]), e(c["body"])) for c in s["packageComponents"])
+        contents = "<p>The package is not built yet. When it is, it is planned as a single ZIP containing the parts below that this workflow needs.</p><dl class=\"components components--compact\">%s</dl>" % comps
+
+    facts_html = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(k), e(v)) for k, v in
+                         [("Status", st["label"]), ("Intended rhythm", d["cadence"])] + facts)
+
+    related = "".join(
+        '<li><a class="related-cat" href="%s">%s<span>%s</span></a></li>' % (cat_url(ctx.cats[cid]), cat_img(ctx.cats[cid], 56, "cat-art cat-art--sm"), e(ctx.cats[cid]["name"]))
+        for cid in a["_categories"])
+    more = [ctx.agents[x] for x in primary["_members"] if x != a["id"]]
+    more_html = "".join(
+        '<li><a class="example" href="%s">%s<span class="example-name">%s</span></a></li>' % (agent_url(m), agent_img(m, 44), e(m["name"]))
+        for m in more)
+    setup = "".join("<li>%s</li>" % e(x) for x in s["setupSteps"])
+
+    body = """
+<article class="wrap agent-page">
+  <header class="agent-head">
+    {icon}
+    <div>
+      <p class="eyebrow"><a href="{purl}">{pname}</a></p>
+      <h1>{name}</h1>
+      <p class="lede">{summary}</p>
+    </div>
+  </header>
+
+  <div class="agent-layout">
+    <div class="agent-main">
+      <section aria-labelledby="wf-h">
+        <h2 id="wf-h">How the workflow runs</h2>
+        <p class="muted small">Intended design{dev_note}.</p>
+        <ol class="numbered">{workflow}</ol>
+      </section>
+
+      <div class="io">
+        <section aria-labelledby="in-h"><h2 id="in-h">What you provide</h2>{inputs}</section>
+        <section aria-labelledby="out-h"><h2 id="out-h">What you get</h2>{outputs}</section>
+      </div>
+
+      <section aria-labelledby="rev-h" class="review">
+        <h2 id="rev-h">Where a person decides</h2>
+        {review}
+      </section>
+
+      <section aria-labelledby="det-h" class="details-group">
+        <h2 id="det-h">Package details</h2>
+        <details>
+          <summary>Setup steps</summary>
+          <ol class="numbered">{setup}</ol>
+        </details>
+        <details>
+          <summary>Review the first result</summary>
+          <p>{first_check}</p>
+        </details>
+        <details>
+          <summary>Included components</summary>
+          {contents}
+        </details>
+        <details>
+          <summary>Connections it would need</summary>
+          {connections}
+          <p class="small muted">Connections use your own accounts. Each package will state the minimum permissions it asks for.</p>
+        </details>
+        <details>
+          <summary>Compatibility</summary>
+          {compat}
+          <p class="small muted">Some AI chat apps cannot use connectors, keep memory between conversations or run on a schedule. This workflow may need those features.</p>
+        </details>
+      </section>
+    </div>
+
+    <aside class="agent-aside" aria-labelledby="avail-h">
+      <div class="availability">
+        <h2 id="avail-h" class="small-heading">Availability</h2>
+        {badge}
+        {action}
+        <p class="small">{status_body}</p>
+        <dl class="facts">{facts}</dl>
+        {launch}
+      </div>
+      <div class="aside-block">
+        <h2 class="small-heading">Related categories</h2>
+        <ul class="related">{related}</ul>
+      </div>
+    </aside>
+  </div>
+
+  <nav class="more" aria-labelledby="more-h">
+    <h2 id="more-h" class="small-heading">More in {pname}</h2>
+    <ul class="examples examples--row">{more}</ul>
+  </nav>
+</article>
+""".format(icon=agent_img(a, 112, "agent-icon agent-icon--lg", "Illustration of %s" % a["iconObject"]),
+           purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
+           dev_note="; not yet implemented as a package" if not pkg else "",
+           workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
+           inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),
+           setup=setup, first_check=e(s["firstResultCheck"]), contents=contents, connections=_list(d["connections"]), compat=compat_html,
+           badge=status_badge(ctx, a), action=action, status_body=e(st["body"]), facts=facts_html,
+           launch=launch, related=related, more=more_html)
+    crumbs = [("Home", "/"), ("The library", "/library/"), (g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]),
+              (primary["name"], cat_url(primary)), (a["name"], None)]
+    desc = "%s %s agent for small businesses — in development." % (a["summary"], a["name"])
+    return page(ctx, path=agent_url(a), title="%s agent" % a["name"], description=desc, body=body,
+                crumbs=crumbs, page_class="page-agent")
+
+
+def search_index(ctx):
+    idx = []
+    for a in ctx.agents.values():
+        cats = [ctx.cats[c] for c in a["_categories"]]
+        idx.append({
+            "name": a["name"],
+            "summary": a["summary"],
+            "url": agent_url(a),
+            "icon": "/assets/art/agents/%s.svg" % a["id"],
+            "status": ctx.site["statusCopy"][a["status"]]["label"],
+            "categories": [c["name"] for c in cats],
+            "groups": sorted({ctx.groups[c["group"]]["name"] for c in cats}),
+        })
+    for c in ctx.cats.values():
+        idx.append({"type": "category", "name": c["name"], "summary": c["description"], "url": cat_url(c),
+                    "icon": "/assets/art/categories/%s.svg" % c["id"], "categories": [], "groups": [ctx.groups[c["group"]]["name"]]})
+    return json.dumps(idx, ensure_ascii=False).replace("</", "<\\/")
+
+
+def search(ctx):
+    body = """
+<div class="wrap page-head">
+  <h1>Search the library</h1>
+  <p class="lede">Search agents by name, what they do or the category they belong to.</p>
+  {form}
+  <p class="search-status muted" id="search-status" role="status" aria-live="polite"></p>
+</div>
+<div class="wrap">
+  <ul class="agent-list" id="search-results" aria-labelledby="search-status"></ul>
+  <div class="empty-state" id="search-empty" hidden>
+    <p class="empty-title">Nothing in the library matches that yet.</p>
+    <p class="muted">Try a job rather than a tool, such as <a href="/search/?q=invoices">invoices</a>, <a href="/search/?q=meeting">meeting</a> or <a href="/search/?q=contract">contract</a>, or <a href="/library/">browse the whole library</a>.</p>
+  </div>
+  <noscript><p>Search needs JavaScript. You can <a href="/library/">browse the whole library</a> instead.</p></noscript>
+</div>
+<script type="application/json" id="search-index">{idx}</script>
+""".format(form=search_form("search-q"), idx=search_index(ctx))
+    return page(ctx, path="/search/", title="Search the library",
+                description="Search Time for Important's library of proposed AI agent workflows by name, task or category.",
+                body=body, crumbs=[("Home", "/"), ("Search", None)], page_class="page-search")
+
+
+def not_found(ctx):
+    body = """
+<div class="wrap page-head">
+  <h1>This page is not on the shelf</h1>
+  <p class="lede">The address may have changed, or the page may not exist yet.</p>
+  <p><a class="button" href="/library/">Browse the library</a> <a class="quiet-link" href="/">Go to the home page</a></p>
+</div>
+"""
+    return page(ctx, path="/404.html", title="Page not found", description="The page could not be found.", body=body,
+                page_class="page-404")

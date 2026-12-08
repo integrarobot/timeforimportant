@@ -1,0 +1,136 @@
+{
+  "brand": "Time for Important",
+  "baseUrl": "https://timeforimportant.com",
+  "defaultDescription": "AI agent packages in development for small businesses and independent professionals. Guided setup for defined workflows, using your own AI, tools and business rules.",
+  "hero": {
+    "lead": "time for important",
+    "words": [
+      "clients",
+      "people",
+      "things",
+      "work",
+      "questions",
+      "decisions",
+      "choices"
+    ],
+    "staticWord": "things",
+    "accessibleHeading": "Time for important things: clients, people, work and decisions",
+    "subheading": "Less admin. More time for what matters.",
+    "body": "We’re building a library of AI agent packages for small businesses and independent professionals. Each package is designed to guide your own AI through setting up a specific workflow, using your tools and the way your business works.",
+    "primaryCta": "Explore the library",
+    "secondaryCta": "How it works",
+    "supporting": "Make time for your clients, your people and your next decision."
+  },
+  "catalogIntro": {
+    "heading": "Start with one job you want off your desk.",
+    "body": "One library, three ways in: by department, business type or everyday need. Explore the workflows in development. Downloadable packages are not available yet."
+  },
+  "steps": [
+    {
+      "title": "Choose a workflow.",
+      "body": "Find a specific job by department, business type or everyday need."
+    },
+    {
+      "title": "Give the package to your AI.",
+      "body": "Follow a guided setup using the information your business already has."
+    },
+    {
+      "title": "Make it yours.",
+      "body": "Confirm your rules, connect the required tools and agree where a person reviews the work."
+    },
+    {
+      "title": "Check the first result.",
+      "body": "Test the workflow before making it part of your routine."
+    }
+  ],
+  "setupSteps": [
+    "Once a package is released, give it to a supported AI environment and open its start file.",
+    "Your AI checks which files, memory, connectors and scheduling capabilities are available.",
+    "It uses the business information you provide and asks only for missing or conflicting details.",
+    "Confirm your rules, connect the required tools and agree the handoffs and responsibilities.",
+    "Review a first result against its sources and check that it reaches the right place.",
+    "Decide whether the workflow is ready for your routine. Recurring runs depend on the package and environment being tested for them."
+  ],
+  "packageComponents": [
+    {
+      "name": "Start file",
+      "body": "The instruction you give your AI to begin the guided setup."
+    },
+    {
+      "name": "Workflow instructions",
+      "body": "What the agent does, step by step, and where it stops for a person."
+    },
+    {
+      "name": "Configuration",
+      "body": "The questions and settings that adapt the workflow to your business."
+    },
+    {
+      "name": "Memory structure",
+      "body": "Where your preferences, rules and context are kept between runs."
+    },
+    {
+      "name": "Skills",
+      "body": "Reusable task instructions the workflow relies on."
+    },
+    {
+      "name": "Connector setup",
+      "body": "Which tools to connect and the minimum permissions to grant."
+    },
+    {
+      "name": "Scheduling and runtime guidance",
+      "body": "How to repeat the workflow where your environment allows it."
+    },
+    {
+      "name": "Examples and checks",
+      "body": "Sample inputs and a checklist for reviewing the first result."
+    }
+  ],
+  "principles": [
+    {
+      "title": "Automate the admin behind the relationship. Keep the relationship human.",
+      "body": "AI gathers the information and prepares the work. You listen, decide and respond."
+    },
+    {
+      "title": "Clear work. Clear handoffs. Clear responsibility.",
+      "body": "Each workflow defines the job, the output, the person responsible and the points that need human review."
+    },
+    {
+      "title": "Review the first result before you rely on the workflow.",
+      "body": "Check the output against its sources, confirm the handoff and decide whether the workflow is ready for your routine."
+    },
+    {
+      "title": "Compatibility you can check.",
+      "body": "Each released package will list the AI environment, tools and capabilities it has been tested with."
+    }
+  ],
+  "statusCopy": {
+    "in-development": {
+      "label": "In development",
+      "action": "Package in development",
+      "body": "This agent is a proposed workflow. There is no downloadable package yet, and it has not been tested with any AI app. This page describes what it is designed to do."
+    },
+    "available": {
+      "label": "Available",
+      "action": "Download package",
+      "body": "This package is complete and ready to download."
+    }
+  },
+  "purpose": {
+    "title": "The urgent should not decide your whole day.",
+    "body": "Repetitive admin pulls you away from clients, your team and the decisions that move your business forward. Time for Important is being built to help you take that work off your desk, one workflow at a time."
+  },
+  "relationships": {
+    "title": "Your client relationships stay human.",
+    "body": "AI gathers the information and prepares the work. You listen, decide and respond."
+  },
+  "howIntro": "How each package is designed to work once it is released.",
+  "howLead": "Your AI. Configured for your business.",
+  "howBody": "Each package brings together instructions and resources for one defined job. Copy-and-paste is the starting point. A guided setup adapts the workflow to your business context, criteria, documents and tools.",
+  "setupHeading": "A guided setup, built around your business.",
+  "setupIntro": "The setup is designed to use information your business already has and ask only for what is missing or needs clarification.",
+  "firstResultCheck": "Review the first result before you rely on the workflow. Compare it with the source material, check that the handoff works and agree who reviews exceptions.",
+  "measurement": {
+    "title": "How we will measure usefulness",
+    "body": "We will look at manual work removed, net human time recovered and the total cost of a correct result, including setup, review, corrections and maintenance."
+  }
+}

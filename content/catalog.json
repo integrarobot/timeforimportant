@@ -1,0 +1,1627 @@
+{
+  "brand": "Time for Important",
+  "language": "en",
+  "domain": "timeforimportant.com",
+  "contentStatus": "Editorial seed: proposed workflows, not implemented packages",
+  "groups": [
+    {
+      "id": "departments",
+      "name": "By department"
+    },
+    {
+      "id": "businesses",
+      "name": "By business"
+    },
+    {
+      "id": "topics",
+      "name": "Everyday work"
+    }
+  ],
+  "categories": [
+    {
+      "id": "management",
+      "group": "departments",
+      "name": "Management",
+      "description": "Make room for direction, priorities and the people you lead.",
+      "iconObject": "antique compass",
+      "agentIds": [
+        "okr",
+        "weekly-business-review",
+        "decision-brief"
+      ],
+      "art": {
+        "object": "antique-compass"
+      }
+    },
+    {
+      "id": "people-hr",
+      "group": "departments",
+      "name": "People & HR",
+      "description": "Spend less time coordinating people processes and more time supporting your team.",
+      "iconObject": "three people forming a team",
+      "agentIds": [
+        "performance-reviews",
+        "variable-pay-goals",
+        "onboarding-checklist"
+      ],
+      "art": {
+        "object": "people-team"
+      }
+    },
+    {
+      "id": "marketing",
+      "group": "departments",
+      "name": "Marketing",
+      "description": "Keep campaigns moving without letting coordination take over.",
+      "iconObject": "vintage megaphone",
+      "agentIds": [
+        "content-calendar",
+        "campaign-brief",
+        "brand-consistency-review"
+      ],
+      "art": {
+        "object": "megaphone"
+      }
+    },
+    {
+      "id": "sales",
+      "group": "departments",
+      "name": "Sales",
+      "description": "Keep the administrative side of selling ready for the next conversation.",
+      "iconObject": "rotary telephone",
+      "agentIds": [
+        "proposal-builder",
+        "pipeline-review",
+        "follow-up-drafts"
+      ],
+      "art": {
+        "object": "rotary-telephone"
+      }
+    },
+    {
+      "id": "finance-accounting",
+      "group": "departments",
+      "name": "Finance & Accounting",
+      "description": "Bring order to invoices, expenses and the numbers behind the business.",
+      "iconObject": "antique adding machine",
+      "agentIds": [
+        "invoice-intake",
+        "expense-review",
+        "cash-flow-brief"
+      ],
+      "art": {
+        "object": "adding-machine"
+      }
+    },
+    {
+      "id": "operations",
+      "group": "departments",
+      "name": "Operations",
+      "description": "Keep everyday work moving with fewer handoffs and missing details.",
+      "iconObject": "interlocking brass gears",
+      "agentIds": [
+        "work-order-intake",
+        "supplier-comparison",
+        "shift-planner"
+      ],
+      "art": {
+        "object": "gears"
+      }
+    },
+    {
+      "id": "quality-compliance",
+      "group": "departments",
+      "name": "Quality & Compliance",
+      "description": "Keep evidence, issues and follow-through in order.",
+      "iconObject": "vintage magnifying glass",
+      "agentIds": [
+        "nonconformity-log",
+        "audit-readiness",
+        "corrective-action-tracker"
+      ],
+      "art": {
+        "object": "magnifying-glass"
+      }
+    },
+    {
+      "id": "research-development",
+      "group": "departments",
+      "name": "Research & Development",
+      "description": "Give experiments and new ideas a clearer paper trail.",
+      "iconObject": "laboratory flask",
+      "agentIds": [
+        "research-digest",
+        "experiment-log",
+        "idea-triage"
+      ],
+      "art": {
+        "object": "flask"
+      }
+    },
+    {
+      "id": "legal",
+      "group": "departments",
+      "name": "Legal",
+      "description": "Organise legal administration so qualified people can focus their judgement.",
+      "iconObject": "brass balance scales",
+      "agentIds": [
+        "contract-intake",
+        "obligations-calendar",
+        "clause-comparison"
+      ],
+      "art": {
+        "object": "balance-scales"
+      }
+    },
+    {
+      "id": "it",
+      "group": "departments",
+      "name": "IT",
+      "description": "Reduce the coordination burden around access, software and internal requests.",
+      "iconObject": "early desktop computer",
+      "agentIds": [
+        "access-request-intake",
+        "software-renewal-review",
+        "it-request-triage"
+      ],
+      "art": {
+        "object": "desktop-computer"
+      }
+    },
+    {
+      "id": "accounting-tax-advisory",
+      "group": "businesses",
+      "name": "Accounting & Tax Advisory",
+      "description": "Keep client records and recurring preparation work organised.",
+      "iconObject": "stack of ledgers",
+      "agentIds": [
+        "client-document-checklist",
+        "monthly-close-pack",
+        "filing-preparation-tracker"
+      ],
+      "art": {
+        "object": "stack-of-ledgers"
+      }
+    },
+    {
+      "id": "audit-firms",
+      "group": "businesses",
+      "name": "Audit Firms",
+      "description": "Coordinate requests and working papers without losing the trail.",
+      "iconObject": "magnifier over ledger",
+      "agentIds": [
+        "evidence-request-tracker",
+        "working-paper-index",
+        "review-notes-tracker"
+      ],
+      "art": {
+        "object": "magnifier-over-ledger"
+      }
+    },
+    {
+      "id": "notary-offices",
+      "group": "businesses",
+      "name": "Notary Offices",
+      "description": "Organise the preparation around each appointment and document file.",
+      "iconObject": "embossing seal",
+      "agentIds": [
+        "deed-file-checklist",
+        "appointment-preparation",
+        "registry-follow-up"
+      ],
+      "art": {
+        "object": "embossing-seal"
+      }
+    },
+    {
+      "id": "valuation-firms",
+      "group": "businesses",
+      "name": "Valuation Firms",
+      "description": "Bring documents, visits and case administration into one clear workflow.",
+      "iconObject": "architectural ruler and house",
+      "agentIds": [
+        "valuation-file-intake",
+        "missing-document-review",
+        "inspection-preparation"
+      ],
+      "art": {
+        "object": "ruler-and-house"
+      }
+    },
+    {
+      "id": "insurance-brokerages",
+      "group": "businesses",
+      "name": "Insurance Brokerages",
+      "description": "Keep policy administration ready for a broker's judgement.",
+      "iconObject": "vintage umbrella",
+      "agentIds": [
+        "policy-renewal-brief",
+        "claims-document-checklist",
+        "quote-comparison"
+      ],
+      "art": {
+        "object": "open-umbrella"
+      }
+    },
+    {
+      "id": "law-firms",
+      "group": "businesses",
+      "name": "Law Firms",
+      "description": "Give lawyers better organised files and fewer administrative loose ends.",
+      "iconObject": "leather legal briefcase",
+      "agentIds": [
+        "matter-intake",
+        "case-chronology",
+        "deadline-register"
+      ],
+      "art": {
+        "object": "briefcase"
+      }
+    },
+    {
+      "id": "property-management",
+      "group": "businesses",
+      "name": "Property Management",
+      "description": "Coordinate the records and recurring work behind property portfolios.",
+      "iconObject": "ring of antique keys",
+      "agentIds": [
+        "maintenance-request-intake",
+        "meeting-minutes-pack",
+        "supplier-invoice-register"
+      ],
+      "art": {
+        "object": "ring-of-keys"
+      }
+    },
+    {
+      "id": "architecture-engineering",
+      "group": "businesses",
+      "name": "Architecture & Engineering",
+      "description": "Keep technical projects moving through clearer document coordination.",
+      "iconObject": "drafting compass",
+      "agentIds": [
+        "project-document-register",
+        "permit-checklist",
+        "design-change-log"
+      ],
+      "art": {
+        "object": "drafting-compass"
+      }
+    },
+    {
+      "id": "construction-companies",
+      "group": "businesses",
+      "name": "Construction Companies",
+      "description": "Bring site records, offers and subcontractor paperwork into order.",
+      "iconObject": "vintage hard hat",
+      "agentIds": [
+        "site-report-draft",
+        "subcontractor-document-tracker",
+        "tender-pack-checklist"
+      ],
+      "art": {
+        "object": "hard-hat"
+      }
+    },
+    {
+      "id": "logistics-freight",
+      "group": "businesses",
+      "name": "Logistics & Freight",
+      "description": "Make shipment paperwork easier to prepare and trace.",
+      "iconObject": "vintage delivery truck",
+      "agentIds": [
+        "shipment-document-checklist",
+        "delivery-exception-brief",
+        "freight-invoice-check"
+      ],
+      "art": {
+        "object": "delivery-truck"
+      }
+    },
+    {
+      "id": "productivity",
+      "group": "topics",
+      "name": "Productivity",
+      "description": "Recover attention from the small jobs that fill the day.",
+      "iconObject": "mechanical kitchen timer",
+      "agentIds": [
+        "inbox-zero",
+        "daily-focus",
+        "task-capture"
+      ],
+      "art": {
+        "object": "kitchen-timer"
+      }
+    },
+    {
+      "id": "meetings-follow-ups",
+      "group": "topics",
+      "name": "Meetings & Follow-ups",
+      "description": "Make the work before and after a meeting easier to finish.",
+      "iconObject": "vintage alarm clock",
+      "agentIds": [
+        "meeting-prep",
+        "minutes-actions",
+        "action-follow-through"
+      ],
+      "art": {
+        "object": "alarm-clock"
+      }
+    },
+    {
+      "id": "documents-knowledge",
+      "group": "topics",
+      "name": "Documents & Knowledge",
+      "description": "Find what the business already knows and keep it useful.",
+      "iconObject": "antique bookcase",
+      "agentIds": [
+        "document-tidy-up",
+        "knowledge-index",
+        "procedure-builder"
+      ],
+      "art": {
+        "object": "bookcase"
+      }
+    },
+    {
+      "id": "decisions-priorities",
+      "group": "topics",
+      "name": "Decisions & Priorities",
+      "description": "Make important choices with the evidence in view.",
+      "iconObject": "brass crossroads sign",
+      "agentIds": [
+        "options-comparison",
+        "priority-sorter",
+        "decision-record"
+      ],
+      "art": {
+        "object": "crossroads-sign"
+      }
+    },
+    {
+      "id": "planning-coordination",
+      "group": "topics",
+      "name": "Planning & Coordination",
+      "description": "Keep commitments, dependencies and handoffs visible.",
+      "iconObject": "folding map",
+      "agentIds": [
+        "project-kick-off",
+        "handoff-pack",
+        "milestone-check-in"
+      ],
+      "art": {
+        "object": "folding-map"
+      }
+    },
+    {
+      "id": "data-reporting",
+      "group": "topics",
+      "name": "Data & Reporting",
+      "description": "Turn recurring reporting into a clearer, more repeatable routine.",
+      "iconObject": "vintage barograph",
+      "agentIds": [
+        "weekly-numbers",
+        "spreadsheet-quality-check",
+        "report-assembly"
+      ],
+      "art": {
+        "object": "barograph"
+      }
+    }
+  ],
+  "agents": [
+    {
+      "id": "okr",
+      "name": "OKR",
+      "summary": "Set clear objectives and bring the evidence to your next OKR review.",
+      "iconObject": "target with arrow",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "target-arrow"
+      }
+    },
+    {
+      "id": "weekly-business-review",
+      "name": "Weekly Business Review",
+      "summary": "Prepare a concise weekly review from the information your team already has.",
+      "iconObject": "open ledger",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-ledger"
+      }
+    },
+    {
+      "id": "decision-brief",
+      "name": "Decision Brief",
+      "summary": "Bring the evidence, options and open questions together before a decision.",
+      "iconObject": "balance scales",
+      "categoryIds": [
+        "management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "options": {
+          "tilt": -10,
+          "left_item": "paper"
+        }
+      }
+    },
+    {
+      "id": "performance-reviews",
+      "name": "Performance Reviews",
+      "summary": "Prepare the evidence for a better performance conversation.",
+      "iconObject": "notebook with spectacles",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "notebook-spectacles"
+      }
+    },
+    {
+      "id": "variable-pay-goals",
+      "name": "Variable Pay Goals",
+      "summary": "Prepare measurable incentive goals and calculation scenarios for human approval.",
+      "iconObject": "mechanical abacus",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "abacus"
+      }
+    },
+    {
+      "id": "onboarding-checklist",
+      "name": "Onboarding Checklist",
+      "summary": "Coordinate the documents, tasks and reminders a new colleague needs.",
+      "iconObject": "key on a tag",
+      "categoryIds": [
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "key-tag"
+      }
+    },
+    {
+      "id": "content-calendar",
+      "name": "Content Calendar",
+      "summary": "Turn agreed themes into a practical publishing schedule.",
+      "iconObject": "desk calendar",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-calendar"
+      }
+    },
+    {
+      "id": "campaign-brief",
+      "name": "Campaign Brief",
+      "summary": "Gather the audience, objective, assets and approvals for a campaign.",
+      "iconObject": "artist paintbrush",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paintbrush"
+      }
+    },
+    {
+      "id": "brand-consistency-review",
+      "name": "Brand Consistency Review",
+      "summary": "Flag inconsistencies in copy and materials against your brand guide.",
+      "iconObject": "ink stamp",
+      "categoryIds": [
+        "marketing"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ink-stamp"
+      }
+    },
+    {
+      "id": "proposal-builder",
+      "name": "Proposal Builder",
+      "summary": "Prepare a proposal draft from agreed scope, terms and source material.",
+      "iconObject": "fountain pen",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "fountain-pen"
+      }
+    },
+    {
+      "id": "pipeline-review",
+      "name": "Pipeline Review",
+      "summary": "Summarise open opportunities, missing information and next steps.",
+      "iconObject": "brass telescope",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "telescope"
+      }
+    },
+    {
+      "id": "follow-up-drafts",
+      "name": "Follow-up Drafts",
+      "summary": "Prepare timely follow-up notes for a salesperson to review and send.",
+      "iconObject": "sealed envelope",
+      "categoryIds": [
+        "sales"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "sealed-envelope"
+      }
+    },
+    {
+      "id": "invoice-intake",
+      "name": "Invoice Intake",
+      "summary": "Organise incoming invoices and flag missing fields or duplicates.",
+      "iconObject": "paper invoice",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "paper-invoice"
+      }
+    },
+    {
+      "id": "expense-review",
+      "name": "Expense Review",
+      "summary": "Compare expense submissions with company rules for review.",
+      "iconObject": "leather receipt wallet",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "receipt-wallet"
+      }
+    },
+    {
+      "id": "cash-flow-brief",
+      "name": "Cash Flow Brief",
+      "summary": "Prepare a short cash outlook from your approved financial records.",
+      "iconObject": "glass hourglass",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass"
+      }
+    },
+    {
+      "id": "work-order-intake",
+      "name": "Work Order Intake",
+      "summary": "Convert incoming requests into structured work orders for review.",
+      "iconObject": "workbench clipboard",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard"
+      }
+    },
+    {
+      "id": "supplier-comparison",
+      "name": "Supplier Comparison",
+      "summary": "Compare supplier offers against your operational requirements.",
+      "iconObject": "shipping crate",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "options": {
+          "pair": true
+        }
+      }
+    },
+    {
+      "id": "shift-planner",
+      "name": "Shift Planner",
+      "summary": "Draft a staffing rota against availability and coverage rules.",
+      "iconObject": "pocket watch",
+      "categoryIds": [
+        "operations"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-watch"
+      }
+    },
+    {
+      "id": "nonconformity-log",
+      "name": "Nonconformity Log",
+      "summary": "Record quality issues with evidence, owners and proposed next steps.",
+      "iconObject": "inspection magnifier",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "inspection-magnifier"
+      }
+    },
+    {
+      "id": "audit-readiness",
+      "name": "Audit Readiness",
+      "summary": "Organise existing audit evidence and identify missing records.",
+      "iconObject": "ring binder",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ring-binder"
+      }
+    },
+    {
+      "id": "corrective-action-tracker",
+      "name": "Corrective Action Tracker",
+      "summary": "Track agreed actions, due dates and closure evidence.",
+      "iconObject": "spanner with tag",
+      "categoryIds": [
+        "quality-compliance"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "spanner-tag"
+      }
+    },
+    {
+      "id": "research-digest",
+      "name": "Research Digest",
+      "summary": "Summarise relevant research with sources and unresolved questions.",
+      "iconObject": "open scientific book",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "scientific-book"
+      }
+    },
+    {
+      "id": "experiment-log",
+      "name": "Experiment Log",
+      "summary": "Turn experiment notes into a consistent record of methods and results.",
+      "iconObject": "laboratory notebook",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "lab-notebook"
+      }
+    },
+    {
+      "id": "idea-triage",
+      "name": "Idea Triage",
+      "summary": "Compare new ideas against agreed criteria and evidence gaps.",
+      "iconObject": "incandescent light bulb",
+      "categoryIds": [
+        "research-development"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "light-bulb"
+      }
+    },
+    {
+      "id": "contract-intake",
+      "name": "Contract Intake",
+      "summary": "Extract key facts and questions from incoming agreements for review.",
+      "iconObject": "rolled parchment",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parchment-scroll"
+      }
+    },
+    {
+      "id": "obligations-calendar",
+      "name": "Obligations Calendar",
+      "summary": "Draft a calendar of documented contractual obligations for confirmation.",
+      "iconObject": "calendar with ribbon",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-calendar",
+        "options": {
+          "ribbon": true
+        }
+      }
+    },
+    {
+      "id": "clause-comparison",
+      "name": "Clause Comparison",
+      "summary": "Highlight wording differences between contract versions.",
+      "iconObject": "quill pen",
+      "categoryIds": [
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "quill-inkwell"
+      }
+    },
+    {
+      "id": "access-request-intake",
+      "name": "Access Request Intake",
+      "summary": "Prepare complete access requests for authorised approval.",
+      "iconObject": "antique padlock",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "padlock"
+      }
+    },
+    {
+      "id": "software-renewal-review",
+      "name": "Software Renewal Review",
+      "summary": "Bring usage, cost and renewal terms together before a decision.",
+      "iconObject": "reel of punched paper",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "punched-tape"
+      }
+    },
+    {
+      "id": "it-request-triage",
+      "name": "IT Request Triage",
+      "summary": "Sort internal requests and prepare context for the right person.",
+      "iconObject": "switchboard",
+      "categoryIds": [
+        "it"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "switchboard"
+      }
+    },
+    {
+      "id": "client-document-checklist",
+      "name": "Client Document Checklist",
+      "summary": "Compare received records with your confirmed client checklist.",
+      "iconObject": "document tray",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-tray"
+      }
+    },
+    {
+      "id": "monthly-close-pack",
+      "name": "Monthly Close Pack",
+      "summary": "Prepare a structured close-work checklist from available records.",
+      "iconObject": "bound ledger",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bound-ledger"
+      }
+    },
+    {
+      "id": "filing-preparation-tracker",
+      "name": "Filing Preparation Tracker",
+      "summary": "Track preparation tasks and agreed dates for professional review.",
+      "iconObject": "date stamp",
+      "categoryIds": [
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "date-stamp"
+      }
+    },
+    {
+      "id": "evidence-request-tracker",
+      "name": "Evidence Request Tracker",
+      "summary": "Track evidence requests, received files and outstanding items.",
+      "iconObject": "envelope stack",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "envelope-stack"
+      }
+    },
+    {
+      "id": "working-paper-index",
+      "name": "Working Paper Index",
+      "summary": "Index audit working papers and their source references.",
+      "iconObject": "index cards",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "index-cards"
+      }
+    },
+    {
+      "id": "review-notes-tracker",
+      "name": "Review Notes Tracker",
+      "summary": "Organise reviewer comments, responses and unresolved points.",
+      "iconObject": "red pencil",
+      "categoryIds": [
+        "audit-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "red-pencil"
+      }
+    },
+    {
+      "id": "deed-file-checklist",
+      "name": "Deed File Checklist",
+      "summary": "Check received documents against the office-approved case checklist.",
+      "iconObject": "wax seal",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "wax-seal"
+      }
+    },
+    {
+      "id": "appointment-preparation",
+      "name": "Appointment Preparation",
+      "summary": "Prepare an internal appointment pack and flag missing information.",
+      "iconObject": "desk bell",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-bell"
+      }
+    },
+    {
+      "id": "registry-follow-up",
+      "name": "Registry Follow-up",
+      "summary": "Track registry submissions and recorded follow-up tasks.",
+      "iconObject": "filing cabinet",
+      "categoryIds": [
+        "notary-offices"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "filing-cabinet"
+      }
+    },
+    {
+      "id": "valuation-file-intake",
+      "name": "Valuation File Intake",
+      "summary": "Know what is missing before you review a valuation case.",
+      "iconObject": "house blueprint",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "house-blueprint"
+      }
+    },
+    {
+      "id": "missing-document-review",
+      "name": "Missing Document Review",
+      "summary": "Prepare a list of missing case records against confirmed requirements.",
+      "iconObject": "folded map with a missing panel",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-map",
+        "options": {
+          "route": false,
+          "missing": true
+        }
+      }
+    },
+    {
+      "id": "inspection-preparation",
+      "name": "Inspection Preparation",
+      "summary": "Assemble the documents and logistics for a valuation visit.",
+      "iconObject": "measuring tape",
+      "categoryIds": [
+        "valuation-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "measuring-tape"
+      }
+    },
+    {
+      "id": "policy-renewal-brief",
+      "name": "Policy Renewal Brief",
+      "summary": "Prepare renewal dates, terms and questions for a broker.",
+      "iconObject": "umbrella",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "closed-umbrella"
+      }
+    },
+    {
+      "id": "claims-document-checklist",
+      "name": "Claims Document Checklist",
+      "summary": "Organise received claim documents against the relevant checklist.",
+      "iconObject": "document folder",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-folder"
+      }
+    },
+    {
+      "id": "quote-comparison",
+      "name": "Quote Comparison",
+      "summary": "Compare source quotations and flag differences for a broker.",
+      "iconObject": "pair of spectacles",
+      "categoryIds": [
+        "insurance-brokerages"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "spectacles"
+      }
+    },
+    {
+      "id": "matter-intake",
+      "name": "Matter Intake",
+      "summary": "Structure new-matter information and unanswered intake questions.",
+      "iconObject": "leather briefcase",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "options": {
+          "papers": true
+        }
+      }
+    },
+    {
+      "id": "case-chronology",
+      "name": "Case Chronology",
+      "summary": "Draft a source-linked chronology from authorised case records.",
+      "iconObject": "ribbon timeline",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ribbon-timeline"
+      }
+    },
+    {
+      "id": "deadline-register",
+      "name": "Deadline Register",
+      "summary": "Record source deadlines for qualified confirmation and tracking.",
+      "iconObject": "hourglass on book",
+      "categoryIds": [
+        "law-firms"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hourglass-on-book"
+      }
+    },
+    {
+      "id": "maintenance-request-intake",
+      "name": "Maintenance Request Intake",
+      "summary": "Turn maintenance messages into organised internal cases.",
+      "iconObject": "antique key",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "antique-key"
+      }
+    },
+    {
+      "id": "meeting-minutes-pack",
+      "name": "Meeting Minutes Pack",
+      "summary": "Prepare meeting records, decisions and action lists for review.",
+      "iconObject": "minute book",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "minute-book"
+      }
+    },
+    {
+      "id": "supplier-invoice-register",
+      "name": "Supplier Invoice Register",
+      "summary": "Organise supplier invoices by property and flag discrepancies.",
+      "iconObject": "building ledger",
+      "categoryIds": [
+        "property-management"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "bound-ledger",
+        "options": {
+          "emblem": "building"
+        }
+      }
+    },
+    {
+      "id": "project-document-register",
+      "name": "Project Document Register",
+      "summary": "Index project documents, revisions and outstanding submissions.",
+      "iconObject": "drafting compass",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "drafting-compass",
+        "options": {
+          "sheet": true
+        }
+      }
+    },
+    {
+      "id": "permit-checklist",
+      "name": "Permit Checklist",
+      "summary": "Track project-specific requirements provided by the professional.",
+      "iconObject": "rolled blueprint",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "rolled-blueprint"
+      }
+    },
+    {
+      "id": "design-change-log",
+      "name": "Design Change Log",
+      "summary": "Record design changes, affected documents and review owners.",
+      "iconObject": "parallel ruler",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parallel-ruler"
+      }
+    },
+    {
+      "id": "site-report-draft",
+      "name": "Site Report Draft",
+      "summary": "Organise site notes into a report draft with sources and open items.",
+      "iconObject": "hard hat",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hard-hat",
+        "options": {
+          "on_paper": true
+        }
+      }
+    },
+    {
+      "id": "subcontractor-document-tracker",
+      "name": "Subcontractor Document Tracker",
+      "summary": "Track required subcontractor records and missing items.",
+      "iconObject": "tool chest",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "tool-chest"
+      }
+    },
+    {
+      "id": "tender-pack-checklist",
+      "name": "Tender Pack Checklist",
+      "summary": "Compare tender requirements with the documents already prepared.",
+      "iconObject": "folding rule",
+      "categoryIds": [
+        "construction-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-rule"
+      }
+    },
+    {
+      "id": "shipment-document-checklist",
+      "name": "Shipment Document Checklist",
+      "summary": "Organise shipment records against the operator-approved checklist.",
+      "iconObject": "cargo crate",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shipping-crate",
+        "options": {
+          "tag": true,
+          "pallet": true
+        }
+      }
+    },
+    {
+      "id": "delivery-exception-brief",
+      "name": "Delivery Exception Brief",
+      "summary": "Summarise delivery exceptions and evidence for the operations team.",
+      "iconObject": "delivery truck",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "delivery-truck",
+        "options": {
+          "cone": true
+        }
+      }
+    },
+    {
+      "id": "freight-invoice-check",
+      "name": "Freight Invoice Check",
+      "summary": "Compare freight invoice lines with the agreed source records.",
+      "iconObject": "shipping manifest",
+      "categoryIds": [
+        "logistics-freight"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard",
+        "options": {
+          "table": true,
+          "ticks": true
+        }
+      }
+    },
+    {
+      "id": "inbox-zero",
+      "name": "Inbox Zero",
+      "summary": "See which messages need your attention and why.",
+      "iconObject": "letter tray",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "letter-tray"
+      }
+    },
+    {
+      "id": "daily-focus",
+      "name": "Daily Focus",
+      "summary": "Turn commitments and open tasks into a realistic daily plan.",
+      "iconObject": "pocket notebook",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pocket-notebook"
+      }
+    },
+    {
+      "id": "task-capture",
+      "name": "Task Capture",
+      "summary": "Collect loose requests into a structured list with owners and next steps.",
+      "iconObject": "butterfly net",
+      "categoryIds": [
+        "productivity"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "butterfly-net"
+      }
+    },
+    {
+      "id": "meeting-prep",
+      "name": "Meeting Prep",
+      "summary": "Assemble a short agenda and the relevant background documents.",
+      "iconObject": "desk clock",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "desk-clock"
+      }
+    },
+    {
+      "id": "minutes-actions",
+      "name": "Minutes & Actions",
+      "summary": "Draft decisions and actions from supplied meeting notes.",
+      "iconObject": "shorthand notebook",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "shorthand-notebook"
+      }
+    },
+    {
+      "id": "action-follow-through",
+      "name": "Action Follow-through",
+      "summary": "Prepare reminders and a view of overdue agreed actions.",
+      "iconObject": "knotted handkerchief",
+      "categoryIds": [
+        "meetings-follow-ups"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "knotted-handkerchief"
+      }
+    },
+    {
+      "id": "document-tidy-up",
+      "name": "Document Tidy-up",
+      "summary": "Propose a consistent structure and naming scheme for existing files.",
+      "iconObject": "book press",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "book-press"
+      }
+    },
+    {
+      "id": "knowledge-index",
+      "name": "Knowledge Index",
+      "summary": "Build a source-linked guide to the team's approved reference material.",
+      "iconObject": "card catalogue",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "card-catalogue"
+      }
+    },
+    {
+      "id": "procedure-builder",
+      "name": "Procedure Builder",
+      "summary": "Turn an agreed working method into a practical procedure draft.",
+      "iconObject": "typewriter",
+      "categoryIds": [
+        "documents-knowledge"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "typewriter"
+      }
+    },
+    {
+      "id": "options-comparison",
+      "name": "Options Comparison",
+      "summary": "Put alternatives, trade-offs and evidence gaps into one useful view.",
+      "iconObject": "brass scales",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "options": {
+          "weights": true
+        }
+      }
+    },
+    {
+      "id": "priority-sorter",
+      "name": "Priority Sorter",
+      "summary": "Rank work against the criteria and constraints your team agrees.",
+      "iconObject": "sorting pigeonholes",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "pigeonholes"
+      }
+    },
+    {
+      "id": "decision-record",
+      "name": "Decision Record",
+      "summary": "Keep the rationale, owner and review trigger for an agreed decision.",
+      "iconObject": "signet stamp",
+      "categoryIds": [
+        "decisions-priorities"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "signet-stamp"
+      }
+    },
+    {
+      "id": "project-kick-off",
+      "name": "Project Kick-off",
+      "summary": "Prepare a project brief, initial tasks and open questions.",
+      "iconObject": "folding map with a flag",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "folding-map",
+        "options": {
+          "flag": true
+        }
+      }
+    },
+    {
+      "id": "handoff-pack",
+      "name": "Handoff Pack",
+      "summary": "Bring together the context and files the next person needs.",
+      "iconObject": "baton with ribbon",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "baton-ribbon"
+      }
+    },
+    {
+      "id": "milestone-check-in",
+      "name": "Milestone Check-in",
+      "summary": "Summarise progress, dependencies and blockers from project records.",
+      "iconObject": "small milestone marker",
+      "categoryIds": [
+        "planning-coordination"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "milestone-marker"
+      }
+    },
+    {
+      "id": "weekly-numbers",
+      "name": "Weekly Numbers",
+      "summary": "Prepare a source-linked weekly summary of your agreed metrics.",
+      "iconObject": "aneroid barometer",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "aneroid-barometer"
+      }
+    },
+    {
+      "id": "spreadsheet-quality-check",
+      "name": "Spreadsheet Quality Check",
+      "summary": "Flag missing values, duplicates and inconsistent records for review.",
+      "iconObject": "ruled spreadsheet",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruled-spreadsheet"
+      }
+    },
+    {
+      "id": "report-assembly",
+      "name": "Report Assembly",
+      "summary": "Bring approved inputs into a consistent report draft.",
+      "iconObject": "printing press",
+      "categoryIds": [
+        "data-reporting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "printing-press"
+      }
+    }
+  ]
+}

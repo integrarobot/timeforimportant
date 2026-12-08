@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+dist/
+verification/
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.log
