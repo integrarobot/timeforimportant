@@ -105,7 +105,7 @@
       "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
     },
     "workflowDiagram": {
-      "src": "/assets/packages/performance-reviews/performance-reviews-workflow.svg",
+      "src": "/assets/packages/performance-reviews/performance-reviews-v021-workflow.svg",
       "alt": "Performance Reviews: Confirm annual scope and criteria. Organise attributed evidence. Manager reviews and hears employee. Record explicit development agreements. Exceptions return to the owner; checkpoint recovery retains open work.",
       "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
       "textSteps": [

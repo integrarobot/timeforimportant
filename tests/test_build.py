@@ -320,6 +320,17 @@ class PackagePath(unittest.TestCase):
         with self.assertRaisesRegex(build.BuildError, 'reviewed workflowDiagram'):
             build.build(os.path.join(self.tmp, 'dist'), self.content)
 
+    def test_available_diagram_requires_exact_filename_case(self):
+        path = os.path.join(self.content, 'agent-details.json')
+        with open(path, encoding='utf-8') as f:
+            details = json.load(f)
+        diagram = details['performance-reviews']['workflowDiagram']
+        diagram['src'] = diagram['src'].replace('v021-workflow.svg', 'v021-Workflow.svg')
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(details, f)
+        with self.assertRaisesRegex(build.BuildError, 'workflow asset (not found|filename case mismatch)'):
+            build.build(os.path.join(self.tmp, 'dist'), self.content)
+
     def test_missing_workflow_cannot_silently_hide_graph(self):
         path = os.path.join(self.content, 'agent-details.json')
         with open(path, encoding='utf-8') as f:
