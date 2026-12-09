@@ -1,0 +1,12 @@
+{
+  "name": "tfi-public-property-dossier",
+  "version": "0.1.0",
+  "description": "Prepare source-linked England property context from public heritage and planning data, with coverage gaps and professional questions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/public-property-dossier/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}
