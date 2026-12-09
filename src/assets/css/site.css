@@ -300,6 +300,10 @@ main:focus { outline: none; }
 .siblings a[aria-current] { text-decoration: none; color: var(--muted); }
 
 /* ---------------------------------------------------------------- agent page */
+.prototype-panel { margin-bottom: 2rem; padding: 1.5rem; border: 1px solid var(--rule); background: #e4ebf3; }
+.prototype-panel h2 { font-size: 1.5rem; }
+.prototype-panel p { max-width: 46rem; }
+.prototype-panel p:last-child { margin-bottom: 0; }
 .agent-page { padding-top: clamp(2rem, 5vw, 3.5rem); padding-bottom: var(--space); }
 .agent-head { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
 .agent-icon--lg { width: 88px; height: 88px; }

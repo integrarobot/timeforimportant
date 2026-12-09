@@ -453,6 +453,13 @@ def agent(ctx, a):
     primary = ctx.cats[a["_categories"][0]]
     g = ctx.groups[primary["group"]]
     pkg = a.get("package")
+    prototype = ""
+    if d.get("interactivePrototype"):
+        p = d["interactivePrototype"]
+        prototype = ('<section class="prototype-panel" aria-label="Interactive prototype">'
+                     '<h2>Try the interactive prototype</h2><p>%s</p>'
+                     '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open in Claude</a></p>'
+                     '<p class="small muted">Prototype %s · Fictional examples included. The agent package remains in development; client installation and usefulness are unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p["version"]))
 
     if pkg:
         size_kb = max(1, round(pkg["_size"] / 1024))
@@ -505,6 +512,7 @@ def agent(ctx, a):
     </div>
   </header>
 
+  {prototype}
   {workflow_feature}
   <div class="agent-layout">
     <div class="agent-main">
@@ -578,7 +586,7 @@ def agent(ctx, a):
            purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
            dev_note="; not yet implemented as a package" if not pkg else "",
            evidence=render_evidence(a), agent_guide=render_guide(a, d),
-           workflow_feature=render_feature(a, d),
+           prototype=prototype, workflow_feature=render_feature(a, d),
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
            inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),
            setup=setup, first_check=e(s["firstResultCheck"]), contents=contents, connections=_list(d["connections"]), compat=compat_html,

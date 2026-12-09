@@ -216,6 +216,13 @@ class SiteBuild(unittest.TestCase):
         self.assertIn("Set up Inbox 0 with your AI", text)
         self.assertIn("Inbox-0.pdf", text)
 
+    def test_intake_prototype_does_not_promote_the_agent_package(self):
+        page = self.pages[os.path.join("agents", "valuation-file-intake", "index.html")]
+        self.assertIn("https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4", page)
+        self.assertIn("Try the interactive prototype", page)
+        self.assertIn("Package in development", page)
+        self.assertNotIn("/downloads/", page)
+
     def test_no_fake_ratings_or_metrics(self):
         joined = "\n".join(self.pages.values()).lower()
         for bad in ("aggregaterating", "ratingvalue", "testimonial", "hours saved", "€", "$/mo"):

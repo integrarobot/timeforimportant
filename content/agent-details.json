@@ -958,7 +958,12 @@
     ],
     "review": [
       "The valuer reviews all items; the agent draws no valuation conclusion."
-    ]
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4",
+      "version": "0.1.0",
+      "summary": "A bilingual browser prototype for manual document intake, requirements checks, review and case handoff. No mailbox, OCR or background task is connected."
+    }
   },
   "missing-document-review": {
     "cadence": "Per case",
