@@ -109,7 +109,9 @@ class SiteBuild(unittest.TestCase):
             self.assertEqual(grid.count('class="cat-card"'), 5)
             positions = [grid.index('id="cat-%s"' % cid) for cid in expected]
             self.assertEqual(positions, sorted(positions))
-        for text in self.pages.values():
+        for rel, text in self.pages.items():
+            if rel.startswith("assets/apps/"):
+                continue  # Companion applications have their own task interface.
             header = text.split('<header class="site-header">', 1)[1].split('</header>', 1)[0]
             self.assertEqual(header.count('<nav '), 1)
             self.assertEqual(header.count('<li>'), 3)

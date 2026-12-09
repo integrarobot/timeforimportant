@@ -1,4 +1,4 @@
-# Public Property Dossier 0.1.0
+# Public Property Dossier 0.1.1
 
 Supervised prototype from **time for important ...**. Prepare England public planning and heritage context for a confirmed property point. All generated work is in English. A professional reviews the findings; no valuation or statutory search is produced.
 
