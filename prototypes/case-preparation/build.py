@@ -22,7 +22,9 @@ def build():
     script=embedded_core+'\nconst Core={'+','.join(exports)+'};\n'+ui.replace("import * as Core from './core.mjs';",'')
     data_brand='data:image/svg+xml;base64,'+base64.b64encode(brand).decode()
     data_font='data:font/woff;base64,'+base64.b64encode(font).decode()
-    demo=shell.replace('__MODE__','demo').replace('__BRAND__',data_brand).replace('__STYLE__','<style>'+css.replace('__FONT__',data_font)+'</style>').replace('__SCRIPT__','<script type="module">'+script.replace('</script','<\\/script')+'</script>')
+    font_notice=(REPO/'src/assets/fonts/Average-OFL.txt').read_text()
+    embedded_css='/* Bundled Average font: complete SIL OFL 1.1 notice.\n'+font_notice+'\n*/\n'+css.replace('__FONT__',data_font)
+    demo=shell.replace('__MODE__','demo').replace('__BRAND__',data_brand).replace('__STYLE__','<style>'+embedded_css+'</style>').replace('__SCRIPT__','<script type="module">'+script.replace('</script','<\\/script')+'</script>')
     (ROOT/'demo.html').write_text(demo)
     # Claude's frame blocks normal downloads/dialogs. Keep the same engine,
     # embed the brand/font and provide explicit text transfer inside the page.
@@ -33,7 +35,7 @@ document.addEventListener('click',e=>{if(e.target.closest('#restore-paste'))moda
 document.addEventListener('submit',async e=>{if(e.target.id!=='artifact-restore')return;e.preventDefault();try{const raw=new FormData(e.target).get('bundle');if(raw.length>43*1024*1024)throw Error('Case bundle exceeds the import limit.');await restoreBundle(JSON.parse(raw));$('#modal').close();notify('Case restored. Reconfirm the applicable requirements and documents.');}catch(error){fail(error);}});
 '''
     claude_script=script.replace(original_download,text_download).replace('>Download original</button>','>Copy original bytes</button>')+adapter
-    claude=shell.replace('__MODE__','demo').replace('__BRAND__',data_brand).replace('__STYLE__','<style>'+css.replace('__FONT__',data_font)+'</style>').replace('__SCRIPT__','<script type="module">'+claude_script.replace('</script','<\\/script')+'</script>')
+    claude=shell.replace('__MODE__','demo').replace('__BRAND__',data_brand).replace('__STYLE__','<style>'+embedded_css+'</style>').replace('__SCRIPT__','<script type="module">'+claude_script.replace('</script','<\\/script')+'</script>')
     claude=claude.replace('<label class="button">Restore case bundle','<button id="restore-paste">Restore case text</button><label hidden class="button">Restore case bundle')
     (ROOT/'claude-artifact.html').write_text(claude)
     target=REPO/'src/assets/apps/case-preparation/index.html'
