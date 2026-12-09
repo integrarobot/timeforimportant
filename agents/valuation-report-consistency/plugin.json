@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-valuation-report-consistency",
+  "version": "0.1.0",
+  "description": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-report-consistency/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Valuation Report Consistency",
+        "shortDescription": "Review valuation case work",
+        "longDescription": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope. An internal consistency check is not a valuation review, standards certification, sign-off or approval to deliver. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/valuation-report-consistency/"
+      }
+    }
+  }
+}

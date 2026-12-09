@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-property-record-cross-check",
+  "version": "0.1.0",
+  "description": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/property-record-cross-check/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Property Record Cross-Check",
+        "shortDescription": "Review valuation case work",
+        "longDescription": "A field-by-field discrepancy register preserving all source values, dates and definitions. No source is declared legally authoritative and no title, ownership or cadastral record is changed. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/property-record-cross-check/"
+      }
+    }
+  }
+}

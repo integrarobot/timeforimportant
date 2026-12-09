@@ -132,7 +132,7 @@ class SiteBuild(unittest.TestCase):
             p = LinkParser()
             p.feed(text)
             for ref in p.refs:
-                if ref.startswith(("http://", "https://", "mailto:")):
+                if ref.startswith(("http://", "https://", "mailto:", "data:")):
                     continue
                 path, _, frag = ref.partition("#")
                 path = path.split("?")[0]

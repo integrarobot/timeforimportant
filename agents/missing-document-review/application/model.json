@@ -1,0 +1,87 @@
+{
+  "id": "missing-document-review",
+  "name": "Missing Document Review",
+  "subtitle": "Turn confirmed requirements into a traceable request.",
+  "outcome": "A requirement-by-requirement gap register and an unsent document request.",
+  "owner": "Case administrator",
+  "boundary": "A received document is not a professionally sufficient document. Unknown applicability stays open.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "requirementsSource": "Synthetic client checklist, section 2",
+    "requirementsVersion": "demo-1"
+  },
+  "tables": [
+    {
+      "key": "requirements",
+      "label": "Approved requirements",
+      "fields": [
+        "id",
+        "title",
+        "applicability|required,conditional,out-of-scope",
+        "condition|met,unmet,unknown"
+      ]
+    },
+    {
+      "key": "documents",
+      "label": "Received records",
+      "fields": [
+        "id",
+        "caseId",
+        "requirementId",
+        "readable|yes,no,unknown",
+        "reviewed|yes,no",
+        "versionStatus|current,superseded,unknown",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "requirements": [
+      {
+        "id": "R1",
+        "title": "Instruction letter",
+        "applicability": "required",
+        "condition": "met"
+      },
+      {
+        "id": "R2",
+        "title": "Current floor plan",
+        "applicability": "required",
+        "condition": "met"
+      },
+      {
+        "id": "R3",
+        "title": "Lease schedule if occupied",
+        "applicability": "conditional",
+        "condition": "unknown"
+      }
+    ],
+    "documents": [
+      {
+        "id": "D1",
+        "caseId": "DEMO-204",
+        "requirementId": "R1",
+        "readable": "yes",
+        "reviewed": "yes",
+        "versionStatus": "current",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 1"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the exact case, client checklist, source version and conditional requirements. Inventorying can begin before this, but completeness cannot.",
+    "Map each received record to a confirmed requirement and case. A title match alone cannot resolve conflicting identifiers. Separate received, readable, current and human-reviewed.",
+    "Treat unknown conditions, unreadable pages, superseded records and unreviewed content as unresolved. Record not-applicable only with the owner's explicit reason.",
+    "Prepare a gap table with requirement and document citations. Group the unsent request into missing records and clarification questions; a person decides recipients and sends it."
+  ],
+  "critical": "Calling a missing, unreadable, wrong-case or conditionally applicable requirement satisfied.",
+  "graph": [
+    "Confirm checklist and version",
+    "Match records to requirements",
+    "Separate missing and uncertain",
+    "Person reviews the request"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "inspection-preparation",
+  "name": "Inspection Preparation",
+  "subtitle": "Arrive with the right evidence and the right questions.",
+  "outcome": "A source-linked visit pack, logistics gaps and an on-site question list.",
+  "owner": "Inspecting valuer",
+  "boundary": "No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "visitAt": "2026-12-15T10:00:00+01:00",
+    "timezone": "Europe/Madrid",
+    "accessConfirmed": "no",
+    "contact": "Fictional site contact"
+  },
+  "tables": [
+    {
+      "key": "items",
+      "label": "Visit preparation",
+      "fields": [
+        "id",
+        "caseId",
+        "topic",
+        "status|ready,missing,uncertain",
+        "question",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "items": [
+      {
+        "id": "V1",
+        "caseId": "DEMO-204",
+        "topic": "Access to all floors",
+        "status": "uncertain",
+        "question": "Can the contact provide access to the locked upper floor?",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 2"
+      },
+      {
+        "id": "V2",
+        "caseId": "DEMO-204",
+        "topic": "Scaled floor plan",
+        "status": "missing",
+        "question": "Obtain a scaled plan or record the measurement task on site.",
+        "source": "demo-document-index.csv",
+        "locator": "row 4"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the property, inspection purpose, visit time with timezone, authorised contact and access arrangements. Distinguish proposed logistics from confirmed arrangements.",
+    "Inventory documents and explicitly record missing plans, inaccessible areas, safety/access information and outstanding questions, with source locations.",
+    "Build a visit sequence and checklist from the instructions. Keep observations, measurements and assumptions separate; do not infer measurements from unscaled drawings or photographs.",
+    "Prepare the pack for the inspecting valuer. After the visit, preserve dated notes/photo identifiers and coverage limits. The valuer confirms evidence and follow-up; no automatic booking or client message."
+  ],
+  "critical": "Presenting access, measurements or inspection coverage as confirmed without evidence.",
+  "graph": [
+    "Confirm property and visit time",
+    "Inventory documents and logistics",
+    "Build questions and coverage gaps",
+    "Valuer confirms the visit pack"
+  ]
+}

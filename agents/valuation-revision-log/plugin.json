@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-valuation-revision-log",
+  "version": "0.1.0",
+  "description": "An observation-by-observation revision log separating located evidence, validation and open work.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-revision-log/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Valuation Revision Log",
+        "shortDescription": "Review valuation case work",
+        "longDescription": "An observation-by-observation revision log separating located evidence, validation and open work. A located edit is not an accepted correction. The named validator must make and evidence the decision. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/valuation-revision-log/"
+      }
+    }
+  }
+}

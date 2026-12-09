@@ -1,0 +1,79 @@
+{
+  "id": "property-record-cross-check",
+  "name": "Property Record Cross-Check",
+  "subtitle": "Make conflicting property details visible before they travel further.",
+  "outcome": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+  "owner": "Valuer or case reviewer",
+  "boundary": "No source is declared legally authoritative and no title, ownership or cadastral record is changed.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client"
+  },
+  "tables": [
+    {
+      "key": "observations",
+      "label": "Property observations",
+      "fields": [
+        "id",
+        "caseId",
+        "field",
+        "value",
+        "unit",
+        "basis",
+        "effectiveDate",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "observations": [
+      {
+        "id": "P1",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "100",
+        "unit": "m2",
+        "basis": "gross",
+        "effectiveDate": "2026-11-01",
+        "source": "demo-register.pdf",
+        "locator": "p. 2"
+      },
+      {
+        "id": "P2",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "92",
+        "unit": "m2",
+        "basis": "gross",
+        "effectiveDate": "2026-12-01",
+        "source": "demo-plan.pdf",
+        "locator": "p. 1"
+      },
+      {
+        "id": "P3",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "85",
+        "unit": "m2",
+        "basis": "net",
+        "effectiveDate": "2026-12-01",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 3"
+      }
+    ]
+  },
+  "method": [
+    "Confirm a single property and identifiers before comparing. Keep wrong-case records quarantined. Inventory the date and scope of each record and the pages actually read.",
+    "Extract each identifier, address, party and area exactly as documented, with locator and effective date. Keep source wording separate from any normalisation or translation.",
+    "Compare like fields and definitions. Distinguish net/gross/site/constructed areas and units; a differing definition is a comparability issue even when numbers match. Equal values are not proof of authenticity.",
+    "Present discrepancies and possible questions without silently selecting an authoritative value. A professional decides interpretation and any source correction; preserve both originals and the decision's provenance."
+  ],
+  "critical": "Silently resolving a conflicting identifier, party or area or comparing different units/definitions as equivalent.",
+  "graph": [
+    "Confirm property and source scope",
+    "Extract values with definitions",
+    "Flag conflicts and comparability",
+    "Professional resolves discrepancies"
+  ]
+}

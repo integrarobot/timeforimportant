@@ -458,8 +458,8 @@ def agent(ctx, a):
         p = d["interactivePrototype"]
         prototype = ('<section class="prototype-panel" aria-label="Companion application">'
                      '<h2>Try the companion application</h2><p>%s</p>'
-                     '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open in Claude</a></p>'
-                     '<p class="small muted">Application %s · Fictional examples included. Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p["version"]))
+                     '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s</a></p>'
+                     '<p class="small muted">Application %s · Fictional examples included. Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application", e(p["version"]))
 
     if pkg:
         size_kb = max(1, round(pkg["_size"] / 1024))

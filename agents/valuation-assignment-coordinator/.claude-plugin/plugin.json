@@ -1,0 +1,12 @@
+{
+  "name": "tfi-valuation-assignment-coordinator",
+  "version": "0.1.0",
+  "description": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-assignment-coordinator/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}

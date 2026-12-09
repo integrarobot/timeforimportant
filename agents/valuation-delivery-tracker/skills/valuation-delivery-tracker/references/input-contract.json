@@ -1,0 +1,56 @@
+{
+  "appId": "valuation-delivery-tracker",
+  "config": {
+    "caseId": "PORTFOLIO-DEMO",
+    "client": "Fictional portfolio",
+    "asOf": "2026-12-09T12:00:00+01:00",
+    "maxAgeDays": "2"
+  },
+  "data": {
+    "cases": [
+      {
+        "id": "DEMO-204",
+        "stage": "review",
+        "dueAt": "2026-12-08T17:00:00+01:00",
+        "updatedAt": "2026-12-09T09:00:00+01:00",
+        "owner": "Demo coordinator",
+        "blocker": "Missing reviewer decision",
+        "signoff": "no",
+        "receipt": "",
+        "source": "demo-case-register.csv",
+        "locator": "row 2"
+      },
+      {
+        "id": "DEMO-205",
+        "stage": "delivered",
+        "dueAt": "2026-12-10T17:00:00+01:00",
+        "updatedAt": "2026-12-09T09:00:00+01:00",
+        "owner": "Demo administrator",
+        "blocker": "",
+        "signoff": "yes",
+        "receipt": "",
+        "source": "demo-case-register.csv",
+        "locator": "row 3"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "cases",
+      "label": "Assignment commitments",
+      "fields": [
+        "id",
+        "stage|preparation,review,approved,delivered",
+        "dueAt",
+        "updatedAt",
+        "owner",
+        "blocker",
+        "signoff|yes,no,unknown",
+        "receipt",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

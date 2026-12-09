@@ -1,0 +1,62 @@
+{
+  "appId": "property-record-cross-check",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client"
+  },
+  "data": {
+    "observations": [
+      {
+        "id": "P1",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "100",
+        "unit": "m2",
+        "basis": "gross",
+        "effectiveDate": "2026-11-01",
+        "source": "demo-register.pdf",
+        "locator": "p. 2"
+      },
+      {
+        "id": "P2",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "92",
+        "unit": "m2",
+        "basis": "gross",
+        "effectiveDate": "2026-12-01",
+        "source": "demo-plan.pdf",
+        "locator": "p. 1"
+      },
+      {
+        "id": "P3",
+        "caseId": "DEMO-204",
+        "field": "area",
+        "value": "85",
+        "unit": "m2",
+        "basis": "net",
+        "effectiveDate": "2026-12-01",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 3"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "observations",
+      "label": "Property observations",
+      "fields": [
+        "id",
+        "caseId",
+        "field",
+        "value",
+        "unit",
+        "basis",
+        "effectiveDate",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

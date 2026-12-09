@@ -1,0 +1,79 @@
+{
+  "id": "comparable-evidence-pack",
+  "name": "Comparable Evidence Pack",
+  "subtitle": "Keep comparable evidence useful without hiding its limits.",
+  "outcome": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+  "owner": "Valuer",
+  "boundary": "No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "asOf": "2026-12-09",
+    "maxAgeDays": "180"
+  },
+  "tables": [
+    {
+      "key": "comparables",
+      "label": "Supplied comparable records",
+      "fields": [
+        "id",
+        "evidenceType|listing,transaction,unknown",
+        "price",
+        "currency",
+        "area",
+        "unit|m2,ft2",
+        "areaBasis",
+        "observedAt",
+        "verification|confirmed,unverified",
+        "limitations",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "comparables": [
+      {
+        "id": "C1",
+        "evidenceType": "listing",
+        "price": "240000",
+        "currency": "EUR",
+        "area": "100",
+        "unit": "m2",
+        "areaBasis": "gross",
+        "observedAt": "2026-12-01",
+        "verification": "unverified",
+        "limitations": "Asking price; occupancy not confirmed.",
+        "source": "demo-listing.pdf",
+        "locator": "p. 1"
+      },
+      {
+        "id": "C2",
+        "evidenceType": "transaction",
+        "price": "220000",
+        "currency": "EUR",
+        "area": "90",
+        "unit": "m2",
+        "areaBasis": "net",
+        "observedAt": "2026-11-18",
+        "verification": "confirmed",
+        "limitations": "Synthetic transaction record; different area basis.",
+        "source": "demo-sale.pdf",
+        "locator": "p. 2"
+      }
+    ]
+  },
+  "method": [
+    "Record the authorised source, observation date, rights to use the evidence, property characteristics and whether each price is asking, agreed or completed transaction evidence. Do not convert a listing to a sale.",
+    "Keep price, currency, area, unit and area definition together. Show a per-record ratio only when numeric inputs and basis are explicit; do not average incomparable records or assume currency conversion.",
+    "Flag dated, unverified, incomplete and contradictory evidence. Any verification status records the supplied source claim and needs professional confirmation; it is not an independent verification by this agent.",
+    "Produce an evidence pack with limitations and questions. The valuer selects/rejects records, performs justified adjustments and signs the conclusion. No scraping or paid source is installed."
+  ],
+  "critical": "Treating an asking price as a completed sale, mixing currencies/area bases, or inventing a valuation.",
+  "graph": [
+    "Inventory authorised evidence",
+    "Separate listings and transactions",
+    "Calculate only documented ratios",
+    "Valuer selects and interprets"
+  ]
+}

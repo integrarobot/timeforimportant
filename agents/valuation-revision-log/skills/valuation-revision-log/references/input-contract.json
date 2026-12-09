@@ -1,0 +1,58 @@
+{
+  "appId": "valuation-revision-log",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "currentVersion": "draft-4"
+  },
+  "data": {
+    "revisions": [
+      {
+        "id": "RV1",
+        "caseId": "DEMO-204",
+        "observation": "Reconcile the gross area",
+        "requestedVersion": "draft-3",
+        "evidenceVersion": "draft-4",
+        "evidence": "Area table updated; see report p. 8.",
+        "decision": "pending",
+        "validator": "",
+        "decisionSource": "",
+        "source": "demo-review-notes.pdf",
+        "locator": "item 1"
+      },
+      {
+        "id": "RV2",
+        "caseId": "DEMO-204",
+        "observation": "Attach the current plan",
+        "requestedVersion": "draft-3",
+        "evidenceVersion": "draft-3",
+        "evidence": "Plan added to earlier draft.",
+        "decision": "accepted",
+        "validator": "Demo validator",
+        "decisionSource": "demo-validator-note.txt line 2",
+        "source": "demo-review-notes.pdf",
+        "locator": "item 2"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "revisions",
+      "label": "Requested changes and evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "observation",
+        "requestedVersion",
+        "evidenceVersion",
+        "evidence",
+        "decision|pending,accepted,rejected",
+        "validator",
+        "decisionSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

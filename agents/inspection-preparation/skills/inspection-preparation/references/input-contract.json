@@ -1,0 +1,49 @@
+{
+  "appId": "inspection-preparation",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "visitAt": "2026-12-15T10:00:00+01:00",
+    "timezone": "Europe/Madrid",
+    "accessConfirmed": "no",
+    "contact": "Fictional site contact"
+  },
+  "data": {
+    "items": [
+      {
+        "id": "V1",
+        "caseId": "DEMO-204",
+        "topic": "Access to all floors",
+        "status": "uncertain",
+        "question": "Can the contact provide access to the locked upper floor?",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 2"
+      },
+      {
+        "id": "V2",
+        "caseId": "DEMO-204",
+        "topic": "Scaled floor plan",
+        "status": "missing",
+        "question": "Obtain a scaled plan or record the measurement task on site.",
+        "source": "demo-document-index.csv",
+        "locator": "row 4"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "items",
+      "label": "Visit preparation",
+      "fields": [
+        "id",
+        "caseId",
+        "topic",
+        "status|ready,missing,uncertain",
+        "question",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

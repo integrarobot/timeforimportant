@@ -1,0 +1,72 @@
+{
+  "appId": "valuation-billing-pack",
+  "config": {
+    "caseId": "BILLING-DEMO",
+    "client": "Fictional client",
+    "currency": "EUR",
+    "termsVersion": "demo-terms-1",
+    "termsSource": "demo-fee-agreement.pdf p. 1"
+  },
+  "data": {
+    "assignments": [
+      {
+        "id": "DEMO-204",
+        "accepted": "yes",
+        "deliveryReceipt": "demo-portal-receipt-204",
+        "fee": "300.00",
+        "currency": "EUR",
+        "source": "demo-accepted-work.csv",
+        "locator": "row 2"
+      },
+      {
+        "id": "DEMO-205",
+        "accepted": "no",
+        "deliveryReceipt": "",
+        "fee": "250.00",
+        "currency": "EUR",
+        "source": "demo-accepted-work.csv",
+        "locator": "row 3"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "INV-DEMO-1",
+        "caseId": "DEMO-204",
+        "net": "310.00",
+        "currency": "EUR",
+        "status": "issued",
+        "source": "demo-invoices.csv",
+        "locator": "row 2"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "assignments",
+      "label": "Completed work and agreed fees",
+      "fields": [
+        "id",
+        "accepted|yes,no,unknown",
+        "deliveryReceipt",
+        "fee",
+        "currency",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "invoices",
+      "label": "Existing invoice lines",
+      "fields": [
+        "id",
+        "caseId",
+        "net",
+        "currency",
+        "status|issued,draft,void",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

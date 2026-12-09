@@ -1,0 +1,89 @@
+{
+  "appId": "valuation-report-consistency",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "reportVersion": "draft-3",
+    "annexIds": "A1,A2"
+  },
+  "data": {
+    "facts": [
+      {
+        "id": "F1",
+        "key": "gross-area",
+        "value": "100",
+        "unit": "m2",
+        "basis": "gross",
+        "source": "demo-report-draft-3.pdf",
+        "locator": "p. 2"
+      },
+      {
+        "id": "F2",
+        "key": "gross-area",
+        "value": "105",
+        "unit": "m2",
+        "basis": "gross",
+        "source": "demo-report-draft-3.pdf",
+        "locator": "p. 8"
+      }
+    ],
+    "lines": [
+      {
+        "id": "L1",
+        "quantity": "100",
+        "unitPrice": "2400",
+        "amount": "245000",
+        "currency": "EUR",
+        "source": "demo-report-draft-3.pdf",
+        "locator": "p. 8 table 1"
+      }
+    ],
+    "references": [
+      {
+        "id": "X1",
+        "target": "A3",
+        "source": "demo-report-draft-3.pdf",
+        "locator": "p. 5"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "facts",
+      "label": "Repeated figures",
+      "fields": [
+        "id",
+        "key",
+        "value",
+        "unit",
+        "basis",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "lines",
+      "label": "Arithmetic lines (two decimal currency)",
+      "fields": [
+        "id",
+        "quantity",
+        "unitPrice",
+        "amount",
+        "currency",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "references",
+      "label": "Annex references",
+      "fields": [
+        "id",
+        "target",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

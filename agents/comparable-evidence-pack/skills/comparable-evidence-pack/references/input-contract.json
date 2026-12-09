@@ -1,0 +1,62 @@
+{
+  "appId": "comparable-evidence-pack",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "asOf": "2026-12-09",
+    "maxAgeDays": "180"
+  },
+  "data": {
+    "comparables": [
+      {
+        "id": "C1",
+        "evidenceType": "listing",
+        "price": "240000",
+        "currency": "EUR",
+        "area": "100",
+        "unit": "m2",
+        "areaBasis": "gross",
+        "observedAt": "2026-12-01",
+        "verification": "unverified",
+        "limitations": "Asking price; occupancy not confirmed.",
+        "source": "demo-listing.pdf",
+        "locator": "p. 1"
+      },
+      {
+        "id": "C2",
+        "evidenceType": "transaction",
+        "price": "220000",
+        "currency": "EUR",
+        "area": "90",
+        "unit": "m2",
+        "areaBasis": "net",
+        "observedAt": "2026-11-18",
+        "verification": "confirmed",
+        "limitations": "Synthetic transaction record; different area basis.",
+        "source": "demo-sale.pdf",
+        "locator": "p. 2"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "comparables",
+      "label": "Supplied comparable records",
+      "fields": [
+        "id",
+        "evidenceType|listing,transaction,unknown",
+        "price",
+        "currency",
+        "area",
+        "unit|m2,ft2",
+        "areaBasis",
+        "observedAt",
+        "verification|confirmed,unverified",
+        "limitations",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

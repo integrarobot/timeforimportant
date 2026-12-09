@@ -1,0 +1,12 @@
+{
+  "name": "tfi-valuation-billing-pack",
+  "version": "0.1.0",
+  "description": "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-billing-pack/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}

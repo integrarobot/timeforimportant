@@ -1,0 +1,12 @@
+{
+  "name": "tfi-inspection-preparation",
+  "version": "0.1.0",
+  "description": "A source-linked visit pack, logistics gaps and an on-site question list.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/inspection-preparation/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}

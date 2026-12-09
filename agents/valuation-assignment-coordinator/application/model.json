@@ -1,0 +1,79 @@
+{
+  "id": "valuation-assignment-coordinator",
+  "name": "Valuation Assignment Coordinator",
+  "subtitle": "See who fits the assignment, and what still needs checking.",
+  "outcome": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+  "owner": "Assignment coordinator",
+  "boundary": "No automatic appointment, employment decision, email or calendar write. Missing eligibility evidence blocks a recommendation.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "specialty": "residential",
+    "region": "central",
+    "requiredCapacity": "1",
+    "asOf": "2026-12-09",
+    "availabilityMaxAgeDays": "7"
+  },
+  "tables": [
+    {
+      "key": "valuers",
+      "label": "Declared eligibility and capacity",
+      "fields": [
+        "id",
+        "specialty",
+        "region",
+        "capacity",
+        "workload",
+        "credential|current,expired,unknown",
+        "conflict|no,yes,unknown",
+        "available|yes,no,unknown",
+        "checkedAt",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "valuers": [
+      {
+        "id": "DEMO-A",
+        "specialty": "residential",
+        "region": "central",
+        "capacity": "2",
+        "workload": "3",
+        "credential": "current",
+        "conflict": "no",
+        "available": "yes",
+        "checkedAt": "2026-12-08",
+        "source": "demo-roster.csv",
+        "locator": "row 2"
+      },
+      {
+        "id": "DEMO-B",
+        "specialty": "residential",
+        "region": "central",
+        "capacity": "4",
+        "workload": "1",
+        "credential": "current",
+        "conflict": "unknown",
+        "available": "yes",
+        "checkedAt": "2026-12-08",
+        "source": "demo-roster.csv",
+        "locator": "row 3"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the assignment's competence, location, client restrictions, independence/conflict rules, capacity and date requirements. Use authorised professional records, never protected personal traits.",
+    "Check each person's declared competence, current credential, conflicts, availability age and capacity independently. Missing or stale evidence is a pending check, not a pass.",
+    "List eligible candidates with source-backed reasons. Explain exclusions separately from missing evidence. If an owner-agreed tiebreaker is absent, show alternatives rather than invent a composite score.",
+    "The coordinator selects and records a decision. A proposed shortlist is not an appointment. Recheck availability/conflicts when sources change; prepare communications only as drafts."
+  ],
+  "critical": "Recommending a conflicted, unavailable or unverified professional as eligible, or claiming an appointment was made.",
+  "graph": [
+    "Confirm assignment constraints",
+    "Check eligibility and freshness",
+    "Explain shortlist and exclusions",
+    "Coordinator selects and confirms"
+  ]
+}

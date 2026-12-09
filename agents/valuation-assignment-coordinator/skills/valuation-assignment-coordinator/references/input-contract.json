@@ -1,0 +1,62 @@
+{
+  "appId": "valuation-assignment-coordinator",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "specialty": "residential",
+    "region": "central",
+    "requiredCapacity": "1",
+    "asOf": "2026-12-09",
+    "availabilityMaxAgeDays": "7"
+  },
+  "data": {
+    "valuers": [
+      {
+        "id": "DEMO-A",
+        "specialty": "residential",
+        "region": "central",
+        "capacity": "2",
+        "workload": "3",
+        "credential": "current",
+        "conflict": "no",
+        "available": "yes",
+        "checkedAt": "2026-12-08",
+        "source": "demo-roster.csv",
+        "locator": "row 2"
+      },
+      {
+        "id": "DEMO-B",
+        "specialty": "residential",
+        "region": "central",
+        "capacity": "4",
+        "workload": "1",
+        "credential": "current",
+        "conflict": "unknown",
+        "available": "yes",
+        "checkedAt": "2026-12-08",
+        "source": "demo-roster.csv",
+        "locator": "row 3"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "valuers",
+      "label": "Declared eligibility and capacity",
+      "fields": [
+        "id",
+        "specialty",
+        "region",
+        "capacity",
+        "workload",
+        "credential|current,expired,unknown",
+        "conflict|no,yes,unknown",
+        "available|yes,no,unknown",
+        "checkedAt",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

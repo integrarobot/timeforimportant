@@ -1,0 +1,70 @@
+{
+  "appId": "missing-document-review",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "requirementsSource": "Synthetic client checklist, section 2",
+    "requirementsVersion": "demo-1"
+  },
+  "data": {
+    "requirements": [
+      {
+        "id": "R1",
+        "title": "Instruction letter",
+        "applicability": "required",
+        "condition": "met"
+      },
+      {
+        "id": "R2",
+        "title": "Current floor plan",
+        "applicability": "required",
+        "condition": "met"
+      },
+      {
+        "id": "R3",
+        "title": "Lease schedule if occupied",
+        "applicability": "conditional",
+        "condition": "unknown"
+      }
+    ],
+    "documents": [
+      {
+        "id": "D1",
+        "caseId": "DEMO-204",
+        "requirementId": "R1",
+        "readable": "yes",
+        "reviewed": "yes",
+        "versionStatus": "current",
+        "source": "demo-instruction.pdf",
+        "locator": "p. 1"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "requirements",
+      "label": "Approved requirements",
+      "fields": [
+        "id",
+        "title",
+        "applicability|required,conditional,out-of-scope",
+        "condition|met,unmet,unknown"
+      ]
+    },
+    {
+      "key": "documents",
+      "label": "Received records",
+      "fields": [
+        "id",
+        "caseId",
+        "requirementId",
+        "readable|yes,no,unknown",
+        "reviewed|yes,no",
+        "versionStatus|current,superseded,unknown",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

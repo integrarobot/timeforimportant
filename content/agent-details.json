@@ -982,49 +982,93 @@
     }
   },
   "missing-document-review": {
-    "cadence": "Per case",
+    "cadence": "On request · manual supervised batch",
     "workflow": [
-      "Start from confirmed requirements for the case.",
-      "Compare with records received.",
-      "Prepare a missing-records list."
+      "Confirm the exact case, client checklist, source version and conditional requirements. Inventorying can begin before this, but completeness cannot.",
+      "Map each received record to a confirmed requirement and case. A title match alone cannot resolve conflicting identifiers. Separate received, readable, current and human-reviewed.",
+      "Treat unknown conditions, unreadable pages, superseded records and unreviewed content as unresolved. Record not-applicable only with the owner's explicit reason.",
+      "Prepare a gap table with requirement and document citations. Group the unsent request into missing records and clarification questions; a person decides recipients and sends it."
     ],
     "inputs": [
-      "Case requirements",
-      "Received records"
+      "Approved requirements",
+      "Received records",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
     ],
     "outputs": [
-      "Missing-records list",
-      "Draft request for review"
+      "A requirement-by-requirement gap register and an unsent document request.",
+      "Source-linked exceptions, human decisions and private checkpoint"
     ],
     "connections": [
-      "Shared folder (read)"
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
     ],
     "review": [
-      "Staff confirm and send any request."
-    ]
+      "A received document is not a professionally sufficient document. Unknown applicability stays open."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/8mhFvmSBa295cjSRTZk1Co",
+      "version": "0.1.0",
+      "summary": "Turn confirmed requirements into a traceable request. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/missing-document-review/missing-document-review-workflow.svg",
+      "alt": "Missing Document Review: Confirm checklist and version. Match records to requirements. Separate missing and uncertain. Person reviews the request. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A requirement-by-requirement gap register and an unsent document request.",
+      "textSteps": [
+        "Confirm checklist and version",
+        "Match records to requirements",
+        "Separate missing and uncertain",
+        "Person reviews the request",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "inspection-preparation": {
-    "cadence": "Before each visit",
+    "cadence": "On request · manual supervised batch",
     "workflow": [
-      "Gather documents for the property.",
-      "Prepare a visit checklist and logistics note.",
-      "List questions to resolve on site."
+      "Confirm the property, inspection purpose, visit time with timezone, authorised contact and access arrangements. Distinguish proposed logistics from confirmed arrangements.",
+      "Inventory documents and explicitly record missing plans, inaccessible areas, safety/access information and outstanding questions, with source locations.",
+      "Build a visit sequence and checklist from the instructions. Keep observations, measurements and assumptions separate; do not infer measurements from unscaled drawings or photographs.",
+      "Prepare the pack for the inspecting valuer. After the visit, preserve dated notes/photo identifiers and coverage limits. The valuer confirms evidence and follow-up; no automatic booking or client message."
     ],
     "inputs": [
-      "Property documents",
-      "Visit details"
+      "Visit preparation",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
     ],
     "outputs": [
-      "Visit pack",
-      "On-site questions"
+      "A source-linked visit pack, logistics gaps and an on-site question list.",
+      "Source-linked exceptions, human decisions and private checkpoint"
     ],
     "connections": [
-      "Calendar (read)",
-      "Shared folder (read)"
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
     ],
     "review": [
-      "The valuer confirms the pack."
-    ]
+      "No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/UFizmXmnq69qU4HdMaVfnK",
+      "version": "0.1.0",
+      "summary": "Arrive with the right evidence and the right questions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/inspection-preparation/inspection-preparation-workflow.svg",
+      "alt": "Inspection Preparation: Confirm property and visit time. Inventory documents and logistics. Build questions and coverage gaps. Valuer confirms the visit pack. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A source-linked visit pack, logistics gaps and an on-site question list.",
+      "textSteps": [
+        "Confirm property and visit time",
+        "Inventory documents and logistics",
+        "Build questions and coverage gaps",
+        "Valuer confirms the visit pack",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "policy-renewal-brief": {
     "cadence": "Ahead of each renewal",
@@ -2227,25 +2271,315 @@
     "listingOnly": true
   },
   "valuation-assignment-coordinator": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm the assignment's competence, location, client restrictions, independence/conflict rules, capacity and date requirements. Use authorised professional records, never protected personal traits.",
+      "Check each person's declared competence, current credential, conflicts, availability age and capacity independently. Missing or stale evidence is a pending check, not a pass.",
+      "List eligible candidates with source-backed reasons. Explain exclusions separately from missing evidence. If an owner-agreed tiebreaker is absent, show alternatives rather than invent a composite score.",
+      "The coordinator selects and records a decision. A proposed shortlist is not an appointment. Recheck availability/conflicts when sources change; prepare communications only as drafts."
+    ],
+    "inputs": [
+      "Declared eligibility and capacity",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No automatic appointment, employment decision, email or calendar write. Missing eligibility evidence blocks a recommendation."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/MnyjQTjWBK9WhaHkLf9piT",
+      "version": "0.1.0",
+      "summary": "See who fits the assignment, and what still needs checking. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-assignment-coordinator/valuation-assignment-coordinator-workflow.svg",
+      "alt": "Valuation Assignment Coordinator: Confirm assignment constraints. Check eligibility and freshness. Explain shortlist and exclusions. Coordinator selects and confirms. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+      "textSteps": [
+        "Confirm assignment constraints",
+        "Check eligibility and freshness",
+        "Explain shortlist and exclusions",
+        "Coordinator selects and confirms",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "comparable-evidence-pack": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Record the authorised source, observation date, rights to use the evidence, property characteristics and whether each price is asking, agreed or completed transaction evidence. Do not convert a listing to a sale.",
+      "Keep price, currency, area, unit and area definition together. Show a per-record ratio only when numeric inputs and basis are explicit; do not average incomparable records or assume currency conversion.",
+      "Flag dated, unverified, incomplete and contradictory evidence. Any verification status records the supplied source claim and needs professional confirmation; it is not an independent verification by this agent.",
+      "Produce an evidence pack with limitations and questions. The valuer selects/rejects records, performs justified adjustments and signs the conclusion. No scraping or paid source is installed."
+    ],
+    "inputs": [
+      "Supplied comparable records",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/QDN8pMQov2TxbG7aTtZWMw",
+      "version": "0.1.0",
+      "summary": "Keep comparable evidence useful without hiding its limits. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/comparable-evidence-pack/comparable-evidence-pack-workflow.svg",
+      "alt": "Comparable Evidence Pack: Inventory authorised evidence. Separate listings and transactions. Calculate only documented ratios. Valuer selects and interprets. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+      "textSteps": [
+        "Inventory authorised evidence",
+        "Separate listings and transactions",
+        "Calculate only documented ratios",
+        "Valuer selects and interprets",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "property-record-cross-check": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm a single property and identifiers before comparing. Keep wrong-case records quarantined. Inventory the date and scope of each record and the pages actually read.",
+      "Extract each identifier, address, party and area exactly as documented, with locator and effective date. Keep source wording separate from any normalisation or translation.",
+      "Compare like fields and definitions. Distinguish net/gross/site/constructed areas and units; a differing definition is a comparability issue even when numbers match. Equal values are not proof of authenticity.",
+      "Present discrepancies and possible questions without silently selecting an authoritative value. A professional decides interpretation and any source correction; preserve both originals and the decision's provenance."
+    ],
+    "inputs": [
+      "Property observations",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No source is declared legally authoritative and no title, ownership or cadastral record is changed."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/LMwyrpAAbMtS7ZMpRkWCm6",
+      "version": "0.1.0",
+      "summary": "Make conflicting property details visible before they travel further. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/property-record-cross-check/property-record-cross-check-workflow.svg",
+      "alt": "Property Record Cross-Check: Confirm property and source scope. Extract values with definitions. Flag conflicts and comparability. Professional resolves discrepancies. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+      "textSteps": [
+        "Confirm property and source scope",
+        "Extract values with definitions",
+        "Flag conflicts and comparability",
+        "Professional resolves discrepancies",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "valuation-report-consistency": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Freeze the supplied report version and the reviewed page range, annex inventory, definitions and currency rounding rule. Record unread sections; do not call a partial extraction a full review.",
+      "Compare repeated identifiers, dates and figures only within the same unit and basis. List all occurrences, including conflicting values, with pages. Do not decide which is correct.",
+      "Recalculate supplied arithmetic under the explicit rounding rule, and cross-check stated annex references against the supplied inventory. Keep calculation mismatches separate from unsupported assumptions and valuation judgment.",
+      "Prepare issues with severity, observed/expected values and source. A report reviewer checks the originals and approves corrections. A clean deterministic check never becomes professional sign-off."
+    ],
+    "inputs": [
+      "Repeated figures",
+      "Arithmetic lines (two decimal currency)",
+      "Annex references",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "An internal consistency check is not a valuation review, standards certification, sign-off or approval to deliver."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/9xB6iCFZJLRV6NArRZs1Ez",
+      "version": "0.1.0",
+      "summary": "Find internal mismatches before the professional review. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-report-consistency/valuation-report-consistency-workflow.svg",
+      "alt": "Valuation Report Consistency: Freeze report version and scope. Compare figures and definitions. Recalculate and check annex links. Reviewer approves corrections. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
+      "textSteps": [
+        "Freeze report version and scope",
+        "Compare figures and definitions",
+        "Recalculate and check annex links",
+        "Reviewer approves corrections",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "valuation-delivery-tracker": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm portfolio scope, as-of time, explicit timezone/offset, due-date rules and update freshness. Read the actual case register and retain its timestamp; no background monitor is installed.",
+      "Separate preparation, review, professional approval and evidenced delivery. A sent email or portal receipt must identify case, version, destination and time; a stage label alone does not prove delivery.",
+      "Flag overdue open work, missing owners, blockers, stale updates and missing sign-offs/receipts. Keep unresolved work visible on a quiet run. Escalate from agreed rules rather than invent urgency or recipients.",
+      "Prepare a coordinator board and unsent follow-up drafts. The person confirms actions and performs delivery. Persist the new checkpoint and reconcile any changed source before carrying forward a decision."
+    ],
+    "inputs": [
+      "Assignment commitments",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "A recorded stage is a source assertion. No report is sent and no actual delivery is inferred without a receipt."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/UUrgWNNMo4NqqRPk5d8X41",
+      "version": "0.1.0",
+      "summary": "See the next commitment, the blocker and its owner. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-delivery-tracker/valuation-delivery-tracker-workflow.svg",
+      "alt": "Valuation Delivery Tracker: Recover board and as-of time. Check stages, dates and freshness. Keep blockers and sign-offs visible. Coordinator confirms next action. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
+      "textSteps": [
+        "Recover board and as-of time",
+        "Check stages, dates and freshness",
+        "Keep blockers and sign-offs visible",
+        "Coordinator confirms next action",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "valuation-revision-log": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Assign each request a stable identifier and record its author/source, requested version, exact issue and acceptance authority. Split compound requests only with traceable links to the original.",
+      "Locate changes in the supplied current version and cite the revised page/section and original request. If text cannot be found, mark evidence missing; do not infer completion from an author saying done.",
+      "Separate no evidence, evidence located, awaiting validation, accepted and rejected. Accepted needs the authorised validator's explicit decision, its provenance and the exact evidence version. An edit does not self-approve.",
+      "When the report changes, invalidate affected decisions and carry open observations forward. Produce a log, unresolved queue and unsent response draft. The validator decides acceptance; no external register is rewritten."
+    ],
+    "inputs": [
+      "Requested changes and evidence",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An observation-by-observation revision log separating located evidence, validation and open work.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "A located edit is not an accepted correction. The named validator must make and evidence the decision."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/6e2d556ZBD5JmD1MpAG4mU",
+      "version": "0.1.0",
+      "summary": "Track the change without confusing it with acceptance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-revision-log/valuation-revision-log-workflow.svg",
+      "alt": "Valuation Revision Log: Register requests and authority. Locate changes in current version. Separate evidence from acceptance. Validator decides; changes reopen. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An observation-by-observation revision log separating located evidence, validation and open work.",
+      "textSteps": [
+        "Register requests and authority",
+        "Locate changes in current version",
+        "Separate evidence from acceptance",
+        "Validator decides; changes reopen",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "valuation-billing-pack": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm the client, unique assignment references, fee agreement/version, currency, billing trigger and source dates. Separate net fees, taxes, expenses and payment terms; do not invent applicable tax rules.",
+      "Match delivery and client acceptance evidence to agreed fees and existing non-void invoice lines using exact references. Ambiguous or duplicate references block the affected reconciliation.",
+      "Use exact decimal arithmetic at the agreed precision. Keep currencies separate, identify missing/duplicate invoices and fee differences, and retain every source row. An existing draft is not an issued invoice.",
+      "Prepare a billing candidate pack and exceptions. Administration confirms taxable treatment, legal invoice data, numbering, approval and issuance. Collection communications and accounting changes remain human-controlled."
+    ],
+    "inputs": [
+      "Completed work and agreed fees",
+      "Existing invoice lines",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/K26FrBquXi1KCeduC2pM8T",
+      "version": "0.1.0",
+      "summary": "Reconcile fees before administration issues an invoice. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-billing-pack/valuation-billing-pack-workflow.svg",
+      "alt": "Valuation Billing Pack: Confirm fee terms and version. Match accepted work and invoices. Flag duplicates and differences. Administration approves issuance. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+      "textSteps": [
+        "Confirm fee terms and version",
+        "Match accepted work and invoices",
+        "Flag duplicates and differences",
+        "Administration approves issuance",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "coverage-needs-checklist": {
     "listingOnly": true

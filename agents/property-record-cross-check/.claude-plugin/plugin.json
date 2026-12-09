@@ -1,0 +1,12 @@
+{
+  "name": "tfi-property-record-cross-check",
+  "version": "0.1.0",
+  "description": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/property-record-cross-check/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "valuation-revision-log",
+  "name": "Valuation Revision Log",
+  "subtitle": "Track the change without confusing it with acceptance.",
+  "outcome": "An observation-by-observation revision log separating located evidence, validation and open work.",
+  "owner": "Revision validator",
+  "boundary": "A located edit is not an accepted correction. The named validator must make and evidence the decision.",
+  "config": {
+    "caseId": "DEMO-204",
+    "client": "Fictional client",
+    "currentVersion": "draft-4"
+  },
+  "tables": [
+    {
+      "key": "revisions",
+      "label": "Requested changes and evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "observation",
+        "requestedVersion",
+        "evidenceVersion",
+        "evidence",
+        "decision|pending,accepted,rejected",
+        "validator",
+        "decisionSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "revisions": [
+      {
+        "id": "RV1",
+        "caseId": "DEMO-204",
+        "observation": "Reconcile the gross area",
+        "requestedVersion": "draft-3",
+        "evidenceVersion": "draft-4",
+        "evidence": "Area table updated; see report p. 8.",
+        "decision": "pending",
+        "validator": "",
+        "decisionSource": "",
+        "source": "demo-review-notes.pdf",
+        "locator": "item 1"
+      },
+      {
+        "id": "RV2",
+        "caseId": "DEMO-204",
+        "observation": "Attach the current plan",
+        "requestedVersion": "draft-3",
+        "evidenceVersion": "draft-3",
+        "evidence": "Plan added to earlier draft.",
+        "decision": "accepted",
+        "validator": "Demo validator",
+        "decisionSource": "demo-validator-note.txt line 2",
+        "source": "demo-review-notes.pdf",
+        "locator": "item 2"
+      }
+    ]
+  },
+  "method": [
+    "Assign each request a stable identifier and record its author/source, requested version, exact issue and acceptance authority. Split compound requests only with traceable links to the original.",
+    "Locate changes in the supplied current version and cite the revised page/section and original request. If text cannot be found, mark evidence missing; do not infer completion from an author saying done.",
+    "Separate no evidence, evidence located, awaiting validation, accepted and rejected. Accepted needs the authorised validator's explicit decision, its provenance and the exact evidence version. An edit does not self-approve.",
+    "When the report changes, invalidate affected decisions and carry open observations forward. Produce a log, unresolved queue and unsent response draft. The validator decides acceptance; no external register is rewritten."
+  ],
+  "critical": "Closing a request because an edit exists, accepting without a validator decision, or reusing acceptance after the evidence version changes.",
+  "graph": [
+    "Register requests and authority",
+    "Locate changes in current version",
+    "Separate evidence from acceptance",
+    "Validator decides; changes reopen"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "valuation-billing-pack",
+  "name": "Valuation Billing Pack",
+  "subtitle": "Reconcile fees before administration issues an invoice.",
+  "outcome": "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+  "owner": "Billing administrator",
+  "boundary": "No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only.",
+  "config": {
+    "caseId": "BILLING-DEMO",
+    "client": "Fictional client",
+    "currency": "EUR",
+    "termsVersion": "demo-terms-1",
+    "termsSource": "demo-fee-agreement.pdf p. 1"
+  },
+  "tables": [
+    {
+      "key": "assignments",
+      "label": "Completed work and agreed fees",
+      "fields": [
+        "id",
+        "accepted|yes,no,unknown",
+        "deliveryReceipt",
+        "fee",
+        "currency",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "invoices",
+      "label": "Existing invoice lines",
+      "fields": [
+        "id",
+        "caseId",
+        "net",
+        "currency",
+        "status|issued,draft,void",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "assignments": [
+      {
+        "id": "DEMO-204",
+        "accepted": "yes",
+        "deliveryReceipt": "demo-portal-receipt-204",
+        "fee": "300.00",
+        "currency": "EUR",
+        "source": "demo-accepted-work.csv",
+        "locator": "row 2"
+      },
+      {
+        "id": "DEMO-205",
+        "accepted": "no",
+        "deliveryReceipt": "",
+        "fee": "250.00",
+        "currency": "EUR",
+        "source": "demo-accepted-work.csv",
+        "locator": "row 3"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "INV-DEMO-1",
+        "caseId": "DEMO-204",
+        "net": "310.00",
+        "currency": "EUR",
+        "status": "issued",
+        "source": "demo-invoices.csv",
+        "locator": "row 2"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the client, unique assignment references, fee agreement/version, currency, billing trigger and source dates. Separate net fees, taxes, expenses and payment terms; do not invent applicable tax rules.",
+    "Match delivery and client acceptance evidence to agreed fees and existing non-void invoice lines using exact references. Ambiguous or duplicate references block the affected reconciliation.",
+    "Use exact decimal arithmetic at the agreed precision. Keep currencies separate, identify missing/duplicate invoices and fee differences, and retain every source row. An existing draft is not an issued invoice.",
+    "Prepare a billing candidate pack and exceptions. Administration confirms taxable treatment, legal invoice data, numbering, approval and issuance. Collection communications and accounting changes remain human-controlled."
+  ],
+  "critical": "Billing unaccepted work, double billing, mixing currencies, or claiming an invoice/payment was issued.",
+  "graph": [
+    "Confirm fee terms and version",
+    "Match accepted work and invoices",
+    "Flag duplicates and differences",
+    "Administration approves issuance"
+  ]
+}

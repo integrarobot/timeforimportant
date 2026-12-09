@@ -1,0 +1,26 @@
+{
+  "standard_version": "1.0",
+  "package_version": "0.1.0",
+  "package": {
+    "status": "reviewed",
+    "date": "2026-12-09",
+    "evidence": [
+      "tests/RESULTS.md"
+    ]
+  },
+  "installation": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "use": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "limits": "Manual supervised procedure and structured-input application. No connectors, scheduler, full document reading, business pilot or measured saving is established."
+}
