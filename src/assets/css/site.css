@@ -93,6 +93,12 @@ main:focus { outline: none; }
 .site-header nav ul, .site-footer nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 3vw, 2.25rem); flex-wrap: wrap; }
 .site-header nav a { text-decoration: none; font-size: 1.1rem; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
+.firm-nav { padding-bottom: 1.1rem; }
+.site-header .firm-nav ul { justify-content: space-between; gap: 0.6rem 1.5rem; }
+.site-header .firm-nav a { font-size: 1rem; display: inline-block; padding: 0.35rem 0; }
+@media (max-width: 640px) {
+  .site-header .firm-nav ul { justify-content: flex-start; gap: 0.25rem 1.2rem; }
+}
 
 /* ---------------------------------------------------------------- buttons */
 .button {
@@ -187,6 +193,13 @@ main:focus { outline: none; }
 
 .group-title { margin-top: 0; }
 .group-intro { margin-bottom: 2rem; }
+.library-secondary-link { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin: 1rem 0 0; }
+.firm-directory { padding-bottom: 3rem; }
+.shared-directory { padding-bottom: var(--space); scroll-margin-top: 1.5rem; }
+.shared-directory > p { max-width: 46rem; }
+.secondary-directory { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.secondary-directory > summary { cursor: pointer; padding: 1.25rem 0; }
+.secondary-directory > summary:hover { text-decoration: underline; }
 .library-group { padding: 3.5rem 0 1rem; border-top: 1px solid var(--rule); }
 .library-group:first-child { border-top: 0; padding-top: 1rem; }
 

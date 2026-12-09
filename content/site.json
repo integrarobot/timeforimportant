@@ -1,7 +1,7 @@
 {
   "brand": "Time for Important",
   "baseUrl": "https://timeforimportant.com",
-  "defaultDescription": "AI agent packages in development for small businesses and independent professionals. Guided setup for defined workflows, using your own AI, tools and business rules.",
+  "defaultDescription": "AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices. Prepare the work around your professional judgement, using your own AI and tools.",
   "hero": {
     "lead": "time for important",
     "words": [
@@ -16,19 +16,19 @@
     "staticWord": "things",
     "accessibleHeading": "Time for important things: clients, people, work and decisions",
     "subheading": "Less admin. More time for what matters.",
-    "body": "We’re building a library of AI agent packages for small businesses and independent professionals. Each package is designed to guide your own AI through setting up a specific workflow, using your tools and the way your business works.",
-    "primaryCta": "Explore the library",
+    "body": "We’re building AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices. Organise documents, evidence and follow-ups with your own AI, so you can focus on the work that needs your professional judgement.",
+    "primaryCta": "Find your firm",
     "secondaryCta": "How it works",
-    "supporting": "Make time for your clients, your people and your next decision."
+    "supporting": "Your expertise. Your judgement. More time for both."
   },
   "catalogIntro": {
-    "heading": "Start with one job you want off your desk.",
-    "body": "One library, three ways in: by department, business type or everyday need. Each category has ten selected workflows, chosen for recurring work, clear inputs and reviewable outputs. Explore the proposals, download available pilot packages and check the testing limits on each page."
+    "heading": "Built around your kind of firm.",
+    "body": "Five types of professional firm. Workflows for the documents, evidence and coordination behind your work. Start with your firm, explore the proposed workflows and check what is available on each page."
   },
   "steps": [
     {
       "title": "Choose a workflow.",
-      "body": "Find a specific job by department, business type or everyday need."
+      "body": "Start with your type of firm and choose one recurring administrative job."
     },
     {
       "title": "Give the package to your AI.",
@@ -117,15 +117,15 @@
   },
   "purpose": {
     "title": "The urgent should not decide your whole day.",
-    "body": "Repetitive admin pulls you away from clients, your team and the decisions that move your business forward. Time for Important is being built to help you take that work off your desk, one workflow at a time."
+    "body": "Chasing documents, reconciling versions and tracking open requests pulls you away from clients and professional decisions. Time for Important is being built to help your firm prepare that work, one workflow at a time."
   },
   "relationships": {
-    "title": "Your client relationships stay human.",
-    "body": "AI gathers the information and prepares the work. You listen, decide and respond."
+    "title": "Your professional judgement stays yours.",
+    "body": "AI helps organise the evidence and prepare the work. You assess it, make the professional decision and take responsibility for the result."
   },
   "howIntro": "How each package is designed to work once it is released.",
   "howLead": "Your AI. Configured for your business.",
-  "howBody": "Each package brings together instructions and resources for one defined job. Copy-and-paste is the starting point. A guided setup adapts the workflow to your business context, criteria, documents and tools.",
+  "howBody": "Each package brings together instructions and resources for one defined job in your firm. A guided setup adapts it to your documents, tools, local requirements and review rules. You confirm what applies to each engagement.",
   "setupHeading": "A guided setup, built around your business.",
   "setupIntro": "The setup is designed to use information your business already has and ask only for what is missing or needs clarification.",
   "firstResultCheck": "Review the first result before you rely on the workflow. Compare it with the source material, check that the handoff works and agree who reviews exceptions.",

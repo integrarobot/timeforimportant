@@ -62,6 +62,12 @@ def validate_and_link(catalog, details, content_dir):
         if c.get("art", {}).get("object") not in OBJECTS:
             errors.append("category %s has no known illustration" % c["id"])
         cats[c["id"]] = c
+    primary = catalog.get("primaryCategoryIds", [])
+    if len(primary) != 5 or len(set(primary)) != 5:
+        errors.append("the primary directory must contain five distinct categories")
+    for cid in primary:
+        if cid not in cats:
+            errors.append("unknown primary category %s" % cid)
     agents = {}
     for a in catalog["agents"]:
         if a["id"] in agents:

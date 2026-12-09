@@ -4,13 +4,17 @@ Less admin. More time for what matters.
 
 [Browse the live catalogue](https://timeforimportant.com) · [Licences](LICENSE.md)
 
-A free-to-access library of AI workflow packages for small businesses and independent professionals. Each completed package guides the user's own AI through configuring a specific workflow with their tools, context and review rules.
+A free-to-access library of AI workflow packages focused on audit firms, valuation firms, civil and structural engineering firms, inspection companies and notary offices. Each completed package guides the user's own AI through configuring a specific workflow with their tools, context and review rules.
+
+## Main categories
+
+The home page, navigation and library start with five types of professional firm. Departmental workflows, everyday work and earlier business categories remain accessible in the secondary directory. Existing URLs and package versions are preserved. Inspection proposals are listings in development, not new downloadable or validated packages.
 
 ## Availability
 
 [Taleb Decision Coach](agents/taleb-decision-coach/START.md) is available in **Management** as a supervised pilot package: framing, exposure analysis, bounded alternatives and outcome review. Its four procedures, optional journal helper and synthetic cases are included. Named-platform compatibility and production acceptance are unverified.
 
-The catalogue contains **260 workflows across 26 categories**: 3 have downloadable supervised pilot packages; the other 257 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
+The catalogue contains **270 workflows across 27 categories**: 3 have downloadable supervised pilot packages; the other 267 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
 
 The package files are intended to be free to download. Running them may require a paid AI subscription or other services. GitHub hosts the source files; it does not run the workflows or provide the user's private memory, connectors or scheduled tasks.
 

@@ -264,7 +264,7 @@
       "id": "audit-firms",
       "group": "businesses",
       "name": "Audit Firms",
-      "description": "Coordinate requests and working papers without losing the trail.",
+      "description": "Keep evidence requests, working papers and review notes ready for the engagement team.",
       "iconObject": "magnifier over ledger",
       "agentIds": [
         "evidence-request-tracker",
@@ -286,7 +286,7 @@
       "id": "notary-offices",
       "group": "businesses",
       "name": "Notary Offices",
-      "description": "Organise the preparation around each appointment and document file.",
+      "description": "Prepare complete document files and appointments so the notary can focus on the act and the people involved.",
       "iconObject": "fountain pen",
       "agentIds": [
         "deed-file-checklist",
@@ -308,7 +308,7 @@
       "id": "valuation-firms",
       "group": "businesses",
       "name": "Valuation Firms",
-      "description": "Bring documents, visits and case administration into one clear workflow.",
+      "description": "Bring case documents, site visits and report preparation together for professional review.",
       "iconObject": "architectural ruler and house",
       "agentIds": [
         "valuation-file-intake",
@@ -395,8 +395,8 @@
     {
       "id": "architecture-engineering",
       "group": "businesses",
-      "name": "Architecture & Engineering",
-      "description": "Keep technical projects moving through clearer document coordination.",
+      "name": "Engineering Firms",
+      "description": "Coordinate civil and structural project documents, revisions and submissions around your professional judgement.",
       "iconObject": "drafting compass",
       "agentIds": [
         "project-document-register",
@@ -588,6 +588,28 @@
       ],
       "art": {
         "object": "barograph"
+      }
+    },
+    {
+      "id": "inspection-companies",
+      "group": "businesses",
+      "name": "Inspection Companies",
+      "description": "Prepare site visits, organise evidence and follow up findings while inspectors retain the technical judgement.",
+      "iconObject": "vintage magnifying glass",
+      "agentIds": [
+        "inspection-request-intake",
+        "inspection-visit-preparation",
+        "inspection-evidence-register",
+        "equipment-record-check",
+        "inspection-report-draft",
+        "inspection-finding-tracker",
+        "reinspection-planner",
+        "inspection-scope-review",
+        "inspection-certificate-preparation",
+        "inspection-delivery-checklist"
+      ],
+      "art": {
+        "object": "magnifying-glass"
       }
     }
   ],
@@ -4880,6 +4902,173 @@
         "object": "clipboard",
         "motif": "question"
       }
+    },
+    {
+      "id": "inspection-request-intake",
+      "name": "Inspection Request Intake",
+      "summary": "Organise inspection requests, asset details and the proposed scope for an authorised reviewer.",
+      "iconObject": "inspection request intake",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "folder"
+      }
+    },
+    {
+      "id": "inspection-visit-preparation",
+      "name": "Inspection Visit Preparation",
+      "summary": "Assemble asset records, previous findings and the inspector-approved checklist before a site visit.",
+      "iconObject": "inspection visit preparation",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "hard-hat",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "inspection-evidence-register",
+      "name": "Inspection Evidence Register",
+      "summary": "Index inspection notes, photographs and measurements against their source and asset.",
+      "iconObject": "inspection evidence register",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "magnifying-glass",
+        "motif": "search"
+      }
+    },
+    {
+      "id": "equipment-record-check",
+      "name": "Equipment Record Check",
+      "summary": "Flag missing identifiers, service records and inspection history for the inspector to verify.",
+      "iconObject": "equipment record check",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "gears",
+        "motif": "warning"
+      }
+    },
+    {
+      "id": "inspection-report-draft",
+      "name": "Inspection Report Draft",
+      "summary": "Organise recorded observations into a source-linked report draft for the inspector to review.",
+      "iconObject": "inspection report draft",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "fountain-pen",
+        "motif": "pen"
+      }
+    },
+    {
+      "id": "inspection-finding-tracker",
+      "name": "Inspection Finding Tracker",
+      "summary": "Keep recorded inspection findings connected to owners, deadlines and requested evidence.",
+      "iconObject": "inspection finding tracker",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "magnifying-glass",
+        "motif": "flag"
+      }
+    },
+    {
+      "id": "reinspection-planner",
+      "name": "Reinspection Planner",
+      "summary": "Prepare a proposed follow-up schedule from confirmed inspection intervals and open findings.",
+      "iconObject": "reinspection planner",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "alarm-clock",
+        "motif": "calendar"
+      }
+    },
+    {
+      "id": "inspection-scope-review",
+      "name": "Inspection Scope Review",
+      "summary": "Compare a proposed inspection scope with the requirements supplied by the responsible professional.",
+      "iconObject": "inspection scope review",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "balance-scales",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "inspection-certificate-preparation",
+      "name": "Inspection Certificate Preparation",
+      "summary": "Assemble approved inspection records and flag missing approvals before an authorised person issues a certificate.",
+      "iconObject": "inspection certificate preparation",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "stack-of-ledgers",
+        "motif": "shield"
+      }
+    },
+    {
+      "id": "inspection-delivery-checklist",
+      "name": "Inspection Delivery Checklist",
+      "summary": "Check that approved reports, references and attachments are ready for a person to release.",
+      "iconObject": "inspection delivery checklist",
+      "categoryIds": [
+        "inspection-companies"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "briefcase",
+        "motif": "arrow"
+      }
     }
+  ],
+  "primaryCategoryIds": [
+    "audit-firms",
+    "valuation-firms",
+    "architecture-engineering",
+    "inspection-companies",
+    "notary-offices"
   ]
 }

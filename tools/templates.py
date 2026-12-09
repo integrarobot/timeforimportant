@@ -17,6 +17,9 @@ class Context:
     def group_cats(self, gid):
         return [c for c in self.catalog["categories"] if c["group"] == gid]
 
+    def primary_cats(self):
+        return [self.cats[cid] for cid in self.catalog["primaryCategoryIds"]]
+
 
 GROUP_ANCHOR = {"departments": "by-department", "businesses": "by-business", "topics": "everyday-work"}
 GROUP_INTRO = {
@@ -84,6 +87,7 @@ def header(ctx, path):
         cur = ' aria-current="page"' if path == href or (href != "/" and path.startswith(href)) else ""
         return '<li><a href="%s"%s>%s</a></li>' % (href, cur, e(label))
     brand = '<a class="wordmark wordmark--header" href="/">Time for important ...</a>' if path != "/" else ""
+    firms = "".join(nav(cat_url(c), c["name"]) for c in ctx.primary_cats())
     return """<header class="site-header">
   <div class="wrap header-inner">
     {brand}
@@ -91,7 +95,8 @@ def header(ctx, path):
       <ul>{a}{b}{c}</ul>
     </nav>
   </div>
-</header>""".format(brand=brand, a=nav("/library/", "The library"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
+  <nav class="firm-nav wrap" aria-label="Types of firm"><ul>{firms}</ul></nav>
+</header>""".format(brand=brand, firms=firms, a=nav("/library/", "For your firm"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
 
 
 def footer(ctx):
@@ -99,7 +104,7 @@ def footer(ctx):
   <div class="wrap footer-inner">
     <div>
       <p class="wordmark wordmark--footer">Time for Important</p>
-      <p class="muted small">AI agent packages for small businesses and independent professionals.</p>
+      <p class="muted small">AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices.</p>
       <p class="muted small">Download available pilot packages from their agent pages. Other workflows remain in development; each page states its testing limits.</p>
     </div>
     <nav aria-label="Footer">
@@ -176,14 +181,17 @@ def search_form(label_id, compact=False, value=""):
     return """<form class="search-form{cls}" action="/search/" method="get" role="search">
   <label for="{lid}">Search agents</label>
   <div class="search-row">
-    <input id="{lid}" name="q" type="search" value="{val}" placeholder="Try invoices, meetings or contracts" autocomplete="off">
+    <input id="{lid}" name="q" type="search" value="{val}" placeholder="Try evidence, reports or documents" autocomplete="off">
     <button type="submit">Search</button>
   </div>
 </form>""".format(cls=" search-form--compact" if compact else "", lid=e(label_id), val=e(value))
 
 
-def group_section(ctx, g, heading="h2", hide_heading=False):
-    cards = "".join(category_card(ctx, c, "h3") for c in ctx.group_cats(g["id"]))
+def group_section(ctx, g, heading="h2", hide_heading=False, secondary=False):
+    cats = ctx.group_cats(g["id"])
+    if secondary:
+        cats = [c for c in cats if c["id"] not in ctx.catalog["primaryCategoryIds"]]
+    cards = "".join(category_card(ctx, c, "h3") for c in cats)
     hcls = "group-title visually-hidden-js" if hide_heading else "group-title"
     return """<{h} class="{hcls}">{name}</{h}>
 <p class="group-intro muted">{intro}</p>
@@ -198,19 +206,7 @@ def home(ctx):
     h = s["hero"]
     words = h["words"]
     sizers = "".join('<span class="rotor-sizer">%s</span>' % e(w) for w in words + ["..."])
-    tabs = []
-    panels = []
-    for i, g in enumerate(ctx.catalog["groups"]):
-        anchor = GROUP_ANCHOR[g["id"]]
-        sel = i == 0
-        tabs.append(
-            '<button type="button" role="tab" id="tab-{a}" aria-controls="{a}" aria-selected="{s}" tabindex="{t}">'
-            '{n}<span class="tab-count">{c}</span></button>'.format(
-                a=anchor, s="true" if sel else "false", t="0" if sel else "-1", n=e(g["name"]),
-                c=len(ctx.group_cats(g["id"]))))
-        panels.append(
-            '<section class="tab-panel" id="{a}" role="tabpanel" aria-labelledby="tab-{a}" tabindex="0">{body}</section>'.format(
-                a=anchor, body=group_section(ctx, g, "h3", hide_heading=True)))
+    firms = "".join(category_card(ctx, c) for c in ctx.primary_cats())
     steps = "".join(
         '<li class="step"><span class="step-num" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>'
         % (i + 1, e(st["title"]), e(st["body"])) for i, st in enumerate(s["steps"]))
@@ -238,10 +234,8 @@ def home(ctx):
       <p class="muted">{cb}</p>
       {search}
     </div>
-    <div class="tabs" data-tabs>
-      <div class="tablist" role="tablist" aria-label="Browse the library">{tabs}</div>
-      {panels}
-    </div>
+    <div class="cat-grid primary-categories" data-primary-categories>{firms}</div>
+    <p class="library-secondary-link"><a href="/library/#shared-workflows">Explore shared workflows and the full directory <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
@@ -260,7 +254,7 @@ def home(ctx):
            words=e(json.dumps(words)), static=e(h["staticWord"]), sizers=sizers,
            sub=e(h["subheading"]), body=e(h["body"]), cta=e(h["primaryCta"]), cta2=e(h["secondaryCta"]),
            support=e(h["supporting"]), ch=e(s["catalogIntro"]["heading"]), cb=e(s["catalogIntro"]["body"]),
-           search=search_form("home-search", compact=True), tabs="".join(tabs), panels="".join(panels),
+           search=search_form("home-search", compact=True), firms=firms,
            steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
            relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
     share_image = e(s["baseUrl"] + "/assets/social/time-for-important.png")
@@ -275,7 +269,7 @@ def home(ctx):
 <meta name="twitter:image:alt" content="{share_image_alt}">
 '''
     return page(ctx, path="/", title=s["brand"],
-                description="Less admin. More time for what matters. Explore AI agent packages in development for small businesses and independent professionals.",
+                description=s["defaultDescription"],
                 body=body, page_class="page-home", extra_head=share_metadata)
 
 
@@ -285,20 +279,32 @@ def library(ctx):
     sections = "".join(
         '<section class="library-group" id="%s" aria-labelledby="h-%s">%s</section>' % (
             GROUP_ANCHOR[g["id"]], GROUP_ANCHOR[g["id"]],
-            group_section(ctx, g, "h2").replace('<h2 class="group-title">', '<h2 class="group-title" id="h-%s">' % GROUP_ANCHOR[g["id"]], 1))
+            group_section(ctx, g, "h2", secondary=True).replace('<h2 class="group-title">', '<h2 class="group-title" id="h-%s">' % GROUP_ANCHOR[g["id"]], 1))
         for g in ctx.catalog["groups"])
-    n_agents = len(ctx.agents)
+    firms = "".join(category_card(ctx, c) for c in ctx.primary_cats())
     body = """
 <div class="wrap page-head">
   <h1>The library</h1>
-  <p class="lede">{n_cat} categories and {n_ag} proposed agents, organised three ways. Downloadable pilot packages and concepts in development are clearly distinguished on each page.</p>
+  <p class="lede">Start with your firm. Explore workflows for audit, valuation, civil and structural engineering, inspection and notarial work.</p>
+  <p class="muted">Downloadable pilot packages and concepts in development are clearly distinguished on each page.</p>
   {search}
-  <nav class="jump" aria-label="Browse by"><ul>{nav}</ul></nav>
 </div>
-<div class="wrap">{sections}</div>
-""".format(n_cat=len(ctx.cats), n_ag=n_agents, search=search_form("library-search"), nav=nav, sections=sections)
+<section class="wrap firm-directory" aria-labelledby="firm-directory-title">
+  <h2 id="firm-directory-title">Workflows for your firm</h2>
+  <div class="cat-grid primary-categories" data-primary-categories>{firms}</div>
+</section>
+<section class="wrap shared-directory" id="shared-workflows" aria-labelledby="shared-title">
+  <h2 id="shared-title">Shared workflows &amp; full directory</h2>
+  <p class="muted">Explore work across your firm, from management and finance to documents and follow-ups. Earlier business categories are also kept here. {n_ag} workflows across {n_cat} categories in total.</p>
+  <details class="secondary-directory">
+    <summary>Browse by department, everyday work or other business type</summary>
+    <nav class="jump" aria-label="Browse the full directory"><ul>{nav}</ul></nav>
+    {sections}
+  </details>
+</section>
+""".format(n_cat=len(ctx.cats), n_ag=len(ctx.agents), search=search_form("library-search"), firms=firms, nav=nav, sections=sections)
     return page(ctx, path="/library/", title="The library",
-                description="Browse every proposed Time for Important agent by department, by type of business or by everyday work.",
+                description="Find AI workflows for audit firms, valuation firms, civil and structural engineering firms, inspection companies and notary offices. Browse shared workflows in the full directory.",
                 body=body, crumbs=[("Home", "/"), ("The library", None)], page_class="page-library")
 
 
@@ -373,9 +379,11 @@ def category(ctx, c):
   {badge}
 </li>""".format(img=agent_img(a, 56), url=agent_url(a), name=e(a["name"]), summary=e(a["summary"]),
                 badge=status_badge(ctx, a)))
+    is_primary = c["id"] in ctx.catalog["primaryCategoryIds"]
+    sibling_cats = ctx.primary_cats() if is_primary else ctx.group_cats(c["group"])
     siblings = "".join(
         '<li><a href="%s"%s>%s</a></li>' % (cat_url(o), ' aria-current="page"' if o["id"] == c["id"] else "", e(o["name"]))
-        for o in ctx.group_cats(c["group"]))
+        for o in sibling_cats)
     n = len(c["_members"])
     body = """
 <div class="wrap cat-head">
@@ -396,7 +404,10 @@ def category(ctx, c):
 </div>
 """.format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
            desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings)
-    crumbs = [("Home", "/"), ("The library", "/library/"), (g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]), (c["name"], None)]
+    crumbs = [("Home", "/"), ("The library", "/library/")]
+    if not is_primary:
+        crumbs.append((g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]))
+    crumbs.append((c["name"], None))
     return page(ctx, path=cat_url(c), title="%s agents" % c["name"],
                 description="%s Proposed AI agent workflows for %s, in development." % (c["description"], c["name"].lower() if c["group"] != "businesses" else c["name"]),
                 body=body, crumbs=crumbs, page_class="page-category")

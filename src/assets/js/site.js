@@ -3,6 +3,19 @@
 (function () {
   "use strict";
 
+  // Keep old directory anchors useful when the secondary directory is closed.
+  function revealDirectoryAnchor() {
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    var details = target.closest("details");
+    if (details) { details.open = true; target.scrollIntoView(); }
+  }
+  revealDirectoryAnchor();
+  window.addEventListener("hashchange", revealDirectoryAnchor);
+
   var reduceMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
 
   /* ------------------------------------------------------------ hero rotor

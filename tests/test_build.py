@@ -87,7 +87,7 @@ class SiteBuild(unittest.TestCase):
         shutil.rmtree(cls.out)
 
     def test_counts(self):
-        self.assertEqual(self.stats["categories"], 26)
+        self.assertEqual(self.stats["categories"], len(self.catalog["categories"]))
         self.assertEqual(self.stats["agents"], len(self.catalog["agents"]))
         self.assertEqual(self.stats["available"], sum(a["status"] == "available" for a in self.catalog["agents"]))
         self.assertEqual(self.stats["pages"], 7 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
@@ -97,6 +97,23 @@ class SiteBuild(unittest.TestCase):
             names = {a["name"] for a in json.load(f)["agents"]}
         for n in ("Inbox Zero", "OKR", "Performance Reviews", "Variable Pay Goals"):
             self.assertIn(n, names)
+
+    def test_primary_firms_lead_home_library_and_navigation(self):
+        expected = ["audit-firms", "valuation-firms", "architecture-engineering",
+                    "inspection-companies", "notary-offices"]
+        self.assertEqual(self.catalog["primaryCategoryIds"], expected)
+        for rel in ("index.html", "library/index.html"):
+            text = self.pages[rel]
+            start = text.index('data-primary-categories>')
+            grid = text[start:text.index('</section>', start)]
+            self.assertEqual(grid.count('class="cat-card"'), 5)
+            positions = [grid.index('id="cat-%s"' % cid) for cid in expected]
+            self.assertEqual(positions, sorted(positions))
+            nav = text.split('aria-label="Types of firm"', 1)[1].split('</nav>', 1)[0]
+            self.assertEqual(nav.count('<li>'), 5)
+        self.assertNotIn('data-tabs', self.pages['index.html'])
+        self.assertIn('id="shared-workflows"', self.pages['library/index.html'])
+        self.assertIn('class="secondary-directory"', self.pages['library/index.html'])
 
     def test_every_agent_and_category_has_art(self):
         for kind, n in (("categories", len(self.catalog["categories"])), ("agents", len(self.catalog["agents"]))):

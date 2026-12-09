@@ -1,10 +1,27 @@
 # Agent directory shortlist
 
-An editorial selection of ten workflows for each of the website’s 26 categories. Selection favours recurring administrative work, defined source inputs, a concrete output and a clear point of human review. This is a proposed development portfolio, not an empirical ranking or a delivery schedule.
+An editorial selection of ten workflows for each of the website’s 27 categories. Selection favours recurring administrative work, defined source inputs, a concrete output and a clear point of human review. This is a proposed development portfolio, not an empirical ranking or a delivery schedule.
 
 The existing 79 entries are preserved. The 181 new entries are concepts in development: no package, verified platform compatibility, measured time saving or delivery date is claimed. Existing downloadable pilots retain their current availability and testing limits.
 
 People remain responsible for client conversations, professional judgements, approvals and external actions. Workflow descriptions state intended behaviour and require validation before release.
+
+## Primary business categories
+
+The main navigation and home page focus on Audit Firms, Valuation Firms, Engineering Firms (civil and structural), Inspection Companies and Notary Offices. Other categories remain secondary. Ten inspection listings were added on 9 December 2026; they are concepts only, without packages or workflows designed yet.
+
+## Inspection Companies
+
+1. [Inspection Request Intake](https://timeforimportant.com/agents/inspection-request-intake/) — Organise inspection requests, asset details and the proposed scope for an authorised reviewer. **In development.**
+2. [Inspection Visit Preparation](https://timeforimportant.com/agents/inspection-visit-preparation/) — Assemble asset records, previous findings and the inspector-approved checklist before a site visit. **In development.**
+3. [Inspection Evidence Register](https://timeforimportant.com/agents/inspection-evidence-register/) — Index inspection notes, photographs and measurements against their source and asset. **In development.**
+4. [Equipment Record Check](https://timeforimportant.com/agents/equipment-record-check/) — Flag missing identifiers, service records and inspection history for the inspector to verify. **In development.**
+5. [Inspection Report Draft](https://timeforimportant.com/agents/inspection-report-draft/) — Organise recorded observations into a source-linked report draft for the inspector to review. **In development.**
+6. [Inspection Finding Tracker](https://timeforimportant.com/agents/inspection-finding-tracker/) — Keep recorded inspection findings connected to owners, deadlines and requested evidence. **In development.**
+7. [Reinspection Planner](https://timeforimportant.com/agents/reinspection-planner/) — Prepare a proposed follow-up schedule from confirmed inspection intervals and open findings. **In development.**
+8. [Inspection Scope Review](https://timeforimportant.com/agents/inspection-scope-review/) — Compare a proposed inspection scope with the requirements supplied by the responsible professional. **In development.**
+9. [Inspection Certificate Preparation](https://timeforimportant.com/agents/inspection-certificate-preparation/) — Assemble approved inspection records and flag missing approvals before an authorised person issues a certificate. **In development.**
+10. [Inspection Delivery Checklist](https://timeforimportant.com/agents/inspection-delivery-checklist/) — Check that approved reports, references and attachments are ready for a person to release. **In development.**
 
 ## Management
 
@@ -227,7 +244,7 @@ People remain responsible for client conversations, professional judgements, app
 9. [Service Charge Pack](https://timeforimportant.com/agents/service-charge-pack/) — Assemble approved costs and allocation evidence for service-charge review. **In development.**
 10. [Tenancy Handover Checklist](https://timeforimportant.com/agents/tenancy-handover-checklist/) — Prepare move-in or move-out records for a property manager to verify. **In development.**
 
-## Architecture & Engineering
+## Engineering Firms
 
 1. [Project Document Register](https://timeforimportant.com/agents/project-document-register/) — Index project documents, revisions and outstanding submissions. **In development.**
 2. [Permit Checklist](https://timeforimportant.com/agents/permit-checklist/) — Track project-specific requirements provided by the professional. **In development.**

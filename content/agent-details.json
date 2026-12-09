@@ -2477,5 +2477,35 @@
   },
   "data-request-brief": {
     "listingOnly": true
+  },
+  "inspection-request-intake": {
+    "listingOnly": true
+  },
+  "inspection-visit-preparation": {
+    "listingOnly": true
+  },
+  "inspection-evidence-register": {
+    "listingOnly": true
+  },
+  "equipment-record-check": {
+    "listingOnly": true
+  },
+  "inspection-report-draft": {
+    "listingOnly": true
+  },
+  "inspection-finding-tracker": {
+    "listingOnly": true
+  },
+  "reinspection-planner": {
+    "listingOnly": true
+  },
+  "inspection-scope-review": {
+    "listingOnly": true
+  },
+  "inspection-certificate-preparation": {
+    "listingOnly": true
+  },
+  "inspection-delivery-checklist": {
+    "listingOnly": true
   }
 }
