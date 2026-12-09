@@ -54,3 +54,7 @@ PDF.js is loaded from cdnjs only when reading a PDF. The application does not se
 ## Evidence and licences
 
 See the package's `tests/RESULTS.md`, `validation.json` and G0–G5 record. Engineering tests do not establish national compliance, valuation accuracy, a complete host installation, real-company acceptance or time savings. Original software MIT, original procedure and artwork CC BY 4.0, Average SIL OFL 1.1. PDF.js is not redistributed; Mozilla PDF.js Apache 2.0 attribution and dependency details are in `THIRD-PARTY-NOTICES.md`.
+
+## Published Claude edition
+
+[Open Case Preparation in Claude](https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji). This edition embeds the clock/font and offers private output as copyable text; Restore case text uses an explicit in-page confirmation. The shared core is unchanged. Normal binary downloads are available in the private/standalone edition. Public-link access is enabled; Explore inclusion is not established (the current account returned Page not found). Account plugin installation, complete model-host operation and a firm pilot remain separate evidence.
