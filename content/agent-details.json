@@ -2622,11 +2622,12 @@
       "A professional confirms location, listed-entry scope, legal applicability and technical significance. A source match is not a valuation or statutory clearance."
     ],
     "interactivePrototype": {
-      "url": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html",
+      "url": "https://claude.ai/artifact/C1AYbC6is877MaCDbY59g8",
       "version": "0.1.0",
-      "buttonLabel": "Open application",
+      "buttonLabel": "Open in Claude",
       "exampleNote": "Dated real-property example: 2 Willow Road, London.",
-      "summary": "An English England-only prototype that queries public heritage and planning sources, exposes coverage gaps, records context review and exports a dossier. Includes a dated public-property case; no private client manuals are required."
+      "summary": "An English England-only prototype that queries public heritage and planning sources, exposes coverage gaps, records context review and exports a dossier. Includes a dated public-property case; no private client manuals are required.",
+      "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",

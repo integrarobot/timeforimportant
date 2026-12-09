@@ -80,6 +80,19 @@ def continuity(s,items):
     return '\n'.join(s)+'\n'
 
 SPECS={
+ 'public-property-dossier':dict(
+  title='From public sources to a reviewable property dossier',
+  subtitle='Public Property Dossier · England pilot · Source matches and professional decisions remain separate',
+  stages=[
+   ('Confirm the asset','Recover the checkpoint. A person confirms the England point and any listed reference.','start','context','Scope and continuity'),
+   ('Collect official records','Read public APIs. Retain dates, identifiers and query coverage for every source.','documents','input','Public evidence'),
+   ('Prepare the context','Separate published facts, spatial relations and unverified leads. Keep open questions.','analysis','process','Agent preparation'),
+   ('Context reviewed?','A person checks scope and records decisions. Pending questions remain explicit.','decision','human','Human decision'),
+   ('Deliver the dossier','YES: hand off context, coverage and open questions. No valuation or legal clearance.','output','output','Reviewed context'),
+  ],
+  exceptions=[('Unclear asset or invalid state','Stop dependent work. Confirm location or recover a valid checkpoint.'),('No → keep review pending','Deliver only a pending-review draft. Source failure or no-match never means clearance.'),('Source or evidence changes','Reset review. Carry open questions forward for the same asset; recheck manual evidence.')],
+  continuity=[('Save → read back','Keep the prior safe version. Use atomic local save or explicit browser JSON export.'),('Recover → retain open work','A fresh execution restores sources, review status and unresolved questions.'),('Correct → compare','Owner reviews corrections. Version and retest. Measure full human work; no scheduler or paid service.')]),
+
  'valuation-file-intake':dict(
   title='From incoming documents to a prepared case',
   subtitle='Valuation File Intake · Supervised administrative work · The valuer retains professional authority',

@@ -5124,8 +5124,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/public-property-dossier/Public-Property-Dossier-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",

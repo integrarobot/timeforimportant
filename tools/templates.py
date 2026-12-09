@@ -459,6 +459,9 @@ def agent(ctx, a):
                      '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s</a></p>'
                      '<p class="small muted">Application %s · %s Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p.get("buttonLabel", "Open in Claude")), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
 
+    if d.get("interactivePrototype", {}).get("webUrl"):
+        prototype += '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(d["interactivePrototype"]["webUrl"])
+
     if pkg:
         size_kb = max(1, round(pkg["_size"] / 1024))
         files = _list([pkg["startFile"]] + pkg["includedFiles"], "file-list")

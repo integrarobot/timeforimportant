@@ -1,4 +1,6 @@
 # Changelog
+## 0.1.2 — 2026-12-09
+Apply the current shared semantic workflow visual language: main path, distinct shapes, exception lane and recovery return. No procedure, source engine or evidence-stage change.
 ## 0.1.1 — 2026-12-09
 Declare the shared Time for Important icon in the Claude compatibility manifest. No procedure, source engine or evidence-stage change.
 ## 0.1.0 — 2026-12-09
