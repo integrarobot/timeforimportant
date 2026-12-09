@@ -13,3 +13,6 @@ node_modules/
 
 # Visitor data must never be published
 *registrations*.csv
+private-case-preparation/
+workspace.sqlite*
+first-login-*.txt

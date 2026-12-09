@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-case-preparation",
+  "version": "0.1.0",
+  "description": "Prepare a valuation case with shared document intake, applicable requirements, missing evidence and reviewable handoff.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/case-preparation/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Case Preparation",
+        "shortDescription": "Prepare one clear case file",
+        "longDescription": "Two supervised procedures share a valuation case: receive authorised documents, preserve source coverage and versions, review the applicable checklist, expose missing evidence and prepare a human-reviewed handoff. Includes a private local application and a fictional-data browser demonstration. Agent observations transfer manually and remain unreviewed. No mailbox, OCR, scheduler, bank submission or automatic approval is connected.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Prepare this valuation case using the shared intake and document-review procedures.",
+          "Resume my case bundle, check missing evidence and show the next human action.",
+          "Prepare source-linked observations for review in Case Preparation."
+        ],
+        "websiteURL": "https://timeforimportant.com/agents/case-preparation/",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#191914"
+      }
+    }
+  }
+}

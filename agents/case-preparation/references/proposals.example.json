@@ -1,0 +1,19 @@
+{
+  "format": "tfi-case-proposals",
+  "version": "0.1.0",
+  "caseId": "REPLACE_WITH_EXPORTED_CASE_ID",
+  "caseRevision": 0,
+  "facts": [
+    {
+      "field": "Area as stated",
+      "value": "90",
+      "unit": "m²",
+      "basis": "Use the exact source definition",
+      "documentId": "REPLACE_WITH_DOCUMENT_ID",
+      "documentHash": "REPLACE_WITH_ORIGINAL_SHA256",
+      "assetId": "REPLACE_WITH_ASSET_ID",
+      "page": 1,
+      "excerpt": "REPLACE_WITH_EXACT_SOURCE_QUOTE"
+    }
+  ]
+}

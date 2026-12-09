@@ -1,0 +1,11 @@
+# Effective runtime controls
+| Control | Private local runtime | Browser demo / skills |
+| --- | --- | --- |
+| Identity / access | Password-hashed users; server role and case membership checks; disabled users lose access on next request. OS administrator remains privileged. | Demo identity simulated. Skills inherit actual host permissions; no account identity is created. |
+| Operations | Only declared case actions; operators cannot confirm requirements or accept handoff; no external sending/signing/submission endpoint. | Same case rules; demo is not enterprise authorisation. Skills prepare proposals. |
+| Concurrency / writes | SQLite transaction + expected revision; conflicting change rejected; original-byte verification before commit. | IndexedDB atomic revision check; storage quota failure preserves last saved case. |
+| Bounds | Loopback only; 5 MB/file, 30 MB originals, 50 cases, 100 docs/case, 30 properties/case; metadata/request bounds. | Browser may impose smaller quota. Model-host usage limits belong to the actual host. |
+| Continuity | Durable originals/state; fresh-process recovery; 50 metadata revisions; explicit full-directory or case-bundle backup. | Personal IndexedDB plus explicit case export. Skills have no live connector or writable store by default. |
+| Stop / retry | Ctrl+C ends listener/sessions. No triggers. After uncertain response reload before retry; replay is deduplicated. | Stop the manual batch. A stopped chat does not stop a separately running local server. |
+| Privacy | Data directory protected by OS; DB not app-encrypted. PDF reader is CDN-loaded; no case content sent by app to CDN. | Public demonstrations use fictional data. User explicitly supplies any model-host files. |
+No hosted service, multi-tenant isolation, independent security audit or jurisdictional compliance certification is claimed.

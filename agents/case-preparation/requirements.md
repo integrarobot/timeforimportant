@@ -1,0 +1,10 @@
+# 01 Requirements, feasibility and setup
+Purpose: prepare a valuation file through shared intake and missing-document review. Owner: case administrator; actual firm owner and pilot population pending. Users: operators, reviewers and runtime administrators. Result: evidence-backed open queue and a separately accepted administrative handoff. Professional valuation and external delivery are excluded.
+
+Microtasks: recover scope/state (app + operator); retain/read originals (actual tools + app); propose types/observations (agent or person); compute gaps (shared deterministic engine); resolve/accept (authorised people); save/read back and restore (runtime + operator). One private case is reused across both skills.
+
+Before firm installation, confirm sources, access, real workload, property/purpose/jurisdiction, original retention, identity, destination, reviewer, limits and baseline. Questions only fill actual gaps. Existing manual/file transfer is a valid simpler alternative; adopt only when total work improves. No forecast saving is asserted.
+
+G0: construct a bounded supervised prototype using the existing procedures; customer readiness is pending. G1: engineering criteria are in acceptance.md; owner acceptance thresholds are not agreed. G2: versioned component/runtime/browser checks and model regression; reserved firm cases pending. G3: local test identity and restart evidence only; real host/firm installation pending. G4: business pilot and cutover pending. G5: maintenance owner and live monitoring pending. Each firm records owner, date, evidence and decision in templates/installation-record.md and templates/pilot-log.csv.
+
+Apply standard 1.0, procedure 1.1, specification 0.4 and all 100 checklist criteria. Common governing procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit . Four blocks: this file, checklist.csv with original-checklist.json, operating-instructions.md and Case-Preparation-workflow.svg.
