@@ -7,6 +7,7 @@ This repository contains public Time for Important content and website source. G
 - Keep public templates separate from private user data, local memory, credentials and client-specific configurations.
 - Build with `python3 tools/build.py`. Run `python3 -m unittest discover -s tests -v` after changing package metadata, the generator or publication configuration.
 - Never claim compatibility, saved time, successful publication or a live domain without evidence from the owning source.
+- Use the shared Time for Important mark in src/assets/brand/ for every new plugin, skill and application. Configure both plugin and skill icons, include the assets, and verify the rendered host page; a manifest path alone is insufficient.
 - All new product interfaces, agent instructions, documentation, reports and listing copy must be in English. Preserve source quotations in their original language when needed.
 - For each newly developed idea, deliver both the supervised agent plugin and its companion application. Upload the agent to the authorised Claude and ChatGPT accounts through their supported mechanisms. Publish the application as a Claude artifact and seek Explore inclusion where available. Record account upload, installation, public-directory publication and Explore inclusion separately; a public link does not establish a gallery listing.
 - Deploy with the configuration in DEPLOYMENT.md; do not introduce a paid service unless it has been authorised.

@@ -1339,8 +1339,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -1351,6 +1351,7 @@
           "LICENSES/MIT.txt",
           "Valuation-File-Intake-workflow.svg",
           "acceptance.md",
+          "assets/icon.png",
           "assets/icon.svg",
           "checklist.csv",
           "examples/requests.json",
@@ -1364,6 +1365,8 @@
           "scripts/intake.mjs",
           "skills/valuation-file-intake/SKILL.md",
           "skills/valuation-file-intake/agents/openai.yaml",
+          "skills/valuation-file-intake/assets/icon.png",
+          "skills/valuation-file-intake/assets/icon.svg",
           "skills/valuation-file-intake/references/method.md",
           "skills/valuation-file-intake/templates/handoff.md",
           "templates/config.example.json",

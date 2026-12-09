@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-valuation-file-intake",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review.",
   "author": {
     "name": "Time for Important",
@@ -25,8 +25,8 @@
           "Check these incoming documents against the approved client checklist."
         ],
         "websiteURL": "https://timeforimportant.com/agents/valuation-file-intake/",
-        "logo": "./assets/icon.svg",
-        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
         "brandColor": "#191914"
       }
     }

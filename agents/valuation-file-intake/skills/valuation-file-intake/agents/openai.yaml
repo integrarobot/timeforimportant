@@ -1,7 +1,10 @@
 interface:
   display_name: Valuation File Intake
   short_description: Prepare valuation case files
-  default_prompt: Prepare this valuation case file and show sources, missing documents, doubts and proposed next steps.
+  default_prompt: Prepare this valuation case file and show sources, missing documents,
+    doubts and proposed next steps.
   brand_color: '#191914'
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.png
 policy:
   allow_implicit_invocation: true
