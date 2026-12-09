@@ -408,8 +408,9 @@ main:focus { outline: none; }
 .workflow-feature-heading > p { max-width:32rem; margin:0; }
 .workflow-controls { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin-bottom:.75rem; }
 .workflow-controls .button { padding:.55rem .85rem; font-size:1rem; }
-.workflow-canvas { overflow:auto; border:1px solid var(--rule); background:var(--paper); scrollbar-gutter:stable; }
-.workflow-art { display:block; width:100%; max-width:none; height:auto; }
+.workflow-canvas { height:min(72svh, 900px); overflow:auto; border:1px solid var(--rule); background:var(--paper); scrollbar-gutter:stable; }
+.workflow-art { display:block; width:100%; max-width:none; height:100%; object-fit:contain; }
+.workflow-feature.is-zoomed .workflow-art { max-height:none; object-fit:initial; }
 .workflow-feature.is-zoomed .workflow-canvas { max-height:80vh; }
 .workflow-feature .resource-links { margin:1rem 0; }
 .workflow-text { padding-top:.5rem; }
@@ -421,14 +422,13 @@ main:focus { outline: none; }
 .workflow-feature:fullscreen .resource-links,
 .workflow-feature:fullscreen .workflow-text { display:none; }
 .workflow-feature:fullscreen .workflow-controls { flex:none; }
-.workflow-feature:fullscreen .workflow-canvas { flex:1; min-height:0; max-height:none; scrollbar-gutter:auto; }
+.workflow-feature:fullscreen .workflow-canvas { height:auto; flex:1; min-height:0; max-height:none; scrollbar-gutter:auto; }
 .workflow-feature:fullscreen:not(.is-zoomed) .workflow-art { width:100%; height:100%; object-fit:contain; }
 @media(max-width:700px) {
  .workflow-feature { margin-top:.5rem; }
  .workflow-feature-heading { display:block; }
  .workflow-feature-heading > p { margin-top:.75rem; }
- .workflow-art { width:1100px; }
- .workflow-canvas { max-height:75vh; }
+ .workflow-canvas { height:min(65svh, 650px); }
  .workflow-controls { gap:.5rem; }
 }
 .inbox-guide details ol { margin-top:1rem; }

@@ -21,3 +21,9 @@ Concepts in development receive an intended-workflow diagram generated from thei
 Available packages require an explicitly reviewed `workflowDiagram` in `content/agent-details.json` and a matching original SVG in `src/assets/packages/<agent-id>/`. Illustrate branching, exceptions, human authority and continuity where they affect the real process. Include the diagram in the downloadable package and offer PDF where supplied. Attribute any embedded font under its own licence.
 
 Build validation rejects missing workflow content, missing reviewed graphics for available agents and unresolved diagram assets. Inspect the page and graphic at desktop and mobile widths, and exercise the shared controls. A `setupGuide` is not a prerequisite for showing a workflow diagram.
+
+## Workflow visual language
+
+Use the site's warm paper (`#f3f1ec`) and dark text (`#191914`). Keep the shared role palette in `tools/workflow_diagrams.py`: context blue, incoming data teal, analysis lavender, outputs sage, human decisions sand, continuity grey and exceptions peach. The same role keeps its colour across diagrams. Label every component; colour supplements its wording and shape. Keep connectors neutral.
+
+The default viewer shows the complete diagram without internal scrolling, including on mobile and in full screen. Zoom may introduce scrolling; Fit diagram restores the whole map. Prefer compact landscape compositions with smaller boxes and type where legibility permits. Preserve every decision, exception and continuity route. Web SVG/PDF downloads must match each other. Previously published versioned ZIPs remain immutable; a changed package requires a new release.

@@ -22,8 +22,8 @@ def render_feature(agent, details):
     <button type="button" class="button button--quiet" data-workflow-fullscreen>Full screen</button>
     <a href="{src}" target="_blank" rel="noopener">Open full size</a>
   </div>
-  <p class="workflow-hint small muted">Explore the map at full width. On a small screen, swipe to read each stage or use Fit diagram for an overview.</p>
-  <div class="workflow-canvas" tabindex="0" aria-label="Detailed workflow. Scroll to explore the diagram." data-workflow-canvas>
+  <p class="workflow-hint small muted">The complete map fits the viewer. Use zoom to read details, or Fit diagram to return to the overview.</p>
+  <div class="workflow-canvas" tabindex="0" aria-label="Complete workflow. Zoom to explore details." data-workflow-canvas>
     <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
   </div>
   <p class="resource-links small">{resources}<a href="{src}" download>Download the scalable diagram (SVG)</a></p>
