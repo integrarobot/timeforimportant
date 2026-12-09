@@ -263,9 +263,20 @@ def home(ctx):
            search=search_form("home-search", compact=True), tabs="".join(tabs), panels="".join(panels),
            steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
            relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
-    return page(ctx, path="/", title=ctx.site["brand"],
+    share_image = e(s["baseUrl"] + "/assets/social/time-for-important.png")
+    share_image_alt = "time for important ... — Less admin. More time for what matters."
+    share_metadata = f'''<meta property="og:image" content="{share_image}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="{share_image_alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{share_image}">
+<meta name="twitter:image:alt" content="{share_image_alt}">
+'''
+    return page(ctx, path="/", title=s["brand"],
                 description="Less admin. More time for what matters. Explore AI agent packages in development for small businesses and independent professionals.",
-                body=body, page_class="page-home")
+                body=body, page_class="page-home", extra_head=share_metadata)
 
 
 def library(ctx):
