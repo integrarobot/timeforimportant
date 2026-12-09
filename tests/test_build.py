@@ -98,7 +98,7 @@ class SiteBuild(unittest.TestCase):
         for n in ("Inbox Zero", "OKR", "Performance Reviews", "Variable Pay Goals"):
             self.assertIn(n, names)
 
-    def test_primary_firms_lead_home_library_and_navigation(self):
+    def test_primary_firms_lead_home_and_library_below_single_navigation(self):
         expected = ["audit-firms", "valuation-firms", "architecture-engineering",
                     "inspection-companies", "notary-offices"]
         self.assertEqual(self.catalog["primaryCategoryIds"], expected)
@@ -109,8 +109,14 @@ class SiteBuild(unittest.TestCase):
             self.assertEqual(grid.count('class="cat-card"'), 5)
             positions = [grid.index('id="cat-%s"' % cid) for cid in expected]
             self.assertEqual(positions, sorted(positions))
-            nav = text.split('aria-label="Types of firm"', 1)[1].split('</nav>', 1)[0]
-            self.assertEqual(nav.count('<li>'), 5)
+        for text in self.pages.values():
+            header = text.split('<header class="site-header">', 1)[1].split('</header>', 1)[0]
+            self.assertEqual(header.count('<nav '), 1)
+            self.assertEqual(header.count('<li>'), 3)
+            for href, label in (("/library/", "For your firm"), ("/how-it-works/", "How it works"), ("/register/", "Register")):
+                self.assertIn('href="%s"' % href, header)
+                self.assertIn('>%s</a>' % label, header)
+            self.assertNotIn('firm-nav', header)
         self.assertNotIn('data-tabs', self.pages['index.html'])
         self.assertIn('id="shared-workflows"', self.pages['library/index.html'])
         self.assertIn('class="secondary-directory"', self.pages['library/index.html'])

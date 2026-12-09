@@ -87,7 +87,6 @@ def header(ctx, path):
         cur = ' aria-current="page"' if path == href or (href != "/" and path.startswith(href)) else ""
         return '<li><a href="%s"%s>%s</a></li>' % (href, cur, e(label))
     brand = '<a class="wordmark wordmark--header" href="/">Time for important ...</a>' if path != "/" else ""
-    firms = "".join(nav(cat_url(c), c["name"]) for c in ctx.primary_cats())
     return """<header class="site-header">
   <div class="wrap header-inner">
     {brand}
@@ -95,8 +94,7 @@ def header(ctx, path):
       <ul>{a}{b}{c}</ul>
     </nav>
   </div>
-  <nav class="firm-nav wrap" aria-label="Types of firm"><ul>{firms}</ul></nav>
-</header>""".format(brand=brand, firms=firms, a=nav("/library/", "For your firm"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
+</header>""".format(brand=brand, a=nav("/library/", "For your firm"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
 
 
 def footer(ctx):
