@@ -125,15 +125,11 @@ main:focus { outline: none; }
   white-space: nowrap;
 }
 .rotor > span { grid-area: 1 / 1; }
-.rotor-sizer { visibility: hidden; }
+.rotor-sizer { visibility: hidden; font-style: italic; }
 .rotor-current { transition: opacity 0.28s ease; }
-/* Keep solid ink as the fallback; outline only the changing word. */
-@supports (-webkit-text-stroke: 1px black) {
-  .rotor-current.is-word {
-    color: #fff;
-    -webkit-text-stroke: clamp(1.4px, 0.17vw, 2.4px) var(--ink);
-    paint-order: stroke fill;
-  }
+.rotor-current.is-word {
+  color: var(--ink);
+  font-style: italic;
 }
 .rotor-current.is-out { opacity: 0; }
 .rotor-current.is-dots { animation: blink 0.34s steps(2, jump-none) 3 alternate; }
