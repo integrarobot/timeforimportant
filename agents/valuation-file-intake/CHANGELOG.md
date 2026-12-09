@@ -1,5 +1,8 @@
 # Changelog
 
+## Agent 0.1.1 — 2026-12-09
+Branding correction: use the existing Time for Important pocket-watch mark for plugin and skill icons. Supply a 512 × 512 PNG and explicit skill icon references. Procedure and runtime remain unchanged.
+
 ## Agent 0.1.0 — 2026-12-09
 First supervised intake skill plugin for Claude and ChatGPT, shared deterministic state helper, source-linked handoff, human decision provenance, four-part manual, workflow, continuity tests and private pilot templates. Installation and use evidence remain separate.
 

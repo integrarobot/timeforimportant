@@ -139,7 +139,24 @@
         "Record only explicit human agreements as agreed, with owner, support, due date and outcome evidence.",
         "Save and read back a new private revision. Recover open actions in a new session. A new annual case references prior open actions without copying its assessment."
       ],
-      "note": "Keep source gaps and disagreements visible. A changed source invalidates review of a materially changed draft. If saving fails, retain the previous valid revision and use manual export."
+      "note": "Keep source gaps and disagreements visible. A changed source invalidates review of a materially changed draft. If saving fails, retain the previous valid revision and use manual export.",
+      "detailNotes": [
+        "1. Recover the annual case — Company, employee, role periods, criteria versions, review dates and authorised private destination.",
+        "2. Read the selected sources — Original locators, event and recording dates, versions and source coverage. Verify identity before association.",
+        "3. Organise the evidence — Map observations and attributed accounts to the criteria. Keep metrics, gaps and disputes separate. No ratings.",
+        "4. Prepare the draft — Evidence matrix, coverage limits, questions, conversation guide and proposed development options.",
+        "5. The manager reviews — Check originals, correct facts and supply the assessment. Changed evidence requires a fresh review.",
+        "6. Hold the conversation — Hear the employee account. Record corrections, the manager assessment and any disagreement separately.",
+        "7. Record explicit agreements — Outcome, owner, employer support, due date and decision source. A proposal remains proposed until agreed.",
+        "8. Save and read back — Keep versioned private records and the last valid state. Recover open actions in a new session.",
+        "Missing access or identity — Keep the affected scope partial. Resolve identity before attaching evidence. Preserve the last valid record.",
+        "Examine context and bias — Look across the whole year. Check resources, role changes and the employee perspective. Preserve conflicting accounts.",
+        "Source correction — Supersede the old version. Recheck claims and invalidate any review of a materially changed draft.",
+        "Draft needs correction — Keep the case pending. Obtain missing context or evidence, then prepare a new revision for review.",
+        "Disagreement stays visible — Acknowledgment and agreement are separate. Unconfirmed actions remain proposals. No employment decision follows automatically.",
+        "Optional follow-up — Only after a real scheduler and recovery test. Record task ID and verify a later run in the private destination.",
+        "Next cycle or new evidence — Start a new annual case. Reference and recheck open actions. Keep earlier assessments in their original cycle."
+      ]
     }
   },
   "variable-pay-goals": {
@@ -978,7 +995,24 @@
         "Replayed input does not create duplicates. Changed documents or requirements invalidate earlier preparation.",
         "No automatic sending, signing, valuation or scheduling is installed."
       ],
-      "note": "The application and agent exchange snapshots manually. A package or account upload does not establish full installation continuity or measured usefulness."
+      "note": "The application and agent exchange snapshots manually. A package or account upload does not establish full installation continuity or measured usefulness.",
+      "detailNotes": [
+        "Agree the scope — Owner, client, property, purpose, jurisdiction and approved checklist source/version.",
+        "Recover private state — Read the last checkpoint. Missing or corrupt? Stop mutations; preserve prior state.",
+        "Receive selected sources — Inventory originals, page/section, versions, hash scope and reading coverage.",
+        "Read and propose — Suggest case and type from evidence. Conflicting IDs or unreadable content? Keep pending.",
+        "Human association gate — A person resolves uncertain cases and original checks. Unresolved? Return for evidence.",
+        "Check requirements — Use the approved checklist and its conditions. Contradictions? Ask the owner.",
+        "Show gaps and versions — Separate found from reviewed. Same bytes: replay. Changed source: invalidate acceptance.",
+        "Draft follow-up — Prepare a source-linked missing-document request. The person decides and sends.",
+        "Record human decisions — Named reviewer, original checked, decision source and current version. Never self-approve.",
+        "Preparation gate — Requirements confirmed, every review accepted, inbox resolved? Yes: prepare. No: pending.",
+        "Professional handoff — Issue an administrative dossier. Valuer decides substance, valuation, signature and delivery.",
+        "Save and read back — Single writer, lock, atomic helper write or explicit manual export. Failed? Keep old checkpoint.",
+        "Fresh execution — Recover the checkpoint and unresolved actions. Replayed input must not repeat work.",
+        "Review corrections — Propose a change, obtain owner decision, version and rerun affected tests; keep rollback.",
+        "Stop and measure — Manual batches only. No triggers. Measure review, correction, upkeep and allocated setup."
+      ]
     }
   },
   "missing-document-review": {
@@ -1574,7 +1608,24 @@
         "Reply: the person decides and sends. Check the actual outcome; a response can leave a promised delivery or meeting open.",
         "Save and verify: preserve owners, next actions, review dates and receipts. Advance the cursor only through fully persisted coverage. Recover open work in the next run."
       ],
-      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution. Installation also requires the separate C01-C09 continuity protocol, control checks and an owner-reviewed pilot before use validation."
+      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution. Installation also requires the separate C01-C09 continuity protocol, control checks and an owner-reviewed pilot before use validation.",
+      "detailNotes": [
+        "1. Start a review — Manual request or a verified schedule. Use the agreed account and scope.",
+        "2. Recover context and open work — Configuration: response rules, priorities, tone and permissions. State: commitments, waiting items, last processed message and cursor.",
+        "3. Read the authorised email — Incoming and sent mail, including read and archived threads within scope. Check the latest thread, recipients, dates and accessible attachments. Declare gaps.",
+        "Reply — Draft an answer. Keep open until resolved.",
+        "Plan — Next action, owner and review date.",
+        "Delegate — Name an owner and track the handoff.",
+        "Wait — Who owes what, and when to review.",
+        "Reference — Keep information without adding a task.",
+        "Discard proposal — Propose only. No deletion or unsubscribe.",
+        "5. Prepare for human review — Prioritised report, source links and reply drafts. Answer each question. Check recipients, dates and attachments. Flag missing facts.",
+        "6. The person replies — You decide and send. Verify the actual outcome. A sent reply may leave a promised delivery, meeting or other action open.",
+        "Correct or keep pending — Ask for missing facts or revise the draft. Keep the action open. Re-read the thread before reuse.",
+        "7. Save and verify continuity — Save owners, next actions, review dates, sources and operation receipts. Verify the saved state. Advance the cursor only for work fully read and persisted.",
+        "Missing access or a failed save — Declare partial coverage. Keep the last safe cursor. If state cannot be saved, stop changes and report the failure. Never claim completion.",
+        "What remains visible between runs — Actions: owner, next step and review date. Waiting items: who owes what. Opportunities: evidence and follow-up. Closure: verified resolution, never a draft or a read flag."
+      ]
     }
   },
   "daily-focus": {
@@ -1997,7 +2048,23 @@
         "Preserve the analysis, actual human statement and execution evidence as separate events. Read back saved records or use manual export.",
         "Review outcomes against the original rationale. Append new evidence and revisions; do not rewrite the past."
       ],
-      "note": "Solid arrows show the working sequence. Dashed arrows show gaps, redesign or later review. The analysis does not execute external commitments or create a recurring task."
+      "note": "Read the main path from left to right. The diamond is a blocking exposure decision; the person authorises the final choice. Exceptions and later review are shown separately. No external commitments or recurring tasks are executed by this analysis.",
+      "detailNotes": [
+        "1. Frame the decision — Question, owner, deadline and objectives. Define what must survive and for how long.",
+        "2. Examine the evidence — Recover authorised context and sources. Separate facts, hypotheses and unknowns.",
+        "Resolve material gaps — Ask only what changes the decision. Keep conflicts visible; do not invent facts.",
+        "3. Map the exposure — Irreversible loss, guarantees, repeated costs, shared reserves, forced exit and third parties. Cite the loss boundary.",
+        "Redesign or obtain evidence — Unknown or uncontained: withhold execution. Limit the commitment, remove a dependency or investigate.",
+        "4. Compare and design options — Price, cumulative cost, reversibility, feedback and resources to expand. Compare adding, subtracting and waiting.",
+        "Evaluate the smaller test — Define its own loss limit, duration, stop condition and expansion trigger. Calling it a pilot does not make it safe.",
+        "Check responsibility — Who gains, who loses and when? Match consequences to control. Include non-consenting third parties.",
+        "5. Prepare a recommendation — Reason, strongest objection, assumptions, loss limits and next review trigger. Keep the sources.",
+        "6. The person decides — Avoid, redesign, test, execute, wait or seek information. A recommendation is not an approval.",
+        "7. Record and read back — Keep analysis, the human decision and execution evidence separate. Read back saved records or use manual export.",
+        "8. Review the outcome — Compare new evidence with the original analysis. Separate process, outcome and luck. Append a revision; retain the original.",
+        "Recover and reconsider — A review date or new evidence starts the next analysis. No recurring task exists unless separately configured.",
+        "Keep the authority boundary — The person authorises external actions separately. No purchase, message or agreement follows from this analysis alone."
+      ]
     }
   },
   "strategy-check-in": {
@@ -2862,5 +2929,53 @@
   },
   "inspection-delivery-checklist": {
     "listingOnly": true
+  },
+  "public-property-dossier": {
+    "cadence": "Per property, manually triggered",
+    "workflow": [
+      "Recover a valid private snapshot and confirm the England asset point and any listed reference.",
+      "Collect official public records; preserve matched, no-match, partial, failed and not-requested coverage with source dates and methods.",
+      "Prepare context and questions, obtain human review, and save/read back a checkpoint while retaining unresolved work."
+    ],
+    "inputs": [
+      "Confirmed England coordinates, property label and point provenance",
+      "Optional checked Historic England reference",
+      "Latest authorised dossier JSON and review questions, when available"
+    ],
+    "outputs": [
+      "Source-linked public planning and heritage context with explicit coverage",
+      "Professional questions and separately labelled unverified leads",
+      "Downloadable dossier and JSON continuity snapshot"
+    ],
+    "connections": [
+      "Public read-only APIs: Planning Data and Environment Agency. No paid service or API key.",
+      "Browser restrictions may block direct queries; the optional Node collector exports the same JSON format.",
+      "No automatic connection between the application and a chat; transfer snapshots explicitly."
+    ],
+    "review": [
+      "A professional confirms location, listed-entry scope, legal applicability and technical significance. A source match is not a valuation or statutory clearance."
+    ],
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/C1AYbC6is877MaCDbY59g8",
+      "version": "0.1.0",
+      "buttonLabel": "Open in Claude",
+      "exampleNote": "Dated real-property example: 2 Willow Road, London.",
+      "summary": "An English England-only prototype that queries public heritage and planning sources, exposes coverage gaps, records context review and exports a dossier. Includes a dated public-property case; no private client manuals are required.",
+      "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",
+      "alt": "Confirm an England asset, collect official sources, retain failures and uncertainty, prepare public context, obtain human review and recover the exported checkpoint.",
+      "summary": "A supervised public-data procedure with explicit location, coverage, review and continuity boundaries.",
+      "textSteps": [
+        "Recover a valid private snapshot and confirm the England asset point and any listed reference.",
+        "Collect official public records; preserve matched, no-match, partial, failed and not-requested coverage with source dates and methods.",
+        "Prepare context and questions, obtain human review, and save/read back a checkpoint while retaining unresolved work.",
+        "Ambiguous assets or malformed state stop dependent work. Failed and partial sources stay visible.",
+        "New source collections reset review and preserve questions for the same asset.",
+        "No valuation, title search, submission, signing, payment or scheduled monitoring is installed."
+      ],
+      "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."
+    }
   }
 }

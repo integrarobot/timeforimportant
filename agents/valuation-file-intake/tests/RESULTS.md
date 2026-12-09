@@ -9,3 +9,6 @@
 
 ## Not established
 A plugin upload is separate from fresh-session recovery in each account host. ChatGPT model execution, Claude web document execution, full C01–C09 installation continuity, real-client correctness, suitability across jurisdictions, automatic integrations and complete-work savings remain unverified. No model or connector compatibility is inferred from manifest validation. Scheduled tests are not applicable to this manual-only release.
+
+## Branding patch 0.1.1
+Reuses the actual Time for Important favicon as plugin and skill identity. SVG converted to a 512 × 512 PNG and inspected. Icon paths and archive contents checked. Procedure and state engine are unchanged; prior behavioural evidence retains its original scope. Host icon rendering is checked separately after upload.

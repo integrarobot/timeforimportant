@@ -1,0 +1,206 @@
+{
+  "schema": "tfi.public-property-dossier/1",
+  "appVersion": "0.1.0",
+  "caseId": "property-51.557161--0.16915",
+  "createdAt": "2026-12-09T21:36:48.435Z",
+  "property": {
+    "label": "2 Willow Road, London NW3 1TH",
+    "latitude": 51.557161,
+    "longitude": -0.16915,
+    "locationConfirmed": true,
+    "listedReference": "1379196",
+    "country": "England",
+    "pointBasis": "Historic England list-entry point 1379196; entry covers numbers 1, 2 and 3. Number 2 association cross-checked against the National Trust page; point is not a parcel boundary."
+  },
+  "mode": "live-public-source-collection",
+  "sourceChecks": [
+    {
+      "id": "listed-building",
+      "label": "Declared heritage reference",
+      "provider": "Planning Data / Historic England",
+      "url": "https://www.planning.data.gov.uk/entity.json?dataset=listed-building&reference=1379196&limit=10",
+      "method": "declared-reference",
+      "licence": "Check individual dataset licence and coverage",
+      "coverage": "Reference lookup; the listed entry may cover several buildings. It does not confirm title or the exact protected extent.",
+      "status": "matched",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "count": 1,
+      "records": [
+        {
+          "entity": 31834855,
+          "name": "1, 2 AND 3, WILLOW ROAD",
+          "reference": "1379196",
+          "dataset": "listed-building",
+          "entry-date": "2026-12-09",
+          "start-date": "1974-05-14",
+          "end-date": "",
+          "documentation-url": "https://historicengland.org.uk/listing/the-list/list-entry/1379196",
+          "listed-building-grade": "II*",
+          "point": "POINT (-0.16915 51.557161)",
+          "quality": "authoritative",
+          "organisation-entity": 16
+        }
+      ],
+      "partial": false,
+      "error": null
+    },
+    {
+      "id": "conservation-area",
+      "label": "Conservation areas",
+      "provider": "Planning Data",
+      "url": "https://www.planning.data.gov.uk/entity.json?dataset=conservation-area&latitude=51.557161&longitude=-0.16915&limit=50",
+      "method": "point-intersection",
+      "licence": "Check individual dataset licence and coverage",
+      "coverage": "Returned geometries at the confirmed point only; not a complete local authority search.",
+      "status": "matched",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "count": 1,
+      "records": [
+        {
+          "entity": 44009659,
+          "name": "Hampstead",
+          "reference": "CA15",
+          "dataset": "conservation-area",
+          "entry-date": "2025-11-01",
+          "start-date": "1968-02-01",
+          "end-date": "",
+          "documentation-url": "https://www.camden.gov.uk/hampstead-conservation-area",
+          "document-url": "https://www.camden.gov.uk/documents/20142/7549418/Hampstead+CA+appraisal.pdf",
+          "point": "POINT (-0.176872 51.557679)",
+          "quality": "authoritative",
+          "organisation-entity": 90
+        }
+      ],
+      "partial": false,
+      "error": null
+    },
+    {
+      "id": "article-4-direction-area",
+      "label": "Article 4 direction areas",
+      "provider": "Planning Data",
+      "url": "https://www.planning.data.gov.uk/entity.json?dataset=article-4-direction-area&latitude=51.557161&longitude=-0.16915&limit=50",
+      "method": "point-intersection",
+      "licence": "Check individual dataset licence and coverage",
+      "coverage": "Returned geometries at the confirmed point only; not a complete local authority search.",
+      "status": "matched",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "count": 3,
+      "records": [
+        {
+          "entity": 7010002599,
+          "name": "Hampstead Conservation Area (excl. Frognal Way) (various properties)",
+          "reference": "A4Ha1",
+          "dataset": "article-4-direction-area",
+          "entry-date": "2026-08-10",
+          "start-date": "2010-09-01",
+          "end-date": "",
+          "point": "POINT (-0.176329 51.558168)",
+          "quality": "authoritative",
+          "organisation-entity": 90
+        },
+        {
+          "entity": 7010002613,
+          "name": "Basements",
+          "reference": "A4Ba3",
+          "dataset": "article-4-direction-area",
+          "entry-date": "2026-08-10",
+          "start-date": "2016-10-03",
+          "end-date": "",
+          "point": "POINT (-0.157397 51.546393)",
+          "quality": "authoritative",
+          "organisation-entity": 90
+        },
+        {
+          "entity": 7010007554,
+          "name": "Hampstead Conservation Area (excl. Frognal Way) Non-immediate Article 4",
+          "reference": "A4Ha2",
+          "dataset": "article-4-direction-area",
+          "entry-date": "2025-06-09",
+          "start-date": "2026-06-09",
+          "end-date": "",
+          "point": "POINT (-0.176947 51.558706)",
+          "quality": "authoritative",
+          "organisation-entity": 90
+        }
+      ],
+      "partial": false,
+      "error": null
+    },
+    {
+      "id": "tree-preservation-zone",
+      "label": "Tree preservation zones",
+      "provider": "Planning Data",
+      "url": "https://www.planning.data.gov.uk/entity.json?dataset=tree-preservation-zone&latitude=51.557161&longitude=-0.16915&limit=50",
+      "method": "point-intersection",
+      "licence": "Check individual dataset licence and coverage",
+      "coverage": "Returned geometries at the confirmed point only; not a complete local authority search.",
+      "status": "no-match",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "count": 0,
+      "records": [],
+      "partial": false,
+      "error": null
+    },
+    {
+      "id": "flood-risk-zone",
+      "label": "Planning flood zones",
+      "provider": "Planning Data",
+      "url": "https://www.planning.data.gov.uk/entity.json?dataset=flood-risk-zone&latitude=51.557161&longitude=-0.16915&limit=50",
+      "method": "point-intersection",
+      "licence": "Check individual dataset licence and coverage",
+      "coverage": "Returned geometries at the confirmed point only; not a complete local authority search.",
+      "status": "no-match",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "count": 0,
+      "records": [],
+      "partial": false,
+      "error": null
+    },
+    {
+      "id": "current-flood-alerts",
+      "label": "Current nearby flood alerts",
+      "provider": "Environment Agency",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/floods?lat=51.557161&long=-0.16915&dist=5",
+      "method": "nearby-area-5km",
+      "licence": "Open Government Licence v3.0; contains Environment Agency flood and river level data from the real-time data API (Beta)",
+      "coverage": "Nearby warning areas within 5 km. This is not a property flood-risk assessment or proof of flood-zone intersection.",
+      "status": "no-match",
+      "retrievedAt": "2026-12-09T21:36:48.435Z",
+      "sourceUpdatedAt": null,
+      "count": 0,
+      "records": [],
+      "partial": false,
+      "error": null
+    }
+  ],
+  "manualEvidence": [
+    {
+      "title": "Public National Trust visitor property",
+      "reference": "2 Willow Road, NW3 1TH",
+      "relation": "Public address checked against National Trust; heritage entry covers the wider 1\u20133 terrace",
+      "note": "The operator page identifies a Modernist house from 1939. Actual use, condition and market suitability require inspection.",
+      "sourceUrl": "https://www.nationaltrust.org.uk/visit/london/2-willow-road",
+      "sourceDate": "Checked 2026-12-09"
+    },
+    {
+      "title": "Planning history lead \u2014 not a verified decision",
+      "reference": "2025/2492/L",
+      "relation": "Indexed Camden weekly-list result associates 2 Willow Road with a roof-dome replacement proposal",
+      "note": "Search-index lead only. The original PDF returned HTTP 403 to the collector. No approval, current status or completed works are established. Open the authority record before relying on this item.",
+      "sourceUrl": "https://www.camden.gov.uk/documents/d/guest/weekly-list-16-06-2025-846",
+      "sourceDate": "Weekly list dated 16 June 2025; index checked 2026-12-09",
+      "evidenceStatus": "index-only"
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "note": "",
+    "at": null
+  },
+  "limits": [
+    "Preliminary England-only public-data context. Not a valuation, local authority search, title report, survey or compliance certificate.",
+    "No ownership, title, floor area, condition, EPC, prices or market value has been checked by this prototype.",
+    "A location point is not a property boundary. No-match, missing coverage and failed requests never establish absence of constraints."
+  ]
+}

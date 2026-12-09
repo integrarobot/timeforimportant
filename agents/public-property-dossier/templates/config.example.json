@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "mode": "supervised-manual",
+  "country": "England",
+  "owner": null,
+  "reviewer": null,
+  "outputDirectory": null,
+  "sources": [
+    "www.planning.data.gov.uk",
+    "environment.data.gov.uk"
+  ],
+  "retentionPolicy": null,
+  "requireConfirmedPoint": true
+}

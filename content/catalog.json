@@ -1339,8 +1339,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -1351,6 +1351,7 @@
           "LICENSES/MIT.txt",
           "Valuation-File-Intake-workflow.svg",
           "acceptance.md",
+          "assets/icon.png",
           "assets/icon.svg",
           "checklist.csv",
           "examples/requests.json",
@@ -1364,6 +1365,8 @@
           "scripts/intake.mjs",
           "skills/valuation-file-intake/SKILL.md",
           "skills/valuation-file-intake/agents/openai.yaml",
+          "skills/valuation-file-intake/assets/icon.png",
+          "skills/valuation-file-intake/assets/icon.svg",
           "skills/valuation-file-intake/references/method.md",
           "skills/valuation-file-intake/templates/handoff.md",
           "templates/config.example.json",
@@ -5629,6 +5632,73 @@
       "art": {
         "object": "briefcase",
         "motif": "arrow"
+      }
+    },
+    {
+      "id": "public-property-dossier",
+      "name": "Public Property Dossier",
+      "summary": "Prepare source-linked public property context before the visit.",
+      "iconObject": "house blueprint",
+      "categoryIds": [
+        "valuation-firms",
+        "architecture-engineering",
+        "inspection-companies"
+      ],
+      "status": "available",
+      "package": {
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
+        "startFile": "START.md",
+        "includedFiles": [
+          ".claude-plugin/plugin.json",
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "LICENSE.md",
+          "LICENSES/CC-BY-4.0.txt",
+          "LICENSES/MIT.txt",
+          "Public-Property-Dossier-workflow.svg",
+          "THIRD-PARTY-NOTICES.md",
+          "acceptance.md",
+          "assets/icon.png",
+          "assets/icon.svg",
+          "checklist-source.md",
+          "checklist.csv",
+          "examples/2-willow-road.json",
+          "fonts/Average-OFL.txt",
+          "operating-instructions.md",
+          "plugin.json",
+          "procedure-gates.md",
+          "requirements.md",
+          "runtime-controls.md",
+          "scripts/core.js",
+          "scripts/dossier.mjs",
+          "skills/public-property-dossier/SKILL.md",
+          "skills/public-property-dossier/agents/openai.yaml",
+          "skills/public-property-dossier/assets/icon.png",
+          "skills/public-property-dossier/assets/icon.svg",
+          "skills/public-property-dossier/references/method.md",
+          "templates/config.example.json",
+          "templates/feedback.json",
+          "templates/installation-record.md",
+          "templates/pilot-log.csv",
+          "tests/RESULTS.md",
+          "tests/core.test.mjs",
+          "tests/model-regression-output.json",
+          "validation/continuity-test.md",
+          "validation.json"
+        ],
+        "requiredTools": [
+          "A confirmed England property point; optional checked Historic England reference",
+          "Actual host browsing or Node.js 22+ for the optional read-only local collector",
+          "Explicit JSON transfer and an authorised private output location"
+        ],
+        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm my England property point, recover any authorised JSON snapshot, collect only accessible official sources and prepare a dossier with source coverage, dates, findings and professional questions. Distinguish upstream snapshot evidence from sources you actually open. Preserve pending questions, require human review and save/read back a new checkpoint or explain the persistence limit. Do not value, sign, file or send anything.",
+        "standardVersion": "1.0",
+        "assuranceFile": "validation.json"
+      },
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "house-blueprint"
       }
     }
   ],

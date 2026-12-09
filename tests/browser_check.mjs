@@ -110,31 +110,31 @@ async function main() {
   const p = new Page(ws);
   await p.send("Page.enable"); await p.send("Runtime.enable"); await p.send("Log.enable");
   const ids = ["audit-firms", "valuation-firms", "architecture-engineering", "inspection-companies", "notary-offices"];
-  const names = ["Audit Firms", "Valuation Firms", "Engineering Firms", "Inspection Companies", "Notary Offices"];
   await p.viewport(1440, 900);
   await p.goto(BASE + "/");
-  const focus = await p.eval(`({cards: [...document.querySelectorAll('[data-primary-categories] > article')].map(x => x.id.replace('cat-', '')), nav: [...document.querySelectorAll('.firm-nav a')].map(x => x.textContent), tabs: document.querySelectorAll('[role=tab]').length})`);
+  const focus = await p.eval(`({cards: [...document.querySelectorAll('[data-primary-categories] > article')].map(x => x.id.replace('cat-', '')), nav: [...document.querySelectorAll('.site-header nav a')].map(x => x.textContent), tabs: document.querySelectorAll('[role=tab]').length})`);
   record("Five primary firms lead the home page", JSON.stringify(focus.cards) === JSON.stringify(ids), focus.cards.join(", "));
-  record("Five firms lead navigation", JSON.stringify(focus.nav) === JSON.stringify(names), focus.nav.join(", "));
+  record("Header keeps the three main links", JSON.stringify(focus.nav) === JSON.stringify(["For your firm", "How it works", "Register"]), focus.nav.join(", "));
+  record("Duplicate firm menu is removed", await p.eval(`document.querySelectorAll('.site-header nav').length === 1 && !document.querySelector('.firm-nav')`));
   record("General directory tabs no longer lead home", focus.tabs === 0);
   const fonts = await p.eval(`(async () => { await document.fonts.ready; return {heading: getComputedStyle(document.querySelector('.hero-title')).fontFamily, body: getComputedStyle(document.body).fontFamily}; })()`);
   record("Existing typography is preserved", /Times New Roman/.test(fonts.heading) && /Average/.test(fonts.body), JSON.stringify(fonts));
   await p.eval(`(async () => { [...document.images].forEach(x => x.loading='eager'); while ([...document.images].some(x => !x.complete)) await new Promise(r=>setTimeout(r,50)); })()`);
   record("Home artwork loads", await p.eval(`[...document.images].every(x=>x.naturalWidth>0)`));
   await p.shot("desktop-home", true);
-  await p.click('.firm-nav a[href="/categories/notary-offices/"]');
+  await p.click('#cat-notary-offices .cat-card-title a');
   await sleep(350);
-  record("Primary navigation opens notaries", await p.eval(`location.pathname==='/categories/notary-offices/'`));
-  record("Current firm is indicated", await p.eval(`document.querySelector('.firm-nav [aria-current="page"]').textContent==='Notary Offices'`));
+  record("Firm classification opens notaries", await p.eval(`location.pathname==='/categories/notary-offices/'`));
   await p.goto(BASE + "/library/");
   record("Secondary directory starts collapsed", await p.eval(`!document.querySelector('.secondary-directory').open`));
   await p.click('.secondary-directory > summary');
   record("Secondary directory expands", await p.eval(`document.querySelector('.secondary-directory').open`));
+  await p.goto('about:blank');
   await p.goto(BASE + "/library/#by-department");
   record("Earlier anchors open the secondary directory", await p.eval(`document.querySelector('.secondary-directory').open && document.querySelector('#cat-management').getBoundingClientRect().height>0`));
   for (const id of ids) {
     await p.goto(BASE + "/categories/" + id + "/");
-    const category = await p.eval(`({count:document.querySelectorAll('.agent-row').length, current:document.querySelector('.firm-nav [aria-current="page"]').textContent, nested:document.querySelectorAll('a a').length})`);
+    const category = await p.eval(`({count:document.querySelectorAll('.agent-row').length, nested:document.querySelectorAll('a a').length})`);
     record(`${id} category remains navigable`, category.count >= 10 && category.nested === 0, JSON.stringify(category));
   }
   await p.goto(BASE + "/agents/inspection-request-intake/");

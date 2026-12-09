@@ -82,46 +82,9 @@ def validate_workflow(agent,details,root):
     return errors
 
 def concept_diagram(agent,details,font):
-    """A compact, left-to-right snake; retain every recorded process label."""
-    width,height=1600,900
-    blocks=[('Inputs','; '.join(item.rstrip('. ') for item in details.get('inputs',[])),'input')]
-    blocks += [(f'Step {i}',step,'process') for i,step in enumerate(details['workflow'],1)]
-    blocks += [('Outputs','; '.join(item.rstrip('. ') for item in details.get('outputs',[])),'output'),('Human review',' '.join(details.get('review',[])),'human')]
-    # The current concepts have three steps. Additional steps get further rows
-    # rather than silently dropping content or routing an arrow through a card.
-    cols=3
-    rows=(len(blocks)+cols-1)//cols
-    card_height=225
-    if rows>2:height=180+rows*(card_height+65)+100
-    desc='Intended workflow for '+agent['name']+'. This agent is in development; the diagram describes its planned process.'
-    svg=svg_start(width,height,'How '+agent['name']+' is intended to work',desc,font)
-    text(svg,48,59,agent['name'],36,width=72)
-    text(svg,48,103,'Intended workflow · In development',22,width=95,fill=MUTED)
-    text(svg,48,140,'A process description; no operational compatibility or autonomous execution is implied.',19,width=130,fill=MUTED)
-    positions=[]
-    for i,(title,body,role) in enumerate(blocks):
-        row,col=divmod(i,cols)
-        if row%2:col=cols-1-col
-        x,y=48+col*524,180+row*290
-        positions.append((x,y))
-        lines=textwrap.wrap(body,width=37,break_long_words=False,break_on_hyphens=False)
-        h=max(card_height,84+len(lines)*28)
-        role_rect(svg,x,y,456,h,role)
-        text(svg,x+22,y+42,title,27,width=30)
-        text(svg,x+22,y+84,body,22,width=37)
-    for i,((x,y),(nx,ny)) in enumerate(zip(positions,positions[1:])):
-        if y!=ny:points=[(x+228,y+card_height),(nx+228,ny)]
-        elif nx>x:points=[(x+456,y+112),(nx,y+112)]
-        else:points=[(x,y+112),(nx+456,ny+112)]
-        arrow(svg,points)
-    # Labelled swatches explain the role; colour is never the sole cue.
-    for i,(role,label) in enumerate([('context','Context'),('input','Inputs'),('process','Analysis'),('output','Outputs'),('human','Human decision'),('state','Continuity')]):
-        x=48+i*255
-        role_rect(svg,x,height-98,18,18,role)
-        text(svg,x+28,height-82,label,18,width=22,fill=MUTED)
-    text(svg,48,height-35,'Time for Important - Javier Martín · CC BY 4.0 · Average font: SIL OFL',17,width=135,fill=MUTED)
-    svg.append('</svg>')
-    return '\n'.join(svg),width,height,desc
+    from workflow_visual import concept_diagram as semantic_concept
+    return semantic_concept(agent,details,font)
+
 
 def prepare_workflows(out,agents,details,root):
     font=(Path(root)/'src/assets/fonts/Average-Regular.woff').read_bytes()
@@ -144,57 +107,5 @@ def prepare_workflows(out,agents,details,root):
         entry['_workflowDiagram']=diagram
 
 def taleb_diagram(font):
-    svg=svg_start(1600,1640,'How Taleb Decision Coach works','Decision framing, evidence gaps, terminal exposure gate, bounded redesign, human decision, immutable record and outcome review.',font)
-    text(svg,48,65,'How Taleb Decision Coach works',44,width=60)
-    text(svg,48,110,'Clarify the decision. Contain irreversible harm. Keep room to learn.',25,width=100)
-    text(svg,48,153,'On request · Supervised pilot · The person decides and authorises execution',20,width=115,fill=MUTED)
-
-    box(svg,48,205,440,175,'1. Frame the decision','Question, owner, deadline and objectives. Define what must survive and for how long.',role="context")
-    box(svg,570,205,460,175,'2. Examine the evidence','Recover authorised context and sources. Separate facts, hypotheses and unknowns.',role="input")
-    box(svg,1110,205,442,175,'Resolve material gaps','Ask only what changes the decision. Keep conflicts visible; do not invent facts.',shade=True,role="exception")
-    arrow(svg,[(488,292),(570,292)])
-    arrow(svg,[(1030,270),(1110,270)],True)
-    arrow(svg,[(1331,380),(1331,410),(800,410),(800,380)],True)
-    text(svg,1050,249,'Gaps',17,width=15,fill=MUTED)
-
-    box(svg,48,465,470,205,'3. Map the exposure','Irreversible loss, guarantees, repeated costs, shared reserves, forced exit and third parties. Cite the loss boundary.')
-    arrow(svg,[(800,380),(800,433),(283,433),(283,465)])
-    svg.append(f'<polygon points="810,480 1010,570 810,660 610,570" data-workflow-role="human" fill="{PALETTE["human"][0]}" stroke="{PALETTE["human"][1]}" stroke-width="1.3"/>')
-    text(svg,810,548,'Material terminal',27,width=25,anchor='middle')
-    text(svg,810,584,'exposure contained?',27,width=25,anchor='middle')
-    arrow(svg,[(518,570),(610,570)])
-    box(svg,1110,465,442,205,'Redesign or obtain evidence','Unknown or uncontained: withhold execution. Limit the commitment, remove a dependency or investigate.',shade=True,role="exception")
-    arrow(svg,[(1010,570),(1110,570)])
-    text(svg,1035,551,'No',18,width=10,fill=MUTED)
-    arrow(svg,[(1331,465),(1331,433),(380,433),(380,465)],True)
-    text(svg,1120,451,'Reassess the changed option',16,width=35,fill=MUTED)
-
-    box(svg,570,745,480,200,'4. Compare and design options','Price, cumulative cost, reversibility, feedback and resources to expand. Compare adding, subtracting and waiting.')
-    arrow(svg,[(810,660),(810,745)])
-    text(svg,826,711,'Yes - with evidence and conditions',18,width=45,fill=MUTED)
-    box(svg,48,745,440,200,'Evaluate the smaller test','Define its own loss limit, duration, stop condition and expansion trigger. Calling it a pilot does not make it safe.',shade=True)
-    arrow(svg,[(570,845),(488,845)],True)
-    arrow(svg,[(265,745),(265,700),(155,700),(155,670)],True)
-    box(svg,1110,745,442,200,'Check responsibility','Who gains, who loses and when? Match consequences to control. Include non-consenting third parties.',role="human")
-    arrow(svg,[(1050,845),(1110,845)])
-
-    box(svg,48,1030,440,190,'5. Prepare a recommendation','Reason, strongest objection, assumptions, loss limits and next review trigger. Keep the sources.',role="output")
-    arrow(svg,[(1331,945),(1331,992),(268,992),(268,1030)])
-    box(svg,570,1030,480,190,'6. The person decides','Avoid, redesign, test, execute, wait or seek information. A recommendation is not an approval.',shade=True,role="human")
-    arrow(svg,[(488,1125),(570,1125)])
-    box(svg,1110,1030,442,190,'7. Record and read back','Keep analysis, the human decision and execution evidence separate. Read back saved records or use manual export.',role="state")
-    arrow(svg,[(1050,1125),(1110,1125)])
-
-    box(svg,570,1310,480,190,'8. Review the outcome','Compare new evidence with the original analysis. Separate process, outcome and luck. Append a revision; retain the original.')
-    arrow(svg,[(1331,1220),(1331,1405),(1050,1405)])
-    box(svg,48,1310,440,190,'Recover and reconsider','A review date or new evidence starts the next analysis. No recurring task exists unless separately configured.',shade=True,role="state")
-    arrow(svg,[(570,1405),(488,1405)],True)
-    arrow(svg,[(48,1405),(22,1405),(22,292),(48,292)],True)
-    box(svg,1110,1310,442,190,'Keep the authority boundary','The person authorises external actions separately. No purchase, message or agreement follows from this analysis alone.',shade=True,role="human")
-
-    text(svg,48,1555,'Solid arrows: main sequence. Dashed arrows: missing evidence, redesign or a later review.',20,width=130,fill=MUTED)
-    text(svg,48,1592,'No additive safety score. Learning and potential gains cannot compensate an unresolved terminal exposure.',20,width=135)
-    text(svg,48,1626,'Time for Important - Javier Martín · CC BY 4.0 · Average font: SIL OFL',17,width=130,fill=MUTED)
-    svg.append('</svg>')
-    from workflow_landscape import landscape_svg
-    return landscape_svg('\n'.join(svg)+'\n')
+    from workflow_visual import reviewed_diagram
+    return reviewed_diagram('taleb-decision-coach',font)

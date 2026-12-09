@@ -93,12 +93,6 @@ main:focus { outline: none; }
 .site-header nav ul, .site-footer nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(1rem, 3vw, 2.25rem); flex-wrap: wrap; }
 .site-header nav a { text-decoration: none; font-size: 1.1rem; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { text-decoration: underline; }
-.firm-nav { padding-bottom: 1.1rem; }
-.site-header .firm-nav ul { justify-content: space-between; gap: 0.6rem 1.5rem; }
-.site-header .firm-nav a { font-size: 1rem; display: inline-block; padding: 0.35rem 0; }
-@media (max-width: 640px) {
-  .site-header .firm-nav ul { justify-content: flex-start; gap: 0.25rem 1.2rem; }
-}
 
 /* ---------------------------------------------------------------- buttons */
 .button {

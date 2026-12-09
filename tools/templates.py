@@ -87,7 +87,6 @@ def header(ctx, path):
         cur = ' aria-current="page"' if path == href or (href != "/" and path.startswith(href)) else ""
         return '<li><a href="%s"%s>%s</a></li>' % (href, cur, e(label))
     brand = '<a class="wordmark wordmark--header" href="/">Time for important ...</a>' if path != "/" else ""
-    firms = "".join(nav(cat_url(c), c["name"]) for c in ctx.primary_cats())
     return """<header class="site-header">
   <div class="wrap header-inner">
     {brand}
@@ -95,8 +94,7 @@ def header(ctx, path):
       <ul>{a}{b}{c}</ul>
     </nav>
   </div>
-  <nav class="firm-nav wrap" aria-label="Types of firm"><ul>{firms}</ul></nav>
-</header>""".format(brand=brand, firms=firms, a=nav("/library/", "For your firm"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
+</header>""".format(brand=brand, a=nav("/library/", "For your firm"), b=nav("/how-it-works/", "How it works"), c=nav("/register/", "Register"))
 
 
 def footer(ctx):
@@ -459,7 +457,11 @@ def agent(ctx, a):
         prototype = ('<section class="prototype-panel" aria-label="Companion application">'
                      '<h2>Try the companion application</h2><p>%s</p>'
                      '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s</a></p>'
-                     '<p class="small muted">Application %s · Fictional examples included. Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application", e(p["version"]))
+                     '<p class="small muted">Application %s · %s Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
+
+    if d.get("interactivePrototype", {}).get("webUrl"):
+        prototype += '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(d["interactivePrototype"]["webUrl"])
+
 
     if pkg:
         size_kb = max(1, round(pkg["_size"] / 1024))

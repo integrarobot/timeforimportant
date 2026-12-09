@@ -1,0 +1,13 @@
+# Procedure 1.1 gates
+Common procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit?usp=drivesdk
+
+| Gate | Decision / evidence / owner / date |
+| --- | --- |
+| G0 | Build a limited supervised prototype from public sources; APIs available and no private manuals required. Specialist acceptance pending. Prototype author, 2026-12-09. |
+| G1 | Prototype criteria in acceptance.md; held-out enterprise population, thresholds and approver not agreed. Process owner pending. |
+| G2 | Package review depends on tests/RESULTS.md, build, archive and UI checks. Package author, 2026-12-09. |
+| G3 | Account upload and actual execution scope recorded separately. Complete host C01–C09 and controls remain pending until observed. |
+| G4 | No firm pilot, comparative work measurement or production acceptance. Not authorised for unattended adoption. |
+| G5 | Procedure changes require evidence, owner decision, version, regression and rollback. No scheduled operation configured. |
+
+A limited prototype can be published while G3–G5 remain pending. A gate does not promote installation or use by itself.
