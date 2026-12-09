@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "entries": [],
+  "entry_contract": {
+    "id": "unique local ID",
+    "kind": "preference or procedure",
+    "status": "proposed, confirmed, rejected or superseded",
+    "source": "private correction reference",
+    "recorded_at": "ISO 8601 timestamp",
+    "scope": "person/business/process",
+    "original_issue": "observed problem",
+    "proposed_change": "bounded change",
+    "owner_decision": null,
+    "affected_versions": [],
+    "regression_evidence": [],
+    "rollback": "previous confirmed rule or version"
+  }
+}

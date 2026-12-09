@@ -1,0 +1,12 @@
+{
+  "name": "tfi-valuation-file-intake",
+  "version": "0.1.0",
+  "description": "Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-file-intake/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0"
+}

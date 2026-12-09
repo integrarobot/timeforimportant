@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-valuation-file-intake",
+  "version": "0.1.0",
+  "description": "Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/valuation-file-intake/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Valuation File Intake",
+        "shortDescription": "Clearer valuation case files",
+        "longDescription": "Time for Important helps valuation firms receive documents, match cases, check approved client requirements, identify gaps and versions, and prepare requests and a traceable handoff. This supervised skills plugin works on documents the user supplies. It does not connect mailboxes, send emails, value property or certify legal sufficiency. A separate public browser application visualises the case workspace.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Prepare this valuation case file and show missing documents, uncertainties and next steps.",
+          "Resume my case workspace and keep unresolved items visible.",
+          "Check these incoming documents against the approved client checklist."
+        ],
+        "websiteURL": "https://timeforimportant.com/agents/valuation-file-intake/",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "brandColor": "#191914"
+      }
+    }
+  }
+}

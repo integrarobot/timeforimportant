@@ -1,8 +1,8 @@
-/* Time for Important — Valuation File Intake 0.1.0. Original code MIT. */
+/* Time for Important — Valuation File Intake 0.2.0. Original code MIT. */
 (function (root) {
   'use strict';
-  const VERSION='0.1.0';
-  const TYPES={instruction:['Instruction / engagement','Encargo / contratación'],ownership:['Ownership / title record','Titularidad / registro'],property:['Property particulars','Datos del inmueble'],plans:['Plans / measured sketch','Planos / croquis acotado'],photos:['Photographs','Fotografías'],client:['Client instructions','Instrucciones del cliente'],other:['Other supporting document','Otro documento'],unknown:['Unclassified','Sin clasificar']};
+  const VERSION='0.2.0';
+  const TYPES={instruction:['Instruction / engagement'],ownership:['Ownership / title record'],property:['Property particulars'],plans:['Plans / measured sketch'],photos:['Photographs'],client:['Client instructions'],other:['Other supporting document'],unknown:['Unclassified']};
   const uid=()=>crypto.randomUUID();
   const now=()=>new Date().toISOString();
   const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -85,7 +85,7 @@
     for(const d of s.documents)if(typeof d.name!=='string'||typeof d.hash!=='string'||typeof d.text!=='string'||!Array.isArray(d.pages)||!Object.hasOwn(TYPES,d.type)||(d.caseId&&!s.cases.some(c=>c.id===d.caseId))||!Array.isArray(d.candidates))throw Error('INVALID_DOCUMENT');
     for(const d of s.documents)if(!['read','unreadable','partial'].includes(d.reading)||['confirmed','manualReview','archived','versionResolved'].some(k=>typeof d[k]!=='boolean')||d.pages.some(p=>!p||!Number.isInteger(p.page)||p.page<1||typeof p.text!=='string'))throw Error('INVALID_DOCUMENT');
     for(const e of s.log)if(!e||typeof e.at!=='string'||typeof e.action!=='string'||typeof e.detail!=='string')throw Error('INVALID_STATE');
-    s.activeCaseId=s.cases.some(c=>c.id===s.activeCaseId)?s.activeCaseId:(s.cases[0]?.id||null);s.lang=s.lang==='es'?'es':'en';
+    s.activeCaseId=s.cases.some(c=>c.id===s.activeCaseId)?s.activeCaseId:(s.cases[0]?.id||null);s.lang='en';
     if(importing){for(const c of s.cases){c.approval=null;c.requirementsConfirmed=false;}for(const d of s.documents)d.confirmed=false;log(s,'snapshot-imported','Imported records require a fresh review');}
     return s;
   }

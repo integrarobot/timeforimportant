@@ -1337,8 +1337,54 @@
       "categoryIds": [
         "valuation-firms"
       ],
-      "status": "in-development",
-      "package": null,
+      "status": "available",
+      "package": {
+        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.1.0-time-for-important.zip",
+        "version": "0.1.0",
+        "startFile": "START.md",
+        "includedFiles": [
+          ".claude-plugin/plugin.json",
+          "AGENTS.md",
+          "CHANGELOG.md",
+          "LICENSE.md",
+          "LICENSES/CC-BY-4.0.txt",
+          "LICENSES/MIT.txt",
+          "Valuation-File-Intake-workflow.svg",
+          "acceptance.md",
+          "assets/icon.svg",
+          "checklist.csv",
+          "examples/requests.json",
+          "fonts/Average-OFL.txt",
+          "knowledge/README.md",
+          "operating-instructions.md",
+          "plugin.json",
+          "requirements.md",
+          "runtime-controls.md",
+          "scripts/core.js",
+          "scripts/intake.mjs",
+          "skills/valuation-file-intake/SKILL.md",
+          "skills/valuation-file-intake/agents/openai.yaml",
+          "skills/valuation-file-intake/references/method.md",
+          "skills/valuation-file-intake/templates/handoff.md",
+          "templates/config.example.json",
+          "templates/feedback.json",
+          "templates/installation-record.md",
+          "templates/pilot-log.csv",
+          "tests/RESULTS.md",
+          "tests/helper.test.mjs",
+          "tests/model-regression-output.json",
+          "validation/continuity-test.md",
+          "validation.json"
+        ],
+        "requiredTools": [
+          "Authorised source documents and an approved checklist",
+          "Claude or ChatGPT skill execution; actual host file tools vary",
+          "Private state attachment/export; Node.js 22+ only for the optional local helper"
+        ],
+        "launchInstruction": "Read START.md and use the valuation-file-intake skill. Recover my authorised private snapshot, review this document batch against the approved client checklist, and show sources, missing evidence, uncertain associations and proposed next steps. Keep human decisions explicit. Do not send, sign, submit or approve documents on my behalf. Save and read back a new private checkpoint, or explain the manual export limit.",
+        "standardVersion": "1.0",
+        "assuranceFile": "validation.json"
+      },
       "verifiedCompatibility": [],
       "art": {
         "object": "house-blueprint"

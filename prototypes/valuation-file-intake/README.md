@@ -1,6 +1,6 @@
-# Valuation File Intake · interactive prototype 0.1.0
+# Valuation File Intake · interactive application 0.2.0
 
-A bilingual English/Spanish browser workspace for administrative valuation-case intake, branded Time for Important. This is a working interactive prototype, not a released agent package or a validated production installation.
+An English-only browser workspace for administrative valuation-case intake, branded Time for Important. This is a working interactive application, separate from the supervised agent plugin in `agents/valuation-file-intake/`. Neither publication establishes a validated production installation.
 
 [Open the public Claude artifact](https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4)
 
@@ -40,3 +40,7 @@ The local component checks cover 13 scenarios, including duplicate replay, ambig
 ## Licence and credits
 
 Original software: MIT, see the repository's [MIT licence](../../LICENSES/MIT.txt). Original documentation and illustration: CC BY 4.0, Time for Important — Javier Martín, see [licence overview](../../LICENSE.md). Average: Copyright 2012 The Average Project Authors, SIL OFL 1.1; full notice in `Average-OFL.txt` and the HTML distribution. PDF.js 4.10.38 is loaded from cdnjs under the Apache 2.0 licence, copyright Mozilla Foundation; it is not redistributed here. No Times New Roman font file is supplied.
+
+## Agent companion
+
+The supervised agent plugin source is in [agents/valuation-file-intake](../../agents/valuation-file-intake/START.md). The application and the agent exchange an explicitly exported private JSON snapshot; no live connection is installed. App restoration resets review acceptance. All interface text and generated product outputs are English. Input source documents can use another language.

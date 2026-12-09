@@ -940,29 +940,45 @@
   "valuation-file-intake": {
     "cadence": "Per case",
     "workflow": [
-      "Receive case documents.",
-      "Organise them by type and case.",
-      "Flag unclear or uncertain items."
+      "Recover the authorised private state and confirm the case and versioned client checklist.",
+      "Read selected sources, propose associations and types, and preserve unreadable, contradictory and revised evidence.",
+      "Obtain explicit human decisions, prepare source-linked drafts and a professional handoff, then save and read back a new checkpoint."
     ],
     "inputs": [
-      "Case documents",
-      "File structure"
+      "Case register, client and property identifiers, purpose and jurisdiction",
+      "Approved checklist and client instructions with source and version",
+      "Selected documents and the latest private workspace snapshot"
     ],
     "outputs": [
-      "Organised case file index",
-      "Uncertain items list"
+      "Document register with source coverage, proposed types and case evidence",
+      "Missing evidence, uncertain associations and version decisions for human review",
+      "Unsent document-request draft, professional handoff and private checkpoint"
     ],
     "connections": [
-      "Email or shared folder (read)",
-      "Shared folder (write)"
+      "No mailbox, OCR service, shared database or scheduler is bundled.",
+      "The skill uses actual host document tools; the optional Node helper supports local private JSON and supplied text."
     ],
     "review": [
-      "The valuer reviews all items; the agent draws no valuation conclusion."
+      "A person confirms case associations, current versions, applicable requirements and original-document reviews. The valuer decides substance, valuation, signature and delivery."
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4",
-      "version": "0.1.0",
-      "summary": "A bilingual browser prototype for manual document intake, requirements checks, review and case handoff. No mailbox, OCR or background task is connected."
+      "version": "0.2.0",
+      "summary": "An English-only browser application for manual document intake, requirements checks, human review and case handoff. A separate supervised agent plugin processes the documents you supply; snapshots are transferred explicitly."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/valuation-file-intake/Valuation-File-Intake-workflow.svg",
+      "alt": "Supervised intake: recover private state, read selected documents, propose case and type, resolve uncertain and unreadable content with a person, check versioned requirements, prepare a draft and handoff, save a checkpoint and recover unresolved work.",
+      "summary": "One supervised administrative procedure, with explicit human review, pending-evidence routes and private continuity.",
+      "textSteps": [
+        "Recover the authorised private state and confirm the case and versioned client checklist.",
+        "Read selected sources, propose associations and types, and preserve unreadable, contradictory and revised evidence.",
+        "Obtain explicit human decisions, prepare source-linked drafts and a professional handoff, then save and read back a new checkpoint.",
+        "Missing state stops dependent mutations; unreadable or contradictory evidence stays pending.",
+        "Replayed input does not create duplicates. Changed documents or requirements invalidate earlier preparation.",
+        "No automatic sending, signing, valuation or scheduling is installed."
+      ],
+      "note": "The application and agent exchange snapshots manually. A package or account upload does not establish full installation continuity or measured usefulness."
     }
   },
   "missing-document-review": {

@@ -1,0 +1,12 @@
+{
+  "firm": null,
+  "owner": null,
+  "jurisdiction": null,
+  "purpose": null,
+  "checklistSource": null,
+  "checklistVersion": null,
+  "privateStatePath": null,
+  "mode": "supervised-manual",
+  "sendEmail": false,
+  "schedule": null
+}

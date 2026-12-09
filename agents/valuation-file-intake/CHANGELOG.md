@@ -1,0 +1,7 @@
+# Changelog
+
+## Agent 0.1.0 — 2026-12-09
+First supervised intake skill plugin for Claude and ChatGPT, shared deterministic state helper, source-linked handoff, human decision provenance, four-part manual, workflow, continuity tests and private pilot templates. Installation and use evidence remain separate.
+
+## Companion application 0.2.0 — 2026-12-09
+English-only interface and reports. Preserves prior schema-1 browser workspaces, exposes source limitations and requires human acceptance. No automatic connection to the agent.

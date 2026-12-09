@@ -456,10 +456,10 @@ def agent(ctx, a):
     prototype = ""
     if d.get("interactivePrototype"):
         p = d["interactivePrototype"]
-        prototype = ('<section class="prototype-panel" aria-label="Interactive prototype">'
-                     '<h2>Try the interactive prototype</h2><p>%s</p>'
+        prototype = ('<section class="prototype-panel" aria-label="Companion application">'
+                     '<h2>Try the companion application</h2><p>%s</p>'
                      '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open in Claude</a></p>'
-                     '<p class="small muted">Prototype %s · Fictional examples included. The agent package remains in development; client installation and usefulness are unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p["version"]))
+                     '<p class="small muted">Application %s · Fictional examples included. Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p["version"]))
 
     if pkg:
         size_kb = max(1, round(pkg["_size"] / 1024))

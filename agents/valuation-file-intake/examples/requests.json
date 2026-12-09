@@ -1,0 +1,33 @@
+[
+  {
+    "action": "init",
+    "input": {}
+  },
+  {
+    "action": "create-case",
+    "input": {
+      "ref": "DEMO-001",
+      "client": "Fictional client",
+      "property": "Fictional asset",
+      "purpose": "Demonstration",
+      "policyId": "example"
+    }
+  },
+  {
+    "action": "requirements",
+    "input": {
+      "caseId": "COPY_RETURNED_CASE_ID",
+      "source": "Fictional approved checklist, section 1",
+      "version": "Example 1",
+      "required": [
+        "instruction"
+      ],
+      "confirmed": true
+    },
+    "humanDecision": {
+      "reviewer": "Fictional test reviewer",
+      "confirmed": true,
+      "decisionSource": "Synthetic test confirmation; not a real review"
+    }
+  }
+]
