@@ -196,4 +196,5 @@ def taleb_diagram(font):
     text(svg,48,1592,'No additive safety score. Learning and potential gains cannot compensate an unresolved terminal exposure.',20,width=135)
     text(svg,48,1626,'Time for Important - Javier Martín · CC BY 4.0 · Average font: SIL OFL',17,width=130,fill=MUTED)
     svg.append('</svg>')
-    return '\n'.join(svg)+'\n'
+    from workflow_landscape import landscape_svg
+    return landscape_svg('\n'.join(svg)+'\n')

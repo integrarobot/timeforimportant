@@ -242,7 +242,7 @@
       var image = feature.querySelector('[data-workflow-image]');
       function fitDiagram() {
         image.style.width = '100%';
-        image.style.height = '100%';
+        image.style.height = document.fullscreenElement === feature ? '100%' : 'auto';
         feature.classList.remove('is-zoomed');
         viewport.scrollLeft = 0; viewport.scrollTop = 0;
       }

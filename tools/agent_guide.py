@@ -22,7 +22,7 @@ def render_feature(agent, details):
     <button type="button" class="button button--quiet" data-workflow-fullscreen>Full screen</button>
     <a href="{src}" target="_blank" rel="noopener">Open full size</a>
   </div>
-  <p class="workflow-hint small muted">The complete map fits the viewer. Use zoom to read details, or Fit diagram to return to the overview.</p>
+  <p class="workflow-hint small muted">The map uses the full available width. Use zoom for details, or Fit diagram to restore the complete view.</p>
   <div class="workflow-canvas" tabindex="0" aria-label="Complete workflow. Zoom to explore details." data-workflow-canvas>
     <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
   </div>

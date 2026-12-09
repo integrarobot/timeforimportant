@@ -399,7 +399,7 @@ main:focus { outline: none; }
 .inbox-guide details { border-top:1px solid var(--rule); padding:1rem 0; }
 .inbox-guide summary { cursor:pointer; font-size:1.25rem; }
 .workflow-feature {
-  width:min(1600px, calc(100vw - 2 * var(--gutter)));
+  width:calc(100vw - 2 * var(--gutter));
   margin:0 0 4rem 50%; transform:translateX(-50%);
   padding:1.75rem 0 1.5rem; border-top:1px solid var(--ink); border-bottom:1px solid var(--rule);
 }
@@ -408,8 +408,8 @@ main:focus { outline: none; }
 .workflow-feature-heading > p { max-width:32rem; margin:0; }
 .workflow-controls { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin-bottom:.75rem; }
 .workflow-controls .button { padding:.55rem .85rem; font-size:1rem; }
-.workflow-canvas { height:min(72svh, 900px); overflow:auto; border:1px solid var(--rule); background:var(--paper); scrollbar-gutter:stable; }
-.workflow-art { display:block; width:100%; max-width:none; height:100%; object-fit:contain; }
+.workflow-canvas { overflow:auto; border:1px solid var(--rule); background:var(--paper); }
+.workflow-art { display:block; width:100%; max-width:none; height:auto; }
 .workflow-feature.is-zoomed .workflow-art { max-height:none; object-fit:initial; }
 .workflow-feature.is-zoomed .workflow-canvas { max-height:80vh; }
 .workflow-feature .resource-links { margin:1rem 0; }
@@ -428,7 +428,6 @@ main:focus { outline: none; }
  .workflow-feature { margin-top:.5rem; }
  .workflow-feature-heading { display:block; }
  .workflow-feature-heading > p { margin-top:.75rem; }
- .workflow-canvas { height:min(65svh, 650px); }
  .workflow-controls { gap:.5rem; }
 }
 .inbox-guide details ol { margin-top:1rem; }
