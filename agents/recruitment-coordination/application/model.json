@@ -1,0 +1,107 @@
+{
+  "id": "recruitment-coordination",
+  "name": "Recruitment Coordination",
+  "subtitle": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+  "outcome": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+  "owner": "Recruitment coordinator",
+  "boundary": "Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "requisitionId": "REQ-DEMO",
+    "timezone": "Europe/Madrid"
+  },
+  "tables": [
+    {
+      "key": "interviews",
+      "label": "Interview logistics",
+      "fields": [
+        "id",
+        "caseId",
+        "requisitionId",
+        "candidateId",
+        "interviewer",
+        "startsAt",
+        "endsAt",
+        "status|proposed,confirmed,cancelled",
+        "confirmationSource",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "records",
+      "label": "Administrative records",
+      "fields": [
+        "id",
+        "caseId",
+        "requisitionId",
+        "candidateId",
+        "record",
+        "status|missing,received,reviewed",
+        "evidence",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "interviews": [
+      {
+        "id": "I1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row I1",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-A",
+        "interviewer": "DEMO-INT",
+        "startsAt": "2026-12-14T10:00:00+01:00",
+        "endsAt": "2026-12-14T11:00:00+01:00",
+        "status": "confirmed",
+        "confirmationSource": "fictional-confirmation-A"
+      },
+      {
+        "id": "I2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row I2",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-B",
+        "interviewer": "DEMO-INT",
+        "startsAt": "2026-12-14T10:30:00+01:00",
+        "endsAt": "2026-12-14T11:30:00+01:00",
+        "status": "proposed",
+        "confirmationSource": ""
+      }
+    ],
+    "records": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-B",
+        "record": "Interview availability",
+        "status": "missing",
+        "evidence": ""
+      }
+    ]
+  },
+  "method": [
+    "Confirm requisition, authorised candidate reference list, current hiring steps, interview participants, timezone and record retention owner. Collect only administrative information necessary for coordination.",
+    "Inventory logistics and requested records with source/locator, dates and status. Separate requested, received and reviewed records; do not derive candidate suitability, traits or eligibility.",
+    "Compare explicit-offset interview intervals for participant or candidate overlaps, including proposed slots labelled as proposals. Confirm availability and accessibility arrangements with the coordinator without storing sensitive details unnecessarily.",
+    "Draft a coordination board and unsent messages. Only people evaluate candidates, choose interviewees, make offers and communicate decisions. A confirmed status needs an actual confirmation source; a calendar or email write requires separate authority."
+  ],
+  "graph": [
+    "Confirm requisition and scope",
+    "Organise logistics and missing records",
+    "Check times and overlaps",
+    "Coordinator confirms communications"
+  ],
+  "critical": "Ranking or selecting candidates, inferring suitability, claiming an interview confirmed without evidence, or sending a hiring decision."
+}

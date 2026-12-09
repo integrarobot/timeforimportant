@@ -1,0 +1,2 @@
+# Reproducible component checks
+Run node --test tests/test_application.mjs from this package directory (Node 22 or later). It imports only the included application/core.mjs and model.json. The supplied synthetic development expectations are frozen in expected-demo.json. These tests are public development cases, not a held-out business acceptance set. Host/model evaluations and C01–C09 remain pending. Use validation/continuity-test.md and private evaluation records.

@@ -1,0 +1,39 @@
+{
+  "performance-reviews": [
+    "Disputed account \u2014 preserve both views",
+    "Agreement not evidenced"
+  ],
+  "variable-pay-goals": [
+    "Goal approval missing"
+  ],
+  "onboarding-checklist": [
+    "Completion not evidenced",
+    "Overdue open task"
+  ],
+  "leave-coverage-planner": [
+    "Pending scenario shortfall"
+  ],
+  "training-needs-brief": [
+    "Development evidence for review",
+    "Learning proposal"
+  ],
+  "recruitment-coordination": [
+    "Interview overlap",
+    "Administrative record unresolved"
+  ],
+  "offboarding-checklist": [
+    "Completion not evidenced",
+    "Overdue open task"
+  ],
+  "hr-policy-navigator": [
+    "Approved-version passage supplied",
+    "Policy passage not current for this scope"
+  ],
+  "people-records-check": [
+    "Conflicting staff values",
+    "Required value missing"
+  ],
+  "payroll-change-pack": [
+    "Payroll change blocked"
+  ]
+}

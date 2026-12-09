@@ -1,0 +1,67 @@
+{
+  "appId": "people-records-check",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "requiredFields": "role,startDate",
+    "employeeIds": "EMP-DEMO"
+  },
+  "data": {
+    "records": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "employeeId": "EMP-DEMO",
+        "field": "role",
+        "value": "Support analyst",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-1"
+      },
+      {
+        "id": "R2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R2",
+        "employeeId": "EMP-DEMO",
+        "field": "role",
+        "value": "Senior support analyst",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-2"
+      },
+      {
+        "id": "R3",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R3",
+        "employeeId": "EMP-DEMO",
+        "field": "startDate",
+        "value": "",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-1"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "records",
+      "label": "Staff record observations",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "field",
+        "value",
+        "effectiveDate",
+        "version",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

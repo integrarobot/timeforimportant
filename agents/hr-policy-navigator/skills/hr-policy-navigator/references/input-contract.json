@@ -1,0 +1,66 @@
+{
+  "appId": "hr-policy-navigator",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "question": "What does the supplied policy say about submitting a leave request?",
+    "policyId": "POL-DEMO",
+    "jurisdiction": "owner-to-confirm"
+  },
+  "data": {
+    "passages": [
+      {
+        "id": "P1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P1",
+        "policyId": "POL-DEMO",
+        "version": "demo-1",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": "2026-12-31",
+        "approval": "approved",
+        "scope": "Demo team; applicability requires HR confirmation",
+        "topic": "Leave request procedure",
+        "text": "Submit the request to the named manager. Approval must be recorded before changing the roster."
+      },
+      {
+        "id": "P2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P2",
+        "policyId": "POL-DEMO",
+        "version": "draft-2",
+        "effectiveFrom": "2027-01-01",
+        "effectiveTo": "",
+        "approval": "draft",
+        "scope": "Draft only",
+        "topic": "Leave request procedure",
+        "text": "Proposed wording is not an approved policy."
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "passages",
+      "label": "Selected policy passages",
+      "fields": [
+        "id",
+        "caseId",
+        "policyId",
+        "version",
+        "effectiveFrom",
+        "effectiveTo",
+        "approval|approved,draft,superseded",
+        "scope",
+        "topic",
+        "text",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

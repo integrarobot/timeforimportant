@@ -1,5 +1,2 @@
-# Evaluation protocol
-
-The Python suite checks deterministic data integrity. It does not evaluate the AI's reasoning. cases.json and expected.json contain 22 fictional scenarios for behavioural evaluation in the actual target environment. No independent execution of those AI scenarios is claimed for this release.
-
-Fix expected behaviour before running. Record package/model/version, date, scenario, actual response, sources and result. Test normal preparation, annual boundaries, criteria changes, conflicts, failed access, privacy, mixed identities, unsupported ratings, incomplete agreements and recovery. Have the manager inspect omissions against originals, not only the generated prose. Keep real cases private. After tuning use different reserved acceptance cases. Critical failures block the affected route.
+# Reproducible component checks
+Run node --test tests/test_application.mjs from this package directory (Node 22 or later). It imports only the included application/core.mjs and model.json. The supplied synthetic development expectations are frozen in expected-demo.json. These tests are public development cases, not a held-out business acceptance set. Host/model evaluations and C01–C09 remain pending. Use validation/continuity-test.md and private evaluation records.

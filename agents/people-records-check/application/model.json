@@ -1,0 +1,84 @@
+{
+  "id": "people-records-check",
+  "name": "People Records Check",
+  "subtitle": "A staff-record discrepancy register preserving original values and correction provenance.",
+  "outcome": "A staff-record discrepancy register preserving original values and correction provenance.",
+  "owner": "HR records steward",
+  "boundary": "No master-record update, identity inference, legal compliance certification or collection of unnecessary sensitive data.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "requiredFields": "role,startDate",
+    "employeeIds": "EMP-DEMO"
+  },
+  "tables": [
+    {
+      "key": "records",
+      "label": "Staff record observations",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "field",
+        "value",
+        "effectiveDate",
+        "version",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "records": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "employeeId": "EMP-DEMO",
+        "field": "role",
+        "value": "Support analyst",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-1"
+      },
+      {
+        "id": "R2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R2",
+        "employeeId": "EMP-DEMO",
+        "field": "role",
+        "value": "Senior support analyst",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-2"
+      },
+      {
+        "id": "R3",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R3",
+        "employeeId": "EMP-DEMO",
+        "field": "startDate",
+        "value": "",
+        "effectiveDate": "2026-11-01",
+        "version": "demo-1"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the authorised employee ID list, necessary field checklist, record purpose, as-of date and retention owner. Prefer pseudonymous references; do not request bank, health or identity-document data for a completeness demonstration.",
+    "Extract only permitted fields with original values, effective dates, source versions and locators. Quarantine wrong IDs and unread portions; names alone are not a safe match.",
+    "Compare same-person, same-field observations. Separate missing values, different effective dates and conflicts; matching values do not prove authenticity. Never silently choose the latest-looking value or overwrite a master record.",
+    "Prepare correction proposals with every source value, uncertainty, steward decision and affected versions. The steward checks originals and performs any authorised update. Recheck affected cases after correction and preserve prior safe checkpoints."
+  ],
+  "graph": [
+    "Confirm IDs and necessary fields",
+    "Inventory original observations",
+    "Flag missing or conflicting values",
+    "Steward reviews correction proposals"
+  ],
+  "critical": "Merging two employees, silently overwriting a source value, or treating an administrative check as legal compliance."
+}

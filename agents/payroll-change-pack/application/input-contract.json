@@ -1,0 +1,78 @@
+{
+  "appId": "payroll-change-pack",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "payrollPeriod": "2026-12",
+    "cutoff": "2026-12-15",
+    "currency": "EUR"
+  },
+  "data": {
+    "changes": [
+      {
+        "id": "P1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P1",
+        "employeeId": "EMP-DEMO",
+        "changeRef": "CHANGE-DEMO-1",
+        "period": "2026-12",
+        "effectiveDate": "2026-12-01",
+        "kind": "one-off",
+        "amount": "100.00",
+        "currency": "EUR",
+        "approval": "approved",
+        "approver": "Demo payroll owner",
+        "approvalSource": "fictional-approval section 1",
+        "evidenceVersion": "demo-1",
+        "currentVersion": "demo-2"
+      },
+      {
+        "id": "P2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P2",
+        "employeeId": "EMP-DEMO",
+        "changeRef": "CHANGE-DEMO-1",
+        "period": "2026-12",
+        "effectiveDate": "2026-12-01",
+        "kind": "one-off",
+        "amount": "100.00",
+        "currency": "EUR",
+        "approval": "pending",
+        "approver": "",
+        "approvalSource": "",
+        "evidenceVersion": "demo-2",
+        "currentVersion": "demo-2"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "changes",
+      "label": "Payroll change requests",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "changeRef",
+        "period",
+        "effectiveDate",
+        "kind|recurring,one-off",
+        "amount",
+        "currency",
+        "approval|pending,approved,rejected",
+        "approver",
+        "approvalSource",
+        "evidenceVersion",
+        "currentVersion",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

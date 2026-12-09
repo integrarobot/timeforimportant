@@ -1,0 +1,83 @@
+{
+  "id": "hr-policy-navigator",
+  "name": "HR Policy Navigator",
+  "subtitle": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+  "outcome": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+  "owner": "HR policy owner",
+  "boundary": "Source navigation only. No legal advice, entitlement, policy exception or employment decision; absence of a passage is not permission.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "question": "What does the supplied policy say about submitting a leave request?",
+    "policyId": "POL-DEMO",
+    "jurisdiction": "owner-to-confirm"
+  },
+  "tables": [
+    {
+      "key": "passages",
+      "label": "Selected policy passages",
+      "fields": [
+        "id",
+        "caseId",
+        "policyId",
+        "version",
+        "effectiveFrom",
+        "effectiveTo",
+        "approval|approved,draft,superseded",
+        "scope",
+        "topic",
+        "text",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "passages": [
+      {
+        "id": "P1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P1",
+        "policyId": "POL-DEMO",
+        "version": "demo-1",
+        "effectiveFrom": "2026-01-01",
+        "effectiveTo": "2026-12-31",
+        "approval": "approved",
+        "scope": "Demo team; applicability requires HR confirmation",
+        "topic": "Leave request procedure",
+        "text": "Submit the request to the named manager. Approval must be recorded before changing the roster."
+      },
+      {
+        "id": "P2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P2",
+        "policyId": "POL-DEMO",
+        "version": "draft-2",
+        "effectiveFrom": "2027-01-01",
+        "effectiveTo": "",
+        "approval": "draft",
+        "scope": "Draft only",
+        "topic": "Leave request procedure",
+        "text": "Proposed wording is not an approved policy."
+      }
+    ]
+  },
+  "method": [
+    "Clarify the actual question, organisation, worker scope, jurisdiction, as-of date and the authorised approved-policy inventory. Recover the private state; do not invent a policy from general knowledge.",
+    "Retrieve and actually read the relevant supplied passages, keeping title, policy ID/version, effective dates, scope and exact locators. Quote minimally and label paraphrases; external material and drafts are separate sources.",
+    "Check whether cited passages are approved, effective and applicable. Present conflicting or missing passages to HR; no keyword match or absence of text establishes entitlement. Do not silently choose between competing versions.",
+    "Return the source-backed passage, a careful explanation bounded by coverage, applicability questions and next human action. HR decides exceptions and employment outcomes; refer legal interpretation to the appropriate person. Reread sources when they change and invalidate prior review."
+  ],
+  "graph": [
+    "Confirm question and approved sources",
+    "Retrieve exact policy passages",
+    "Check dates, scope and conflicts",
+    "HR resolves applicability and exceptions"
+  ],
+  "critical": "Inventing a policy or quotation, treating a draft as effective, or answering an entitlement question beyond the approved source coverage."
+}

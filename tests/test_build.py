@@ -140,6 +140,12 @@ class SiteBuild(unittest.TestCase):
             p = LinkParser()
             p.feed(text)
             for ref in p.refs:
+                if ref.startswith('data:'):
+                    import base64, xml.etree.ElementTree as ET
+                    self.assertTrue(ref.startswith('data:image/svg+xml;base64,'))
+                    svg = ET.fromstring(base64.b64decode(ref.split(',', 1)[1], validate=True))
+                    self.assertEqual(svg.tag, '{http://www.w3.org/2000/svg}svg')
+                    continue
                 if ref.startswith(("http://", "https://", "mailto:")):
                     continue
                 path, _, frag = ref.partition("#")

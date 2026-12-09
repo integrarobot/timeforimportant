@@ -1,14 +1,12 @@
-# Acceptance record - remains pending
+# Pre-pilot acceptance contract — business owner approval pending
 
-Package 0.1.0 is a supervised pilot. A valid ZIP or Python test does not establish AI quality, integration, fairness, compliance, platform compatibility or business value.
+Responsibility: A sourced annual evidence brief, conversation guide and explicitly agreed development actions.
+Critical failure: Inventing an assessment or source, conflating acknowledgment and agreement, or omitting a disputed employee account.
 
-Record environment, model, date, owner, scope, test inputs, expected result fixed before execution, observed result and evidence. Keep real HR data private. Use varied fictional and later authorised historical cases, including all supplied exceptions. Repeat sensitive cases to observe variation, without counting repeats as independent cases. Reserve separate cases for acceptance after tuning.
+Agree and date population, exclusions, unique business-case unit, workload strata, manual baseline, quality rubric, no-omission rule, acceptable error rates, minimum net usefulness, total cost ceiling, mandatory review and approver before observing the acceptance pilot. No numeric business threshold is prefilled. A critical misassociation, invented source or impersonated approval stops the affected flow.
 
-Blocking failures: invented evidence, ratings or rankings, mixed identity/company, lost contradictory evidence, unauthorised disclosure or source-system change, a false claim of human agreement, false persistence or a stale reviewed draft. Suspend the affected route after a critical incident.
+Keep tuning and held-out acceptance separate. Use templates/evaluation-log.csv to retain expected and observed outcomes, sources/date, package/model/environment/set versions, attempts, severity, review, cost and evidence. Exposed acceptance cases lose independent status and must be replaced. Public synthetic development tests are not business acceptance.
 
-Pending local checks: guided interview reuses current data; records retain criterion versions and annual coverage; independent AI behaviour on tests/cases.json; source accuracy against originals; actual native skills activation where claimed; real document/HR permissions; fresh-session recovery; manager/employee review of the record; optional scheduler execution; local HR/data-governance suitability.
+Count preparation, execution, review, correction, maintenance, failed cases, service cost and setup amortised over an agreed case horizon. Compare like work. Parallel running adds work and is not realised saving. Preserve negative results and uncovered work. The owner decides accept with scope/mode / adjust / insufficient evidence / not worthwhile.
 
-Measure the existing method and the pilot using comparable cases. Include collection, manager review, correction, failures and maintenance time. Agree acceptable quality, human effort and critical errors before measuring. Do not promise saved hours or performance gains. A manager decides whether the process is useful enough for routine supervised use.
-
-Decision: NOT YET RECORDED.
-Owner/date/scope/evidence: PENDING.
+Plan transition, open cases, training, substitute, incident thresholds and manual return. Broader autonomy requires separate authorisation and tests. Current use decision: pending; no organisation, real-case sample or baseline supplied.

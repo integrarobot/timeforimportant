@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-payroll-change-pack",
+  "version": "0.2.1",
+  "description": "An evidence register of payroll change requests, approval gaps and duplicate references.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/payroll-change-pack/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Payroll Change Pack",
+        "shortDescription": "Prepare people administration",
+        "longDescription": "An evidence register of payroll change requests, approval gaps and duplicate references. Preparation only. No tax, net-pay or statutory calculation, payroll write, payment, entitlement decision or inference of approval. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/payroll-change-pack/"
+      }
+    }
+  }
+}

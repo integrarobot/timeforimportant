@@ -1,0 +1,93 @@
+{
+  "appId": "performance-reviews",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "employeeId": "EMP-DEMO",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2026-12-09",
+    "criteriaIds": "C1,C2"
+  },
+  "data": {
+    "evidence": [
+      {
+        "id": "E1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E1",
+        "employeeId": "EMP-DEMO",
+        "criterionId": "C1",
+        "eventDate": "2026-06-10",
+        "kind": "observation",
+        "observation": "Completed an agreed project milestone.",
+        "disputed": "no"
+      },
+      {
+        "id": "E2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E2",
+        "employeeId": "EMP-DEMO",
+        "criterionId": "C2",
+        "eventDate": "2026-11-02",
+        "kind": "employee-account",
+        "observation": "Employee reports missing training support.",
+        "disputed": "yes"
+      }
+    ],
+    "actions": [
+      {
+        "id": "A1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row A1",
+        "employeeId": "EMP-DEMO",
+        "action": "Provide supervised training time.",
+        "status": "agreed",
+        "owner": "Demo manager",
+        "dueDate": "2027-01-15",
+        "agreementSource": "",
+        "completionSource": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "evidence",
+      "label": "Review evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "criterionId",
+        "eventDate",
+        "kind|observation,employee-account,manager-account",
+        "observation",
+        "disputed|no,yes",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "actions",
+      "label": "Development actions",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "action",
+        "status|proposed,agreed,completed",
+        "owner",
+        "dueDate",
+        "agreementSource",
+        "completionSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

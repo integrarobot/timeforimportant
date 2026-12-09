@@ -1,0 +1,62 @@
+{
+  "appId": "onboarding-checklist",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "employeeId": "EMP-DEMO",
+    "startDate": "2026-12-14"
+  },
+  "data": {
+    "tasks": [
+      {
+        "id": "T1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row T1",
+        "employeeId": "EMP-DEMO",
+        "task": "Confirm equipment handover",
+        "dueDate": "2026-12-08",
+        "owner": "Demo IT coordinator",
+        "status": "completed",
+        "evidence": "",
+        "reason": ""
+      },
+      {
+        "id": "T2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row T2",
+        "employeeId": "EMP-DEMO",
+        "task": "Role and safety orientation",
+        "dueDate": "2026-12-14",
+        "owner": "",
+        "status": "pending",
+        "evidence": "",
+        "reason": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "tasks",
+      "label": "Induction tasks",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "task",
+        "dueDate",
+        "owner",
+        "status|pending,in-progress,completed,not-applicable",
+        "evidence",
+        "reason",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

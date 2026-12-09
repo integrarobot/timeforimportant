@@ -1,0 +1,101 @@
+{
+  "appId": "training-needs-brief",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "roleId": "ROLE-DEMO",
+    "employeeId": "EMP-DEMO"
+  },
+  "data": {
+    "requirements": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "roleId": "ROLE-DEMO",
+        "requirementId": "REQ-1",
+        "description": "Use the approved records process",
+        "evidenceRequired": "Observed practice"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E1",
+        "employeeId": "EMP-DEMO",
+        "requirementId": "REQ-1",
+        "status": "needs-support",
+        "evidenceDate": "2026-12-01",
+        "observation": "Requested supervised practice"
+      }
+    ],
+    "options": [
+      {
+        "id": "P1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P1",
+        "requirementId": "REQ-1",
+        "activity": "Supervised practice",
+        "support": "Protected practice time",
+        "estimatedHours": "2",
+        "status": "proposed",
+        "agreementSource": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "requirements",
+      "label": "Agreed role requirements",
+      "fields": [
+        "id",
+        "caseId",
+        "roleId",
+        "requirementId",
+        "description",
+        "evidenceRequired",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "evidence",
+      "label": "Development evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "requirementId",
+        "status|demonstrated,needs-support,unknown",
+        "evidenceDate",
+        "observation",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "options",
+      "label": "Learning proposals",
+      "fields": [
+        "id",
+        "caseId",
+        "requirementId",
+        "activity",
+        "support",
+        "estimatedHours",
+        "status|proposed,agreed",
+        "agreementSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

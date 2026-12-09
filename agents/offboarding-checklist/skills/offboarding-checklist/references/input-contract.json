@@ -1,0 +1,65 @@
+{
+  "appId": "offboarding-checklist",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "employeeId": "EMP-DEMO",
+    "exitDate": "2026-12-15"
+  },
+  "data": {
+    "tasks": [
+      {
+        "id": "X1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row X1",
+        "employeeId": "EMP-DEMO",
+        "category": "access",
+        "task": "Security owner reviews account closure",
+        "dueDate": "2026-12-08",
+        "owner": "Demo security owner",
+        "status": "completed",
+        "evidence": "",
+        "reason": ""
+      },
+      {
+        "id": "X2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row X2",
+        "employeeId": "EMP-DEMO",
+        "category": "asset",
+        "task": "Return equipment",
+        "dueDate": "2026-12-15",
+        "owner": "Demo asset owner",
+        "status": "pending",
+        "evidence": "",
+        "reason": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "tasks",
+      "label": "Exit tasks",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "category|asset,access,handover,record",
+        "task",
+        "dueDate",
+        "owner",
+        "status|pending,in-progress,completed,not-applicable",
+        "evidence",
+        "reason",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

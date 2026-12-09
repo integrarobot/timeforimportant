@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as C from '../application/core.mjs';
+const m=JSON.parse(fs.readFileSync(new URL('../application/model.json',import.meta.url)));
+const expected=JSON.parse(fs.readFileSync(new URL('expected-demo.json',import.meta.url)));
+test('specific development findings',()=>{const s=C.newState(m,true),r=C.analyse(m,s.config,s.data);for(const title of expected)assert.ok(r.findings.some(f=>f.title===title),title);});
+test('restart retains unresolved work and replay does not add a revision',()=>{const s=C.run(m,C.newState(m,true)),fresh=C.restore(m,JSON.stringify(s)),again=C.run(m,fresh);assert.deepEqual(again.lastResult.findings,s.lastResult.findings);assert.equal(again.revision,s.revision);});
+test('changed input invalidates review; imported review assertions are dropped',()=>{let s=C.run(m,C.newState(m,true));s=C.review(m,s,'Demo','Unresolved findings remain');s.data[m.tables[0].key][0].source='changed';assert.throws(()=>C.review(m,s,'Demo','Reuse'),/Inputs changed/);assert.match(C.handoff(m,s),/CHECKS STALE/);assert.deepEqual(C.restore(m,JSON.stringify(s)).decisions,{});});
+test('corrupt and wrong-app state cannot replace safe workspace',()=>{const s=C.newState(m,true),safe=JSON.stringify(s);assert.throws(()=>C.restore(m,'{'));const wrong=structuredClone(s);wrong.appId='wrong';assert.throws(()=>C.restore(m,JSON.stringify(wrong)));assert.equal(JSON.stringify(s),safe);});

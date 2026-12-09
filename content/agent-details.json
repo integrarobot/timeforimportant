@@ -75,138 +75,141 @@
     ]
   },
   "performance-reviews": {
-    "cadence": "Per annual review cycle, with optional action follow-up",
+    "cadence": "On request · manual supervised batch",
     "workflow": [
-      "Recover the company, employee, review period, cutoff and the criteria versions that applied during the year.",
-      "Gather only authorised source records, preserve dates and versions, and declare missing or inaccessible material.",
-      "Organise observations and attributed accounts by the agreed criteria. Keep conflicts, context and coverage gaps visible.",
-      "Prepare a source-linked evidence brief and questions. The manager checks originals and makes every assessment.",
-      "Support the manager conversation, hear the employee account and record explicit development agreements and any disagreement.",
-      "Save versioned private records, read them back and recover open actions for follow-up or the next annual cycle."
+      "Confirm unique employee, review period, role changes, source cutoff and dated criteria. Preserve previous assessments in their original cycle; recover open actions separately.",
+      "Read authorised evidence across the whole period. Attribute employee and manager accounts separately from observations and metrics; retain disputes, missing coverage and organisational context. Do not infer traits or score the person.",
+      "Prepare an evidence matrix, coverage gaps, neutral questions and conversation guide. The manager checks originals, corrects factual errors and supplies every assessment; hear the employee account without treating acknowledgment as agreement.",
+      "Record development proposals separately from explicit agreements, employer support, owner, due date and outcome evidence. Keep disagreement visible. No pay, promotion, dismissal or disciplinary recommendation. Save/read back a private revision; source changes require fresh review."
     ],
     "inputs": [
-      "Company review criteria and goals with effective dates",
-      "Role history, review period and evidence cutoff",
-      "Manager-selected authorised source records and the employee’s account",
-      "Previous open actions, if relevant"
+      "Review evidence",
+      "Development actions",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
     ],
     "outputs": [
-      "Source-linked annual evidence brief and coverage gaps",
-      "Draft manager conversation guide",
-      "Development plan distinguishing proposals from explicit human agreements",
-      "Versioned private case and pending actions"
+      "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+      "Source-linked exceptions, human decisions and private checkpoint"
     ],
     "connections": [
-      "Documents or HR records the manager is authorised to use (read)",
-      "Private case storage (write only where authorised), or manual exports"
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
     ],
     "review": [
-      "Managers make every assessment. The agent does not assign ratings, rank people or decide pay, promotion or disciplinary action.",
-      "The manager checks facts against original records before the conversation.",
-      "Keep the employee account, acknowledgment, agreement and disagreement separate."
+      "The manager makes every assessment. No ratings, ranking, pay, promotion or disciplinary decision is produced."
     ],
-    "setupGuide": {
-      "launch": "Read START.md and AGENTS.md from the Performance Reviews package. Help me set up our annual performance review process. Reuse relevant, current company information I have authorised you to use. Ask one question at a time only for material gaps. Confirm the review period, employee identity, agreed objectives, criteria and versions, authorised sources, reviewer and private destination. Create a private Performance-Reviews folder only where you can actually read and write, without overwriting existing files. Load the five skills through a supported installer, or as explicit procedures if native installation is unavailable. Organise evidence from the whole review period, keep employee and manager accounts separate, identify missing and conflicting information, and draft a sourced review brief and conversation guide. The manager makes all assessments. Do not assign ratings, rank people or decide pay, promotion or disciplinary action. Record agreed development actions only from explicit human decisions. Test with the fictional cases before real use and demonstrate recovery in a new session before claiming persistent operation. Scheduling is optional and requires a working scheduler and a checked execution. Respond in my language.",
-      "sources": [
-        {
-          "title": "Acas: reviews and appraisals",
-          "url": "https://www.acas.org.uk/performance-management",
-          "use": "General review practice: discuss work and support, keep a record, use agreed objectives. UK-specific guidance, not a legal conclusion for other jurisdictions."
-        },
-        {
-          "title": "CIPD: performance feedback evidence review",
-          "url": "https://www.cipd.org/uk/knowledge/evidence-reviews/performance-feedback",
-          "use": "Research reference for feedback. No claim that this package itself improves performance."
-        }
-      ]
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/performance-reviews/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
     },
     "workflowDiagram": {
-      "src": "/assets/packages/performance-reviews/Performance-Reviews-workflow.svg",
-      "alt": "Annual review workflow: recover scope and criteria, read authorised sources, organise evidence, draft, obtain manager assessment, hold the employee conversation, record explicit agreements and save private revisions. Exceptions preserve missing access, identity uncertainty, source corrections and disagreement.",
-      "summary": "From annual evidence to a manager conversation and an agreed development plan, with private continuity and open questions preserved.",
-      "downloads": [
-        {
-          "href": "/assets/packages/performance-reviews/Performance-Reviews-workflow.pdf",
-          "label": "Download the workflow (PDF)"
-        }
-      ],
+      "src": "/assets/packages/performance-reviews/performance-reviews-workflow.svg",
+      "alt": "Performance Reviews: Confirm annual scope and criteria. Organise attributed evidence. Manager reviews and hears employee. Record explicit development agreements. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
       "textSteps": [
-        "Confirm the company, unique employee, role periods, annual dates, cutoff and criteria versions.",
-        "Read selected authorised sources. Record original locators, dates and versions. Missing access leaves partial coverage.",
-        "Organise facts, attributed accounts and inferences against applicable criteria. Keep disputes and context visible.",
-        "Draft the brief and questions without ratings. The manager checks originals, corrects the draft and supplies the assessment.",
-        "Hold the conversation and hear the employee account. Preserve disagreement and factual corrections.",
-        "Record only explicit human agreements as agreed, with owner, support, due date and outcome evidence.",
-        "Save and read back a new private revision. Recover open actions in a new session. A new annual case references prior open actions without copying its assessment."
+        "Confirm annual scope and criteria",
+        "Organise attributed evidence",
+        "Manager reviews and hears employee",
+        "Record explicit development agreements",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
       ],
-      "note": "Keep source gaps and disagreements visible. A changed source invalidates review of a materially changed draft. If saving fails, retain the previous valid revision and use manual export.",
-      "detailNotes": [
-        "1. Recover the annual case — Company, employee, role periods, criteria versions, review dates and authorised private destination.",
-        "2. Read the selected sources — Original locators, event and recording dates, versions and source coverage. Verify identity before association.",
-        "3. Organise the evidence — Map observations and attributed accounts to the criteria. Keep metrics, gaps and disputes separate. No ratings.",
-        "4. Prepare the draft — Evidence matrix, coverage limits, questions, conversation guide and proposed development options.",
-        "5. The manager reviews — Check originals, correct facts and supply the assessment. Changed evidence requires a fresh review.",
-        "6. Hold the conversation — Hear the employee account. Record corrections, the manager assessment and any disagreement separately.",
-        "7. Record explicit agreements — Outcome, owner, employer support, due date and decision source. A proposal remains proposed until agreed.",
-        "8. Save and read back — Keep versioned private records and the last valid state. Recover open actions in a new session.",
-        "Missing access or identity — Keep the affected scope partial. Resolve identity before attaching evidence. Preserve the last valid record.",
-        "Examine context and bias — Look across the whole year. Check resources, role changes and the employee perspective. Preserve conflicting accounts.",
-        "Source correction — Supersede the old version. Recheck claims and invalidate any review of a materially changed draft.",
-        "Draft needs correction — Keep the case pending. Obtain missing context or evidence, then prepare a new revision for review.",
-        "Disagreement stays visible — Acknowledgment and agreement are separate. Unconfirmed actions remain proposals. No employment decision follows automatically.",
-        "Optional follow-up — Only after a real scheduler and recovery test. Record task ID and verify a later run in the private destination.",
-        "Next cycle or new evidence — Start a new annual case. Reference and recheck open actions. Keep earlier assessments in their original cycle."
-      ]
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
     }
   },
   "variable-pay-goals": {
-    "cadence": "Per incentive period",
+    "cadence": "On request · manual supervised batch",
     "workflow": [
-      "Translate agreed business goals into measurable incentive objectives.",
-      "Model calculation scenarios using the rules you provide.",
-      "Prepare a proposal pack for the people who approve pay."
+      "Confirm period, eligible population, goal definitions, measurement sources, weights, formula, currency, rounding, caps, exceptions and approval authority. Do not infer rules from past payments.",
+      "Draft measurable goals with a controllable measure, owner, baseline, target and evidence source. Test incentives for gaming and conflicting goals with the owner. Never score or rank people or infer protected traits.",
+      "Calculate only the explicitly supplied linear-capped-v1 scenario: weighted attainment; clamp between minimum and maximum, multiply by target award, round half up once to two currency decimals. Minimum/target/maximum are attainment bounds, not guaranteed awards. Other formulas, eligibility, proration and taxes remain out of scope.",
+      "Keep unapproved definitions, missing evidence and hypothetical scenarios separate from decisions. The compensation owner approves goals and the applicable plan; payroll independently confirms any payable amount. Record source versions and save a private checkpoint."
     ],
     "inputs": [
-      "Business goals for the period",
-      "Incentive rules and limits",
-      "Roles in scope"
+      "Approved goal definitions",
+      "Hypothetical attainment",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
     ],
     "outputs": [
-      "Proposed goals with measures",
-      "Calculation scenarios",
-      "Approval pack"
+      "Documented incentive goals and exact linear payout scenarios for human approval.",
+      "Source-linked exceptions, human decisions and private checkpoint"
     ],
     "connections": [
-      "Spreadsheet for scenarios (read and write)"
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
     ],
     "review": [
-      "Pay decisions are made and approved by authorised people only.",
-      "Scenarios are checked against policy and employment terms."
-    ]
+      "Illustrative scenarios only. No entitlement, payroll instruction, employee ranking or pay decision; non-linear schemes require separate implementation."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/variable-pay-goals/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "Documented incentive goals and exact linear payout scenarios for human approval. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/variable-pay-goals/variable-pay-goals-workflow.svg",
+      "alt": "Variable Pay Goals: Confirm goal plan and formula. Check definitions and weights. Calculate hypothetical scenarios. Owner approves plan separately. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "Documented incentive goals and exact linear payout scenarios for human approval.",
+      "textSteps": [
+        "Confirm goal plan and formula",
+        "Check definitions and weights",
+        "Calculate hypothetical scenarios",
+        "Owner approves plan separately",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "onboarding-checklist": {
-    "cadence": "For each new starter",
+    "cadence": "On request · manual supervised batch",
     "workflow": [
-      "Start from your onboarding steps and the new colleague's role.",
-      "Create a dated checklist of documents, access requests and introductions.",
-      "Prepare reminders for the people responsible for each step."
+      "Confirm starter identity, role, start date, work location/timezone, approved induction template and task owners. Keep induction separate from probation or employment eligibility decisions.",
+      "Map required documents, introductions, equipment and role-specific training to the approved plan. Record applicability and dependencies without collecting unnecessary personal information.",
+      "Track each task with a responsible owner, due date and original completion evidence. A tick or promise without evidence remains unverified. Missing access or owner returns to the coordinator.",
+      "Prepare the readiness board and unsent reminders. The coordinator confirms the plan and performs communication; IT/security performs provisioning under its own controls. Carry pending tasks into the next manually invoked run."
     ],
     "inputs": [
-      "Your onboarding steps",
-      "Role, start date and manager",
-      "Equipment and access needed"
+      "Induction tasks",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
     ],
     "outputs": [
-      "Personalised onboarding checklist",
-      "Reminder drafts for task owners"
+      "A source-linked induction task board with owners, dates and evidenced completion.",
+      "Source-linked exceptions, human decisions and private checkpoint"
     ],
     "connections": [
-      "Task list or calendar (write, with approval)",
-      "Documents (read)"
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
     ],
     "review": [
-      "HR or the manager confirms the checklist before reminders are sent."
-    ]
+      "No account provisioning, contract execution, eligibility decision, email or calendar invitation is performed."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/onboarding-checklist/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "A source-linked induction task board with owners, dates and evidenced completion. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/onboarding-checklist/onboarding-checklist-workflow.svg",
+      "alt": "Onboarding Checklist: Confirm starter and induction template. Assign tasks and dependencies. Check dates and completion evidence. Coordinator confirms readiness. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A source-linked induction task board with owners, dates and evidenced completion.",
+      "textSteps": [
+        "Confirm starter and induction template",
+        "Assign tasks and dependencies",
+        "Check dates and completion evidence",
+        "Coordinator confirms readiness",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "content-calendar": {
     "cadence": "Monthly planning",
@@ -2042,25 +2045,323 @@
     "listingOnly": true
   },
   "leave-coverage-planner": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm planning dates, timezone, role/shift definitions, baseline on-duty roster, documented minimums, unit convention and current approved absences. Baseline must precede all absences in the input; avoid subtracting the same absence twice.",
+      "Match requests to dated shift/role rows by exact employee reference. Resolve duplicate requests, missing roster rows and invalid units before dependent calculations. Do not infer availability or skills from a person’s name.",
+      "Compute baseline less evidenced approved leave per shift and role. Show each pending request independently against that baseline and show the all-pending scenario; neither means approval. Cross-role substitutions require a separately evidenced roster change.",
+      "Present conflicts, incomplete coverage and alternatives without choosing between workers. The manager checks entitlements, fairness, consultation and local rules, then makes and communicates each decision. Rerun after any roster or approval change."
+    ],
+    "inputs": [
+      "Baseline on-duty staffing by date, shift and role",
+      "Leave requests in roster units",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No leave entitlement, legal conclusion, approval, rejection, ranking of workers or roster write is produced. Counts use approved absence only; pending scenarios stay separate."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/leave-coverage-planner/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/leave-coverage-planner/leave-coverage-planner-workflow.svg",
+      "alt": "Leave Coverage Planner: Confirm roster units and minimums. Match approved and pending requests. Compare coverage scenarios. Manager decides each request. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+      "textSteps": [
+        "Confirm roster units and minimums",
+        "Match approved and pending requests",
+        "Compare coverage scenarios",
+        "Manager decides each request",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "training-needs-brief": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm role requirements and versions, employee-authorised scope, development purpose and owner. Use agreed work requirements rather than inferred personality or protected characteristics.",
+      "Map dated observations and the employee’s stated needs to each requirement. Missing evidence is unknown, not proof of inability; retain contrary evidence and environmental constraints.",
+      "Draft learning options with outcome evidence, employer support, time/cost assumptions and a review date. Keep mandatory training requirements, preferences and developmental proposals distinct; do not certify competence.",
+      "The employee and manager review and explicitly agree actions and support. No purchase, assignment or HR-system update occurs. Keep proposed actions and unresolved needs visible and review outcomes against the agreed evidence."
+    ],
+    "inputs": [
+      "Agreed role requirements",
+      "Development evidence",
+      "Learning proposals",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "Role requirement gaps and proposed learning actions, separated from competence certification.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/training-needs-brief/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/training-needs-brief/training-needs-brief-workflow.svg",
+      "alt": "Training Needs Brief: Confirm role requirements. Map development evidence. Draft supported learning options. People agree actions and review. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification.",
+      "textSteps": [
+        "Confirm role requirements",
+        "Map development evidence",
+        "Draft supported learning options",
+        "People agree actions and review",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "recruitment-coordination": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm requisition, authorised candidate reference list, current hiring steps, interview participants, timezone and record retention owner. Collect only administrative information necessary for coordination.",
+      "Inventory logistics and requested records with source/locator, dates and status. Separate requested, received and reviewed records; do not derive candidate suitability, traits or eligibility.",
+      "Compare explicit-offset interview intervals for participant or candidate overlaps, including proposed slots labelled as proposals. Confirm availability and accessibility arrangements with the coordinator without storing sensitive details unnecessarily.",
+      "Draft a coordination board and unsent messages. Only people evaluate candidates, choose interviewees, make offers and communicate decisions. A confirmed status needs an actual confirmation source; a calendar or email write requires separate authority."
+    ],
+    "inputs": [
+      "Interview logistics",
+      "Administrative records",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/recruitment-coordination/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/recruitment-coordination/recruitment-coordination-workflow.svg",
+      "alt": "Recruitment Coordination: Confirm requisition and scope. Organise logistics and missing records. Check times and overlaps. Coordinator confirms communications. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+      "textSteps": [
+        "Confirm requisition and scope",
+        "Organise logistics and missing records",
+        "Check times and overlaps",
+        "Coordinator confirms communications",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "offboarding-checklist": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm employee identity, authorised departure instruction, effective date/time, approved exit checklist and HR, IT, security and asset owners. Do not infer a termination decision from an informal message.",
+      "Map assets, access reviews, handovers and necessary records to accountable owners and dates. Respect any documented preservation instruction; do not delete, revoke or promise final pay.",
+      "Check completion evidence per task. Access closure requires actual security-system evidence reviewed by its owner; a checklist label does not prove revocation. Keep unresolved returns and disputed handovers visible.",
+      "Prepare a coordinator handoff and unsent reminders. Authorised systems and people execute changes independently. Retain the latest safe private record, verify a later run still contains open work and recheck changes to the departure date."
+    ],
+    "inputs": [
+      "Exit tasks",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An exit coordination board with asset, access and record handoff evidence.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No dismissal decision, account revocation, deletion, final-pay calculation, legal clearance or external notice is performed."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/offboarding-checklist/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "An exit coordination board with asset, access and record handoff evidence. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/offboarding-checklist/offboarding-checklist-workflow.svg",
+      "alt": "Offboarding Checklist: Confirm authorised departure scope. Map assets and access tasks. Check receipts and open handovers. Owners confirm execution separately. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An exit coordination board with asset, access and record handoff evidence.",
+      "textSteps": [
+        "Confirm authorised departure scope",
+        "Map assets and access tasks",
+        "Check receipts and open handovers",
+        "Owners confirm execution separately",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "hr-policy-navigator": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Clarify the actual question, organisation, worker scope, jurisdiction, as-of date and the authorised approved-policy inventory. Recover the private state; do not invent a policy from general knowledge.",
+      "Retrieve and actually read the relevant supplied passages, keeping title, policy ID/version, effective dates, scope and exact locators. Quote minimally and label paraphrases; external material and drafts are separate sources.",
+      "Check whether cited passages are approved, effective and applicable. Present conflicting or missing passages to HR; no keyword match or absence of text establishes entitlement. Do not silently choose between competing versions.",
+      "Return the source-backed passage, a careful explanation bounded by coverage, applicability questions and next human action. HR decides exceptions and employment outcomes; refer legal interpretation to the appropriate person. Reread sources when they change and invalidate prior review."
+    ],
+    "inputs": [
+      "Selected policy passages",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "Source navigation only. No legal advice, entitlement, policy exception or employment decision; absence of a passage is not permission."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/hr-policy-navigator/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/hr-policy-navigator/hr-policy-navigator-workflow.svg",
+      "alt": "HR Policy Navigator: Confirm question and approved sources. Retrieve exact policy passages. Check dates, scope and conflicts. HR resolves applicability and exceptions. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+      "textSteps": [
+        "Confirm question and approved sources",
+        "Retrieve exact policy passages",
+        "Check dates, scope and conflicts",
+        "HR resolves applicability and exceptions",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "people-records-check": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm the authorised employee ID list, necessary field checklist, record purpose, as-of date and retention owner. Prefer pseudonymous references; do not request bank, health or identity-document data for a completeness demonstration.",
+      "Extract only permitted fields with original values, effective dates, source versions and locators. Quarantine wrong IDs and unread portions; names alone are not a safe match.",
+      "Compare same-person, same-field observations. Separate missing values, different effective dates and conflicts; matching values do not prove authenticity. Never silently choose the latest-looking value or overwrite a master record.",
+      "Prepare correction proposals with every source value, uncertainty, steward decision and affected versions. The steward checks originals and performs any authorised update. Recheck affected cases after correction and preserve prior safe checkpoints."
+    ],
+    "inputs": [
+      "Staff record observations",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "A staff-record discrepancy register preserving original values and correction provenance.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "No master-record update, identity inference, legal compliance certification or collection of unnecessary sensitive data."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/people-records-check/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "A staff-record discrepancy register preserving original values and correction provenance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/people-records-check/people-records-check-workflow.svg",
+      "alt": "People Records Check: Confirm IDs and necessary fields. Inventory original observations. Flag missing or conflicting values. Steward reviews correction proposals. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "A staff-record discrepancy register preserving original values and correction provenance.",
+      "textSteps": [
+        "Confirm IDs and necessary fields",
+        "Inventory original observations",
+        "Flag missing or conflicting values",
+        "Steward reviews correction proposals",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "payroll-change-pack": {
-    "listingOnly": true
+    "cadence": "On request · manual supervised batch",
+    "workflow": [
+      "Confirm payroll period, cutoff, authorised employees, currency, current request versions, supporting evidence and approval authority. Exclude bank details from the public template; do not infer pay entitlement.",
+      "Match stable change references, employee IDs, recurring versus one-off treatment and effective dates. Detect duplicate references before any candidate handoff; flag off-period or after-cutoff requests for the administrator.",
+      "Check explicit current-version approval, approver, decision provenance, amount precision and supporting source. Approval of an old version is stale. Never invent tax, proration, deduction or net-pay rules; preserve negative corrections as signed amounts without applying them.",
+      "Assemble a review-only pack with candidate records and blocked exceptions. The payroll administrator checks original approvals and executes authorised changes in payroll. A prepared pack is neither a payroll import nor payment evidence; no aggregate payable total is issued."
+    ],
+    "inputs": [
+      "Payroll change requests",
+      "Confirmed case scope, current rule versions and latest private checkpoint"
+    ],
+    "outputs": [
+      "An evidence register of payroll change requests, approval gaps and duplicate references.",
+      "Source-linked exceptions, human decisions and private checkpoint"
+    ],
+    "connections": [
+      "No live connector, mailbox or scheduler is bundled.",
+      "The companion app checks entered/imported structured records; the agent uses actual authorised host file tools."
+    ],
+    "review": [
+      "Preparation only. No tax, net-pay or statutory calculation, payroll write, payment, entitlement decision or inference of approval."
+    ],
+    "interactivePrototype": {
+      "url": "https://timeforimportant.com/assets/apps/payroll-change-pack/index.html",
+      "version": "0.1.1",
+      "buttonLabel": "Open application",
+      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+    },
+    "workflowDiagram": {
+      "src": "/assets/packages/payroll-change-pack/payroll-change-pack-workflow.svg",
+      "alt": "Payroll Change Pack: Confirm period and request versions. Match changes and supporting evidence. Block duplicates and stale approvals. Payroll administrator reviews pack. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references.",
+      "textSteps": [
+        "Confirm period and request versions",
+        "Match changes and supporting evidence",
+        "Block duplicates and stale approvals",
+        "Payroll administrator reviews pack",
+        "Missing or conflicting evidence blocks the dependent conclusion.",
+        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
+        "No automatic sending, appointment, signing, billing or scheduling."
+      ],
+      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+    }
   },
   "content-repurposing": {
     "listingOnly": true

@@ -1,0 +1,13 @@
+{
+  "name": "tfi-performance-reviews",
+  "version": "0.2.1",
+  "description": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/performance-reviews/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./assets/icon.png"
+}

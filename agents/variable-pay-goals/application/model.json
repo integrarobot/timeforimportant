@@ -1,0 +1,110 @@
+{
+  "id": "variable-pay-goals",
+  "name": "Variable Pay Goals",
+  "subtitle": "Documented incentive goals and exact linear payout scenarios for human approval.",
+  "outcome": "Documented incentive goals and exact linear payout scenarios for human approval.",
+  "owner": "Compensation owner",
+  "boundary": "Illustrative scenarios only. No entitlement, payroll instruction, employee ranking or pay decision; non-linear schemes require separate implementation.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "currency": "EUR",
+    "formula": "linear-capped-v1",
+    "minimum": "0.00",
+    "target": "100.00",
+    "maximum": "120.00",
+    "targetAward": "1000.00"
+  },
+  "tables": [
+    {
+      "key": "goals",
+      "label": "Approved goal definitions",
+      "fields": [
+        "id",
+        "caseId",
+        "goal",
+        "metric",
+        "unit",
+        "weightPercent",
+        "approved|yes,no,unknown",
+        "approvalSource",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "scenarios",
+      "label": "Hypothetical attainment",
+      "fields": [
+        "id",
+        "caseId",
+        "goalId",
+        "attainmentPercent",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "goals": [
+      {
+        "id": "G1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row G1",
+        "goal": "Team quality target",
+        "metric": "Accepted team outputs",
+        "unit": "percent",
+        "weightPercent": "60.00",
+        "approved": "yes",
+        "approvalSource": "fictional-board-note section 2"
+      },
+      {
+        "id": "G2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row G2",
+        "goal": "Documented process improvement",
+        "metric": "Verified completion",
+        "unit": "percent",
+        "weightPercent": "40.00",
+        "approved": "unknown",
+        "approvalSource": ""
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "S1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row S1",
+        "goalId": "G1",
+        "attainmentPercent": "110.00"
+      },
+      {
+        "id": "S2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row S2",
+        "goalId": "G2",
+        "attainmentPercent": "90.00"
+      }
+    ]
+  },
+  "method": [
+    "Confirm period, eligible population, goal definitions, measurement sources, weights, formula, currency, rounding, caps, exceptions and approval authority. Do not infer rules from past payments.",
+    "Draft measurable goals with a controllable measure, owner, baseline, target and evidence source. Test incentives for gaming and conflicting goals with the owner. Never score or rank people or infer protected traits.",
+    "Calculate only the explicitly supplied linear-capped-v1 scenario: weighted attainment; clamp between minimum and maximum, multiply by target award, round half up once to two currency decimals. Minimum/target/maximum are attainment bounds, not guaranteed awards. Other formulas, eligibility, proration and taxes remain out of scope.",
+    "Keep unapproved definitions, missing evidence and hypothetical scenarios separate from decisions. The compensation owner approves goals and the applicable plan; payroll independently confirms any payable amount. Record source versions and save a private checkpoint."
+  ],
+  "graph": [
+    "Confirm goal plan and formula",
+    "Check definitions and weights",
+    "Calculate hypothetical scenarios",
+    "Owner approves plan separately"
+  ],
+  "critical": "Treating a hypothetical payout as entitlement or payroll approval, mixing currencies or silently inventing scheme rules."
+}

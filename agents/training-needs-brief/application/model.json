@@ -1,0 +1,118 @@
+{
+  "id": "training-needs-brief",
+  "name": "Training Needs Brief",
+  "subtitle": "Role requirement gaps and proposed learning actions, separated from competence certification.",
+  "outcome": "Role requirement gaps and proposed learning actions, separated from competence certification.",
+  "owner": "Learning and development owner",
+  "boundary": "No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "roleId": "ROLE-DEMO",
+    "employeeId": "EMP-DEMO"
+  },
+  "tables": [
+    {
+      "key": "requirements",
+      "label": "Agreed role requirements",
+      "fields": [
+        "id",
+        "caseId",
+        "roleId",
+        "requirementId",
+        "description",
+        "evidenceRequired",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "evidence",
+      "label": "Development evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "requirementId",
+        "status|demonstrated,needs-support,unknown",
+        "evidenceDate",
+        "observation",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "options",
+      "label": "Learning proposals",
+      "fields": [
+        "id",
+        "caseId",
+        "requirementId",
+        "activity",
+        "support",
+        "estimatedHours",
+        "status|proposed,agreed",
+        "agreementSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "requirements": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "roleId": "ROLE-DEMO",
+        "requirementId": "REQ-1",
+        "description": "Use the approved records process",
+        "evidenceRequired": "Observed practice"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E1",
+        "employeeId": "EMP-DEMO",
+        "requirementId": "REQ-1",
+        "status": "needs-support",
+        "evidenceDate": "2026-12-01",
+        "observation": "Requested supervised practice"
+      }
+    ],
+    "options": [
+      {
+        "id": "P1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row P1",
+        "requirementId": "REQ-1",
+        "activity": "Supervised practice",
+        "support": "Protected practice time",
+        "estimatedHours": "2",
+        "status": "proposed",
+        "agreementSource": ""
+      }
+    ]
+  },
+  "method": [
+    "Confirm role requirements and versions, employee-authorised scope, development purpose and owner. Use agreed work requirements rather than inferred personality or protected characteristics.",
+    "Map dated observations and the employee’s stated needs to each requirement. Missing evidence is unknown, not proof of inability; retain contrary evidence and environmental constraints.",
+    "Draft learning options with outcome evidence, employer support, time/cost assumptions and a review date. Keep mandatory training requirements, preferences and developmental proposals distinct; do not certify competence.",
+    "The employee and manager review and explicitly agree actions and support. No purchase, assignment or HR-system update occurs. Keep proposed actions and unresolved needs visible and review outcomes against the agreed evidence."
+  ],
+  "graph": [
+    "Confirm role requirements",
+    "Map development evidence",
+    "Draft supported learning options",
+    "People agree actions and review"
+  ],
+  "critical": "Diagnosing inability from missing evidence or recording an unagreed course proposal as an assigned or completed action."
+}
