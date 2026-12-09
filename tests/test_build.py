@@ -231,12 +231,20 @@ class PackagePath(unittest.TestCase):
         os.makedirs(os.path.join(self.content, "packages", "inbox-zero"), exist_ok=True)
         path = os.path.join(self.content, "packages", "inbox-zero", "inbox-zero-test.zip")
         with zipfile.ZipFile(path, "w") as z:
-            for fn in files:
-                z.writestr(fn, "fixture: %s\n" % fn)
+            from agent_standard import REQUIRED
+            for fn in set(files) | (REQUIRED - {'START.md'}):
+                if fn == 'validation.json':
+                    with open(os.path.join(ROOT, 'agents/inbox-zero/validation.json')) as handle:
+                        record = json.load(handle)
+                    record['package_version'] = '0.0.0-test'
+                    z.writestr(fn, json.dumps(record))
+                else:
+                    z.writestr(fn, "fixture: %s\n" % fn)
         return "packages/inbox-zero/inbox-zero-test.zip"
 
     def _pkg(self, rel):
         return {"file": rel, "version": "0.0.0-test", "startFile": "START.md",
+                "standardVersion": "1.0", "assuranceFile": "validation.json",
                 "includedFiles": ["instructions.md", "config/questions.md"],
                 "requiredTools": ["Email"], "launchInstruction": "Read START.md and guide me through setup."}
 

@@ -1,0 +1,11 @@
+# Inbox 0 changes
+## 0.3.0 - 9 December 2026
+- Adopt agent delivery standard 1.0 with independent package, installation and use evidence.
+- Require C01-C09 installation continuity tests, including restart, quiet work, replay, interrupted save and stop/resume.
+- Add private acceptance, correction and pilot measurement templates, a deterministic measurement helper and regression checks.
+- Require actual runtime control evidence. Configuration and prompts alone cannot prove enforcement.
+- Extend the English slide manual and setup instructions. Preserve the existing process, four-part method, review boundary and visual design.
+- No live installation, mailbox/model test, scheduled run or time saving is claimed by this release.
+
+## 0.2.0 - 8 December 2026
+English supervised pilot package with five procedures, persistent case-state helper, 84-criterion checklist, fictional cases and workflow graphic. The original released ZIP remains unchanged.

@@ -17,3 +17,10 @@ Accepted with explicit scope and mode / needs adjustments / insufficient evidenc
 
 ## Architecture choices
 Manual initiation and review batches are sufficient for this pilot. No event trigger is implemented. Review uses the report and the user's email rather than a separate management application. One agent uses five procedures with no open-ended loops or multi-agent graph. A private JSON state file suffices initially. A knowledge graph, independent evaluator AI and model gateway are unnecessary at this scope. The helper checks fixed state rules. Reassess these choices if scope changes. Portable instructions do not establish runtime compatibility.
+
+## Mandatory evidence record for this version
+Complete the private installation record and applicable C01-C09 continuity checks. Installation verification names the runtime, mode, version, reviewer, date and source scope. Scheduled mode must pass C08 and C09 with a real later run. A pending, failed or undocumented dependency prevents verification for that mode.
+
+Use measurement.md to agree baseline, strata, units, thresholds and setup allocation before observation. Log source omissions, late actions, duplicates and accepted results, not just report quality. Zero unauthorised actions and zero false closures are critical pilot conditions. Any such incident pauses affected work. Passing them in a sample does not guarantee future safety. The metric helper never approves the installation or use.
+
+Public validation.json stays pending for installation and use until reviewed, anonymised evidence supports an explicit scope. A private installation decision never implies platform-wide compatibility. A change to sources, model, procedures, permissions or runtime invalidates affected acceptance evidence until retested.

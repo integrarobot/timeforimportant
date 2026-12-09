@@ -1,11 +1,11 @@
 # Inbox 0
-Version 0.2.0, 8 December 2026. A package for supervised setup and evaluation. Operational compatibility with ChatGPT, Claude and Gemini has not yet been verified.
+Version 0.3.0, 9 December 2026. A package for supervised setup and evaluation. Operational compatibility with ChatGPT, Claude and Gemini has not yet been verified.
 
 ## The outcome
 An actionable email report, reviewable reply drafts and a recoverable register of commitments, waiting items and opportunities. Reading or archiving a message must not make unfinished work disappear.
 
 ## Give your AI this instruction
-Read START.md from the Inbox 0 package and help me set it up. First reuse current, authorised information about my work. Ask one question at a time only for the gaps that matter. Check what this environment can read, save and schedule. Create a private Inbox-0 folder for configuration, skills and persistent state without overwriting existing files. If you cannot write files, explain the limit and give me the files to save. Install the five skills using my platform's real mechanism, or load them as procedures and say which you did. Begin with fictional cases, then review a batch of email I authorise and prepare the report and drafts. Do not send email. Before scheduling, prove that a new execution can recover and update the state and access the same sources. Register tasks only with the agreed times, time zone and permissions, then check a later execution. Do not claim a capability is installed or running without evidence.
+Read START.md from the Inbox 0 package and help me set it up. Reuse current authorised information and ask only for missing decisions. Check real email, state and scheduling capabilities. Create a private Inbox-0 workspace without overwriting existing files. Load the five skills through a supported mechanism, or identify them as procedures. Start with fictional cases, then an authorised email sample and reviewable drafts. The person sends. Run the applicable continuity tests in validation/continuity-test.md, including a fresh execution and replay, and record observations privately. Identify which runtime-controls.md protections are actually enforced. Keep affected work supervised when controls are unavailable. Register agreed tasks only after recovery works and verify a later run. Use measurement.md to agree a baseline, targets and complete-work pilot before claiming benefit. Keep corrections proposed until reviewed. Do not claim installation, validation or time saved without scoped evidence.
 
 ## Guided setup
 1. Read AGENTS.md, references/method.md and adapters/platforms.md. Check actual capabilities rather than assuming them from a product name.
@@ -26,3 +26,10 @@ Pause the tasks in the provider's scheduler. Retain the latest verified state an
 
 ## Files and licences
 The English slide manual, detailed workflow and five procedures are included. Content is CC BY 4.0, original code is MIT. See LICENSE.md and LICENSES/. Average is provided under its included OFL licence. No Times New Roman font file is distributed.
+
+## Evidence standard 1.0
+Before claiming installation verification, execute applicable C01-C09 tests in validation/continuity-test.md and complete a private copy of templates/installation-record.md. A local script check proves only that component. A new execution must recover the same private state without access to the setup chat. Scheduled mode requires a later execution by the scheduler.
+
+Read runtime-controls.md and identify actual enforcement of operations, time/volume limits and budget. If controls are unavailable, keep the affected work supervised. Stop instructions must cover future triggers and active work.
+
+Before the pilot, agree comparable workload strata, a target and quality limits. Use measurement.md, templates/pilot-log.csv and scripts/measure.py. Record proposed corrections in templates/feedback.json, confirm preference changes and test versioned procedure changes before adopting them. Keep completed records private. validation.json records the public release evidence and starts with installation and use pending.

@@ -3,7 +3,7 @@ name: inbox-zero-replies
 description: Prepare useful replies for the Inbox 0 workflow.
 ---
 # Prepare useful replies
-Version 0.2.0
+Version 0.3.0
 ## Activation
 A classified thread needs a reply or an authorised follow-up proposal.
 ## Exclusions

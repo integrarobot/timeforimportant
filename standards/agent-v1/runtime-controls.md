@@ -1,0 +1,14 @@
+# Runtime control record
+Complete privately before enabling routine execution. Every control needs an owner, observed result, evidence and status: enforced / manual / unavailable. A value written in config.json is an instruction until the actual executor enforces it.
+
+| Control | Required check |
+| --- | --- |
+| Identity and isolation | Check the account and per-business store. Deny access outside the agreed scope. Never share credentials or private memory between businesses. |
+| Effective tool permissions | Restrict connectors to necessary operations. Test prohibited operations safely. A prompt-level refusal cannot prove denial. |
+| Work and spend limits | Record the runtime-enforced time, volume, retry, concurrency and spend limits. If no spend cap exists, retain supervised mode with owner cost review. |
+| Recovery | Persist progress outside the transient execution, retain the previous verified state and inspect uncertain writes before retrying. |
+| Scheduling | Record trigger IDs and actual later results. Use one state writer. Expose skipped, failed or partial runs. |
+| Stop | Disable all workflow triggers, check active/queued runs, cancel dependent work where supported and verify there is no next run. Revoke connector access when required. Keep pending work for manual follow-up. |
+| Resume | Recheck access and recovery, restore only the intended trigger and verify no duplicate schedule. |
+
+Use the least complex mode that passes these controls. Self-scheduling and additional channels remain out of scope unless separately designed, authorised and tested.

@@ -24,6 +24,7 @@ import zlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
+from agent_standard import validate as validate_agent_standard
 from engraving import Drawing  # noqa: E402
 import objects_a  # noqa: E402,F401
 import objects_b  # noqa: E402,F401
@@ -130,6 +131,7 @@ def validate_package(agent, content_dir):
     try:
         with zipfile.ZipFile(path) as z:
             names = set(z.namelist())
+            errs.extend("agent %s: %s" % (agent["id"], error) for error in validate_agent_standard(agent, z))
             if z.testzip() is not None:
                 errs.append("agent %s package is corrupt" % agent["id"])
     except zipfile.BadZipFile:

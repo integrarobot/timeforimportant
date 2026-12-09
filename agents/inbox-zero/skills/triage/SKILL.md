@@ -3,7 +3,7 @@ name: inbox-zero-triage
 description: Classify threads with context for the Inbox 0 workflow.
 ---
 # Classify threads with context
-Version 0.2.0
+Version 0.3.0
 ## Activation
 New authorised mail or agreed backlog review.
 ## Exclusions

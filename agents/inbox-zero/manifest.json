@@ -1,7 +1,7 @@
 {
   "name": "Inbox 0",
-  "version": "0.2.0",
-  "date": "2026-12-08",
+  "version": "0.3.0",
+  "date": "2026-12-09",
   "status": "supervised-pilot-package",
   "verified_platform_compatibility": [],
   "skills": [
@@ -22,5 +22,7 @@
   ],
   "production_accepted": false,
   "license": "CC BY 4.0 for original content; MIT for original software; third-party licences retained",
-  "language": "en"
+  "language": "en",
+  "standard_version": "1.0",
+  "assurance_file": "validation.json"
 }

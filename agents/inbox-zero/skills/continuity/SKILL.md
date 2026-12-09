@@ -3,7 +3,7 @@ name: inbox-zero-continuity
 description: Save and recover state for the Inbox 0 workflow.
 ---
 # Save and recover state
-Version 0.2.0
+Version 0.3.0
 ## Activation
 Start, completion, failure and a new session.
 ## Exclusions
@@ -20,3 +20,6 @@ Updated state, execution record and recoverable open cases.
 A new session recovers actions and a retry does not duplicate a verified write. Without saving, declare manual mode and export state.
 ## References
 ../../references/method.md, ../../references/sources.md and ../../templates/report.md
+
+## Installation proof and correction review
+Run the applicable tests in ../../validation/continuity-test.md in the actual executor and record evidence privately in ../../templates/installation-record.md. A new session must recover open cases without the earlier conversation. A local state helper selftest is component evidence only. A scheduled installation additionally requires a later scheduled execution. Retain proposed corrections separately in ../../templates/feedback.json. Confirm preferences and version/test procedure changes before adoption.

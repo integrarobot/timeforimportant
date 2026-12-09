@@ -120,7 +120,9 @@ test('configuration runs Worker before assets and creates SQLite storage automat
   const config=JSON.parse(await readFile(new URL('../wrangler.jsonc',import.meta.url))); assert.equal(config.assets.run_worker_first,true); assert.ok(config.migrations[0].new_sqlite_classes.includes('RegistrationStore'));
 });
 
-const actualPackage = '/downloads/inbox-zero/Inbox-0-v0.2.0.zip';
+const catalogue = JSON.parse(await readFile(new URL('../content/catalog.json', import.meta.url)));
+const currentInbox = catalogue.agents.find(agent => agent.id === 'inbox-zero').package;
+const actualPackage = '/downloads/inbox-zero/' + currentInbox.file.split('/').pop();
 function mailEnvironment() {
   const state=environment();const {env,obj}=state;
   env.PACKAGE_EMAIL_ENABLED='true';env.PACKAGE_SMTP_PASSWORD='synthetic-test-password';obj.mail.env=env;

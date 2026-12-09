@@ -1,3 +1,4 @@
+from agent_standard import render as render_evidence
 from agent_guide import render_guide, render_feature
 """HTML templates. Content comes from /content; this file only arranges it."""
 
@@ -501,6 +502,7 @@ def agent(ctx, a):
         {review}
       </section>
 
+      {evidence}
       {agent_guide}
       <section aria-labelledby="det-h" class="details-group">
         <h2 id="det-h">Package details</h2>
@@ -553,7 +555,7 @@ def agent(ctx, a):
 """.format(icon=agent_img(a, 112, "agent-icon agent-icon--lg", "Illustration of %s" % a["iconObject"]),
            purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
            dev_note="; not yet implemented as a package" if not pkg else "",
-           agent_guide=render_guide(a, d),
+           evidence=render_evidence(a), agent_guide=render_guide(a, d),
            workflow_feature=render_feature(a, d),
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
            inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),

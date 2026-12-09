@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "needs_setup",
   "owner": null,
   "language": "en",
@@ -50,5 +50,15 @@
     "gaps": [],
     "resume_at": "owner_and_scope",
     "last_verified": null
+  },
+  "validation": {
+    "installation_record": null,
+    "mode": "manual",
+    "controls_verified": false,
+    "pilot_target": null,
+    "work_unit": null,
+    "strata": [],
+    "setup_minutes": null,
+    "amortisation_workdays": null
   }
 }

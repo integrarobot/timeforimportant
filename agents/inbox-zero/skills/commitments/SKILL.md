@@ -3,7 +3,7 @@ name: inbox-zero-commitments
 description: Track commitments and opportunities for the Inbox 0 workflow.
 ---
 # Track commitments and opportunities
-Version 0.2.0
+Version 0.3.0
 ## Activation
 After classification or when a review date falls due.
 ## Exclusions

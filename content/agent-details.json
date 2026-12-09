@@ -1400,7 +1400,7 @@
     ]
   },
   "inbox-zero": {
-    "cadence": "Manual batches first. Agreed recurring reviews after a successful setup test.",
+    "cadence": "Supervised manual batches first. Scheduled reviews only after scoped continuity and a later scheduled run are verified.",
     "workflow": [
       "Recover the authorised scope, rules and open commitments.",
       "Read incoming and sent threads and identify every request, deadline and opportunity.",
@@ -1428,7 +1428,7 @@
       "No automatic deletion, archiving, read-status changes or external commitments in this pilot."
     ],
     "setupGuide": {
-      "launch": "Read START.md from the Inbox 0 package and help me set it up. First reuse current, authorised information about my work. Ask one question at a time only for the gaps that matter. Check what this environment can read, save and schedule. Create a private Inbox-0 folder for configuration, skills and persistent state without overwriting existing files. If you cannot write files, explain the limit and give me the files to save. Install the five skills using my platform's real mechanism, or load them as procedures and say which you did. Begin with fictional cases, then review a batch of email I authorise and prepare the report and drafts. Do not send email. Before scheduling, prove that a new execution can recover and update the state and access the same sources. Register tasks only with the agreed times, time zone and permissions, then check a later execution. Do not claim a capability is installed or running without evidence.",
+      "launch": "Read START.md from the Inbox 0 package and help me set it up. Reuse current authorised information and ask only for missing decisions. Check real email, state and scheduling capabilities. Create a private Inbox-0 workspace without overwriting existing files. Load the five skills through a supported mechanism, or identify them as procedures. Start with fictional cases, then an authorised email sample and reviewable drafts. The person sends. Run the applicable continuity tests in validation/continuity-test.md, including a fresh execution and replay, and record observations privately. Identify which runtime-controls.md protections are actually enforced. Keep affected work supervised when controls are unavailable. Register agreed tasks only after recovery works and verify a later run. Use measurement.md to agree a baseline, targets and complete-work pilot before claiming benefit. Keep corrections proposed until reviewed. Do not claim installation, validation or time saved without scoped evidence.",
       "platforms": [
         {
           "name": "ChatGPT",
@@ -1509,7 +1509,7 @@
         "Reply: the person decides and sends. Check the actual outcome; a response can leave a promised delivery or meeting open.",
         "Save and verify: preserve owners, next actions, review dates and receipts. Advance the cursor only through fully persisted coverage. Recover open work in the next run."
       ],
-      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution."
+      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution. Installation also requires the separate C01-C09 continuity protocol, control checks and an owner-reviewed pilot before use validation."
     }
   },
   "daily-focus": {

@@ -10,7 +10,7 @@ A free-to-access library of AI workflow packages for small businesses and indepe
 
 [Taleb Decision Coach](agents/taleb-decision-coach/START.md) is available in **Management** as a supervised pilot package: framing, exposure analysis, bounded alternatives and outcome review. Its four procedures, optional journal helper and synthetic cases are included. Named-platform compatibility and production acceptance are unverified.
 
-The catalogue contains **79 workflows across 26 categories**: Inbox 0 and Taleb Decision Coach have downloadable supervised pilot packages; the other 77 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
+The catalogue contains **260 workflows across 26 categories**: 3 have downloadable supervised pilot packages; the other 257 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
 
 The package files are intended to be free to download. Running them may require a paid AI subscription or other services. GitHub hosts the source files; it does not run the workflows or provide the user's private memory, connectors or scheduled tasks.
 
@@ -53,3 +53,7 @@ Visitors register with name and email before downloading packages from the websi
 ## Annual performance review package
 
 [Performance Reviews](agents/performance-reviews/START.md) prepares annual evidence and the manager conversation for any company. It includes a 41-slide guide, five procedures, private continuity design, 84 checklist criteria, 22 fictional AI scenarios and an optional audit helper. The manager makes every assessment. Named-platform compatibility and production acceptance remain unverified.
+
+## Delivery and evidence standard
+
+[Agent standard 1.0](AGENT-STANDARD.md) applies to Inbox 0 0.3.0 and every new package or release. It separates package availability, verified installation and validated use. Shared templates are in standards/agent-v1/. Inbox 0 includes continuity protocols, correction review, runtime controls and full-work pilot metrics. Installation and use remain pending until scoped evidence supports them.

@@ -3,7 +3,7 @@ name: inbox-zero-review
 description: Review the batch and open cases for the Inbox 0 workflow.
 ---
 # Review the batch and open cases
-Version 0.2.0
+Version 0.3.0
 ## Activation
 Before delivery and during the weekly review.
 ## Exclusions
@@ -20,3 +20,6 @@ Report following templates/report.md with priorities and explicit limits.
 Account for every request in the batch; declare uninspected material and human decisions.
 ## References
 ../../references/method.md, ../../references/sources.md and ../../templates/report.md
+
+## Complete-work measurement
+Use ../../measurement.md and a private ../../templates/pilot-log.csv. Inspect original inputs for missed commitments and false closures. Include human review, corrections, upkeep and setup allocation. Compare equivalent work and record cost per accepted result. The process owner decides use acceptance. Report any critical incident and pause the affected operation.

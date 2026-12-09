@@ -44,7 +44,7 @@ def render_guide(agent, details):
   <p>Download and unzip the pilot package. Start a dedicated workspace in the AI app you use. Add START.md and the package resources, then paste this instruction. The setup reuses current information and asks only for missing decisions.</p>
   <div class="launch"><pre id="inbox-launch">{launch}</pre><button type="button" class="button button--quiet" data-copy="#inbox-launch">Copy setup instruction</button><span class="copy-status small muted" role="status" aria-live="polite"></span></div>
   <h3>One manual, all four parts</h3>
-  <p>The English slide manual brings together requirements, the full 84-point checklist, operating instructions and the workflow diagrams.</p>
+  <p>The English slide manual brings together requirements, the original 84-point checklist, operating instructions and workflow diagrams, with a new appendix for continuity, controls and acceptance.</p>
   <p class="resource-links"><a class="button button--quiet" href="/assets/packages/inbox-zero/Inbox-0.pdf" download>Download slide manual (PDF)</a> <a href="/assets/packages/inbox-zero/Inbox-0.pptx" download>Editable PowerPoint</a></p>
   <p><a href="#workflow-map-title">Explore the full workflow above</a> to see the action routes, human decisions and recovery process.</p>
   <h3>Persistent memory you can recover</h3>
@@ -56,8 +56,14 @@ def render_guide(agent, details):
   {platforms}
   <h3>Schedule after the manual run works</h3>
   <p>Agree your time zone, working days and review times. Two daily batches and a weekly review are starting options. The package includes complete recurring prompts. Create the task in the provider’s scheduler only after a new session can recover and update the state. Record its real ID, schedule and next run, then check a later execution in the destination. A reminder is not proof that the workflow ran.</p>
+  <h3>Prove continuity before routine use</h3>
+  <p>Run the applicable C01-C09 tests in validation/continuity-test.md. Close setup and recover pending work in a fresh execution, repeat a processed input and test failure recovery. Complete templates/installation-record.md privately. Scheduled mode also requires a later scheduled run and a stop/restart check.</p>
+  <h3>Check control and correction rules</h3>
+  <p>Use runtime-controls.md to record the permissions and limits your actual runtime enforces. Keep affected work supervised where necessary controls are unavailable. Record corrections as proposals in templates/feedback.json. Confirm stable preferences and test versioned procedure changes before adopting them.</p>
+  <h3>Measure whether the workflow helps</h3>
+  <p>Agree representative baseline work, targets and quality limits before the pilot. Use measurement.md and templates/pilot-log.csv to record all human work, review, corrections and upkeep, with an explicit allocation of setup. The helper retains negative results and leaves missing comparisons unknown. The process owner decides whether routine use is worthwhile.</p>
   <h3>What has been checked</h3>
-  <p>Ten deterministic state checks cover pending items, duplicate processing, incomplete coverage, stale revisions, account separation, false closures, receipts, atomic saving and concurrency. The package also provides twelve fictional cases and expected behaviour for testing the AI. These checks do not validate a language model, a live mailbox connection or a recurring execution.</p>
+  <p>Ten deterministic state checks cover pending items, duplicate processing, incomplete coverage, stale revisions, account separation, false closures, receipts, atomic saving and concurrency. The package also provides seventeen fictional cases and expected behaviour for testing the AI. Additional component checks exercise fresh-process state recovery and measurement calculations. These checks do not validate a language model, a live mailbox connection or a recurring execution. Installation and use remain pending.</p>
   <h3>Method and sources</h3>
   <p>The design draws on Merlin Mann’s action-based email processing and David Allen’s next-action approach. Batching is configurable: research on email frequency and stress has mixed results. We make no measured time-saving claim for this package.</p>
   <ul class="plain-list">{sources}</ul>

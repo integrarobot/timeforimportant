@@ -18,3 +18,6 @@ Signal and source, explicit need, known fit, next action, owner and review date.
 
 ## Changes, incidents and continuity
 Actually performed operations and receipts, unexecuted proposals, failures, recovery point and state location. Verify the saved state was read back. State the next registered review or that scheduling remains pending.
+
+## Evidence and owner feedback
+State the installation mode, version, state revision before/after, control gaps and private receipt references. Show package / installation / use stages separately. Include proposed corrections, scope and the owner decision needed. Include observed human review/correction time and any omissions or duplicates. Never label an estimate as a measurement or promote validation from a successful report alone.

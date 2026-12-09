@@ -15,3 +15,6 @@ Record the real task ID, provider, instructions, recurrence, IANA zone, next run
 
 ## Stop and restart
 Pause or delete the task by ID in the provider's panel. Check there is no active next run. Retain open cases for manual follow-up. Before restarting, test access and avoid creating a duplicate task.
+
+## Continuity and stop evidence
+Use validation/continuity-test.md C08-C09 and templates/installation-record.md. Record actual instructions and version, state revision before/after, destination receipt, completion/failure and the next registered run. Detect missing executions explicitly. A configured task alone cannot promote installation status. Stop future triggers and inspect active/queued runs in the actual scheduler before declaring the workflow paused. On restart recover pending work and verify there is exactly one intended schedule. No self-scheduling or event trigger is included.
