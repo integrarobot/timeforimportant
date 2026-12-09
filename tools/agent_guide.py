@@ -9,10 +9,12 @@ def render_feature(agent, details):
     steps = ''.join('<li>' + e(step) + '</li>' for step in diagram['textSteps'])
     resources = ''.join('<a href="' + e(item['href'], quote=True) + '" download>' + e(item['label']) + '</a>' for item in diagram.get('downloads', []))
     note = '<p>' + e(diagram['note']) + '</p>' if diagram.get('note') else ''
+    if diagram.get('detailNotes'):
+        note += '<h3>Detailed operating rules</h3><ul>' + ''.join('<li>' + e(rule) + '</li>' for rule in diagram['detailNotes']) + '</ul>'
     return '''
 <section class="workflow-feature" aria-labelledby="workflow-map-title" data-workflow-feature>
   <div class="workflow-feature-heading">
-    <div><p class="eyebrow">The complete workflow</p><h2 id="workflow-map-title">{title}</h2></div>
+    <div><p class="eyebrow">The workflow at a glance</p><h2 id="workflow-map-title">{title}</h2></div>
     <p>{summary}</p>
   </div>
   <div class="workflow-controls" aria-label="Diagram controls">
@@ -22,7 +24,7 @@ def render_feature(agent, details):
     <button type="button" class="button button--quiet" data-workflow-fullscreen>Full screen</button>
     <a href="{src}" target="_blank" rel="noopener">Open full size</a>
   </div>
-  <p class="workflow-hint small muted">The map uses the full available width. Use zoom for details, or Fit diagram to restore the complete view.</p>
+  <p class="workflow-hint small muted">Follow the numbered main path. Shapes distinguish documents, analysis, decisions and human review. Read the full procedure below or zoom for details.</p>
   <div class="workflow-canvas" tabindex="0" aria-label="Complete workflow. Zoom to explore details." data-workflow-canvas>
     <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
   </div>
