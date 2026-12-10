@@ -90,7 +90,43 @@ class SiteBuild(unittest.TestCase):
         self.assertEqual(self.stats["categories"], len(self.catalog["categories"]))
         self.assertEqual(self.stats["agents"], len(self.catalog["agents"]))
         self.assertEqual(self.stats["available"], sum(a["status"] == "available" for a in self.catalog["agents"]))
-        self.assertEqual(self.stats["pages"], 7 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
+        self.assertEqual(self.stats["pages"], 8 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
+
+    def test_panel_groups_firms_before_departments_and_shared_topics(self):
+        text = self.pages['panel/index.html']
+        positions = [text.index('id="panel-%s"' % cid) for cid in self.catalog['primaryCategoryIds']]
+        self.assertEqual(positions, sorted(positions))
+        self.assertLess(positions[-1], text.index('id="panel-accounting-tax-advisory"'))
+        self.assertLess(text.index('id="panel-logistics-freight"'), text.index('id="panel-management"'))
+        self.assertLess(text.index('id="panel-it"'), text.index('id="panel-productivity"'))
+        for cat in self.catalog['categories']:
+            self.assertEqual(text.count('id="panel-%s"' % cat['id']), 1)
+        for agent in self.catalog['agents']:
+            self.assertIn('data-panel-agent="%s"' % agent['id'], text)
+
+    def test_panel_preserves_independent_delivery_and_validation_stages(self):
+        text = self.pages['panel/index.html']
+        case = text.split('data-panel-agent="case-preparation"', 1)[1].split('</tr>', 1)[0]
+        self.assertIn('Local Node + SQLite', case)
+        self.assertIn('claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji', case)
+        self.assertIn('<td>Pending</td><td>Pending</td>', case)
+        concept = text.split('data-panel-agent="evidence-request-tracker"', 1)[1].split('</tr>', 1)[0]
+        self.assertIn('In development', concept)
+        self.assertNotIn('Pilot ', concept)
+        self.assertIn('<td>Not tested</td><td>Not tested</td>', concept)
+        hr = text.split('data-panel-agent="performance-reviews"', 1)[1].split('</tr>', 1)[0]
+        self.assertIn('/assets/apps/performance-reviews/index.html', hr)
+        self.assertNotIn('claude.ai/artifact/', hr)
+        self.assertIn('/register/?next=', hr)
+
+    def test_panel_is_in_footer_and_sitemap(self):
+        for rel, text in self.pages.items():
+            if rel.startswith('assets' + os.sep):
+                continue
+            footer = text.split('<footer class="site-footer">', 1)[1]
+            self.assertIn('<a href="/panel/">Panel</a>', footer)
+        with open(os.path.join(self.out, 'sitemap.xml'), encoding='utf-8') as f:
+            self.assertIn('https://timeforimportant.com/panel/', f.read())
 
     def test_required_examples_preserved(self):
         with open(os.path.join(ROOT, "content", "catalog.json"), encoding="utf-8") as f:

@@ -31,6 +31,7 @@ import objects_b  # noqa: E402,F401
 from objects_a import OBJECTS  # noqa: E402
 from concept_icons import draw_concept  # noqa: E402
 import templates as T  # noqa: E402
+from panel import validate_panel  # noqa: E402
 from workflow_diagrams import validate_workflow, prepare_workflows  # noqa: E402
 
 
@@ -197,7 +198,7 @@ def copy_assets(out):
             os.makedirs(os.path.dirname(d), exist_ok=True)
             shutil.copy2(s, d)
     h = hashlib.sha256()
-    for rel in ("css/site.css", "js/site.js"):
+    for rel in ("css/site.css", "js/site.js", "css/panel.css", "js/panel.js"):
         with open(os.path.join(src, rel), "rb") as f:
             h.update(f.read())
     return h.hexdigest()[:10]
@@ -224,6 +225,9 @@ def copy_packages(out, agents, content_dir):
 def build(out, content_dir):
     catalog, details, site = load_content(content_dir)
     groups, cats, agents = validate_and_link(catalog, details, content_dir)
+    with open(os.path.join(content_dir, "panel.json"), encoding="utf-8") as f:
+        panel_data = json.load(f)
+    validate_panel(panel_data, agents)
     if os.path.isdir(out):
         shutil.rmtree(out)
     os.makedirs(out)
@@ -233,7 +237,7 @@ def build(out, content_dir):
     prepare_workflows(out, agents, details, ROOT)
 
     ctx = T.Context(site=site, catalog=catalog, groups=groups, cats=cats,
-                    agents=agents, details=details, version=version)
+                    agents=agents, details=details, version=version, panel_data=panel_data)
     pages = {}
     pages["index.html"] = T.home(ctx)
     pages["library/index.html"] = T.library(ctx)
@@ -242,6 +246,7 @@ def build(out, content_dir):
     pages["404.html"] = T.not_found(ctx)
     pages["register/index.html"] = T.registration(ctx)
     pages["privacy/index.html"] = T.privacy(ctx)
+    pages["panel/index.html"] = T.panel(ctx)
     for c in cats.values():
         pages["categories/%s/index.html" % c["id"]] = T.category(ctx, c)
     for a in agents.values():

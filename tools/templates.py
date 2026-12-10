@@ -1,5 +1,6 @@
 from agent_standard import render as render_evidence
 from agent_guide import render_guide, render_feature
+from panel import render_panel
 """HTML templates. Content comes from /content; this file only arranges it."""
 
 import json
@@ -108,6 +109,7 @@ def footer(ctx):
     <nav aria-label="Footer">
       <ul>
         <li><a href="/library/">The library</a></li>
+        <li><a href="/panel/">Panel</a></li>
         <li><a href="/how-it-works/">How it works</a></li>
         <li><a href="/search/">Search the library</a></li>
         <li><a href="/privacy/">Privacy</a></li>
@@ -641,6 +643,13 @@ def search(ctx):
     return page(ctx, path="/search/", title="Search the library",
                 description="Search Time for Important's library of proposed AI agent workflows by name, task or category.",
                 body=body, crumbs=[("Home", "/"), ("Search", None)], page_class="page-search")
+
+
+def panel(ctx):
+    return page(ctx, path="/panel/", title="Panel",
+                description="Track agent functions, packages, applications, Claude artifacts, runtimes and validation by firm type and company area.",
+                body=render_panel(ctx), crumbs=[("Home", "/"), ("Panel", None)], page_class="page-panel",
+                extra_head='<link rel="stylesheet" href="/assets/css/panel.css?v=%s"><script src="/assets/js/panel.js?v=%s" defer></script>' % (ctx.version, ctx.version))
 
 
 def not_found(ctx):
