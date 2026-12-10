@@ -1,6 +1,6 @@
 {
   "name": "tfi-property-record-cross-check",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Created by Time for Important — https://timeforimportant.com. A field-by-field discrepancy register preserving all source values, dates and definitions.",
   "author": {
     "name": "Time for Important",

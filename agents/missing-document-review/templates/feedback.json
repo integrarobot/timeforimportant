@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "entries": [],
   "entry_contract": {
     "id": "unique local ID",
-    "kind": "preference or procedure",
-    "status": "proposed, confirmed, rejected or superseded",
+    "kind": "one of kind_values",
+    "status": "proposed",
     "source": "private correction reference",
     "recorded_at": "ISO 8601 timestamp",
     "scope": "person/business/process",
@@ -13,6 +13,37 @@
     "owner_decision": null,
     "affected_versions": [],
     "regression_evidence": [],
-    "rollback": "previous confirmed rule or version"
-  }
+    "rollback": "previous confirmed rule or version",
+    "case_ref": null,
+    "impact": "affected observations, outputs and risk",
+    "affects_case": true,
+    "resolution_status": "unresolved",
+    "resolution_evidence": [],
+    "resolution_reviewer": null,
+    "resolution_checked_at": null,
+    "source_version": null,
+    "environment_version": null,
+    "history": []
+  },
+  "kind_values": [
+    "factual error",
+    "missing evidence",
+    "preference",
+    "procedure change"
+  ],
+  "status_values": [
+    "proposed",
+    "accepted",
+    "rejected",
+    "resolved",
+    "superseded"
+  ],
+  "rules": [
+    "Acceptance authorises follow-up only; it does not apply or resolve a correction.",
+    "Resolution requires current changed-source evidence, an identified reviewer and an explicit recorded check.",
+    "Source, scope, procedure or environment changes reopen dependent review; preserve earlier events as history.",
+    "A preference cannot override source-backed requirements or automatically amend a global procedure.",
+    "Import schema1 confirmed entries as historical assertions; retain originals, map legacy procedure only after review, and do not infer applied or resolved.",
+    "This is a private documentation template, not authenticated identity, runtime permission or a persistence receipt."
+  ]
 }

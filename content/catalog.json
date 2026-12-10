@@ -700,8 +700,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/taleb-decision-coach/Taleb-Decision-Coach-v0.2.1.zip",
-        "version": "0.2.1",
+        "file": "packages/taleb-decision-coach/Taleb-Decision-Coach-v0.2.2.zip",
+        "version": "0.2.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -844,8 +844,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/performance-reviews/Performance-Reviews-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/performance-reviews/Performance-Reviews-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -897,6 +897,7 @@
           "skills/performance-reviews/references/method.md",
           "skills/performance-reviews/references/runtime-controls.md",
           "skills/performance-reviews/references/workflow-improvements.md",
+          "skills/performance-reviews/templates/feedback.json",
           "skills/performance-reviews/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -939,8 +940,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/variable-pay-goals/Variable-Pay-Goals-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/variable-pay-goals/Variable-Pay-Goals-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -990,6 +991,7 @@
           "skills/variable-pay-goals/references/method.md",
           "skills/variable-pay-goals/references/runtime-controls.md",
           "skills/variable-pay-goals/references/workflow-improvements.md",
+          "skills/variable-pay-goals/templates/feedback.json",
           "skills/variable-pay-goals/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -1031,8 +1033,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/onboarding-checklist/Onboarding-Checklist-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/onboarding-checklist/Onboarding-Checklist-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1082,6 +1084,7 @@
           "skills/onboarding-checklist/references/method.md",
           "skills/onboarding-checklist/references/runtime-controls.md",
           "skills/onboarding-checklist/references/workflow-improvements.md",
+          "skills/onboarding-checklist/templates/feedback.json",
           "skills/onboarding-checklist/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -1624,8 +1627,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/case-preparation/Case-Preparation-0.4.0-time-for-important.zip",
-        "version": "0.4.0",
+        "file": "packages/case-preparation/Case-Preparation-0.4.1-time-for-important.zip",
+        "version": "0.4.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1691,6 +1694,7 @@
           "skills/case-preparation-document-review/references/operations.md",
           "skills/case-preparation-document-review/references/proposals.example.json",
           "skills/case-preparation-document-review/references/workflow-improvements.md",
+          "skills/case-preparation-document-review/templates/feedback.json",
           "skills/case-preparation-intake/SKILL.md",
           "skills/case-preparation-intake/agents/openai.yaml",
           "skills/case-preparation-intake/assets/case-preparation.png",
@@ -1702,6 +1706,7 @@
           "skills/case-preparation-intake/references/operations.md",
           "skills/case-preparation-intake/references/proposals.example.json",
           "skills/case-preparation-intake/references/workflow-improvements.md",
+          "skills/case-preparation-intake/templates/feedback.json",
           "skills/case-preparation-operations/SKILL.md",
           "skills/case-preparation-operations/agents/openai.yaml",
           "skills/case-preparation-operations/assets/case-preparation.png",
@@ -1711,6 +1716,7 @@
           "skills/case-preparation-operations/references/operations.md",
           "skills/case-preparation-operations/references/process-methods.json",
           "skills/case-preparation-operations/references/workflow-improvements.md",
+          "skills/case-preparation-operations/templates/feedback.json",
           "templates/feedback.json",
           "templates/installation-record.md",
           "templates/pilot-log.csv",
@@ -1743,8 +1749,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-file-intake/Valuation-File-Intake-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1787,6 +1793,7 @@
           "skills/valuation-file-intake/assets/valuation-file-intake.svg",
           "skills/valuation-file-intake/references/method.md",
           "skills/valuation-file-intake/references/workflow-improvements.md",
+          "skills/valuation-file-intake/templates/feedback.json",
           "skills/valuation-file-intake/templates/handoff.md",
           "templates/config.example.json",
           "templates/feedback.json",
@@ -1823,8 +1830,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/missing-document-review/Missing-Document-Review-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/missing-document-review/Missing-Document-Review-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1874,6 +1881,7 @@
           "skills/missing-document-review/references/method.md",
           "skills/missing-document-review/references/runtime-controls.md",
           "skills/missing-document-review/references/workflow-improvements.md",
+          "skills/missing-document-review/templates/feedback.json",
           "skills/missing-document-review/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -1917,8 +1925,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/inspection-preparation/Inspection-Preparation-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/inspection-preparation/Inspection-Preparation-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1968,6 +1976,7 @@
           "skills/inspection-preparation/references/method.md",
           "skills/inspection-preparation/references/runtime-controls.md",
           "skills/inspection-preparation/references/workflow-improvements.md",
+          "skills/inspection-preparation/templates/feedback.json",
           "skills/inspection-preparation/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -2307,8 +2316,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/inbox-zero/Inbox-0-0.4.1-time-for-important.zip",
-        "version": "0.4.1",
+        "file": "packages/inbox-zero/Inbox-0-0.4.2-time-for-important.zip",
+        "version": "0.4.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -2825,8 +2834,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/leave-coverage-planner/Leave-Coverage-Planner-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/leave-coverage-planner/Leave-Coverage-Planner-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -2876,6 +2885,7 @@
           "skills/leave-coverage-planner/references/method.md",
           "skills/leave-coverage-planner/references/runtime-controls.md",
           "skills/leave-coverage-planner/references/workflow-improvements.md",
+          "skills/leave-coverage-planner/templates/feedback.json",
           "skills/leave-coverage-planner/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -2918,8 +2928,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/training-needs-brief/Training-Needs-Brief-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/training-needs-brief/Training-Needs-Brief-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -2969,6 +2979,7 @@
           "skills/training-needs-brief/references/method.md",
           "skills/training-needs-brief/references/runtime-controls.md",
           "skills/training-needs-brief/references/workflow-improvements.md",
+          "skills/training-needs-brief/templates/feedback.json",
           "skills/training-needs-brief/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -3011,8 +3022,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/recruitment-coordination/Recruitment-Coordination-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/recruitment-coordination/Recruitment-Coordination-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -3062,6 +3073,7 @@
           "skills/recruitment-coordination/references/method.md",
           "skills/recruitment-coordination/references/runtime-controls.md",
           "skills/recruitment-coordination/references/workflow-improvements.md",
+          "skills/recruitment-coordination/templates/feedback.json",
           "skills/recruitment-coordination/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -3104,8 +3116,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/offboarding-checklist/Offboarding-Checklist-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/offboarding-checklist/Offboarding-Checklist-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -3155,6 +3167,7 @@
           "skills/offboarding-checklist/references/method.md",
           "skills/offboarding-checklist/references/runtime-controls.md",
           "skills/offboarding-checklist/references/workflow-improvements.md",
+          "skills/offboarding-checklist/templates/feedback.json",
           "skills/offboarding-checklist/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -3197,8 +3210,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/hr-policy-navigator/HR-Policy-Navigator-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/hr-policy-navigator/HR-Policy-Navigator-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -3248,6 +3261,7 @@
           "skills/hr-policy-navigator/references/method.md",
           "skills/hr-policy-navigator/references/runtime-controls.md",
           "skills/hr-policy-navigator/references/workflow-improvements.md",
+          "skills/hr-policy-navigator/templates/feedback.json",
           "skills/hr-policy-navigator/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -3290,8 +3304,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/people-records-check/People-Records-Check-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/people-records-check/People-Records-Check-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -3341,6 +3355,7 @@
           "skills/people-records-check/references/method.md",
           "skills/people-records-check/references/runtime-controls.md",
           "skills/people-records-check/references/workflow-improvements.md",
+          "skills/people-records-check/templates/feedback.json",
           "skills/people-records-check/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -3383,8 +3398,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/payroll-change-pack/Payroll-Change-Pack-0.3.0-time-for-important.zip",
-        "version": "0.3.0",
+        "file": "packages/payroll-change-pack/Payroll-Change-Pack-0.3.1-time-for-important.zip",
+        "version": "0.3.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -3434,6 +3449,7 @@
           "skills/payroll-change-pack/references/method.md",
           "skills/payroll-change-pack/references/runtime-controls.md",
           "skills/payroll-change-pack/references/workflow-improvements.md",
+          "skills/payroll-change-pack/templates/feedback.json",
           "skills/payroll-change-pack/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -4715,8 +4731,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-assignment-coordinator/Valuation-Assignment-Coordinator-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-assignment-coordinator/Valuation-Assignment-Coordinator-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -4766,6 +4782,7 @@
           "skills/valuation-assignment-coordinator/references/method.md",
           "skills/valuation-assignment-coordinator/references/runtime-controls.md",
           "skills/valuation-assignment-coordinator/references/workflow-improvements.md",
+          "skills/valuation-assignment-coordinator/templates/feedback.json",
           "skills/valuation-assignment-coordinator/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -4805,8 +4822,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/comparable-evidence-pack/Comparable-Evidence-Pack-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/comparable-evidence-pack/Comparable-Evidence-Pack-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -4856,6 +4873,7 @@
           "skills/comparable-evidence-pack/references/method.md",
           "skills/comparable-evidence-pack/references/runtime-controls.md",
           "skills/comparable-evidence-pack/references/workflow-improvements.md",
+          "skills/comparable-evidence-pack/templates/feedback.json",
           "skills/comparable-evidence-pack/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -4895,8 +4913,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/property-record-cross-check/Property-Record-Cross-Check-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/property-record-cross-check/Property-Record-Cross-Check-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -4946,6 +4964,7 @@
           "skills/property-record-cross-check/references/method.md",
           "skills/property-record-cross-check/references/runtime-controls.md",
           "skills/property-record-cross-check/references/workflow-improvements.md",
+          "skills/property-record-cross-check/templates/feedback.json",
           "skills/property-record-cross-check/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -4985,8 +5004,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-report-consistency/Valuation-Report-Consistency-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-report-consistency/Valuation-Report-Consistency-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5036,6 +5055,7 @@
           "skills/valuation-report-consistency/references/method.md",
           "skills/valuation-report-consistency/references/runtime-controls.md",
           "skills/valuation-report-consistency/references/workflow-improvements.md",
+          "skills/valuation-report-consistency/templates/feedback.json",
           "skills/valuation-report-consistency/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -5075,8 +5095,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-delivery-tracker/Valuation-Delivery-Tracker-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-delivery-tracker/Valuation-Delivery-Tracker-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5126,6 +5146,7 @@
           "skills/valuation-delivery-tracker/references/method.md",
           "skills/valuation-delivery-tracker/references/runtime-controls.md",
           "skills/valuation-delivery-tracker/references/workflow-improvements.md",
+          "skills/valuation-delivery-tracker/templates/feedback.json",
           "skills/valuation-delivery-tracker/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -5165,8 +5186,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-revision-log/Valuation-Revision-Log-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-revision-log/Valuation-Revision-Log-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5216,6 +5237,7 @@
           "skills/valuation-revision-log/references/method.md",
           "skills/valuation-revision-log/references/runtime-controls.md",
           "skills/valuation-revision-log/references/workflow-improvements.md",
+          "skills/valuation-revision-log/templates/feedback.json",
           "skills/valuation-revision-log/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -5255,8 +5277,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-billing-pack/Valuation-Billing-Pack-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/valuation-billing-pack/Valuation-Billing-Pack-0.2.1-time-for-important.zip",
+        "version": "0.2.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5306,6 +5328,7 @@
           "skills/valuation-billing-pack/references/method.md",
           "skills/valuation-billing-pack/references/runtime-controls.md",
           "skills/valuation-billing-pack/references/workflow-improvements.md",
+          "skills/valuation-billing-pack/templates/feedback.json",
           "skills/valuation-billing-pack/templates/handoff.md",
           "sources.md",
           "templates/development-records.md",
@@ -6851,8 +6874,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/public-property-dossier/Public-Property-Dossier-0.5.0-time-for-important.zip",
-        "version": "0.5.0",
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.5.2-time-for-important.zip",
+        "version": "0.5.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -6913,6 +6936,7 @@
           "skills/public-property-dossier/references/spain-collection.md",
           "skills/public-property-dossier/references/spain.md",
           "skills/public-property-dossier/references/workflow-improvements.md",
+          "skills/public-property-dossier/templates/feedback.json",
           "templates/config.example.json",
           "templates/feedback.json",
           "templates/installation-record.md",

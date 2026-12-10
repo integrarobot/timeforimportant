@@ -6,6 +6,24 @@ import zipfile
 ROOT=Path(__file__).resolve().parents[1]
 
 class PortfolioImprovements(unittest.TestCase):
+    def test_mounted_feedback_templates_preserve_four_classes_and_unresolved_acceptance(self):
+        expected={'factual error','missing evidence','preference','procedure change'}
+        for a in json.loads((ROOT/'content/catalog.json').read_text())['agents']:
+            if not a.get('package'):continue
+            with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
+                root=json.loads(z.read('templates/feedback.json'))
+                self.assertEqual(root['schema_version'],2)
+                self.assertEqual(set(root['kind_values']),expected)
+                self.assertEqual(root['entry_contract']['resolution_status'],'unresolved')
+                self.assertEqual(root['entry_contract']['resolution_evidence'],[])
+                self.assertIn('accepted',root['status_values'])
+                self.assertIn('resolved',root['status_values'])
+                for n in z.namelist():
+                    if n.startswith('skills/') and n.endswith('/SKILL.md'):
+                        local=n.rsplit('/',1)[0]+'/templates/feedback.json'
+                        self.assertEqual(json.loads(z.read(local)),root,(a['id'],local))
+                        self.assertIn('templates/feedback.json',z.read(n).decode())
+
     def test_every_catalogue_entry_has_all_fourteen_distinct_obligations(self):
         catalogue=json.loads((ROOT/'content/catalog.json').read_text())['agents']
         records=json.loads((ROOT/'content/workflow-improvements.json').read_text())['agents']

@@ -13,7 +13,7 @@
     "websiteURL": "https://timeforimportant.com/agents/leave-coverage-planner/"
   },
   "name": "tfi-leave-coverage-planner",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Created by Time for Important — https://timeforimportant.com. Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
   "author": {
     "name": "Time for Important",
