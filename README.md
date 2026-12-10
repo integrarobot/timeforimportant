@@ -2,7 +2,7 @@
 
 Less admin. More time for what matters.
 
-[Browse the live catalogue](https://timeforimportant.com) · [Licences](LICENSE.md)
+[Browse the live catalogue](https://timeforimportant.com) · [Claude and ChatGPT plugins](PLUGINS.md) · [Licences](LICENSE.md)
 
 A free-to-access library of AI workflow packages focused on audit firms, valuation firms, civil and structural engineering firms, inspection companies and notary offices. Each completed package guides the user's own AI through configuring a specific workflow with their tools, context and review rules.
 
@@ -14,7 +14,7 @@ The home page, navigation and library start with five types of professional firm
 
 [Taleb Decision Coach](agents/taleb-decision-coach/START.md) is available in **Management** as a supervised pilot package: framing, exposure analysis, bounded alternatives and outcome review. Its four procedures, optional journal helper and synthetic cases are included. Named-platform compatibility and production acceptance are unverified.
 
-The catalogue contains **270 workflows across 27 categories**: 3 have downloadable supervised pilot packages; the other 267 remain concepts in development. Downloads do not establish platform compatibility or production acceptance. New versions are published after review.
+The catalogue contains **272 workflows across 27 categories**: 24 have downloadable supervised pilot packages; the other 248 remain concepts in development. The creator-managed Claude marketplace lists the 22 current procedural plugins with equivalent ChatGPT packages. Downloads do not establish platform compatibility, business acceptance or official-directory admission. New versions are published after review.
 
 The package files are intended to be free to download. Running them may require a paid AI subscription or other services. GitHub hosts the source files; it does not run the workflows or provide the user's private memory, connectors or scheduled tasks.
 

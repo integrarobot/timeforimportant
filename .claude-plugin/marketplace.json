@@ -1,0 +1,119 @@
+{
+  "name": "time-for-important",
+  "owner": {
+    "name": "Time for Important"
+  },
+  "description": "Supervised AI workflows by Time for Important — https://timeforimportant.com",
+  "plugins": [
+    {
+      "name": "tfi-missing-document-review",
+      "source": "./agents/missing-document-review",
+      "description": "Created by Time for Important — https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request."
+    },
+    {
+      "name": "tfi-inspection-preparation",
+      "source": "./agents/inspection-preparation",
+      "description": "Created by Time for Important — https://timeforimportant.com. A source-linked visit pack, logistics gaps and an on-site question list."
+    },
+    {
+      "name": "tfi-valuation-assignment-coordinator",
+      "source": "./agents/valuation-assignment-coordinator",
+      "description": "Created by Time for Important — https://timeforimportant.com. An explained shortlist, exclusions and pending eligibility checks for coordinator approval."
+    },
+    {
+      "name": "tfi-comparable-evidence-pack",
+      "source": "./agents/comparable-evidence-pack",
+      "description": "Created by Time for Important — https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review."
+    },
+    {
+      "name": "tfi-property-record-cross-check",
+      "source": "./agents/property-record-cross-check",
+      "description": "Created by Time for Important — https://timeforimportant.com. A field-by-field discrepancy register preserving all source values, dates and definitions."
+    },
+    {
+      "name": "tfi-valuation-report-consistency",
+      "source": "./agents/valuation-report-consistency",
+      "description": "Created by Time for Important — https://timeforimportant.com. A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope."
+    },
+    {
+      "name": "tfi-valuation-delivery-tracker",
+      "source": "./agents/valuation-delivery-tracker",
+      "description": "Created by Time for Important — https://timeforimportant.com. An as-of case board with overdue work, missing sign-offs and evidence-backed next actions."
+    },
+    {
+      "name": "tfi-valuation-revision-log",
+      "source": "./agents/valuation-revision-log",
+      "description": "Created by Time for Important — https://timeforimportant.com. An observation-by-observation revision log separating located evidence, validation and open work."
+    },
+    {
+      "name": "tfi-valuation-billing-pack",
+      "source": "./agents/valuation-billing-pack",
+      "description": "Created by Time for Important — https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references."
+    },
+    {
+      "name": "tfi-performance-reviews",
+      "source": "./agents/performance-reviews",
+      "description": "Created by Time for Important — https://timeforimportant.com. A sourced annual evidence brief, conversation guide and explicitly agreed development actions."
+    },
+    {
+      "name": "tfi-variable-pay-goals",
+      "source": "./agents/variable-pay-goals",
+      "description": "Created by Time for Important — https://timeforimportant.com. Documented incentive goals and exact linear payout scenarios for human approval."
+    },
+    {
+      "name": "tfi-onboarding-checklist",
+      "source": "./agents/onboarding-checklist",
+      "description": "Created by Time for Important — https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion."
+    },
+    {
+      "name": "tfi-leave-coverage-planner",
+      "source": "./agents/leave-coverage-planner",
+      "description": "Created by Time for Important — https://timeforimportant.com. Leave scenarios compared with explicit role, shift and minimum-coverage rules."
+    },
+    {
+      "name": "tfi-training-needs-brief",
+      "source": "./agents/training-needs-brief",
+      "description": "Created by Time for Important — https://timeforimportant.com. Role requirement gaps and proposed learning actions, separated from competence certification."
+    },
+    {
+      "name": "tfi-recruitment-coordination",
+      "source": "./agents/recruitment-coordination",
+      "description": "Created by Time for Important — https://timeforimportant.com. A hiring logistics board with missing records, interview conflicts and unsent coordination drafts."
+    },
+    {
+      "name": "tfi-offboarding-checklist",
+      "source": "./agents/offboarding-checklist",
+      "description": "Created by Time for Important — https://timeforimportant.com. An exit coordination board with asset, access and record handoff evidence."
+    },
+    {
+      "name": "tfi-hr-policy-navigator",
+      "source": "./agents/hr-policy-navigator",
+      "description": "Created by Time for Important — https://timeforimportant.com. Cited approved policy passages, applicability limits and unresolved questions for HR."
+    },
+    {
+      "name": "tfi-people-records-check",
+      "source": "./agents/people-records-check",
+      "description": "Created by Time for Important — https://timeforimportant.com. A staff-record discrepancy register preserving original values and correction provenance."
+    },
+    {
+      "name": "tfi-payroll-change-pack",
+      "source": "./agents/payroll-change-pack",
+      "description": "Created by Time for Important — https://timeforimportant.com. An evidence register of payroll change requests, approval gaps and duplicate references."
+    },
+    {
+      "name": "tfi-valuation-file-intake",
+      "source": "./agents/valuation-file-intake",
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review."
+    },
+    {
+      "name": "tfi-case-preparation",
+      "source": "./agents/case-preparation",
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare a valuation case with shared document intake, applicable requirements, missing evidence and reviewable handoff."
+    },
+    {
+      "name": "tfi-public-property-dossier",
+      "source": "./agents/public-property-dossier",
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare Spain and England property evidence, keeping asking prices, notarial statistics and verified individual completion evidence separate."
+    }
+  ]
+}
