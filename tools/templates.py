@@ -647,7 +647,7 @@ def search(ctx):
 
 def panel(ctx):
     return page(ctx, path="/panel/", title="Panel",
-                description="Track agent functions, packages, applications, Claude artifacts, runtimes and validation by firm type and company area.",
+                description="Track agent functions, packages, applications, artifacts, runtimes and validation by firm type and company area.",
                 body=render_panel(ctx), crumbs=[("Home", "/"), ("Panel", None)], page_class="page-panel",
                 extra_head='<link rel="stylesheet" href="/assets/css/panel.css?v=%s"><script src="/assets/js/panel.js?v=%s" defer></script>' % (ctx.version, ctx.version))
 

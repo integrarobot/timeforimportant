@@ -61,7 +61,7 @@ def agent_row(ctx, agent, category):
     workflow_html = cell(badge('available' if package else 'development', link(agent_url + '#workflow-map-title', 'View diagram')), 'Reviewed package' if package else 'Intended workflow') if diagram else badge('neutral', 'Listing only')
     search = ' '.join([agent['name'], agent['summary'], category['name']])
     return '''<tr data-panel-agent="{aid}" data-panel-search="{search}" data-package="{package}" data-application="{app}" data-runtime="{runtime}">
-<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function">{function}</td><td>{pkg}</td><td>{application}</td><td>{artifact}</td><td>{harness}</td><td>{workflow}</td><td>{installation}</td><td>{use}</td></tr>'''.format(
+<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="Artifact">{artifact}</td><td data-label="Harness / runtime">{harness}</td><td data-label="Workflow">{workflow}</td><td data-label="Installation">{installation}</td><td data-label="Validated use">{use}</td></tr>'''.format(
         aid=e(aid), search=e(search), package='yes' if package else 'no', app='yes' if app_url else 'no', runtime='yes' if runtime else 'no',
         name=link(agent_url, agent['name']), row_status=badge('available' if package else 'development', 'Pilot available' if package else 'In development'), function=e(agent['summary']), pkg=package_html, application=app_html, artifact=artifact_html,
         harness=runtime_html, workflow=workflow_html, installation=stage(agent, 'installation'), use=stage(agent, 'use'))
@@ -78,11 +78,11 @@ def section(ctx, sid, title, intro, categories):
             rows=''.join(agent_row(ctx, a, cat) for a in members)))
     return '''<section class="panel-section" data-panel-section id="{sid}" aria-labelledby="{sid}-heading">
 <h2 id="{sid}-heading">{title}</h2><p class="muted">{intro}</p>
-<div class="panel-scroll" role="region" aria-label="{title} progress table" tabindex="0">
+<div class="panel-table-wrap">
 <table class="panel-table"><caption class="visually-hidden">{title}: topics and agent delivery status</caption>
 <colgroup><col class="panel-topic-col"><col class="panel-function-col"><col span="7"></colgroup>
 <thead><tr>{headers}</tr></thead>{groups}</table></div></section>'''.format(
-        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'Claude artifact', 'Harness / runtime', 'Workflow', 'Installation', 'Validated use')), groups=''.join(groups))
+        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'Artifact', 'Harness / runtime', 'Workflow', 'Installation', 'Validated use')), groups=''.join(groups))
 
 
 def render_panel(ctx):
@@ -104,7 +104,6 @@ def render_panel(ctx):
 <div><label for="panel-filter">Show</label><select id="panel-filter"><option value="all">All workflows</option><option value="package">With a pilot package</option><option value="application">With an application</option><option value="runtime">With a dedicated runtime</option></select></div><button type="button" class="button button--outline" id="panel-reset">Reset</button></div>
 <p class="panel-results muted" data-panel-results role="status" aria-live="polite">{total} distinct workflows. Shared workflows appear under each relevant category.</p>
 <div class="panel-legend" role="group" aria-label="Status colours"><span class="panel-badge panel-badge--available">Available</span><span class="panel-badge panel-badge--development">In development</span><span class="panel-badge panel-badge--pending">Pending validation</span><span class="panel-badge panel-badge--neutral">Not listed / not tested</span><p>Green means the resource is available. Installation and use still need their own validation.</p></div>
-<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. An application is its separate interface; the Claude artifact column links only to a recorded public artifact. A harness / runtime supplies the execution environment: “Own AI host” means no dedicated runtime is listed. “Not listed” means there is no public resource recorded here.</p><p>Pilot packages and applications are available for supervised evaluation. Installation and validated use are separate evidence stages. A concept’s function and diagram describe its intended behaviour. This panel is generated from the published catalogue on each website build.</p></details>
-<p class="small muted">Scroll each table sideways to compare all columns. The topic column stays visible.</p></header>
+<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. An application is its separate interface; the Artifact column links only to a recorded public artifact. A harness / runtime supplies the execution environment: “Own AI host” means no dedicated runtime is listed. “Not listed” means there is no public resource recorded here.</p><p>Pilot packages and applications are available for supervised evaluation. Installation and validated use are separate evidence stages. A concept’s function and diagram describe its intended behaviour. This panel is generated from the published catalogue on each website build.</p></details></header>
 <p data-panel-empty hidden>No workflows match these filters. Try another term or reset the panel.</p>
 {sections}</div>'''.format(total=len(agents), available=available, applications=applications, workflows=workflows, sections=sections)
