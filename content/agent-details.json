@@ -3573,5 +3573,195 @@
     "relatedWorkflows": [
       "due-diligence-review"
     ]
+  },
+  "administrative-notice-response": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Keep the notice, the receipt/notification event, requested actions and evidence as separate records. An email date is not a notification timestamp. Capture the date basis, exact rule/version and source timezone/calendar only if supplied and professionally confirmed; otherwise leave the deadline unresolved. Do not encode a universal day count.",
+      "For each requested action, index the supplied response evidence and proposed preparation step. Preserve missing representation evidence as a gap. Tax Notice Intake may supply narrower tax-notice facts; the filing tracker follows preparation. Neither proves receipt, deadline or authority.",
+      "On an amended notice, identify changed requirements by stable ID. A newly requested Annex B is not satisfied by Annex A; reopen only that review and retain prior evidence/decisions. Older deadline text cannot overwrite an unresolved/current deadline. Return an indexed draft response pack, not a filed response.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied notice/records and exact jurisdiction/authority/procedure/version",
+      "Authorised supporting evidence, source locators, prior state and review history"
+    ],
+    "outputs": [
+      "Indexed draft evidence/action pack with gaps and source versions",
+      "Separate factual reviews, professional-decision queue, CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "tax-notice-intake",
+      "filing-preparation-tracker"
+    ],
+    "conceptScope": {
+      "users": "Company administration teams, professional advisers and authorised representatives.",
+      "trigger": "An authority sends a request for information, correction or missing documents.",
+      "boundary": "Prepare a response pack from the supplied notice and receipt under a supported exact procedure. Tax Notice Intake is narrower intake; Filing Preparation Tracker is subsequent follow-up. No deadline is inferred from email date.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=administrative-notice-response",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "Prepare a response pack from the supplied notice and receipt under a supported exact procedure. Tax Notice Intake is narrower intake; Filing Preparation Tracker is subsequent follow-up. No deadline is inferred from email date.",
+      "coverage": "Supported embedded profile only: Spain · Sample Spanish Administrative Office (fictional) · Missing-annex response preparation (synthetic) · Profile 1.0 — 2026-12-10. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=administrative-notice-response"
+    }
+  },
+  "tax-refund-preparation": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Establish applicant origin jurisdiction/authority independently from foreign tax location/refund authority and period. The current example is Spain-origin / France foreign VAT in Model 360 context. That context is not a general refund-eligibility rule, and local French recoverability is not implemented.",
+      "Retain invoice supplier/number, record/version, base, tax, currency, period and exact source location separately. Identify exact duplicate copies without deleting provenance. Map a credit only to an explicit original in the same currency/period. Conflicting versions, unmapped credits and missing evidence remain exceptions; never select a later version just because its amount is larger.",
+      "Reconcile supplied amounts by currency/period with transparent exclusions and negative credits. Do not convert currencies, mix periods or label reconciled tax as recoverable. Return the evidence, totals and exceptions to the tax adviser, who owns recoverability, signing and the claim.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied notice/records and exact jurisdiction/authority/procedure/version",
+      "Authorised supporting evidence, source locators, prior state and review history"
+    ],
+    "outputs": [
+      "Indexed draft evidence/action pack with gaps and source versions",
+      "Separate factual reviews, professional-decision queue, CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "filing-preparation-tracker"
+    ],
+    "conceptScope": {
+      "users": "Tax advisers and finance staff preparing a supported refund or reclaim evidence file.",
+      "trigger": "A reviewer identifies a specific refund procedure and supplies authorised invoice/evidence records.",
+      "boundary": "The reusable family prepares evidence and reconciles amounts. The first example is a Spain-origin / France foreign-VAT file in Model 360 context; it does not generalise those conditions to all refunds or determine recoverability.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=tax-refund-preparation",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "The reusable family prepares evidence and reconciles amounts. The first example is a Spain-origin / France foreign-VAT file in Model 360 context; it does not generalise those conditions to all refunds or determine recoverability.",
+      "coverage": "Supported embedded profile only: Spain (applicant origin) · AEAT — origin handoff (synthetic case) · Foreign VAT evidence / Model 360 context (synthetic) · Profile 1.0 — 2026-12-10 · France (VAT location) · DGFiP, France — sample context; route applicability unverified. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=tax-refund-preparation"
+    }
+  },
+  "company-registry-updates": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Identify the registered entity, exact change type, authorised prior record and source deed/minutes. Identify the jurisdiction and competent registry/channel separately; do not treat the beneficial-ownership register context as a universal filing route. Registry Follow-up is after submission, not the current preparation task.",
+      "Compare only fields supported by supplied authorised sources. Preserve prior values, proposed values, source versions and discrepancies. Distinguish direct shareholdings, indirect chain and other control arrangements. Do not infer beneficial owners, identity numbers or control from an incomplete chain or a generic percentage threshold.",
+      "Return proposed field changes, unresolved chain/control evidence and records/channel applicability for a qualified specialist. Do not mark the company update complete, perform representative/identity searches or change a register. New minutes reopen only affected factual checks.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied notice/records and exact jurisdiction/authority/procedure/version",
+      "Authorised supporting evidence, source locators, prior state and review history"
+    ],
+    "outputs": [
+      "Indexed draft evidence/action pack with gaps and source versions",
+      "Separate factual reviews, professional-decision queue, CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "registry-follow-up",
+      "due-diligence-review"
+    ],
+    "conceptScope": {
+      "users": "Company-secretarial teams, legal advisers and authorised company representatives.",
+      "trigger": "Supplied deeds, minutes or authorised records describe a change in ownership, directors, name or address.",
+      "boundary": "The first slice is a fictional Spanish beneficial-ownership-change preparation. Direct holdings, indirect chains and unverified control remain distinct. Registry-channel applicability is not assumed. Registry Follow-up starts after a submission; due diligence is a different task.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=company-registry-updates",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "The first slice is a fictional Spanish beneficial-ownership-change preparation. Direct holdings, indirect chains and unverified control remain distinct. Registry-channel applicability is not assumed. Registry Follow-up starts after a submission; due diligence is a different task.",
+      "coverage": "Supported embedded profile only: Spain · Sample Spanish company-records team (fictional) · Beneficial-ownership update preparation; registry channel unverified (synthetic) · Profile 1.0 — 2026-12-10. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=company-registry-updates"
+    }
+  },
+  "licence-permit-transfers": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Confirm municipality/authority, exact licence or permit, site/asset, existing holder/operator, authorised activity/scope and proposed change. The supported example is a fictional unchanged-activity holder transfer in City of Madrid. Permit Checklist is a different project-requirements stage.",
+      "Compare supplied existing and proposed records. Changed activity, scope, site, unclear transferability or another municipality must remain for professional applicability review; do not reuse the transfer-only sample as equivalence or decide whether a variation/new approval is legally sufficient.",
+      "Index supporting documents and missing authority/holder paperwork. Return draft field-change and professional referral questions, never an effective transfer, completed approval or submitted communication. Revised holder records reopen the affected item; unrelated scope questions and gaps remain open.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied notice/records and exact jurisdiction/authority/procedure/version",
+      "Authorised supporting evidence, source locators, prior state and review history"
+    ],
+    "outputs": [
+      "Indexed draft evidence/action pack with gaps and source versions",
+      "Separate factual reviews, professional-decision queue, CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "permit-checklist"
+    ],
+    "conceptScope": {
+      "users": "Business operators, property teams and advisers reviewing a licence or permit holder change.",
+      "trigger": "A proposed holder/operator change affects an existing supplied licence or permit.",
+      "boundary": "The first example concerns a fictional unchanged-activity licence-holder transfer in City of Madrid. A different activity, scope or municipality cannot reuse the transfer-only sample as clearance. Permit Checklist concerns a project’s requirements, a different lifecycle step.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=licence-permit-transfers",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "The first example concerns a fictional unchanged-activity licence-holder transfer in City of Madrid. A different activity, scope or municipality cannot reuse the transfer-only sample as clearance. Permit Checklist concerns a project’s requirements, a different lifecycle step.",
+      "coverage": "Supported embedded profile only: Spain · City of Madrid — reference authority; fictional case · Licence holder change, unchanged activity (synthetic) · Profile 1.0 — 2026-12-10 · Madrid. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=licence-permit-transfers"
+    }
   }
 }

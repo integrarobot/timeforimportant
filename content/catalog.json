@@ -126,7 +126,8 @@
         "financial-document-pack",
         "public-aid-finder",
         "grant-application-checklist",
-        "business-valuation-scenarios"
+        "business-valuation-scenarios",
+        "tax-refund-preparation"
       ],
       "art": {
         "object": "adding-machine"
@@ -148,7 +149,9 @@
         "capacity-planning-brief",
         "delivery-schedule-coordinator",
         "process-bottleneck-review",
-        "purchase-request-preparation"
+        "purchase-request-preparation",
+        "administrative-notice-response",
+        "licence-permit-transfers"
       ],
       "art": {
         "object": "gears"
@@ -217,7 +220,9 @@
         "contract-deviation-register",
         "collective-redundancy-file",
         "insolvency-case-preparation",
-        "due-diligence-review"
+        "due-diligence-review",
+        "administrative-notice-response",
+        "company-registry-updates"
       ],
       "art": {
         "object": "balance-scales"
@@ -262,7 +267,9 @@
         "client-query-register",
         "client-ledger-exception-review",
         "annual-accounts-document-pack",
-        "business-valuation-scenarios"
+        "business-valuation-scenarios",
+        "administrative-notice-response",
+        "tax-refund-preparation"
       ],
       "art": {
         "object": "stack-of-ledgers"
@@ -307,7 +314,8 @@
         "signing-day-readiness",
         "post-signing-task-register",
         "notary-billing-preparation",
-        "deed-archive-index"
+        "deed-archive-index",
+        "company-registry-updates"
       ],
       "art": {
         "object": "fountain-pen"
@@ -396,7 +404,8 @@
         "contractor-quote-comparison",
         "building-inspection-follow-up",
         "service-charge-pack",
-        "tenancy-handover-checklist"
+        "tenancy-handover-checklist",
+        "licence-permit-transfers"
       ],
       "art": {
         "object": "ring-of-keys"
@@ -419,7 +428,8 @@
         "specification-consistency-review",
         "design-fee-preparation",
         "project-submission-pack",
-        "tender-pack-checklist"
+        "tender-pack-checklist",
+        "licence-permit-transfers"
       ],
       "art": {
         "object": "drafting-compass"
@@ -6666,6 +6676,99 @@
         "enterprise value",
         "equity value"
       ]
+    },
+    {
+      "id": "administrative-notice-response",
+      "name": "Administrative Notice Response",
+      "summary": "Prepare a source-linked response pack for a supported administrative request, with requested actions, missing evidence and unresolved deadlines.",
+      "categoryIds": [
+        "legal",
+        "operations",
+        "accounting-tax-advisory"
+      ],
+      "art": {
+        "object": "document-tray",
+        "motif": "pen"
+      },
+      "iconObject": "administrative request and response pen",
+      "aliases": [
+        "requerimientos",
+        "subsanaciones",
+        "respuesta a requerimientos"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
+    },
+    {
+      "id": "tax-refund-preparation",
+      "name": "Tax Refund Preparation",
+      "summary": "Reconcile supplied tax-refund evidence, duplicates, credits and exceptions into a handoff for a tax adviser; recovery is never presumed.",
+      "categoryIds": [
+        "finance-accounting",
+        "accounting-tax-advisory"
+      ],
+      "art": {
+        "object": "receipt-wallet",
+        "motif": "coins"
+      },
+      "iconObject": "refund evidence wallet with credits",
+      "aliases": [
+        "devoluciones fiscales",
+        "devoluciones de IVA",
+        "IVA extranjero",
+        "recuperación de IVA"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
+    },
+    {
+      "id": "company-registry-updates",
+      "name": "Company Registry Updates",
+      "summary": "Compare authorised prior company records and a proposed change, preserving discrepancies and the records that a specialist must check.",
+      "categoryIds": [
+        "legal",
+        "notary-offices"
+      ],
+      "art": {
+        "object": "bound-ledger",
+        "motif": "branch"
+      },
+      "iconObject": "company record with ownership branches",
+      "aliases": [
+        "cambios societarios",
+        "titularidad real",
+        "actualización registro",
+        "cambio de administradores"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
+    },
+    {
+      "id": "licence-permit-transfers",
+      "name": "Licence & Permit Transfers",
+      "summary": "Prepare a holder/operator-change handoff from supplied licence and site records, flagging changes that need a separate professional route.",
+      "categoryIds": [
+        "operations",
+        "property-management",
+        "architecture-engineering"
+      ],
+      "art": {
+        "object": "key-tag",
+        "motif": "arrow"
+      },
+      "iconObject": "premises key with transfer arrow",
+      "aliases": [
+        "cambios de titular",
+        "licencias",
+        "traspasos",
+        "cambio de titularidad licencia"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
     }
   ],
   "primaryCategoryIds": [
@@ -6695,6 +6798,17 @@
         "business-valuation-scenarios",
         "collective-redundancy-file",
         "insolvency-case-preparation"
+      ]
+    },
+    {
+      "id": "administrative-procedure-families",
+      "name": "Administrative & Company Procedures",
+      "description": "Four reusable preparation families. Each has a bounded synthetic example, source procedure and distinct human decision boundary; all remain in development.",
+      "agentIds": [
+        "administrative-notice-response",
+        "tax-refund-preparation",
+        "company-registry-updates",
+        "licence-permit-transfers"
       ]
     }
   ]
