@@ -69,10 +69,7 @@ class PortfolioImprovements(unittest.TestCase):
             raw=(ROOT/'src/assets/apps'/folder/'index.html').read_text()
             self.assertIn("connect-src 'none'",raw)
             self.assertIn("script-src 'self'",raw)
-            block=raw.split('<!-- TFI workflow record start -->')[1].split('<!-- TFI workflow record end -->')[0]
-            self.assertNotIn('<style>',block)
-            self.assertNotIn('<script type="module">',block)
-            self.assertIn('src="/assets/workflow-improvements/',block)
+            self.assertNotIn('<!-- TFI workflow record start -->',raw)
 
     def test_record_never_supplies_model_or_external_execution_capabilities(self):
         core=(ROOT/'shared/workflow-record/core.mjs').read_text()

@@ -10,6 +10,7 @@ Only the Python 3 standard library is required.
 """
 
 import argparse
+from pathlib import Path
 import hashlib
 import html
 import json
@@ -206,6 +207,9 @@ def copy_assets(out):
         for fn in files:
             if fn.startswith("."):
                 continue
+            # Validation procedures belong to agent instructions, not website assets.
+            if Path(dirpath).resolve() == (Path(src) / "workflow-improvements").resolve() and not fn.endswith(".svg"):
+                continue
             s = os.path.join(dirpath, fn)
             d = os.path.join(dst, os.path.relpath(s, src))
             os.makedirs(os.path.dirname(d), exist_ok=True)
@@ -262,7 +266,6 @@ def build(out, content_dir):
     pages["support/index.html"] = T.plugin_support(ctx)
     pages["terms/index.html"] = T.plugin_terms(ctx)
     pages["panel/index.html"] = T.panel(ctx)
-    pages["improvements/index.html"] = T.improvements(ctx)
     for c in cats.values():
         pages["categories/%s/index.html" % c["id"]] = T.category(ctx, c)
     for a in agents.values():

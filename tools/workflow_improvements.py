@@ -9,15 +9,8 @@ def meta(a,d):
     review=' '.join(d.get('review') or ['A responsible person verifies sources, unresolved conditions and the final result.'])
     return {'id':a['id'],'name':a['name'],'outcome':outcome,'steps':['Confirm the exact case, authorised sources, applicable rules/version and expected result.',*(d.get('workflow') or ['This is a catalogue concept. Define and review its procedure before executing it.'])[:4],'Inspect the evidence, open decisions and corrections; check the actual environment.','Save/export the domain case and this private record separately; recover both in a new session.'],'acceptable':f'Fictional example: prepare {outcome.lower()} Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. '+review,'unacceptable':f'Claim {a["name"]} is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. '+review,'status':a['status'],'listingOnly':bool(d.get('listingOnly')),'hasRuntime':bool(a.get('package') or d.get('interactivePrototype') or d.get('publicSample'))}
 def embed(raw,m):
-    raw=re.sub(r'<!-- TFI workflow record start -->.*?<!-- TFI workflow record end -->','',raw,flags=re.S)
-    core=(ROOT/'shared/workflow-record/core.mjs').read_text();exports=re.findall(r'export (?:const|function) (\w+)',core);core=re.sub(r'^export ','',core,flags=re.M)
-    js='const WorkflowRecord=(()=>{'+core+'\nreturn {'+','.join(exports)+'};})();\nconst WORKFLOW_META='+json.dumps(m,ensure_ascii=False)+';\n'+(ROOT/'shared/workflow-record/ui.js').read_text()
-    block='<!-- TFI workflow record start --><style>'+(ROOT/'shared/workflow-record/style.css').read_text()+'</style><script type="module">'+js.replace('</script','<\\/script')+'</script><!-- TFI workflow record end -->'
-    if "script-src 'self'" in raw:
-        asset=ROOT/'src/assets/workflow-improvements'/f'{m["id"]}.mjs';asset.parent.mkdir(parents=True,exist_ok=True);asset.write_text(js)
-        css=asset.parent/'record.css';css.write_text((ROOT/'shared/workflow-record/style.css').read_text())
-        block=f'<!-- TFI workflow record start --><link rel="stylesheet" href="/assets/workflow-improvements/record.css"><script type="module" src="/assets/workflow-improvements/{m["id"]}.mjs"></script><!-- TFI workflow record end -->'
-    return raw.replace('</body>',block+'</body>')
+    # Keep evaluation guidance in packaged agent instructions, outside client UI.
+    return re.sub(r'<!-- TFI workflow record start -->.*?<!-- TFI workflow record end -->', '', raw, flags=re.S)
 def reference(m):
     rows='\n'.join(f'|{i+1}|{title}|'+('Private observed evidence required; never infer completion from a template.' if key in ['downstream-transfer','activation','simpler-comparison','review-error-test','hostile-and-gaming'] else 'Apply in the current case; preserve source and human decision provenance.')+'|' for i,(key,title) in enumerate(IDEAS))
     return f'''# {m['name']} — workflow improvement record1.0
