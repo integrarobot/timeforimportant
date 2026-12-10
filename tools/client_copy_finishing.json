@@ -36,6 +36,10 @@
     {
       "old": "Move between the application and agent",
       "new": "Continue with your agent"
+    },
+    {
+      "old": "A reviewer name is an assertion, not an authenticated signature. Recording review does not resolve open findings, approve a valuation, assign a person, send a request or issue an invoice.",
+      "new": "This records your review, not a digital signature. Open findings still need attention; decisions and actions in other systems remain with the responsible professional."
     }
   ]
 }
