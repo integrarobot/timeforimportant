@@ -284,6 +284,14 @@ def library(ctx):
             group_section(ctx, g, "h2", secondary=True).replace('<h2 class="group-title">', '<h2 class="group-title" id="h-%s">' % GROUP_ANCHOR[g["id"]], 1))
         for g in ctx.catalog["groups"])
     firms = "".join(category_card(ctx, c) for c in ctx.primary_cats())
+    collections = ""
+    for collection in ctx.catalog.get("collections", []):
+        rows = "".join(
+            '<li class="agent-row">%s<div class="agent-row-body"><h3 class="agent-row-title"><a href="%s">%s</a></h3><p>%s</p></div>%s</li>'
+            % (agent_img(a, 56), agent_url(a), e(a["name"]), e(a["summary"]), status_badge(ctx, a))
+            for a in (ctx.agents[aid] for aid in collection["agentIds"]))
+        collections += '<section class="wrap shared-directory" id="%s" aria-labelledby="%s-title"><h2 id="%s-title">%s</h2><p class="muted">%s</p><ul class="agent-list">%s</ul></section>' % (
+            e(collection["id"]), e(collection["id"]), e(collection["id"]), e(collection["name"]), e(collection["description"]), rows)
     body = """
 <div class="wrap page-head">
   <h1>The library</h1>
@@ -304,7 +312,8 @@ def library(ctx):
     {sections}
   </details>
 </section>
-""".format(n_cat=len(ctx.cats), n_ag=len(ctx.agents), search=search_form("library-search"), firms=firms, nav=nav, sections=sections)
+{collections}
+""".format(n_cat=len(ctx.cats), n_ag=len(ctx.agents), search=search_form("library-search"), firms=firms, nav=nav, sections=sections, collections=collections)
     return page(ctx, path="/library/", title="The library",
                 description="Find AI workflows for audit firms, valuation firms, civil and structural engineering firms, inspection companies and notary offices. Browse shared workflows in the full directory.",
                 body=body, crumbs=[("Home", "/"), ("The library", None)], page_class="page-library")
@@ -456,6 +465,17 @@ def agent(ctx, a):
     primary = ctx.cats[a["_categories"][0]]
     g = ctx.groups[primary["group"]]
     pkg = a.get("package")
+    concept_scope = ""
+    if d.get("conceptScope"):
+        scope = d["conceptScope"]
+        concept_scope = '<section aria-labelledby="scope-h"><h2 id="scope-h">Intended scope</h2><dl class="components">%s</dl><h3>What it never does</h3>%s</section>' % (
+            "".join('<div><dt>%s</dt><dd>%s</dd></div>' % (e(label), e(scope[key])) for key, label in (
+                ("users", "Who would use it"), ("trigger", "When it would start"),
+                ("boundary", "Process boundary"), ("evidence", "Evidence and dates"))), _list(scope["limits"]))
+        if d.get("relatedWorkflows"):
+            concept_scope += '<nav aria-label="Related workflows"><h3>Related workflows</h3><ul>%s</ul></nav>' % "".join(
+                '<li><a href="%s">%s</a></li>' % (agent_url(ctx.agents[aid]), e(ctx.agents[aid]["name"]))
+                for aid in d["relatedWorkflows"])
     prototype = ""
     if d.get("interactivePrototype"):
         p = d["interactivePrototype"]
@@ -523,6 +543,7 @@ def agent(ctx, a):
   {workflow_feature}
   <div class="agent-layout">
     <div class="agent-main">
+      {concept_scope}
       <section aria-labelledby="wf-h">
         <h2 id="wf-h">How the workflow runs</h2>
         <p class="muted small">Intended design{dev_note}.</p>
@@ -594,6 +615,7 @@ def agent(ctx, a):
            dev_note="; not yet implemented as a package" if not pkg else "",
            evidence=render_evidence(a), agent_guide=render_guide(a, d),
            prototype=prototype, workflow_feature=render_feature(a, d),
+           concept_scope=concept_scope,
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
            inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),
            setup=setup, first_check=e(s["firstResultCheck"]), contents=contents, connections=_list(d["connections"]), compat=compat_html,
@@ -613,6 +635,7 @@ def search_index(ctx):
         idx.append({
             "name": a["name"],
             "summary": a["summary"],
+            "aliases": a.get("aliases", []),
             "url": agent_url(a),
             "icon": "/assets/art/agents/%s.svg" % a["id"],
             "status": ctx.site["statusCopy"][a["status"]]["label"],

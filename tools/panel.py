@@ -59,7 +59,7 @@ def agent_row(ctx, agent, category):
     runtime_html = cell(badge('available', link(runtime['url'], runtime['label'])), runtime['description']) if runtime else badge('neutral', 'Own AI host' if package else 'Not specified')
     diagram = detail.get('_workflowDiagram')
     workflow_html = cell(badge('available' if package else 'development', link(agent_url + '#workflow-map-title', 'View diagram')), 'Reviewed package' if package else 'Intended workflow') if diagram else badge('neutral', 'Listing only')
-    search = ' '.join([agent['name'], agent['summary'], category['name']])
+    search = ' '.join([agent['name'], agent['summary'], category['name']] + agent.get('aliases', []))
     return '''<tr data-panel-agent="{aid}" data-panel-search="{search}" data-package="{package}" data-application="{app}" data-runtime="{runtime}">
 <th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="Artifact">{artifact}</td><td data-label="Harness / runtime">{harness}</td><td data-label="Workflow">{workflow}</td><td data-label="Installation">{installation}</td><td data-label="Validated use">{use}</td></tr>'''.format(
         aid=e(aid), search=e(search), package='yes' if package else 'no', app='yes' if app_url else 'no', runtime='yes' if runtime else 'no',

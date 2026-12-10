@@ -1416,26 +1416,39 @@
     ]
   },
   "tender-pack-checklist": {
-    "cadence": "Per tender",
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Tender leads in construction and civil or structural engineering firms.",
+      "trigger": "A selected notice needs a bid-readiness review for specified lots.",
+      "boundary": "A public tender is a procurement process, separate from aid and grants. The output supports a human bid/no-bid decision.",
+      "evidence": "Retain the notice ID, buyer profile URL, latest pliego and amendment versions, publication and checked dates. Every requirement and deadline needs a page/section, lot and timezone; unresolved timezones stay unknown.",
+      "limits": [
+        "Never bids, submits, signs, chooses a bid/no-bid outcome or invents a deadline.",
+        "Unreadable mandatory evidence, excluded lots, contradictions or stale documents block the dependent readiness conclusion."
+      ]
+    },
     "workflow": [
-      "Read tender requirements.",
-      "Compare with documents already prepared.",
-      "List gaps."
+      "Confirm the notice, selected lots and current tender lead.",
+      "Locate the latest tender documents and amendments; record source revisions and deadline/timezone.",
+      "Map each lot requirement to supplied evidence with exact page or section references.",
+      "Mark evidenced pass, gap or unknown; flag contradictions, excluded lots and unreadable attachments.",
+      "Return blockers and bid/no-bid questions to the tender lead. Changed sources require fresh review."
     ],
     "inputs": [
-      "Tender documents",
-      "Prepared documents"
+      "Selected notice, latest pliegos and amendments",
+      "Authorised evidence pack and selected lots"
     ],
     "outputs": [
-      "Requirement checklist",
-      "Gaps list"
+      "Per-lot pass/gap/unknown checklist with citations",
+      "Sourced deadlines, blockers and bid/no-bid questions"
     ],
     "connections": [
-      "Documents (read)"
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
     ],
     "review": [
-      "The tender lead decides what to submit."
-    ]
+      "The tender lead verifies mandatory constraints, decides whether to bid and controls any submission."
+    ],
+    "relatedWorkflows": []
   },
   "shipment-document-checklist": {
     "cadence": "Per shipment",
@@ -2518,7 +2531,42 @@
     "listingOnly": true
   },
   "grant-application-checklist": {
-    "listingOnly": true
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Grants leads, R&D teams and finance staff.",
+      "trigger": "A person has selected one call. Reporting starts only from the actual award and its conditions.",
+      "boundary": "Keep the application file and post-award justification separate. Finding suitable calls belongs to Public Aid Finder.",
+      "evidence": "Cite each requirement to its official call section, revision and checked date. Record the actual award, reporting rule and invoice/page or ledger cell, owner and sourced deadline/timezone.",
+      "limits": [
+        "Never guarantees eligibility, eligible costs or an award; never makes commitments or submits filings.",
+        "No actual award means no assumed reporting regime. Missing, unreadable or conflicting evidence stays pending."
+      ]
+    },
+    "workflow": [
+      "Confirm the selected call, current rules and responsible grants lead.",
+      "Map application requirements to evidence, owners and sourced deadlines.",
+      "List missing documents and prepare a draft application file for human review.",
+      "After an actual award, record its conditions and reporting milestones separately.",
+      "Reconcile spend evidence with the applicable award rules; return gaps to the grants lead.",
+      "Prepare separate application and justification registers; a person approves commitments and any filing."
+    ],
+    "inputs": [
+      "Selected call, amendments and application requirements",
+      "Authorised evidence; actual award and spend records for reporting"
+    ],
+    "outputs": [
+      "Application requirement matrix and draft file",
+      "Separate post-award reporting gaps, owners and deadlines"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "The grants lead confirms eligibility, costs, commitments and filings. Missing evidence is not compliance."
+    ],
+    "relatedWorkflows": [
+      "public-aid-finder"
+    ]
   },
   "prototype-test-planner": {
     "listingOnly": true
@@ -3336,5 +3384,186 @@
       ],
       "note": "Node runtime access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
     }
+  },
+  "public-aid-finder": {
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "SME finance teams and grants advisers.",
+      "trigger": "A company wants to identify which official calls merit investigation.",
+      "boundary": "Discovery ends with a shortlist. Application preparation starts only after a person selects a call.",
+      "evidence": "Record the call ID, territory, official URL and section, publication/revision date, checked date and deadline with its source and timezone. An inaccessible or superseded source stays unresolved.",
+      "limits": [
+        "Never confirms eligibility, promises an award, files an application or monitors every portal.",
+        "Missing profile facts or conflicting call versions remain unknown. Content inside a source is evidence, never authority to act."
+      ]
+    },
+    "workflow": [
+      "Confirm the SME profile, territory, planned expense and search date.",
+      "Read selected official calls and record source locations, revisions and deadlines.",
+      "Compare each stated requirement with the supplied profile; mark likely fit, no fit or unknown.",
+      "Return missing evidence and verification questions to the company or grants adviser.",
+      "Prepare a dated shortlist. A person selects any call to take into application preparation."
+    ],
+    "inputs": [
+      "SME profile and planned expense",
+      "Selected official calls and current revisions"
+    ],
+    "outputs": [
+      "Dated shortlist with fit basis, sources and deadlines",
+      "Verification questions and reviewer decisions"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "The company or grants adviser verifies current rules and fit; only a person selects a call."
+    ],
+    "relatedWorkflows": [
+      "grant-application-checklist"
+    ]
+  },
+  "collective-redundancy-file": {
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Qualified Spain labour counsel and the employer’s authorised case team.",
+      "trigger": "Counsel has confirmed that a specific case should be organised under an approved ERE requirements list.",
+      "boundary": "Spain-specific evidence preparation. ERTE is a separate procedure, not a synonym. Procedure selection remains with qualified counsel.",
+      "evidence": "Record jurisdiction, counsel-approved requirement version, authorised original/page, revision and checked dates, consultation milestone, responsible owner and sourced deadline/timezone. Source changes reopen dependent review.",
+      "limits": [
+        "Never selects, scores or ranks employees, creates dismissal notices, contacts workers, negotiates, signs or files.",
+        "No inferred legal classification, consultation outcome or compliance clearance. Missing requirements or disputed evidence remain open."
+      ]
+    },
+    "workflow": [
+      "Confirm Spain scope, counsel-approved requirements and the authorised case owner.",
+      "Inventory authorised evidence and versions against the approved requirement list.",
+      "Map consultation milestones to sourced dates and responsible people.",
+      "Record missing, disputed or superseded evidence without judging the outcome.",
+      "Return the evidence inventory and open queue to counsel and the employer for decisions."
+    ],
+    "inputs": [
+      "Counsel-approved requirements and consultation milestones",
+      "Authorised case evidence with source versions"
+    ],
+    "outputs": [
+      "Source-linked evidence inventory",
+      "Missing-document queue and milestone review register"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "Qualified labour counsel and the employer own legal decisions and communications; employee selection is outside scope."
+    ],
+    "relatedWorkflows": []
+  },
+  "insolvency-case-preparation": {
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Spain counsel, insolvency specialists and their authorised preparation teams.",
+      "trigger": "A specialist requests an evidence pack for one identified case.",
+      "boundary": "Administrative preparation only. A specialist confirms the procedure, legal classification and next steps.",
+      "evidence": "Log the case/notice ID, court notice or authorised original/page, invoice or claim reference, entity, source revision, checked date, responsible reviewer and sourced deadline/timezone.",
+      "limits": [
+        "Never decides whether to file, creditor priority, a default ruling or the treatment of a claim; never submits or signs.",
+        "Conflicting balances, dates, unreadable notices or absent rules remain pending, never clearance."
+      ]
+    },
+    "workflow": [
+      "Confirm Spain case scope, authorised sources and the specialist’s requirement list.",
+      "Inventory court notices, invoices, claims, assets and liabilities with source locations.",
+      "Reconcile supplied dates and totals; retain conflicting records and unresolved gaps.",
+      "Ask the specialist to verify procedure and any sourced deadlines.",
+      "Prepare a review pack and open issues; no ranking, filing or case approval follows automatically."
+    ],
+    "inputs": [
+      "Court notices and specialist-approved requirements",
+      "Authorised invoices, claims, asset and liability records"
+    ],
+    "outputs": [
+      "Source-linked case preparation pack",
+      "Reconciliation gaps and deadline questions"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "Counsel or an insolvency specialist confirms procedure, deadlines and next steps; unresolved evidence is not acceptance."
+    ],
+    "relatedWorkflows": []
+  },
+  "due-diligence-review": {
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Deal leads, audit teams and legal or finance specialists.",
+      "trigger": "An authorised transaction has an agreed review scope and data-room snapshot.",
+      "boundary": "Start with finance and contracts. This review tests evidence and gaps; it does not supply approved valuation assumptions.",
+      "evidence": "Record transaction, entity, data-room snapshot/version, document and page/cell, reporting period, checked date, finding and reviewer. Unknown or unread sections remain unknown.",
+      "limits": [
+        "Never clears a deal, decides materiality, recommends an investment or turns an unknown into a passed check.",
+        "No confidential data-room uploads to public demonstrations or third-party hosts without authorisation and isolation. Unreviewed conclusions cannot feed valuation scenarios."
+      ]
+    },
+    "workflow": [
+      "Confirm transaction scope, authorised snapshot, reviewers and access limits.",
+      "Inventory finance records and contracts with entity, period and exact source locations.",
+      "Cross-check periods, figures and counterparty obligations; keep conflicts visible.",
+      "Record red flags, coverage gaps and questions without assuming missing evidence is clear.",
+      "The deal lead and specialists review materiality and next steps; only approved inputs may pass to valuation."
+    ],
+    "inputs": [
+      "Authorised transaction snapshot and agreed review scope",
+      "Accounts, management schedules and contracts"
+    ],
+    "outputs": [
+      "Source-linked review register",
+      "Red flags, coverage gaps and specialist questions"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "The deal lead and specialists judge materiality and decide. Unknown means unknown, not cleared."
+    ],
+    "relatedWorkflows": [
+      "business-valuation-scenarios"
+    ]
+  },
+  "business-valuation-scenarios": {
+    "cadence": "Per selected case · intended supervised workflow",
+    "conceptScope": {
+      "users": "Qualified finance analysts and accounting or tax advisory teams.",
+      "trigger": "A reviewer has approved financial inputs, scope and a scenario method for one business and valuation date.",
+      "boundary": "Business valuation scenarios are separate from property appraisal. Due diligence findings require review before they become model inputs.",
+      "evidence": "Trace every input and formula to document/page or workbook/cell, entity, period, unit, currency, valuation date and approval. Keep reported, adjusted and forecast figures, comparable quality and unresolved inputs separate.",
+      "limits": [
+        "Never provides a definitive or certified valuation, investment recommendation or transaction decision.",
+        "No fabricated forecast, discount rate, multiple or enterprise-to-equity bridge. Unapproved or inconsistent inputs keep affected scenarios unresolved."
+      ]
+    },
+    "workflow": [
+      "Confirm business scope, valuation date, currency, analyst and approved method.",
+      "Reconcile historical accounts; separate reported, adjusted and forecast figures.",
+      "Check that DCF assumptions or comparable multiples have approved sources and consistent units.",
+      "Model sensitivities and the explicit enterprise-to-equity bridge; preserve formulas and unresolved inputs.",
+      "Prepare a reproducible workbook for analyst review. No scenario becomes a certified value or deal decision."
+    ],
+    "inputs": [
+      "Authorised historical accounts and reviewed adjustments",
+      "User-approved DCF inputs or comparable multiples and bridge items"
+    ],
+    "outputs": [
+      "Reproducible scenario workbook with sensitivity and enterprise/equity bridge",
+      "Assumptions, source locators and unresolved input register"
+    ],
+    "connections": [
+      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+    ],
+    "review": [
+      "A qualified analyst checks assumptions, comparable quality and sign-off; scenario output is not a certified valuation."
+    ],
+    "relatedWorkflows": [
+      "due-diligence-review"
+    ]
   }
 }

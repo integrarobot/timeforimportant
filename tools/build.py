@@ -110,6 +110,19 @@ def validate_and_link(catalog, details, content_dir):
         a["_categories"] = cids
         if not cids:
             errors.append("agent %s is not in any category" % a["id"])
+        entry = details.get(a['id'], {})
+        for related in entry.get('relatedWorkflows', []):
+            if related not in agents or related == a['id']:
+                errors.append('agent %s has an invalid related workflow %s' % (a['id'], related))
+    collection_ids = set()
+    for collection in catalog.get('collections', []):
+        cid = collection['id']
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', cid) or cid in collection_ids or cid in ('shared-workflows', 'firm-directory-title'):
+            errors.append('invalid or duplicate collection id ' + cid)
+        collection_ids.add(cid)
+        members = collection.get('agentIds', [])
+        if not members or len(members) != len(set(members)) or any(aid not in agents for aid in members):
+            errors.append('collection %s needs distinct existing agents' % cid)
     if errors:
         raise BuildError("Content validation failed:\n  - " + "\n  - ".join(errors))
     return groups, cats, agents

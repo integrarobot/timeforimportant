@@ -56,7 +56,8 @@
         "offboarding-checklist",
         "hr-policy-navigator",
         "people-records-check",
-        "payroll-change-pack"
+        "payroll-change-pack",
+        "collective-redundancy-file"
       ],
       "art": {
         "object": "people-team"
@@ -122,7 +123,10 @@
         "budget-variance-brief",
         "month-end-close-checklist",
         "purchase-order-match",
-        "financial-document-pack"
+        "financial-document-pack",
+        "public-aid-finder",
+        "grant-application-checklist",
+        "business-valuation-scenarios"
       ],
       "art": {
         "object": "adding-machine"
@@ -210,7 +214,10 @@
         "data-request-preparation",
         "authority-and-approval-check",
         "legal-matter-cost-brief",
-        "contract-deviation-register"
+        "contract-deviation-register",
+        "collective-redundancy-file",
+        "insolvency-case-preparation",
+        "due-diligence-review"
       ],
       "art": {
         "object": "balance-scales"
@@ -254,7 +261,8 @@
         "quarter-end-preparation-pack",
         "client-query-register",
         "client-ledger-exception-review",
-        "annual-accounts-document-pack"
+        "annual-accounts-document-pack",
+        "business-valuation-scenarios"
       ],
       "art": {
         "object": "stack-of-ledgers"
@@ -276,7 +284,8 @@
         "audit-exception-register",
         "roll-forward-checklist",
         "engagement-milestone-tracker",
-        "audit-file-completion-check"
+        "audit-file-completion-check",
+        "due-diligence-review"
       ],
       "art": {
         "object": "magnifier-over-ledger"
@@ -364,7 +373,8 @@
         "legal-research-brief",
         "time-entry-preparation",
         "matter-status-brief",
-        "matter-closing-checklist"
+        "matter-closing-checklist",
+        "insolvency-case-preparation"
       ],
       "art": {
         "object": "briefcase"
@@ -408,7 +418,8 @@
         "design-coordination-brief",
         "specification-consistency-review",
         "design-fee-preparation",
-        "project-submission-pack"
+        "project-submission-pack",
+        "tender-pack-checklist"
       ],
       "art": {
         "object": "drafting-compass"
@@ -2045,18 +2056,26 @@
     },
     {
       "id": "tender-pack-checklist",
-      "name": "Tender Pack Checklist",
-      "summary": "Compare tender requirements with the documents already prepared.",
-      "iconObject": "folding rule",
+      "name": "Public Tender Readiness",
+      "summary": "Compare a selected public tender, current documents and amendments with supplied evidence for each lot.",
+      "iconObject": "tender envelope with checklist",
       "categoryIds": [
-        "construction-companies"
+        "construction-companies",
+        "architecture-engineering"
       ],
       "status": "in-development",
       "package": null,
       "verifiedCompatibility": [],
       "art": {
-        "object": "folding-rule"
-      }
+        "object": "sealed-envelope",
+        "motif": "check"
+      },
+      "aliases": [
+        "Tender Pack Checklist",
+        "licitaciones",
+        "pliegos",
+        "public procurement"
+      ]
     },
     {
       "id": "shipment-document-checklist",
@@ -3712,19 +3731,26 @@
     },
     {
       "id": "grant-application-checklist",
-      "name": "Grant Application Checklist",
-      "summary": "Organise an R&D funding application around the published call requirements.",
-      "iconObject": "flask with folder symbol",
+      "name": "Grant Application & Reporting",
+      "summary": "Prepare a selected grant application and, after an actual award, reconcile reporting milestones and eligible-spend evidence.",
+      "iconObject": "grant ledger with funding entries",
       "categoryIds": [
-        "research-development"
+        "research-development",
+        "finance-accounting"
       ],
       "status": "in-development",
       "package": null,
       "verifiedCompatibility": [],
       "art": {
-        "object": "flask",
-        "motif": "folder"
-      }
+        "object": "bound-ledger",
+        "motif": "coins"
+      },
+      "aliases": [
+        "Grant Application Checklist",
+        "subvenciones",
+        "justificación de subvenciones",
+        "grant reporting"
+      ]
     },
     {
       "id": "prototype-test-planner",
@@ -6529,6 +6555,117 @@
       "art": {
         "object": "house-blueprint"
       }
+    },
+    {
+      "id": "public-aid-finder",
+      "name": "Public Aid Finder",
+      "summary": "Shortlist public aid calls against an SME profile, with dated evidence for likely fit, no fit or unknown.",
+      "iconObject": "public bulletin with magnifier",
+      "categoryIds": [
+        "finance-accounting"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "parchment-scroll",
+        "motif": "search"
+      },
+      "aliases": [
+        "ayudas",
+        "ayudas públicas",
+        "public funding"
+      ]
+    },
+    {
+      "id": "collective-redundancy-file",
+      "name": "Collective Redundancy File (Spain / ERE)",
+      "summary": "Organise counsel-approved requirements, case evidence and consultation milestones for a Spain ERE review.",
+      "iconObject": "consultation sheet with people symbol",
+      "categoryIds": [
+        "legal",
+        "people-hr"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "clipboard",
+        "motif": "people"
+      },
+      "aliases": [
+        "ERE",
+        "despido colectivo",
+        "expediente de regulación de empleo"
+      ]
+    },
+    {
+      "id": "insolvency-case-preparation",
+      "name": "Insolvency Case Preparation (Spain)",
+      "summary": "Assemble and cross-check authorised insolvency records into a source-linked pack for a Spain specialist.",
+      "iconObject": "creditor ledger with unresolved entries",
+      "categoryIds": [
+        "law-firms",
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "open-ledger",
+        "motif": "warning"
+      },
+      "aliases": [
+        "concurso de acreedores",
+        "insolvencia",
+        "creditor records"
+      ]
+    },
+    {
+      "id": "due-diligence-review",
+      "name": "Due Diligence Review",
+      "summary": "Cross-check finance and contracts in one authorised transaction data room and log source-linked red flags and questions.",
+      "iconObject": "data-room folders with magnifier",
+      "categoryIds": [
+        "audit-firms",
+        "legal"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "document-folder",
+        "motif": "search"
+      },
+      "aliases": [
+        "due diligence",
+        "transaction review",
+        "revisión de diligencia debida"
+      ]
+    },
+    {
+      "id": "business-valuation-scenarios",
+      "name": "Business Valuation Scenarios",
+      "summary": "Reconcile historical accounts and explore DCF or comparable-multiple sensitivity using human-approved inputs.",
+      "iconObject": "valuation sensitivity chart",
+      "categoryIds": [
+        "finance-accounting",
+        "accounting-tax-advisory"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "art": {
+        "object": "ruled-spreadsheet",
+        "motif": "chart"
+      },
+      "aliases": [
+        "valoración de empresas",
+        "valoracion de empresas",
+        "DCF",
+        "enterprise value",
+        "equity value"
+      ]
     }
   ],
   "primaryCategoryIds": [
@@ -6537,5 +6674,28 @@
     "architecture-engineering",
     "inspection-companies",
     "notary-offices"
+  ],
+  "collections": [
+    {
+      "id": "funding-tenders",
+      "name": "Funding & Tenders",
+      "description": "Explore aid discovery, a selected grant file through reporting, and public tender readiness as separate processes. All three are concepts in development.",
+      "agentIds": [
+        "public-aid-finder",
+        "grant-application-checklist",
+        "tender-pack-checklist"
+      ]
+    },
+    {
+      "id": "transactions-special-situations",
+      "name": "Transactions & Special Situations",
+      "description": "Evidence review and business scenarios, plus Spain-specific case preparation for qualified specialists. These are concepts in development.",
+      "agentIds": [
+        "due-diligence-review",
+        "business-valuation-scenarios",
+        "collective-redundancy-file",
+        "insolvency-case-preparation"
+      ]
+    }
   ]
 }

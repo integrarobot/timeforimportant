@@ -156,7 +156,7 @@
     var empty = document.getElementById("search-empty");
     index.forEach(function (it) {
       it._name = norm(it.name);
-      it._summary = norm(it.summary);
+      it._summary = norm(it.summary + " " + (it.aliases || []).join(" "));
       it._cats = norm(it.categories.join(" ") + " " + it.groups.join(" "));
     });
 
