@@ -27,16 +27,20 @@ def cell(main, note=''):
     return main + ('<span class="panel-note">%s</span>' % e(note) if note else '')
 
 
+def badge(state, content):
+    return '<span class="panel-badge panel-badge--%s">%s</span>' % (e(state), content)
+
+
 def stage(agent, name):
     if not agent.get('package'):
-        return 'Not tested'
+        return badge('neutral', 'Not tested')
     record = agent.get('_validation', {}).get(name, {})
     status = record.get('status')
     if status == 'verified':
-        return cell('Verified', '%s · %s' % (record['scope'], record['date']))
+        return cell(badge('available', 'Verified'), '%s · %s' % (record['scope'], record['date']))
     if status == 'failed':
-        return 'Failed for recorded scope'
-    return 'Pending'
+        return badge('failed', 'Failed for recorded scope')
+    return badge('pending', 'Pending')
 
 
 def agent_row(ctx, agent, category):
@@ -49,17 +53,17 @@ def agent_row(ctx, agent, category):
     app_url = prototype.get('webUrl') or prototype.get('url')
     runtime = ctx.panel_data['runtimes'].get(aid)
     agent_url = '/agents/%s/' % aid
-    package_html = cell(link(package['_url'], 'Pilot ' + package['version']), 'Supervised package') if package else '<span class="panel-muted">In development</span>'
-    app_html = cell(link(app_url, 'Open ' + prototype['version']), 'Via Claude' if not prototype.get('webUrl') and public_artifact else 'Browser application') if app_url else '<span class="panel-muted">Not listed</span>'
-    artifact_html = link(artifact, 'Public artifact') if public_artifact else '<span class="panel-muted">Not listed</span>'
-    runtime_html = cell(link(runtime['url'], runtime['label']), runtime['description']) if runtime else ('<span class="panel-muted">Own AI host</span>' if package else '<span class="panel-muted">Not specified</span>')
+    package_html = cell(badge('available', link(package['_url'], 'Pilot ' + package['version'])), 'Supervised package') if package else badge('development', 'In development')
+    app_html = cell(badge('available', link(app_url, 'Open ' + prototype['version'])), 'Via Claude' if not prototype.get('webUrl') and public_artifact else 'Browser application') if app_url else badge('neutral', 'Not listed')
+    artifact_html = badge('available', link(artifact, 'Public artifact')) if public_artifact else badge('neutral', 'Not listed')
+    runtime_html = cell(badge('available', link(runtime['url'], runtime['label'])), runtime['description']) if runtime else badge('neutral', 'Own AI host' if package else 'Not specified')
     diagram = detail.get('_workflowDiagram')
-    workflow_html = cell(link(agent_url + '#workflow-map-title', 'View diagram'), 'Reviewed package' if package else 'Intended workflow') if diagram else '<span class="panel-muted">Listing only</span>'
+    workflow_html = cell(badge('available' if package else 'development', link(agent_url + '#workflow-map-title', 'View diagram')), 'Reviewed package' if package else 'Intended workflow') if diagram else badge('neutral', 'Listing only')
     search = ' '.join([agent['name'], agent['summary'], category['name']])
     return '''<tr data-panel-agent="{aid}" data-panel-search="{search}" data-package="{package}" data-application="{app}" data-runtime="{runtime}">
-<th scope="row">{name}</th><td class="panel-function">{function}</td><td>{pkg}</td><td>{application}</td><td>{artifact}</td><td>{harness}</td><td>{workflow}</td><td>{installation}</td><td>{use}</td></tr>'''.format(
+<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function">{function}</td><td>{pkg}</td><td>{application}</td><td>{artifact}</td><td>{harness}</td><td>{workflow}</td><td>{installation}</td><td>{use}</td></tr>'''.format(
         aid=e(aid), search=e(search), package='yes' if package else 'no', app='yes' if app_url else 'no', runtime='yes' if runtime else 'no',
-        name=link(agent_url, agent['name']), function=e(agent['summary']), pkg=package_html, application=app_html, artifact=artifact_html,
+        name=link(agent_url, agent['name']), row_status=badge('available' if package else 'development', 'Pilot available' if package else 'In development'), function=e(agent['summary']), pkg=package_html, application=app_html, artifact=artifact_html,
         harness=runtime_html, workflow=workflow_html, installation=stage(agent, 'installation'), use=stage(agent, 'use'))
 
 
@@ -99,6 +103,7 @@ def render_panel(ctx):
 <div class="panel-controls" data-panel-controls hidden><div><label for="panel-query">Find a topic or function</label><input id="panel-query" type="search" placeholder="Try valuation, payroll or evidence"></div>
 <div><label for="panel-filter">Show</label><select id="panel-filter"><option value="all">All workflows</option><option value="package">With a pilot package</option><option value="application">With an application</option><option value="runtime">With a dedicated runtime</option></select></div><button type="button" class="button button--outline" id="panel-reset">Reset</button></div>
 <p class="panel-results muted" data-panel-results role="status" aria-live="polite">{total} distinct workflows. Shared workflows appear under each relevant category.</p>
+<div class="panel-legend" role="group" aria-label="Status colours"><span class="panel-badge panel-badge--available">Available</span><span class="panel-badge panel-badge--development">In development</span><span class="panel-badge panel-badge--pending">Pending validation</span><span class="panel-badge panel-badge--neutral">Not listed / not tested</span><p>Green means the resource is available. Installation and use still need their own validation.</p></div>
 <details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. An application is its separate interface; the Claude artifact column links only to a recorded public artifact. A harness / runtime supplies the execution environment: “Own AI host” means no dedicated runtime is listed. “Not listed” means there is no public resource recorded here.</p><p>Pilot packages and applications are available for supervised evaluation. Installation and validated use are separate evidence stages. A concept’s function and diagram describe its intended behaviour. This panel is generated from the published catalogue on each website build.</p></details>
 <p class="small muted">Scroll each table sideways to compare all columns. The topic column stays visible.</p></header>
 <p data-panel-empty hidden>No workflows match these filters. Try another term or reset the panel.</p>

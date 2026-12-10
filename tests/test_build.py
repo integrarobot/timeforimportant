@@ -8,6 +8,7 @@ catalog or to dist/.
 import html.parser
 import json
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -109,11 +110,11 @@ class SiteBuild(unittest.TestCase):
         case = text.split('data-panel-agent="case-preparation"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('Local Node + SQLite', case)
         self.assertIn('claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji', case)
-        self.assertIn('<td>Pending</td><td>Pending</td>', case)
+        self.assertIn('PendingPending', re.sub('<[^>]+>', '', case))
         concept = text.split('data-panel-agent="evidence-request-tracker"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('In development', concept)
         self.assertNotIn('Pilot ', concept)
-        self.assertIn('<td>Not tested</td><td>Not tested</td>', concept)
+        self.assertIn('Not testedNot tested', re.sub('<[^>]+>', '', concept))
         hr = text.split('data-panel-agent="performance-reviews"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('/assets/apps/performance-reviews/index.html', hr)
         self.assertNotIn('claude.ai/artifact/', hr)
