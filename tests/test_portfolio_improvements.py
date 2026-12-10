@@ -6,6 +6,18 @@ import zipfile
 ROOT=Path(__file__).resolve().parents[1]
 
 class PortfolioImprovements(unittest.TestCase):
+    def test_every_downloadable_package_is_discoverable_in_the_public_marketplace_source(self):
+        catalogue=json.loads((ROOT/'content/catalog.json').read_text())['agents']
+        marketplace=json.loads((ROOT/'.claude-plugin/marketplace.json').read_text())['plugins']
+        by_name={p['name']:p for p in marketplace}
+        self.assertEqual(len(by_name),len(marketplace))
+        for a in catalogue:
+            if not a.get('package'):continue
+            manifest=json.loads((ROOT/'agents'/a['id']/'.claude-plugin/plugin.json').read_text())
+            self.assertIn(manifest['name'],by_name,a['id'])
+            self.assertEqual(by_name[manifest['name']]['source'],'./agents/'+a['id'])
+            self.assertEqual(by_name[manifest['name']]['version'],a['package']['version'])
+
     def test_mounted_feedback_templates_preserve_four_classes_and_unresolved_acceptance(self):
         expected={'factual error','missing evidence','preference','procedure change'}
         for a in json.loads((ROOT/'content/catalog.json').read_text())['agents']:

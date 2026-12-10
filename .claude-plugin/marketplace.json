@@ -136,6 +136,18 @@
       "source": "./agents/public-property-dossier",
       "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain public adverts and notarial aggregates while keeping verified individual-sale evidence separate.",
       "version": "0.5.2"
+    },
+    {
+      "name": "tfi-inbox-zero",
+      "source": "./agents/inbox-zero",
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare better replies and keep commitments, waiting items and opportunities in view.",
+      "version": "0.4.3"
+    },
+    {
+      "name": "tfi-taleb-decision-coach",
+      "source": "./agents/taleb-decision-coach",
+      "description": "Created by Time for Important — https://timeforimportant.com. Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
+      "version": "0.2.2"
     }
   ]
 }
