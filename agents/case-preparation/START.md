@@ -1,4 +1,4 @@
-# Case Preparation 0.2.0
+# Case Preparation 0.2.1 (application 0.2.0)
 Read AGENTS.md. Use **case-preparation-intake** to scope and inventory selected sources, then **case-preparation-document-review** to check requirements and prepare the handoff. Both use the same exported case bundle, never separate case ledgers.
 
 For the application, read application/README.md. The private runtime uses Node.js 24+ and authorised local storage. The browser demonstration uses fictional data and simulated identity. No connection is installed by loading these skills.

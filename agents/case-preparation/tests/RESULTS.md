@@ -29,3 +29,7 @@ A read-only synthetic model regression was prepared as a separate source fixture
 The skills have no live connection to the private application. Exchange is manual: one case bundle to the user's authorised model host, then unreviewed source-linked proposals back to the app. Actual named-host fresh-session C01–C09, model performance, real-company installation, national requirements, professional acceptance, full private security review and business benefit remain pending. No scheduler, OCR, automatic communications, valuation or bank submission is installed.
 
 Repository build/package/download checks are run on the assembled release separately. A file check is not an operational or customer validation. Public validation.json keeps installation and use pending.
+
+## 0.2.1 packaging correction
+
+An actual installed ChatGPT 0.2.0 run read the operations skill but could not access plugin-root references and correctly withheld exact CSV generation. The app-provided work pack supplies the same contract explicitly. Each skill now also contains its own method/contract references with skill-local links; application 0.2.0 is unchanged. Claude 0.2.0 located the method and produced conservative source-linked CSV/settings, but its first narrative and final explanatory text remained Spanish in this locale despite the English instruction. These are scoped host observations, not completed C01–C09 or a firm pilot.

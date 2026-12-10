@@ -4,7 +4,7 @@ import hashlib,importlib.util,json,shutil,sys,zipfile
 ROOT=Path(__file__).resolve().parents[1]
 AGENT=ROOT/'agents/case-preparation'
 APP=ROOT/'prototypes/case-preparation'
-VERSION='0.2.0'
+VERSION='0.2.1'
 def build():
     if json.loads((AGENT/'plugin.json').read_text())['version']!=VERSION:raise SystemExit('Review the current package version before rebuilding.')
     spec=importlib.util.spec_from_file_location('case_app_build',APP/'build.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);module.build()
