@@ -1,4 +1,4 @@
-# Case Preparation 0.2.2
+# Case Preparation0.5.0
 
 One common case for document intake and missing-document review. Country, property types, interests, purpose, source-backed requirements, originals, observations, decisions and open work travel together. English product UI; source documents retain their language. Configuration is not certification of local compliance.
 
@@ -97,3 +97,9 @@ Environment details are explicitly declared, not automatically detected. Model r
 
 
 The earlier Daily operations 0.2.x sections above describe the preserved process methods. For this 0.3.0 upgrade, the version and trust rules in Upgrade and rollback govern: original bytes and saved process rows survive, while earlier acceptance/process review is retained as history and reopened. Agent work packs now declare 0.3.0. No other standalone agent is revised by this release.
+
+
+## Native case evidence and guided setup0.5.0
+Open **Start & evidence** for the environment-specific route, selected task context, frozen comparison and destination receipt report. Work is entered once in **Progress & corrections** and linked to a trial when relevant. One original-containing case backup carries these records. Existing independent legacy records remain historical; no automatic import or trust promotion. Task packets are bounded extracts, not backups. No live model or downstream connector is installed. See the packaged references/adoption.md for full rules, migration and acceptance.
+
+Before private init/serve, `node preflight.mjs --data /absolute/authorised/private/path` performs a read-only Node/directory/workspace-presence check. It creates no folder or account and proves no installation. Node24+ and the documented private access controls are still required.

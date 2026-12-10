@@ -3396,8 +3396,8 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
-      "version": "0.3.0",
-      "summary": "Guided fictional-data demonstration with an evidence/impact decision queue, reviewed corrections, declared environment checks, manual work records and spreadsheet handoff. The same engine powers the private local runtime. Agent exchange remains manual."
+      "version": "0.5.0",
+      "summary": "Guided setup and one native case record with selected task context, frozen comparisons, linked work and reviewer-reported hashed handoff. The same engine powers the private local runtime. Agent exchange remains manual."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
@@ -3408,7 +3408,7 @@
         "Retain/read originals. The decision queue links each uncertainty to its source and affected observations.",
         "People resolve current versions and review or reject observations. Superseded evidence cannot keep a case ready.",
         "Record environment checks and correction outcomes. Administrative acceptance and daily-process output review remain separate decisions.",
-        "Export the handoff, safe CSV ledger and original-containing backup. Recover open work; imported decisions require fresh review."
+        "Prepare task context and a hashed handoff; record observed work and receipts in the same case backup. Recover open work; imports require fresh review."
       ],
       "note": "Node runtime access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
     }

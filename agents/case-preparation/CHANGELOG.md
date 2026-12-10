@@ -1,3 +1,6 @@
+##0.5.0 —2026-12-10
+Native case-linked setup/evidence replaces the separate adjunct in the normal route. Adds bounded task packets, frozen comparison plans linked to the existing work ledger, reviewer trial/receipt records with source invalidation, original-free reproduction drafts and read-only preflight. Existing originals/operations retained; upgrade/import trust reopens. Manual host/destination exchange remains. No other agent changed; no new authority, service or savings claim.
+
 ## 0.4.1 — 2026-12-10
 
 Align correction template2.0 with the four documented classes and separate owner acceptance from evidenced resolution. Bundle the template within every mounted skill. Legacy confirmed entries remain historical assertions. Domain engines, access and external actions unchanged.

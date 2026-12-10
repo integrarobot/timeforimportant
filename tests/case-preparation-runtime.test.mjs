@@ -1,4 +1,6 @@
 import test from 'node:test';
+import {createHash} from 'node:crypto';
+import * as C from '../prototypes/case-preparation/source/core.mjs';
 import assert from 'node:assert/strict';
 import {spawn,spawnSync} from 'node:child_process';
 import {mkdtemp,readFile,rm,stat} from 'node:fs/promises';
@@ -51,6 +53,11 @@ test('Private runtime: enforced identity, integrity, transaction conflicts, port
   assert.equal((await mutate({type:'reviewOperation',appId:process.appId,assetId:process.assetId,note:'Synthetic review; access remains open.'})).status,200);
   assert.equal((await outsider.send('/api/action',{baseRevision:w.revision,action:{caseId:c.id,...process}})).status,400);
   assert.equal((await admin.send('/source/operations.mjs')).status,200);
+  const t={type:'recordReceipt',marker:C.caseMarker(c),artifactHash:createHash('sha256').update(JSON.stringify(C.transferDescriptor(c))).digest('hex'),destination:'Synthetic runtime receiver',reference:'RECEIPT-001',note:'Inspected the synthetic payload; no live firm connection.'};
+  assert.equal((await mutate({...t,artifactHash:'0'.repeat(64)})).status,400);
+  assert.equal((await mutate(t,op)).status,400);
+  assert.equal((await mutate(t)).status,200);assert.equal(c.adoption.transfers.length,1);
+  assert.equal((await mutate(t)).data.duplicate,true);
   const backup=(await admin.send('/api/export?case='+c.id)).data;assert.equal(Buffer.from(backup.originals[0].base64,'base64').toString(),original.toString());
   const unauthorized=await outsider.send('/api/original?case='+c.id+'&document='+d.id);assert.equal(unauthorized.status,404);
   const base=w.revision,pair=await Promise.all([admin.send('/api/action',{baseRevision:base,action:{type:'addMember',caseId:c.id,member:'operator'}}),admin.send('/api/action',{baseRevision:base,action:{type:'addMember',caseId:c.id,member:'operator'}})]);assert.deepEqual(pair.map(x=>x.status).sort(),[200,409]);
