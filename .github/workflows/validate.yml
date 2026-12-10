@@ -24,8 +24,8 @@ jobs:
           cache: npm
       - name: Validate catalogue and packages
         run: python3 -m unittest discover -s tests -v
-      - name: Validate registration and private storage
-        run: node --test tests/*.test.mjs
+      - name: Validate runtime and property collectors
+        run: node --test tests/*.test.mjs agents/public-property-dossier/tests/*.test.mjs
       - name: Build website
         run: python3 tools/build.py
       - name: Install deployment CLI
