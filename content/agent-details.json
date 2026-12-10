@@ -1041,8 +1041,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/8mhFvmSBa295cjSRTZk1Co",
-      "version": "0.1.0",
-      "summary": "Turn confirmed requirements into a traceable request. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Turn confirmed requirements into a traceable request. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/missing-document-review/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/missing-document-review/missing-document-review-workflow.svg",
@@ -1085,8 +1086,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UFizmXmnq69qU4HdMaVfnK",
-      "version": "0.1.0",
-      "summary": "Arrive with the right evidence and the right questions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Arrive with the right evidence and the right questions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/inspection-preparation/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/inspection-preparation/inspection-preparation-workflow.svg",
@@ -2362,8 +2364,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/MnyjQTjWBK9WhaHkLf9piT",
-      "version": "0.1.0",
-      "summary": "See who fits the assignment, and what still needs checking. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "See who fits the assignment, and what still needs checking. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/valuation-assignment-coordinator/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-assignment-coordinator/valuation-assignment-coordinator-workflow.svg",
@@ -2406,8 +2409,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/QDN8pMQov2TxbG7aTtZWMw",
-      "version": "0.1.0",
-      "summary": "Keep comparable evidence useful without hiding its limits. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Keep comparable evidence useful without hiding its limits. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/comparable-evidence-pack/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/comparable-evidence-pack/comparable-evidence-pack-workflow.svg",
@@ -2450,8 +2454,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/LMwyrpAAbMtS7ZMpRkWCm6",
-      "version": "0.1.0",
-      "summary": "Make conflicting property details visible before they travel further. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Make conflicting property details visible before they travel further. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/property-record-cross-check/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/property-record-cross-check/property-record-cross-check-workflow.svg",
@@ -2496,8 +2501,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/9xB6iCFZJLRV6NArRZs1Ez",
-      "version": "0.1.0",
-      "summary": "Find internal mismatches before the professional review. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Find internal mismatches before the professional review. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/valuation-report-consistency/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-report-consistency/valuation-report-consistency-workflow.svg",
@@ -2540,8 +2546,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UUrgWNNMo4NqqRPk5d8X41",
-      "version": "0.1.0",
-      "summary": "See the next commitment, the blocker and its owner. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "See the next commitment, the blocker and its owner. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/valuation-delivery-tracker/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-delivery-tracker/valuation-delivery-tracker-workflow.svg",
@@ -2584,8 +2591,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/6e2d556ZBD5JmD1MpAG4mU",
-      "version": "0.1.0",
-      "summary": "Track the change without confusing it with acceptance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Track the change without confusing it with acceptance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/valuation-revision-log/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-revision-log/valuation-revision-log-workflow.svg",
@@ -2629,8 +2637,9 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/K26FrBquXi1KCeduC2pM8T",
-      "version": "0.1.0",
-      "summary": "Reconcile fees before administration issues an invoice. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "version": "0.1.1",
+      "summary": "Reconcile fees before administration issues an invoice. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "webUrl": "https://timeforimportant.com/assets/apps/valuation-billing-pack/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-billing-pack/valuation-billing-pack-workflow.svg",

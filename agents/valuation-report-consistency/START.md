@@ -1,4 +1,4 @@
-# Valuation Report Consistency 0.1.0
+# Valuation Report Consistency 0.1.1
 
 Supervised manual pilot package. Start with skills/valuation-report-consistency/SKILL.md and its references. Supply authorised source files and the current private checkpoint. Establish the missing setup facts in requirements.md before rule-dependent conclusions. No automatic connector, OCR or scheduler is installed.
 

@@ -17,3 +17,9 @@ Model evaluation: the full nine skills and process methods were supplied to the 
 Pending: per-host installed skill invocation, actual identity and permission boundaries, applicable C01–C09 end-to-end execution, original-document extraction coverage, model variability/repeats, reserved representative firm-specific acceptance cases, expert validation, complete-work baseline/pilot, transition and ongoing ownership. No live connector, scheduler or production automation is installed. No savings or full provider compatibility are asserted.
 
 Public examples and regression checks are development evidence. Private acceptance and installation templates remain pending. A package download or account upload does not advance those stages.
+
+## Independent application edition 0.1.1 — final checks
+
+The hosted application edition now uses an in-page replacement confirmation and exposes complete private checkpoint text before attempting a file download. All nine final Claude iframes passed synthetic checks, nonempty checkpoint text at revision 1, and cancellation of replacement without losing findings. Missing Document Review also passed replacement and restoration of the checkpoint text inside Claude, with open findings retained and prior review invalidated. Native download support is not assumed; copyable JSON and handoff text remain available. Full host installation remains pending.
+
+The 0.1.1 agent ZIPs keep their earlier standalone application 0.1.0 snapshot. These immutable package contents were not retroactively changed for the independently published app edition. The rule engine and snapshot schema are shared. The final wider mobile inspection was interrupted by a browser-control failure; no comprehensive mobile compatibility is claimed.

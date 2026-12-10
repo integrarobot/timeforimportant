@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-valuation-report-consistency",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
   "author": {
     "name": "Time for Important",

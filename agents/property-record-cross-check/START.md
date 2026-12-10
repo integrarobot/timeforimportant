@@ -1,4 +1,4 @@
-# Property Record Cross-Check 0.1.0
+# Property Record Cross-Check 0.1.1
 
 Supervised manual pilot package. Start with skills/property-record-cross-check/SKILL.md and its references. Supply authorised source files and the current private checkpoint. Establish the missing setup facts in requirements.md before rule-dependent conclusions. No automatic connector, OCR or scheduler is installed.
 

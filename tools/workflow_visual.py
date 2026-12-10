@@ -213,12 +213,42 @@ def concept_diagram(agent,details,font):
     return '\n'.join(s)+'\n',1800,height,desc
 
 
+def load_valuation_specs():
+    """Keep the nine procedural companion diagrams in the shared visual system."""
+    import json
+    from pathlib import Path
+    file=Path(__file__).resolve().parents[1]/'content/valuation-methods/methods.json'
+    if not file.exists():return
+    limits={
+        'missing-document-review':'Wrong case, unreadable record or unclear applicability stays pending.',
+        'inspection-preparation':'No scale, access or timezone: no confirmed visit or measurements.',
+        'valuation-assignment-coordinator':'Unknown conflict or stale availability blocks eligibility.',
+        'comparable-evidence-pack':'Keep different price types, currencies and area definitions separate.',
+        'property-record-cross-check':'Conflicting identifiers, areas or definitions need professional review.',
+        'valuation-report-consistency':'Mismatches and unread sections remain issues, never sign-off.',
+        'valuation-delivery-tracker':'A delivery label without its receipt and sign-off stays open.',
+        'valuation-revision-log':'A located edit without current validator acceptance stays open.',
+        'valuation-billing-pack':'Duplicate lines, missing acceptance or mixed currencies block billing.',
+    }
+    for m in json.loads(file.read_text()):
+        SPECS[m['id']]=dict(title=m['name'],subtitle='Supervised procedure · Source-linked findings · Professional decisions remain human',
+            stages=[
+                (m['graph'][0],'Recover private state. Confirm owner, case scope and current rules.','start','context','Scope and continuity'),
+                (m['graph'][1],'Read authorised records. Retain versions, dates, locators and coverage.','documents','input','Supplied evidence'),
+                (m['graph'][2],'Apply this process method. Separate findings, uncertainty and pending work.','analysis','process','Administrative preparation'),
+                ('Human review recorded?',m['owner']+' checks findings. Record the actual decision and its source.','decision','human','Human authority'),
+                ('Prepare the handoff','Show findings and open work. No sending, appointment, signing or billing.','output','output','Reviewable result')],
+            exceptions=[('Unresolved process evidence',limits[m['id']]),('No / unclear → ask the owner','Retain the finding. Do not invent a decision or silently close work.'),('Missing state or access','Stop dependent changes. Recover a safe checkpoint or state the limit.')],
+            continuity=[('Save → read back','Keep private state, source versions, decisions and open work. Export if no store exists.'),('New execution → recover','Recover unresolved work without relying on the old chat. Replayed input stays one case.'),('Changed source → review again','Invalidate affected review. Corrections need owner decision, regression and rollback.')])
+
+
 def write_reviewed(root):
     """Regenerate the public artwork, retaining the complete original description."""
     import json
     import xml.etree.ElementTree as ET
     from pathlib import Path
     root=Path(root)
+    load_valuation_specs()
     details=json.loads((root/'content/agent-details.json').read_text())
     font=(root/'src/assets/fonts/Average-Regular.woff').read_bytes()
     for agent_id in SPECS:

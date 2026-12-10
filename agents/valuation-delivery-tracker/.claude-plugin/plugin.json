@@ -1,6 +1,6 @@
 {
   "name": "tfi-valuation-delivery-tracker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
   "author": {
     "name": "Time for Important",
@@ -8,5 +8,6 @@
   },
   "homepage": "https://timeforimportant.com/agents/valuation-delivery-tracker/",
   "repository": "https://github.com/integrarobot/timeforimportant",
-  "license": "MIT AND CC-BY-4.0"
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./assets/icon.png"
 }

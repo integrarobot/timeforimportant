@@ -10,7 +10,8 @@ SOURCE=ROOT/'prototypes/valuation-workbench/source'
 PROCEDURE='https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit?usp=drivesdk'
 CHECKLIST='https://docs.google.com/document/d/1eftAk34qjTkBEJeZ4OrAY6yVs4M3Iiv172tRvbelsW8/edit'
 DATE='2026-12-09'
-VERSION='0.1.0'
+VERSION='0.1.1'
+APP_VERSION='0.1.1'
 
 def write(path,text):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -19,21 +20,10 @@ def write(path,text):
 def dump(path,obj):write(path,json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
 
 def diagram(m):
-    e=html.escape
-    colors=['#dce7ef','#d8eae5','#e7e0ef','#eee2c9','#f0d9ca','#e5e6e1']
-    cards=[(m['graph'][0],'Confirm owner, source scope, version and applicable rules.'),(m['graph'][1],m['outcome']),(m['graph'][2],'Keep sources and unresolved findings visible. No hidden defaults.'),(m['graph'][3],'Record the actual decision and its provenance. No external action.'),('Missing, conflicting or stale evidence','Stop the dependent conclusion. Ask the owner; retain originals and open work.'),('Save, read back and resume','Export a private checkpoint. A changed source invalidates review; replay creates no duplicate task.')]
-    out=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc"><title id="title">'+e(m['name'])+' workflow</title><desc id="desc">Supervised sequence with exception and continuity routes. '+e(m['boundary'])+'</desc><defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8" fill="#77766d"/></marker></defs><rect width="1600" height="700" fill="#f3f1ec"/><g font-family="Georgia,serif" fill="#191914"><text x="45" y="55" font-size="36">'+e(m['name'])+'</text><text x="45" y="91" font-size="20">Manual supervised mode · Source-linked findings · Human authority</text>']
-    positions=[(45,150,340,220),(435,150,340,220),(825,150,340,220),(1215,150,340,220),(435,455,530,155),(1035,455,520,155)]
-    for i,((title,body),(x,y,w,h))in enumerate(zip(cards,positions)):
-        out.append(f'<g data-workflow-node="{e(title)}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{colors[i]}" stroke="#b6b9ad"/>')
-        yy=y+36
-        for line in textwrap.wrap(title,width=int((w-40)/13),break_long_words=False):out.append(f'<text x="{x+20}" y="{yy}" font-size="24">{e(line)}</text>');yy+=29
-        yy+=12
-        for line in textwrap.wrap(body,width=int((w-40)/10.5),break_long_words=False):out.append(f'<text x="{x+20}" y="{yy}" font-size="20">{e(line)}</text>');yy+=25
-        out.append('</g>')
-    for points,dashed in [('385,260 435,260',False),('775,260 825,260',False),('1165,260 1215,260',False),('605,370 605,455',True),('435,535 410,535 410,260 435,260',True),('1385,370 1385,455',False),('1295,610 1295,637 215,637 215,370',True)]:out.append(f'<polyline points="{points}" fill="none" stroke="#77766d" stroke-width="2" marker-end="url(#arrow)"'+(' stroke-dasharray="8 6"'if dashed else '')+'/>')
-    out.append('<text x="45" y="681" font-size="17">time for important ... · Javier Martín · CC BY 4.0 · Dashed routes: exceptions and a later authorised execution.</text></g></svg>\n')
-    return ''.join(out)
+    from workflow_visual import load_valuation_specs, reviewed_diagram
+    load_valuation_specs()
+    description=m['outcome']+' '+m['boundary']+' '+' '.join(m['method'])+' Missing evidence stops dependent conclusions; private save and recovery retain unresolved work.'
+    return reviewed_diagram(m['id'],(ROOT/'src/assets/fonts/Average-Regular.woff').read_bytes(),description)
 
 CONTROLS='''# Runtime controls — manual supervised mode
 
@@ -135,7 +125,7 @@ def build():
             shutil.copyfile(ROOT/'src/assets/brand/time-for-important.svg',dest/'icon.svg');shutil.copyfile(ROOT/'src/assets/brand/time-for-important.png',dest/'icon.png')
         long=m['outcome']+' '+m['boundary']+' A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.'
         plugin={'$schema':'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json','name':'tfi-'+aid,'version':VERSION,'description':m['outcome'],'author':{'name':'Time for Important','url':'https://timeforimportant.com'},'homepage':'https://timeforimportant.com/agents/'+aid+'/','repository':'https://github.com/integrarobot/timeforimportant','license':'MIT AND CC-BY-4.0','extensions':{'com.openai':{'interface':{'displayName':m['name'],'shortDescription':'Review valuation case work','longDescription':long,'developerName':'Time for Important','category':'Business & Operations','capabilities':[],'defaultPrompt':'Use this procedure on my supplied records and show sources, uncertainties and the next human action.','logo':'./assets/icon.png','composerIcon':'./assets/icon.png','brandColor':'#191914','websiteURL':'https://timeforimportant.com/agents/'+aid+'/'}}}}
-        dump(p/'plugin.json',plugin);dump(p/'.claude-plugin/plugin.json',{k:v for k,v in plugin.items()if k not in('$schema','extensions')})
+        dump(p/'plugin.json',plugin);dump(p/'.claude-plugin/plugin.json',{**{k:v for k,v in plugin.items()if k not in('$schema','extensions')},'icon':'./assets/icon.png'})
         write(s/'agents/openai.yaml','interface:\n  display_name: '+json.dumps(m['name'])+'\n  short_description: "Review valuation case work"\n  default_prompt: "Apply this procedure to my authorised records and show sources, uncertainty and next actions."\n  icon_small: ./assets/icon.png\n  icon_large: ./assets/icon.png\n  brand_color: "#191914"\npolicy:\n  allow_implicit_invocation: true\n')
         write(s/'SKILL.md',skill(m));write(s/'references/method.md','# '+m['name']+' — method 0.1.0\n\n'+'\n\n'.join(str(i+1)+'. '+t for i,t in enumerate(m['method']))+'\n\nCritical failure: '+m['critical']+'\n\nAll conclusions remain within the reviewed source coverage.\n')
         shutil.copyfile(p/'application/input-contract.json',s/'references/input-contract.json')
@@ -167,13 +157,19 @@ def build():
         validation={'standard_version':'1.0','package_version':VERSION,'package':{'status':'pending','date':None,'evidence':[]},'installation':{'status':'pending','evidence':[],'scope':None,'date':None,'reviewer':None},'use':{'status':'pending','evidence':[],'scope':None,'date':None,'reviewer':None},'limits':'Manual supervised procedure and structured-input application. No connectors, scheduler, full document reading, business pilot or measured saving is established.'}
         existing=p/'validation.json'
         if existing.exists():validation=json.loads(existing.read_text())
+        validation['package_version']=VERSION
         dump(existing,validation)
         entry=next(a for a in catalog['agents']if a['id']==aid)
         entry['verifiedCompatibility']=[]
         details[aid]={'cadence':'On request · manual supervised batch','workflow':m['method'],'inputs':[t['label']for t in m['tables']]+['Confirmed case scope, current rule versions and latest private checkpoint'],'outputs':[m['outcome'],'Source-linked exceptions, human decisions and private checkpoint'],'connections':['No live connector, mailbox or scheduler is bundled.','The companion app checks entered/imported structured records; the agent uses actual authorised host file tools.'],'review':[m['boundary']],'interactivePrototype':{'url':'https://timeforimportant.com/assets/apps/'+aid+'/index.html','version':VERSION,'summary':m['subtitle']+' Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.'},'workflowDiagram':{'src':'/assets/packages/'+aid+'/'+aid+'-workflow.svg','alt':m['name']+': '+'. '.join(m['graph'])+'. Exceptions return to the owner; checkpoint recovery retains open work.','summary':m['outcome'],'textSteps':m['graph']+['Missing or conflicting evidence blocks the dependent conclusion.','Changed sources invalidate review; a fresh execution recovers unresolved work.','No automatic sending, appointment, signing, billing or scheduling.'],'note':'A reviewed package is distribution evidence. Installation and validated business use remain separate.'}}
         receipts.append({'id':aid,'name':m['name'],'application':'https://timeforimportant.com/assets/apps/'+aid+'/index.html','claudeArtifact':'pending','claudePlugin':'pending','chatgptPlugin':'pending','installation':'pending','use':'pending'})
-    for aid,url in artifacts.items():
-        if aid in details and aid in {m['id'] for m in MODELS}:details[aid]['interactivePrototype']['url']=url
+    for m in MODELS:
+        aid=m['id'];details[aid]['interactivePrototype']['version']=APP_VERSION
+        details[aid]['interactivePrototype']['webUrl']='https://timeforimportant.com/assets/apps/'+aid+'/index.html'
+        if aid in artifacts:details[aid]['interactivePrototype']['url']=artifacts[aid]
+        write(ROOT/'agents'/aid/'fonts/Average-OFL.txt',(ROOT/'src/assets/fonts/Average-OFL.txt').read_text())
+        start=ROOT/'agents'/aid/'START.md';write(start,start.read_text().replace(m['name']+' 0.1.0',m['name']+' '+VERSION))
+        changelog=ROOT/'agents'/aid/'CHANGELOG.md';write(changelog,changelog.read_text().replace('# Changes\n','# Changes\n\n## 0.1.1 — 2026-12-09\nApply the current shared semantic workflow graphic, include its Average font licence and declare the Claude listing icon. The method and application remain unchanged. Version 0.1.0 archives stay immutable.\n',1))
     dump(ROOT/'content/agent-details.json',details)
     # Catalogue status is promoted only by the explicit release phase after checks.
     dump(ROOT/'content/catalog.json',catalog)
@@ -187,7 +183,7 @@ def package(catalog):
         aid=m['id'];p=ROOT/'agents'/aid
         write(p/'tests/RESULTS.md',results.read_text()+f'\nSpecific process: {m["name"]}. Critical scenario: {m["critical"]}\n')
         record=json.loads((p/'validation.json').read_text());record['package']={'status':'reviewed','date':DATE,'evidence':['tests/RESULTS.md']};dump(p/'validation.json',record)
-        filename=m['name'].replace(' ','-')+'-0.1.0-time-for-important.zip';zpath=ROOT/'content/packages'/aid/filename;zpath.parent.mkdir(parents=True,exist_ok=True)
+        filename=m['name'].replace(' ','-')+'-'+VERSION+'-time-for-important.zip';zpath=ROOT/'content/packages'/aid/filename;zpath.parent.mkdir(parents=True,exist_ok=True)
         files=sorted(f for f in p.rglob('*')if f.is_file()and'__pycache__'not in f.parts)
         buffer=io.BytesIO()
         with zipfile.ZipFile(buffer,'w',zipfile.ZIP_DEFLATED)as z:
@@ -200,8 +196,29 @@ def package(catalog):
         entry=next(a for a in catalog['agents']if a['id']==aid);entry['status']='available';entry['package']={'file':'packages/'+aid+'/'+filename,'version':VERSION,'startFile':'START.md','includedFiles':names,'requiredTools':['Authorised source files and current client/firm rules','A skills-capable host with actual file-reading tools; compatibility must be tested','Private checkpoint export or authorised storage; browser for the separate structured-input application'],'launchInstruction':f'Read START.md and use the {aid} skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.','standardVersion':'1.0','assuranceFile':'validation.json'}
     dump(ROOT/'content/catalog.json',catalog)
 
+def build_apps_only():
+    """Publish the independent app edition without changing immutable agent releases."""
+    core=re.sub(r'^export ', '',(SOURCE/'core.mjs').read_text(),flags=re.M)
+    exports='VERSION,LIMITS,number,cents,extendedCents,day,instant,fingerprint,newState,validateData,analyse,run,review,restore,handoff'
+    icon=base64.b64encode((ROOT/'src/assets/brand/time-for-important.svg').read_bytes()).decode()
+    details=json.loads((ROOT/'content/agent-details.json').read_text())
+    for m in MODELS:
+        script='const MODEL='+json.dumps(m,ensure_ascii=False)+';const Core=(()=>{'+core+'\nreturn {'+exports+'};})();\n'+(SOURCE/'ui.js').read_text()
+        app=(SOURCE/'shell.html').read_text().replace('<title>Valuation workspace — Time for Important</title>','<title>'+html.escape(m['name'])+' application — Time for Important</title><meta name="description" content="'+html.escape(m['outcome'],quote=True)+'">').replace('__ICON__',icon).replace('__STYLE__',(SOURCE/'style.css').read_text()).replace('__SCRIPT__',script)
+        for path in[ROOT/'src/assets/apps'/m['id']/'index.html',ROOT/'prototypes'/m['id']/'claude-artifact.html']:write(path,app)
+        details[m['id']]['interactivePrototype']['version']=APP_VERSION
+    dump(ROOT/'content/agent-details.json',details)
+    print('Built nine independent applications',APP_VERSION,'without changing agent package files.')
+
+
 if __name__=='__main__':
     import sys
+    if '--apps-only' in sys.argv:
+        build_apps_only()
+        sys.exit(0)
+    released=[ROOT/'content/packages'/m['id']/(m['name'].replace(' ','-')+'-'+VERSION+'-time-for-important.zip') for m in MODELS]
+    if any(p.exists() for p in released):
+        raise SystemExit('Agent version '+VERSION+' is already released. Use --apps-only for the independent app edition, or increase VERSION and review the release date before building a new agent release. Existing ZIPs and their source snapshots are preserved.')
     catalog,receipts=build()
     if '--release'in sys.argv:package(catalog)
     print('Built',len(receipts),'agents and applications; release =', '--release'in sys.argv)
