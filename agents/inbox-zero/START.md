@@ -33,3 +33,7 @@ Before claiming installation verification, execute applicable C01-C09 tests in v
 Read runtime-controls.md and identify actual enforcement of operations, time/volume limits and budget. If controls are unavailable, keep the affected work supervised. Stop instructions must cover future triggers and active work.
 
 Before the pilot, agree comparable workload strata, a target and quality limits. Use measurement.md, templates/pilot-log.csv and scripts/measure.py. Record proposed corrections in templates/feedback.json, confirm preference changes and test versioned procedure changes before adopting them. Keep completed records private. validation.json records the public release evidence and starts with installation and use pending.
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

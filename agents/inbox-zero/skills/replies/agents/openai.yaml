@@ -1,0 +1,7 @@
+interface:
+  display_name: "Inbox Zero \u00b7 Time for Important"
+  short_description: "Prepare the supervised workflow"
+  icon_small: ./assets/activity.png
+  icon_large: ./assets/activity.png
+policy:
+  allow_implicit_invocation: true

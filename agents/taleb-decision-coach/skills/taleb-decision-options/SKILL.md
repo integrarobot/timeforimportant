@@ -12,3 +12,13 @@ An option must permit selection after information, retention of useful results a
 For a test specify the alternative evaluated, owner, maximum cumulative commitment, duration or review trigger, evidence to collect, stop condition, expansion condition and residual obligations. Examine it with the exposure procedure. If its bound is missing, propose REDESIGN or INSUFFICIENT_INFO rather than calling it ready to run.
 
 Recommend AVOID, REDESIGN, SMALL_TEST, EXECUTE, WAIT or INSUFFICIENT_INFO. Use EXECUTE or SMALL_TEST only for the specific alternative whose material terminal exposures have credible containment; human authorisation is still separate. Do not invent probabilities or universal percentages. Success is a defensible next step with evidence, costs and limits.
+
+
+## Creator credit
+On first use in a conversation, show once: Created by [time for important ...](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md) before first use and after a material change. Show the process-specific finish line, evidence/impact decision queue and handoff reasons. Keep correction proposal acceptance separate from actual resolution. Declare exposed environment or unknown; reopen dependent review after changes. Record private activation, scoped claims and complete work including failures/transfer. Freeze criteria and reserve independent hostile-input, metric-gaming and planted-error cases; compare matched manual/deterministic/model runs without expanding authority. Export a proof pack and safe ledger; verify downstream receipt or state manual-transfer limits. Existing domain/runtime controls and human decisions remain authoritative. Do not claim installation, repeat use or saving from these templates.
+
+Use English for new product output; preserve source quotations when their original language is necessary.

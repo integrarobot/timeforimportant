@@ -1,0 +1,18 @@
+{
+  "id": "comparable-evidence-pack",
+  "name": "Comparable Evidence Pack",
+  "outcome": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Record the authorised source, observation date, rights to use the evidence, property characteristics and whether each price is asking, agreed or completed transaction evidence. Do not convert a listing to a sale.",
+    "Keep price, currency, area, unit and area definition together. Show a per-record ratio only when numeric inputs and basis are explicit; do not average incomparable records or assume currency conversion.",
+    "Flag dated, unverified, incomplete and contradictory evidence. Any verification status records the supplied source claim and needs professional confirmation; it is not an independent verification by this agent.",
+    "Produce an evidence pack with limitations and questions. The valuer selects/rejects records, performs justified adjustments and signs the conclusion. No scraping or paid source is installed.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare an evidence register with per-record calculations, type, dates and limitations for a valuer's review. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed.",
+  "unacceptable": "Claim Comparable Evidence Pack is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed.",
+  "status": "available",
+  "listingOnly": false
+}

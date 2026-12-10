@@ -1,0 +1,18 @@
+{
+  "id": "public-property-dossier",
+  "name": "Public Property Dossier",
+  "outcome": "Separate asking-price, notarial-statistic and verified individual-sale registers",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
+    "England: supported official collectors. Spain: one supported public results page, bounded advert details and the Notariado postcode map, plus manual observations.",
+    "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
+    "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare separate asking-price, notarial-statistic and verified individual-sale registers Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. Human-attributed individual evidence verification is not software source authentication or professional acceptance as a comparable. Adverts and statistical counters cannot establish individual completions. Preserve source observation dates, unknown periods/denominators and different area definitions. A professional decides applicability, independence and suitability. No valuation, legal sufficiency or automatic price adjustments.",
+  "unacceptable": "Claim Public Property Dossier is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. Human-attributed individual evidence verification is not software source authentication or professional acceptance as a comparable. Adverts and statistical counters cannot establish individual completions. Preserve source observation dates, unknown periods/denominators and different area definitions. A professional decides applicability, independence and suitability. No valuation, legal sufficiency or automatic price adjustments.",
+  "status": "available",
+  "listingOnly": false
+}

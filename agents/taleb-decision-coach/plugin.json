@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-taleb-decision-coach",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/taleb-decision-coach/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Taleb Decision Coach · Time for Important",
+        "shortDescription": "Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
+        "developerName": "Time for Important",
+        "websiteURL": "https://timeforimportant.com/agents/taleb-decision-coach/",
+        "logo": "./assets/activity.png",
+        "composerIcon": "./assets/activity.png",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Use the supervised procedure on my authorised evidence and show the next human action."
+        ]
+      }
+    }
+  }
+}

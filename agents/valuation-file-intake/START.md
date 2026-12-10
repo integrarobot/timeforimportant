@@ -20,3 +20,7 @@ A request is JSON with `action` and `input`. Actions: `init` (new path only), `c
 See `examples/requests.json`, `requirements.md`, `checklist.csv`, `operating-instructions.md`, `runtime-controls.md`, `validation/continuity-test.md` and `Valuation-File-Intake-workflow.svg`. No automatic email, original-file archive, shared database, background process, scheduler or property-value calculation is installed.
 
 Created by [time for important ...](https://timeforimportant.com).
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

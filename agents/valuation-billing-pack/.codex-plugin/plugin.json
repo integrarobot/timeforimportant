@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Valuation Billing Pack \u00b7 Time for Important",
+    "displayName": "Valuation Billing Pack · Time for Important",
     "shortDescription": "Review valuation case work",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references. No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references. No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/valuation-billing-pack/"
   },
   "name": "tfi-valuation-billing-pack",
-  "version": "0.1.5",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

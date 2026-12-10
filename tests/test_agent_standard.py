@@ -10,7 +10,9 @@ import agent_standard as S
 
 class StandardTests(unittest.TestCase):
     def setUp(self):
-        self.record=json.loads((ROOT/'agents/inbox-zero/validation.json').read_text())
+        self.record=json.loads((ROOT/'standards/agent-v1/validation.example.json').read_text())
+        self.record['package_version']='0.3.0'
+        self.record['package'].update(status='reviewed',date='2026-12-09',evidence=['tests/RESULTS.md'])
         self.agent={'id':'future-agent','package':{'version':'0.3.0','standardVersion':'1.0','assuranceFile':'validation.json'}}
     def check(self,record=None,missing=None):
         with io.BytesIO() as data:

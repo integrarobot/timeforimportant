@@ -1,0 +1,18 @@
+{
+  "id": "valuation-report-consistency",
+  "name": "Valuation Report Consistency",
+  "outcome": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Freeze the supplied report version and the reviewed page range, annex inventory, definitions and currency rounding rule. Record unread sections; do not call a partial extraction a full review.",
+    "Compare repeated identifiers, dates and figures only within the same unit and basis. List all occurrences, including conflicting values, with pages. Do not decide which is correct.",
+    "Recalculate supplied arithmetic under the explicit rounding rule, and cross-check stated annex references against the supplied inventory. Keep calculation mismatches separate from unsupported assumptions and valuation judgment.",
+    "Prepare issues with severity, observed/expected values and source. A report reviewer checks the originals and approves corrections. A clean deterministic check never becomes professional sign-off.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. An internal consistency check is not a valuation review, standards certification, sign-off or approval to deliver.",
+  "unacceptable": "Claim Valuation Report Consistency is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. An internal consistency check is not a valuation review, standards certification, sign-off or approval to deliver.",
+  "status": "available",
+  "listingOnly": false
+}

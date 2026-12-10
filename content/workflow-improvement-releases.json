@@ -1,0 +1,170 @@
+[
+  {
+    "id": "taleb-decision-coach",
+    "version": "0.2.0",
+    "previous": "0.1.1",
+    "members": 72,
+    "sha256": "fc3478d28b031c0081fb715fd327efa78b1bee89ec17384c2691dfeca94948a6"
+  },
+  {
+    "id": "performance-reviews",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 66,
+    "sha256": "513a80b4cd0ad215cf369aa5248a8d06286f3b2c8d0b2ef8ab8208c8eed1cb09"
+  },
+  {
+    "id": "variable-pay-goals",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "f5ff12fb84f866547033f4b4e2928ee208f6ba5d8954a152e4887bbf074d11ff"
+  },
+  {
+    "id": "onboarding-checklist",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "5b2289db24553c79cdce35cf5a466be56adbe902aa3d8c88398b24b36348d892"
+  },
+  {
+    "id": "case-preparation",
+    "version": "0.4.0",
+    "previous": "0.3.0",
+    "members": 90,
+    "sha256": "3ba0921f83adad026e086304588627f968430dffded6774f9b7d0a9fcd9dbf4e"
+  },
+  {
+    "id": "valuation-file-intake",
+    "version": "0.2.0",
+    "previous": "0.1.3",
+    "members": 51,
+    "sha256": "55d32fbb8500f57ca438bc7accb476e7ccc48e68e721850f3388b1e29717d64d"
+  },
+  {
+    "id": "missing-document-review",
+    "version": "0.2.0",
+    "previous": "0.1.7",
+    "members": 61,
+    "sha256": "3749c63c2a9225ac51d9b3dfb1e32d31fa00576777261bfaf113eb8a09e8dd7d"
+  },
+  {
+    "id": "inspection-preparation",
+    "version": "0.2.0",
+    "previous": "0.1.6",
+    "members": 60,
+    "sha256": "bab0cd1654ad57c7a09760b66ae1c732503444ec08d6567ca27dfc126e2e56e9"
+  },
+  {
+    "id": "inbox-zero",
+    "version": "0.4.0",
+    "previous": "0.3.0",
+    "members": 83,
+    "sha256": "f2d0292b179b77d9411edbb3779c2996b8dfa0f5a2c42a37a149522cc15e0b40"
+  },
+  {
+    "id": "leave-coverage-planner",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "a26ba7d6c973d7fe2d094992b913fd98780a45bdbcf67c4748a7e56b9696fa4f"
+  },
+  {
+    "id": "training-needs-brief",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "97be89d1a3c4dcf28d490383db498bc3ff2a8e20e921dc7efbafd5457f41dbcb"
+  },
+  {
+    "id": "recruitment-coordination",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "b0177e15ae71316bca7ca1945052db3efd1b4787570ab344a1ec930fba616174"
+  },
+  {
+    "id": "offboarding-checklist",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "ca51abbcf82670545a32c11fc58fb7d6310e268992d13e22b28eee948a524ba9"
+  },
+  {
+    "id": "hr-policy-navigator",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "bd3d46984e7a09f388ce981d0b5998df4199f7a5b19d1a9b404153b2965fbcfd"
+  },
+  {
+    "id": "people-records-check",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "157daa6f396d6c68663497cd1eda5fa2eafb00216b5f0dce2a4a5a7afe9e9c08"
+  },
+  {
+    "id": "payroll-change-pack",
+    "version": "0.3.0",
+    "previous": "0.2.3",
+    "members": 63,
+    "sha256": "be337a4bcf0bfdb316b0334b9b69d317772b335b2189aabbcedd93c6dad58db6"
+  },
+  {
+    "id": "valuation-assignment-coordinator",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "940594b9a59861f60044335d52c0ad7f05d033e16de2382944e41fb4e9ad6d68"
+  },
+  {
+    "id": "comparable-evidence-pack",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "ec20b1cda19656cfab67a16df2e850f838b45b0d0c7e6242f26259a6a95a61fe"
+  },
+  {
+    "id": "property-record-cross-check",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "d4dadf8b93b7e4b2bd001c071c6dc6e65e09c82830b192f5ac1c3f3606266bf0"
+  },
+  {
+    "id": "valuation-report-consistency",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "c28b443c4847df9c719b7fd15a1b9e344d4bde52f282bd5c55227ac960899ee0"
+  },
+  {
+    "id": "valuation-delivery-tracker",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "fc92a57e59581b9b780a3ad29cae5ba4915d5d11e6e6d514a98a721dc050a029"
+  },
+  {
+    "id": "valuation-revision-log",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "c81c256807bf3891b638f9d97d45c5ec4efaa5657fc63bf897b5b67e76aaf18c"
+  },
+  {
+    "id": "valuation-billing-pack",
+    "version": "0.2.0",
+    "previous": "0.1.5",
+    "members": 60,
+    "sha256": "a68ac4e44dd3bef21012bc8ad20b73d7f1f2e6011505f39700631ab3a641a176"
+  },
+  {
+    "id": "public-property-dossier",
+    "version": "0.5.0",
+    "previous": "0.4.0",
+    "members": 74,
+    "sha256": "6b6d88e8312e1cb0b8f338c0c13a1996fc32911a23970db1904887d3563fab6c"
+  }
+]

@@ -1,3 +1,7 @@
+# 0.4.0 —10 December2026
+
+Workflow record1.0: all fourteen improvement obligations, scoped first-use/example pack, local skill references, personal evidence/impact/correction/environment/work/evaluation/proof records. Existing domain engine/permissions and assurance states preserved.
+
 # Inbox 0 changes
 ## 0.3.0 - 9 December 2026
 - Adopt agent delivery standard 1.0 with independent package, installation and use evidence.

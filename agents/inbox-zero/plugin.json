@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-inbox-zero",
+  "version": "0.4.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Prepare better replies and keep commitments, waiting items and opportunities in view.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/inbox-zero/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Inbox Zero · Time for Important",
+        "shortDescription": "Prepare better replies and keep commitments, waiting items and opportunities in view.",
+        "developerName": "Time for Important",
+        "websiteURL": "https://timeforimportant.com/agents/inbox-zero/",
+        "logo": "./assets/activity.png",
+        "composerIcon": "./assets/activity.png",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Use the supervised procedure on my authorised evidence and show the next human action."
+        ]
+      }
+    }
+  }
+}

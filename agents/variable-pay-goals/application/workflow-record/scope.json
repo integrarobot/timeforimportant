@@ -1,0 +1,18 @@
+{
+  "id": "variable-pay-goals",
+  "name": "Variable Pay Goals",
+  "outcome": "Documented incentive goals and exact linear payout scenarios for human approval.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm period, eligible population, goal definitions, measurement sources, weights, formula, currency, rounding, caps, exceptions and approval authority. Do not infer rules from past payments.",
+    "Draft measurable goals with a controllable measure, owner, baseline, target and evidence source. Test incentives for gaming and conflicting goals with the owner. Never score or rank people or infer protected traits.",
+    "Calculate only the explicitly supplied linear-capped-v1 scenario: weighted attainment; clamp between minimum and maximum, multiply by target award, round half up once to two currency decimals. Minimum/target/maximum are attainment bounds, not guaranteed awards. Other formulas, eligibility, proration and taxes remain out of scope.",
+    "Keep unapproved definitions, missing evidence and hypothetical scenarios separate from decisions. The compensation owner approves goals and the applicable plan; payroll independently confirms any payable amount. Record source versions and save a private checkpoint.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare documented incentive goals and exact linear payout scenarios for human approval. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. Illustrative scenarios only. No entitlement, payroll instruction, employee ranking or pay decision; non-linear schemes require separate implementation.",
+  "unacceptable": "Claim Variable Pay Goals is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. Illustrative scenarios only. No entitlement, payroll instruction, employee ranking or pay decision; non-linear schemes require separate implementation.",
+  "status": "available",
+  "listingOnly": false
+}

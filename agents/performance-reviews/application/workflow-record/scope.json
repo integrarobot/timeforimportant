@@ -1,0 +1,18 @@
+{
+  "id": "performance-reviews",
+  "name": "Performance Reviews",
+  "outcome": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm unique employee, review period, role changes, source cutoff and dated criteria. Preserve previous assessments in their original cycle; recover open actions separately.",
+    "Read authorised evidence across the whole period. Attribute employee and manager accounts separately from observations and metrics; retain disputes, missing coverage and organisational context. Do not infer traits or score the person.",
+    "Prepare an evidence matrix, coverage gaps, neutral questions and conversation guide. The manager checks originals, corrects factual errors and supplies every assessment; hear the employee account without treating acknowledgment as agreement.",
+    "Record development proposals separately from explicit agreements, employer support, owner, due date and outcome evidence. Keep disagreement visible. No pay, promotion, dismissal or disciplinary recommendation. Save/read back a private revision; source changes require fresh review.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a sourced annual evidence brief, conversation guide and explicitly agreed development actions. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The manager makes every assessment. No ratings, ranking, pay, promotion or disciplinary decision is produced.",
+  "unacceptable": "Claim Performance Reviews is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The manager makes every assessment. No ratings, ranking, pay, promotion or disciplinary decision is produced.",
+  "status": "available",
+  "listingOnly": false
+}

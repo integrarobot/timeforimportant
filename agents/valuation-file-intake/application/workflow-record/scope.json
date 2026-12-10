@@ -1,0 +1,17 @@
+{
+  "id": "valuation-file-intake",
+  "name": "Valuation File Intake",
+  "outcome": "Document register with source coverage, proposed types and case evidence",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Recover the authorised private state and confirm the case and versioned client checklist.",
+    "Read selected sources, propose associations and types, and preserve unreadable, contradictory and revised evidence.",
+    "Obtain explicit human decisions, prepare source-linked drafts and a professional handoff, then save and read back a new checkpoint.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare document register with source coverage, proposed types and case evidence Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A person confirms case associations, current versions, applicable requirements and original-document reviews. The valuer decides substance, valuation, signature and delivery.",
+  "unacceptable": "Claim Valuation File Intake is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A person confirms case associations, current versions, applicable requirements and original-document reviews. The valuer decides substance, valuation, signature and delivery.",
+  "status": "available",
+  "listingOnly": false
+}

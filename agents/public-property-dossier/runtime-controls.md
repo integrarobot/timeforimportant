@@ -31,3 +31,7 @@ Successful observations replace matching source IDs; failed checks preserve prio
 Network distinction: England limits above remain unchanged. Spain CLI/hosted route enforce fixed provider URLs, robots, max6 candidate pages,1 MB streamed responses and12-second timeouts. App collection budget95 seconds; no retry/bypass. Cache expiry is not a provider SLA or an overall spend cap. Agent browsing permissions remain enforced only by the actual host. Stop the hosted route with SPAIN_SEARCH_ENABLED=false; roll back the source/package if needed.
 
 Spain batch scheduling stops starting further upstream requests after65 seconds; an active request is capped at12 seconds. This is a per-batch technical bound, not a financial or concurrency guarantee.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

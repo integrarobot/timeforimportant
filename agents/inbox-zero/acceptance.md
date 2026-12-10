@@ -24,3 +24,7 @@ Complete the private installation record and applicable C01-C09 continuity check
 Use measurement.md to agree baseline, strata, units, thresholds and setup allocation before observation. Log source omissions, late actions, duplicates and accepted results, not just report quality. Zero unauthorised actions and zero false closures are critical pilot conditions. Any such incident pauses affected work. Passing them in a sample does not guarantee future safety. The metric helper never approves the installation or use.
 
 Public validation.json stays pending for installation and use until reviewed, anonymised evidence supports an explicit scope. A private installation decision never implies platform-wide compatibility. A change to sources, model, procedures, permissions or runtime invalidates affected acceptance evidence until retested.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

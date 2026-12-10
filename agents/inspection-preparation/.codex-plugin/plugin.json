@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Inspection Preparation \u00b7 Time for Important",
+    "displayName": "Inspection Preparation · Time for Important",
     "shortDescription": "Review valuation case work",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A source-linked visit pack, logistics gaps and an on-site question list. No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A source-linked visit pack, logistics gaps and an on-site question list. No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/inspection-preparation/"
   },
   "name": "tfi-inspection-preparation",
-  "version": "0.1.6",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A source-linked visit pack, logistics gaps and an on-site question list.",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. A source-linked visit pack, logistics gaps and an on-site question list.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

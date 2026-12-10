@@ -1,0 +1,18 @@
+{
+  "id": "payroll-change-pack",
+  "name": "Payroll Change Pack",
+  "outcome": "An evidence register of payroll change requests, approval gaps and duplicate references.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm payroll period, cutoff, authorised employees, currency, current request versions, supporting evidence and approval authority. Exclude bank details from the public template; do not infer pay entitlement.",
+    "Match stable change references, employee IDs, recurring versus one-off treatment and effective dates. Detect duplicate references before any candidate handoff; flag off-period or after-cutoff requests for the administrator.",
+    "Check explicit current-version approval, approver, decision provenance, amount precision and supporting source. Approval of an old version is stale. Never invent tax, proration, deduction or net-pay rules; preserve negative corrections as signed amounts without applying them.",
+    "Assemble a review-only pack with candidate records and blocked exceptions. The payroll administrator checks original approvals and executes authorised changes in payroll. A prepared pack is neither a payroll import nor payment evidence; no aggregate payable total is issued.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare an evidence register of payroll change requests, approval gaps and duplicate references. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. Preparation only. No tax, net-pay or statutory calculation, payroll write, payment, entitlement decision or inference of approval.",
+  "unacceptable": "Claim Payroll Change Pack is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. Preparation only. No tax, net-pay or statutory calculation, payroll write, payment, entitlement decision or inference of approval.",
+  "status": "available",
+  "listingOnly": false
+}

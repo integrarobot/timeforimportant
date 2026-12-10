@@ -1,0 +1,13 @@
+{
+  "name": "tfi-taleb-decision-coach",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/taleb-decision-coach/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./assets/activity.png"
+}

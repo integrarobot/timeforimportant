@@ -15,3 +15,7 @@
 | Retention | Owner-managed originals and private exports. Do not copy client inputs to public artifacts, repositories or another client. |
 
 Test each actual host boundary in the private installation record. Instructions are not technical enforcement. Missing critical controls block dependent operations and unattended modes.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

@@ -34,3 +34,7 @@ Apply only a revision from the same procedure. Reopen changed requirements and r
 Save the sample and verify the application's readback. A fresh browser execution must recover unresolved work. A conflicting second-tab save must stop; reopen before writing. Do not promise durable enterprise storage. Export the matrix and change log as Excel-safe CSV; confirm selected lots, regime, source references, timezone, automatic results and human decisions in the actual downloaded file.
 
 Return the matrix, gaps, change log and unresolved questions, then request the appropriate reviewer disposition. Never submit, email, sign, contact a bidder/authority, decide legal compliance, certify a value or automate bid/no-bid. No monitoring, clock, additional permissions or services are part of this prototype.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md). Keep case corrections, future procedure proposals, current environment, frozen evaluation, activation, bounded claims and complete work separate. Preserve existing source/authority gates. Record actual receipts or the manual transfer limit.

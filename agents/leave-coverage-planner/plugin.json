@@ -1,6 +1,6 @@
 {
   "name": "tfi-leave-coverage-planner",
-  "version": "0.2.3",
+  "version": "0.3.0",
   "description": "Created by Time for Important — https://timeforimportant.com. Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
   "author": {
     "name": "Time for Important",

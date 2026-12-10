@@ -1,6 +1,6 @@
 {
   "standard_version": "1.0",
-  "package_version": "0.4.0",
+  "package_version": "0.5.0",
   "package": {
     "status": "reviewed",
     "date": "2026-12-10",
@@ -9,7 +9,8 @@
       "tests/model-regression-output.json",
       "tests/market-model-regression.json",
       "tests/spain-model-regression.json",
-      "tests/spain-collector-model-regression.json"
+      "tests/spain-collector-model-regression.json",
+      "workflow-improvements.md"
     ]
   },
   "installation": {

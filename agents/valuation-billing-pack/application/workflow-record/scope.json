@@ -1,0 +1,18 @@
+{
+  "id": "valuation-billing-pack",
+  "name": "Valuation Billing Pack",
+  "outcome": "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm the client, unique assignment references, fee agreement/version, currency, billing trigger and source dates. Separate net fees, taxes, expenses and payment terms; do not invent applicable tax rules.",
+    "Match delivery and client acceptance evidence to agreed fees and existing non-void invoice lines using exact references. Ambiguous or duplicate references block the affected reconciliation.",
+    "Use exact decimal arithmetic at the agreed precision. Keep currencies separate, identify missing/duplicate invoices and fee differences, and retain every source row. An existing draft is not an issued invoice.",
+    "Prepare a billing candidate pack and exceptions. Administration confirms taxable treatment, legal invoice data, numbering, approval and issuance. Collection communications and accounting changes remain human-controlled.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a fee reconciliation pack showing billable candidates, duplicates and differences with source references. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only.",
+  "unacceptable": "Claim Valuation Billing Pack is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No invoice, payment, tax advice, collection notice or accounting write is issued. Amounts use explicit two-decimal currencies only.",
+  "status": "available",
+  "listingOnly": false
+}

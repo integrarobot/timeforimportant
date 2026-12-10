@@ -17,3 +17,7 @@ Use the least complex mode that passes these controls. Self-scheduling and addit
 The person sends every reply. Sending, deletion, archiving, read-status changes, unsubscribing, payments and external commitments are outside this pilot. Prefer an email connector with read-only effective permissions. Optional mailbox draft creation must have a separate scoped grant. A broad connector that cannot enforce this separation requires supervised sessions and recorded manual control. Do not call it protected unattended execution.
 
 Default suggested limits remain 50 threads, 15 minutes, one writer, one transient read retry and zero blind write retries. Confirm or change these with the owner and record what the runtime actually enforces. No webhook or self-scheduling implementation is included. Two daily batches remain an adjustable proposal until agreed and tested.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

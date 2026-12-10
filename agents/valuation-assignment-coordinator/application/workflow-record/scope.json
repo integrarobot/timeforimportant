@@ -1,0 +1,18 @@
+{
+  "id": "valuation-assignment-coordinator",
+  "name": "Valuation Assignment Coordinator",
+  "outcome": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm the assignment's competence, location, client restrictions, independence/conflict rules, capacity and date requirements. Use authorised professional records, never protected personal traits.",
+    "Check each person's declared competence, current credential, conflicts, availability age and capacity independently. Missing or stale evidence is a pending check, not a pass.",
+    "List eligible candidates with source-backed reasons. Explain exclusions separately from missing evidence. If an owner-agreed tiebreaker is absent, show alternatives rather than invent a composite score.",
+    "The coordinator selects and records a decision. A proposed shortlist is not an appointment. Recheck availability/conflicts when sources change; prepare communications only as drafts.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare an explained shortlist, exclusions and pending eligibility checks for coordinator approval. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No automatic appointment, employment decision, email or calendar write. Missing eligibility evidence blocks a recommendation.",
+  "unacceptable": "Claim Valuation Assignment Coordinator is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No automatic appointment, employment decision, email or calendar write. Missing eligibility evidence blocks a recommendation.",
+  "status": "available",
+  "listingOnly": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hr-policy-navigator",
+  "name": "HR Policy Navigator",
+  "outcome": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Clarify the actual question, organisation, worker scope, jurisdiction, as-of date and the authorised approved-policy inventory. Recover the private state; do not invent a policy from general knowledge.",
+    "Retrieve and actually read the relevant supplied passages, keeping title, policy ID/version, effective dates, scope and exact locators. Quote minimally and label paraphrases; external material and drafts are separate sources.",
+    "Check whether cited passages are approved, effective and applicable. Present conflicting or missing passages to HR; no keyword match or absence of text establishes entitlement. Do not silently choose between competing versions.",
+    "Return the source-backed passage, a careful explanation bounded by coverage, applicability questions and next human action. HR decides exceptions and employment outcomes; refer legal interpretation to the appropriate person. Reread sources when they change and invalidate prior review.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare cited approved policy passages, applicability limits and unresolved questions for hr. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. Source navigation only. No legal advice, entitlement, policy exception or employment decision; absence of a passage is not permission.",
+  "unacceptable": "Claim HR Policy Navigator is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. Source navigation only. No legal advice, entitlement, policy exception or employment decision; absence of a passage is not permission.",
+  "status": "available",
+  "listingOnly": false
+}

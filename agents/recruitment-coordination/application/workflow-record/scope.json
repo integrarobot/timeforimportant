@@ -1,0 +1,18 @@
+{
+  "id": "recruitment-coordination",
+  "name": "Recruitment Coordination",
+  "outcome": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm requisition, authorised candidate reference list, current hiring steps, interview participants, timezone and record retention owner. Collect only administrative information necessary for coordination.",
+    "Inventory logistics and requested records with source/locator, dates and status. Separate requested, received and reviewed records; do not derive candidate suitability, traits or eligibility.",
+    "Compare explicit-offset interview intervals for participant or candidate overlaps, including proposed slots labelled as proposals. Confirm availability and accessibility arrangements with the coordinator without storing sensitive details unnecessarily.",
+    "Draft a coordination board and unsent messages. Only people evaluate candidates, choose interviewees, make offers and communicate decisions. A confirmed status needs an actual confirmation source; a calendar or email write requires separate authority.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication.",
+  "unacceptable": "Claim Recruitment Coordination is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication.",
+  "status": "available",
+  "listingOnly": false
+}

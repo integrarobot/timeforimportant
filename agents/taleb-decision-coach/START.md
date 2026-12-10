@@ -36,3 +36,7 @@ The package is ready for supervised evaluation. Cross-platform operation, recurr
 ## Workflow graphic
 
 Open workflow.svg for a scalable map, or workflow.pdf for printing. The map shows information gaps, the terminal-exposure gate, bounded redesign, human decisions and outcome review. The same diagram is visible in the agent page with zoom, fit and full-size controls.
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

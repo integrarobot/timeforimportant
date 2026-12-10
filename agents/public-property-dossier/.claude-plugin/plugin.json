@@ -1,23 +1,12 @@
 {
   "name": "tfi-public-property-dossier",
-  "version": "0.4.0",
-  "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain public adverts and notarial aggregates while keeping verified individual-sale evidence separate.",
+  "version": "0.5.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain adverts and notarial aggregates with dates and coverage, keeping verified individual-sale evidence separate.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
   },
   "homepage": "https://timeforimportant.com/agents/public-property-dossier/",
   "repository": "https://github.com/integrarobot/timeforimportant",
-  "license": "MIT AND CC-BY-4.0",
-  "icon": "./.claude-plugin/icon.png",
-  "displayName": "Public Property Dossier",
-  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
-  "supportUrl": "https://timeforimportant.com/support/",
-  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
-  "documentationUrl": "https://timeforimportant.com/agents/public-property-dossier/",
-  "keywords": [
-    "time-for-important",
-    "supervised-workflow",
-    "public-property-dossier"
-  ]
+  "license": "MIT AND CC-BY-4.0"
 }

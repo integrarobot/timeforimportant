@@ -42,3 +42,7 @@ Prepare the indexed evidence/action matrix, open questions, version/change log a
 ## Evidence stages
 
 The card remains in development. This procedure is reviewed source text and its embedded workflow is a scoped demonstration; no distributable package, native Claude/ChatGPT installation, host first-use/icon rendering, live professional use or savings is verified by source publication. Standard 1.0 / procedure 1.1 and the shared four-block documentation govern later validation.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md). Keep case corrections, future procedure proposals, current environment, frozen evaluation, activation, bounded claims and complete work separate. Preserve existing source/authority gates. Record actual receipts or the manual transfer limit.

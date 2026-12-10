@@ -1,0 +1,17 @@
+{
+  "id": "case-preparation",
+  "name": "Case Preparation",
+  "outcome": "Shared document inventory, source coverage and missing-evidence register",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Recover one private case and confirm its client, properties/interests, purpose and source-backed requirements.",
+    "Retain/read originals, review documentary gaps and run eight property/case-scoped daily processes without re-entering the client and case.",
+    "Review proposed observations, record the human administrative decision, save and recover the same open work.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare shared document inventory, source coverage and missing-evidence register Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. People confirm originals, associations, current versions, applicable requirements and every observation. An authenticated reviewer separately accepts administrative preparation. Valuation and delivery remain professional.",
+  "unacceptable": "Claim Case Preparation is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. People confirm originals, associations, current versions, applicable requirements and every observation. An authenticated reviewer separately accepts administrative preparation. Valuation and delivery remain professional.",
+  "status": "available",
+  "listingOnly": false
+}

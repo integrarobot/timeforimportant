@@ -110,6 +110,7 @@ def footer(ctx):
       <ul>
         <li><a href="/library/">The library</a></li>
         <li><a href="/panel/">Panel</a></li>
+        <li><a href="/improvements/">Workflow evidence</a></li>
         <li><a href="/how-it-works/">How it works</a></li>
         <li><a href="/search/">Search the library</a></li>
         <li><a href="/privacy/">Privacy</a></li>
@@ -456,6 +457,19 @@ def concept(ctx, a):
                 crumbs=crumbs, page_class="page-agent page-concept")
 
 
+def workflow_record_guide(a, d):
+    scope = 'Private preparation/evaluation record; existing domain checks remain authoritative.' if a.get('package') or d.get('publicSample') else 'Development criteria only; this concept is not an implemented agent.'
+    companion = d.get('workflowCompanion', {})
+    link = '<p><a class="button" href="%s">Open workflow evidence companion</a> — %s</p>' % (e(companion['url']), e(companion['scope'])) if companion else ''
+    return '<section class="prototype-panel" aria-label="First use and evidence"><h2>First use and evidence</h2><p>%s</p><p>Confirm the case, sources and accepted result. Inspect evidence and affected outputs before a decision. Keep corrections, environment checks, full work and unresolved handoffs visible. Compare manual, deterministic and model routes against frozen criteria before a pilot claim.</p>%s<p><a href="/assets/workflow-improvements/%s.md">Read this workflow’s examples and fourteen improvement criteria</a> · <a href="/improvements/">Catalogue coverage and validation limits</a></p><p class="small muted">A record, public example or completed test does not establish firm installation, repeated use, downstream receipt or time saved. Native platform distribution is verified separately.</p></section>' % (e(scope), link, e(a['id']))
+
+
+def improvements(ctx):
+    rows=''.join('<tr><td><a href="%s">%s</a></td><td>%s</td><td>%s</td><td><a href="/assets/workflow-improvements/%s.md">Examples and criteria</a></td></tr>' % (agent_url(a), e(a['name']), e(a['status']), 'Operating record + procedure' if a.get('package') or ctx.details[a['id']].get('publicSample') else 'Development criteria; execution unimplemented', e(a['id'])) for a in ctx.agents.values())
+    body='<article class="wrap"><h1>Workflow improvement coverage</h1><p class="lede">Fourteen concrete improvement obligations, adapted to every catalogue entry.</p><p>Existing packages and samples include a private workflow record: guided first use, evidence/impact decisions, acceptable/unacceptable examples, classified corrections, activation, bounded claims, matched simpler/model trials, a useful demonstration, planted-error review, handoff reasons, declared environment regression, protected hostile-input/metric-gaming evaluation and a complete-work proof pack.</p><p>Listing-only concepts retain their development status and minimal cards. Their linked criteria describe future acceptance work; they do not establish an agent, application or completed experiment. All real-firm first/repeated use, downstream receipt, matched economic comparisons and professional acceptance remain separately pending until observed.</p><p><a href="/assets/workflow-improvements/coverage.json">Download the versioned coverage matrix</a></p><div style="overflow-x:auto"><table><thead><tr><th>Workflow</th><th>Catalogue status</th><th>Delivery scope</th><th>Procedure</th></tr></thead><tbody>'+rows+'</tbody></table></div></article>'
+    return page(ctx,path='/improvements/',title='Workflow improvement coverage',description='Per-workflow improvement obligations and separately recorded acceptance limits.',body=body,crumbs=[('Home','/'),('Coverage',None)],page_class='page-improvements')
+
+
 def agent(ctx, a):
     if ctx.details[a["id"]].get("listingOnly"):
         return concept(ctx, a)
@@ -494,6 +508,7 @@ def agent(ctx, a):
 
     if d.get("interactivePrototype", {}).get("webUrl"):
         prototype += '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(d["interactivePrototype"]["webUrl"])
+    prototype += workflow_record_guide(a, d)
 
 
     if pkg:

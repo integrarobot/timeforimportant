@@ -7,3 +7,7 @@ Open https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4 . Export the private work
 
 ## Four parts
 `requirements.md` defines context and inputs; `checklist.csv` tracks the checks; this document and the skill define operation; `Valuation-File-Intake-workflow.svg` shows decisions, exceptions, human authority and continuity.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

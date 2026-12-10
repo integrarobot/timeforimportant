@@ -1,0 +1,18 @@
+{
+  "id": "inbox-zero",
+  "name": "Inbox Zero",
+  "outcome": "A prioritised report with source links and explicit coverage",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Recover the authorised scope, rules and open commitments.",
+    "Read incoming and sent threads and identify every request, deadline and opportunity.",
+    "Prepare priorities, next actions and response drafts for you to review.",
+    "You decide and send. Save and verify the state so waiting items remain visible.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a prioritised report with source links and explicit coverage Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. You decide priorities and send each reply. Drafts never close a commitment by themselves. No automatic deletion, archiving, read-status changes or external commitments in this pilot.",
+  "unacceptable": "Claim Inbox Zero is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. You decide priorities and send each reply. Drafts never close a commitment by themselves. No automatic deletion, archiving, read-status changes or external commitments in this pilot.",
+  "status": "available",
+  "listingOnly": false
+}
