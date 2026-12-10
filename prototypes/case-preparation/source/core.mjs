@@ -1,6 +1,6 @@
 /* Time for Important — original software MIT. Shared intake and gap-review engine. */
 import * as Ops from './operations.mjs';
-export const VERSION='0.2.0';
+export const VERSION='0.2.2';
 export const SCHEMA='tfi-case-preparation';
 export const LIMITS={cases:50,documents:100,fileBytes:5*1024*1024,totalBytes:30*1024*1024,pages:120,text:150000};
 export const KINDS=['residential','commercial','industrial','land','rural','development','mixed','other'];
@@ -41,7 +41,7 @@ export function inspect(c){
   return {rows,problems,ready:problems.length===0,received:c.documents.filter(d=>d.status==='active').length,reviewed:c.documents.filter(d=>d.status==='active'&&d.review).length,missing:rows.filter(r=>r.status==='Missing').length,prepared:!!c.approval&&problems.length===0};
 }
 export function validateState(input){
-  if(input?.version==='0.1.0'){if(input.cases?.some(c=>c.operations))throw Error('Legacy state cannot contain new process records.');input=copy(input);input.version=VERSION;}
+  if(['0.1.0','0.2.0'].includes(input?.version)){if(input.version==='0.1.0'&&input.cases?.some(c=>c.operations))throw Error('Legacy state cannot contain new process records.');input=copy(input);input.version=VERSION;}
   if(!input||input.schema!==SCHEMA||input.schemaVersion!==1||input.version!==VERSION||!Number.isSafeInteger(input.revision)||input.revision<0||!Array.isArray(input.cases)||input.cases.length>LIMITS.cases||!Array.isArray(input.history)||input.history.length>10000)throw Error('Unsupported or invalid workspace.');
   const s=copy(input),ids=new Set(),refs=new Set();let bytes=0;
   for(const c of s.cases){required(c.id,80);if(ids.has(c.id)||refs.has(c.ref))throw Error('Duplicate case identity.');ids.add(c.id);refs.add(c.ref);required(c.ref,80);required(c.client,200);required(c.purpose,300);required(c.country,2);date(c.instructionDate);date(c.valuationDate);if(!Array.isArray(c.members)||!c.members.length||c.members.some(m=>typeof m!=='string')||!Array.isArray(c.assets)||!c.assets.length||c.assets.length>30||!Array.isArray(c.documents)||c.documents.length>LIMITS.documents||!Array.isArray(c.facts)||c.facts.length>300)throw Error('Invalid case records.');

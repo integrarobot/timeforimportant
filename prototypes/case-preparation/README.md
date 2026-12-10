@@ -1,4 +1,4 @@
-# Case Preparation 0.2.0
+# Case Preparation 0.2.2
 
 One common case for document intake and missing-document review. Country, property types, interests, purpose, source-backed requirements, originals, observations, decisions and open work travel together. English product UI; source documents retain their language. Configuration is not certification of local compliance.
 
@@ -77,3 +77,6 @@ Limits: at most 48 saved process/property combinations and 1,000 process rows pe
 Migration: a 0.1.0 workspace is validated and upgraded in memory without inventing operation records. Original bytes, existing review history and documentary decisions remain. The next actual write persists 0.2.0. Stop the old runtime and copy its private directory before upgrading. Portable imports, including old bundles, retain historical evidence and reset current trust. Older apps cannot read 0.2.0 exports; keep a pre-upgrade backup for rollback. New observation proposals must use version 0.2.0 and the latest exported revision.
 
 Engineering checks and synthetic examples are not a firm pilot, measured saving, installed-host continuity or national compliance. G0: bounded reuse of existing procedures instead of replacing the legacy valuation engine; access/expert availability for a real firm pending. G1: engineering criteria fixed before checks; firm-specific thresholds not agreed. G2: deterministic, runtime and browser evaluation recorded in tests/RESULTS.md; customer-reserved cases pending. G3: isolated local controls/restart tested; live firm/host C01–C09 pending. G4: business pilot and cutover pending. G5: operational owner, maintenance and real-world incident thresholds pending. Preserve all 100 checklist criteria and complete the private owner records before promotion.
+
+### Explicit agent input contract in 0.2.2
+Work packs separate csvHeaders from allowedValues and specify nonempty unique local proposal IDs. Pipe descriptors are not CSV headers. Import never creates IDs. Source facts remain exact; a generated local work-item ID is identified as an administrative label. States from 0.1.0 and 0.2.0 migrate to 0.2.2; retain the stopped-runtime backup before upgrading.

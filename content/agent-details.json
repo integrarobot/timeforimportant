@@ -3320,7 +3320,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "summary": "One recoverable case connects documents, gap review and eight daily processes, with CSV mapping for existing systems. Browser demo uses fictional data and simulated identity; the package includes a protected local runtime. Agent exchange remains explicit and manual."
     },
     "workflowDiagram": {

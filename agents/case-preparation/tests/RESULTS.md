@@ -33,3 +33,7 @@ Repository build/package/download checks are run on the assembled release separa
 ## 0.2.1 packaging correction
 
 An actual installed ChatGPT 0.2.0 run read the operations skill but could not access plugin-root references and correctly withheld exact CSV generation. The app-provided work pack supplies the same contract explicitly. Each skill now also contains its own method/contract references with skill-local links; application 0.2.0 is unchanged. Claude 0.2.0 located the method and produced conservative source-linked CSV/settings, but its first narrative and final explanatory text remained Spanish in this locale despite the English instruction. These are scoped host observations, not completed C01–C09 or a firm pilot.
+
+## 0.2.2 exchange contract
+
+271 Node checks pass, including the explicit headers/enums/ID contract. App and state version are 0.2.2; 0.1.0/0.2.0 migration is supported. A second ChatGPT run with the actual work pack preserved the hostile-source boundary and unknowns, but produced empty row IDs and copied the status descriptor into the header; the app would reject it. The work pack and skill now explicitly supply bare csvHeaders, allowedValues and a local proposal-ID policy. Actual final round-trip evidence is recorded separately from these development cases.

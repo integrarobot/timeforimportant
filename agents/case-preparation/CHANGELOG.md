@@ -18,3 +18,7 @@ Connected eight daily processes to the existing protected case store. Added prop
 ## 0.2.1 — 2026-12-10
 
 Packaged each skill's method and input contracts within its own references directory after an actual ChatGPT host could read the main instructions but not plugin-root references. Application remains 0.2.0; no runtime or authority change. Historical 0.2.0 ZIP is unchanged.
+
+## 0.2.2 — 2026-12-10
+
+Made the app work pack explicit: bare CSV headers, enum values and local proposal-ID policy. Actual ChatGPT exchange had copied a field descriptor into a header and left IDs blank, which the app correctly rejects. Clarified the skill, added deterministic work-pack coverage and migrated 0.2.0 state without altering originals. Current application and plugin are 0.2.2. Earlier packages remain immutable.
