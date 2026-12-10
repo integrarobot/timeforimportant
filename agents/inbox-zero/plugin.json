@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-inbox-zero",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Created by Time for Important — https://timeforimportant.com. Prepare better replies and keep commitments, waiting items and opportunities in view.",
   "author": {
     "name": "Time for Important",

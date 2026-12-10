@@ -1633,16 +1633,6 @@
         "Missing access or a failed save — Declare partial coverage. Keep the last safe cursor. If state cannot be saved, stop changes and report the failure. Never claim completion.",
         "What remains visible between runs — Actions: owner, next step and review date. Waiting items: who owes what. Opportunities: evidence and follow-up. Closure: verified resolution, never a draft or a read flag."
       ]
-    },
-    "workflowCompanion": {
-      "url": "/assets/apps/inbox-zero/",
-      "version": "1.0.0",
-      "scope": "Private manual evidence record only; no domain execution."
-    },
-    "interactivePrototype": {
-      "url": "https://claude.ai/artifact/T9yjfGNBoEuN2Sy94wXbEe",
-      "version": "1.0.0",
-      "summary": "A separate tool to keep notes, record decisions and review progress. Transfer information to and from the AI agent yourself."
     }
   },
   "daily-focus": {

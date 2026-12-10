@@ -1,3 +1,7 @@
+# 0.4.4 — 10 December 2026
+
+Retire the companion application at the owner’s request. Keep the supervised Inbox 0 agent, five skills, manuals, workflow diagram, private state tools and documentation. Use private reports, state and templates directly in the assistant. Previous versioned archives remain unchanged. Installation and use assurance remain pending.
+
 ## 0.4.3 — 2026-12-10
 
 Label the unchanged email method edition separately from the package version. No workflow, correction contract, application, permissions or execution changes.

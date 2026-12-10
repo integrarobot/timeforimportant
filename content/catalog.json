@@ -2321,8 +2321,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/inbox-zero/Inbox-0-0.4.3-time-for-important.zip",
-        "version": "0.4.3",
+        "file": "packages/inbox-zero/Inbox-0-0.4.4-time-for-important.zip",
+        "version": "0.4.4",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -2340,12 +2340,6 @@
           "START.md",
           "acceptance.md",
           "adapters/platforms.md",
-          "application/index.html",
-          "application/workflow-record/core.mjs",
-          "application/workflow-record/scope.json",
-          "application/workflow-record/style.css",
-          "application/workflow-record/ui.js",
-          "application/workflow-record/workflow.svg",
           "assets/activity.png",
           "assets/activity.svg",
           "checklist.csv",

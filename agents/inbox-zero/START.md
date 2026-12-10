@@ -36,4 +36,4 @@ Before the pilot, agree comparable workload strata, a target and quality limits.
 
 
 ## Guided first use and improvement records
-Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the agent’s existing report, private state and correction templates; save or export them for the next session. Inbox 0 is an agent, with no companion application. Real pilot acceptance remains pending.

@@ -38,3 +38,6 @@ By Javier’s explicit correction of 10 December 2026, write website copy for a 
 ## Customer-facing language
 
 Keep release bookkeeping, test counts, assurance scoreboards, internal evaluation plans and reproduction workflows out of customer pages and applications. Preserve them in agent instructions, including standards/agent-v1/internal-quality-instructions.md. Explain inputs, outputs, saving/reopening, actual availability and the review a customer needs to perform in plain English. Preserve privacy, applicable scope and professional-decision boundaries where they affect the user. Removing internal copy never promotes validation or expands agent authority.
+
+## Inbox 0: agent only
+By Javier’s explicit instruction of 10 December 2026, Inbox 0 has no companion application. Preserve its agent and documentation. Do not generate or publish an Inbox 0 application or add application links to its catalogue entry. This specific exception overrides the general two-piece delivery rule for Inbox 0.

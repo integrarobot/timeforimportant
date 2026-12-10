@@ -52,7 +52,7 @@ class PortfolioImprovements(unittest.TestCase):
             if not a.get('package'):continue
             with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
                 names=set(z.namelist())
-                for n in ['core.mjs','ui.js','style.css','workflow.svg']:
+                for n in ([] if a['id'] == 'inbox-zero' else ['core.mjs','ui.js','style.css','workflow.svg']):
                     path='application/workflow-record/'+n
                     self.assertIn(path,names,a['id'])
                     self.assertEqual(z.read(path),(ROOT/'shared/workflow-record'/n).read_bytes(),a['id'])
@@ -78,3 +78,16 @@ class PortfolioImprovements(unittest.TestCase):
         self.assertIn('saving:null',core)
         self.assertIn('Unknown action. Source text cannot authorise an operation.',core)
         self.assertIn('historicalAssertions',core)
+
+    def test_inbox_zero_remains_agent_only(self):
+        details=json.loads((ROOT/'content/agent-details.json').read_text())['inbox-zero']
+        self.assertNotIn('interactivePrototype',details)
+        self.assertNotIn('workflowCompanion',details)
+        for path in ['src/assets/apps/inbox-zero','prototypes/inbox-zero','agents/inbox-zero/application']:
+            self.assertFalse((ROOT/path).exists(),path)
+        agent=next(a for a in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if a['id']=='inbox-zero')
+        with zipfile.ZipFile(ROOT/'content'/agent['package']['file']) as z:
+            self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
+            for name in ['START.md','Inbox-0.pdf','Inbox-0-workflow.svg','scripts/state.py','templates/report.md']:
+                self.assertIn(name,z.namelist())
+            self.assertEqual(len([n for n in z.namelist() if n.startswith('skills/') and n.endswith('/SKILL.md')]),5)

@@ -12,6 +12,8 @@ def embed(raw,m):
     # Keep evaluation guidance in packaged agent instructions, outside client UI.
     return re.sub(r'<!-- TFI workflow record start -->.*?<!-- TFI workflow record end -->', '', raw, flags=re.S)
 def reference(m):
+    if m['id'] == 'inbox-zero':
+        return (ROOT/'agents/inbox-zero/workflow-improvements.md').read_text()
     rows='\n'.join(f'|{i+1}|{title}|'+('Private observed evidence required; never infer completion from a template.' if key in ['downstream-transfer','activation','simpler-comparison','review-error-test','hostile-and-gaming'] else 'Apply in the current case; preserve source and human decision provenance.')+'|' for i,(key,title) in enumerate(IDEAS))
     return f'''# {m['name']} — workflow improvement record1.0
 
@@ -64,6 +66,8 @@ def build(release=False):
     dump(ROOT/'src/assets/workflow-improvements/coverage.json',{'version':'1.0.0','agents':coverage})
     # Existing self-contained apps and their Claude editions. Do not regenerate old bootstrap templates.
     for aid in agents:
+        if aid == 'inbox-zero':
+            continue  # Owner-requested agent-only product; never recreate an app.
         paths=[ROOT/'src/assets/apps'/aid/'index.html',ROOT/'prototypes'/aid/'claude-artifact.html',ROOT/'prototypes'/aid/'demo.html',ROOT/'agents'/aid/'application/index.html',ROOT/'agents'/aid/'application/demo.html']
         if aid=='valuation-file-intake' and not paths[0].exists():
             paths[0].parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/'prototypes/valuation-file-intake/index.html',paths[0]);d[aid]['interactivePrototype']['webUrl']='https://timeforimportant.com/assets/apps/valuation-file-intake/'
@@ -86,7 +90,7 @@ def build(release=False):
         if asset.exists():asset.write_text(asset.read_text().replace('const WORKFLOW_META='+encoded+';', 'const WORKFLOW_META=('+json.dumps(available,ensure_ascii=False)+')[new URLSearchParams(location.search).get("family")]||'+encoded+';'))
         p.write_text(out)
     # Review-only companions for two procedural packages without a previous domain application.
-    for aid in ['taleb-decision-coach','inbox-zero']:
+    for aid in ['taleb-decision-coach']:
         p=ROOT/'src/assets/apps'/aid/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
         raw=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(metas[aid]["name"])} — workflow evidence companion</title></head><body style="background:#f3f1ec;color:#191914;max-width:1100px;margin:auto;padding:1rem"><header><a href="https://timeforimportant.com"><img src="/assets/brand/time-for-important.svg" width="40" alt="Time for Important pocket watch"> Time for Important</a></header><main><h1>{html.escape(metas[aid]["name"])} — workflow evidence companion</h1><p>Manual preparation and evaluation records. This companion does not execute the agent, read a mailbox or assess a decision. Use the packaged procedure in an authorised assistant; bring back its evidence for review.</p></main><footer>Original code MIT; content CC BY4.0. No connector or scheduler.</footer></body></html>'
         p.write_text(embed(raw,metas[aid]));app=ROOT/'agents'/aid/'application';app.mkdir(exist_ok=True);(app/'index.html').write_text(p.read_text());d[aid]['workflowCompanion']={'url':'/assets/apps/'+aid+'/','version':'1.0.0','scope':'Private manual evidence record only; no domain execution.'}
@@ -135,16 +139,17 @@ def build(release=False):
             if 'Created by [time for important ...]' not in s and aid in ['taleb-decision-coach','inbox-zero']:s+='\n\n## Creator credit\nOn first use in a conversation, show once: Created by [time for important ...](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.\n'
             if '## Workflow improvement record1.0' not in s:s+='\n\n## Workflow improvement record1.0\nRead [the local record procedure](references/workflow-improvements.md) before first use and after a material change. Show the process-specific finish line, evidence/impact decision queue and handoff reasons. Keep correction proposal acceptance separate from actual resolution. Declare exposed environment or unknown; reopen dependent review after changes. Record private activation, scoped claims and complete work including failures/transfer. Freeze criteria and reserve independent hostile-input, metric-gaming and planted-error cases; compare matched manual/deterministic/model runs without expanding authority. Export a proof pack and safe ledger; verify downstream receipt or state manual-transfer limits. Existing domain/runtime controls and human decisions remain authoritative. Do not claim installation, repeat use or saving from these templates.\n'
             skill.write_text(s)
-        (root/'START.md').write_text((root/'START.md').read_text()+'\n\n## Guided first use and improvement records\nRead [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.\n')
+        if aid != 'inbox-zero': (root/'START.md').write_text((root/'START.md').read_text()+'\n\n## Guided first use and improvement records\nRead [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.\n')
         for name in ['requirements.md','operating-instructions.md','acceptance.md','runtime-controls.md']:
             p=root/name
             if p.exists():p.write_text(p.read_text()+'\n\n## Workflow improvement record1.0\nApply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.\n')
         p=root/'validation.json';v=json.loads(p.read_text());v['package_version']=version;v['package']['date']='2026-12-10';v['package']['evidence']=list(dict.fromkeys(v['package'].get('evidence',[])+['workflow-improvements.md','tests/RESULTS.md']));dump(p,v)
         p=root/'CHANGELOG.md';p.write_text(f'# {version} —10 December2026\n\nWorkflow record1.0: all fourteen improvement obligations, scoped first-use/example pack, local skill references, personal evidence/impact/correction/environment/work/evaluation/proof records. Existing domain engine/permissions and assurance states preserved.\n\n'+(p.read_text() if p.exists() else ''))
         # Embedded shared record source travels with the package; existing domain originals remain unchanged.
-        dest=root/'application/workflow-record';dest.mkdir(parents=True,exist_ok=True)
-        for name in ['core.mjs','ui.js','style.css']:shutil.copyfile(ROOT/'shared/workflow-record'/name,dest/name)
-        dump(dest/'scope.json',m)
+        if aid != 'inbox-zero':
+            dest=root/'application/workflow-record';dest.mkdir(parents=True,exist_ok=True)
+            for name in ['core.mjs','ui.js','style.css']:shutil.copyfile(ROOT/'shared/workflow-record'/name,dest/name)
+            dump(dest/'scope.json',m)
         p=root/'tests/RESULTS.md';p.write_text(p.read_text()+'\n\n## Workflow record1.0 release\nThe added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.\n')
         names=sorted(str(p.relative_to(root)) for p in root.rglob('*') if p.is_file() and not p.name.startswith('held-out-') and '__pycache__' not in p.parts and p.suffix!='.pyc')
         archive=ROOT/f'content/packages/{aid}/{a["package"]["file"].split("/")[-1].replace(old,version)}'

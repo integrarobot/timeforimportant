@@ -141,7 +141,7 @@
       "name": "tfi-inbox-zero",
       "source": "./agents/inbox-zero",
       "description": "Created by Time for Important — https://timeforimportant.com. Prepare better replies and keep commitments, waiting items and opportunities in view.",
-      "version": "0.4.3"
+      "version": "0.4.4"
     },
     {
       "name": "tfi-taleb-decision-coach",
