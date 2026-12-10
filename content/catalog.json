@@ -1610,8 +1610,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/missing-document-review/Missing-Document-Review-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/missing-document-review/Missing-Document-Review-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -1688,8 +1688,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/inspection-preparation/Inspection-Preparation-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/inspection-preparation/Inspection-Preparation-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4265,8 +4265,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-assignment-coordinator/Valuation-Assignment-Coordinator-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/valuation-assignment-coordinator/Valuation-Assignment-Coordinator-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4340,8 +4340,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/comparable-evidence-pack/Comparable-Evidence-Pack-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/comparable-evidence-pack/Comparable-Evidence-Pack-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4415,8 +4415,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/property-record-cross-check/Property-Record-Cross-Check-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/property-record-cross-check/Property-Record-Cross-Check-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4490,8 +4490,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-report-consistency/Valuation-Report-Consistency-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/valuation-report-consistency/Valuation-Report-Consistency-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4565,8 +4565,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-delivery-tracker/Valuation-Delivery-Tracker-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/valuation-delivery-tracker/Valuation-Delivery-Tracker-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4640,8 +4640,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-revision-log/Valuation-Revision-Log-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/valuation-revision-log/Valuation-Revision-Log-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -4715,8 +4715,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/valuation-billing-pack/Valuation-Billing-Pack-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/valuation-billing-pack/Valuation-Billing-Pack-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",

@@ -9,9 +9,9 @@ MODELS=json.loads((ROOT/'content/valuation-methods/methods.json').read_text())
 SOURCE=ROOT/'prototypes/valuation-workbench/source'
 PROCEDURE='https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit?usp=drivesdk'
 CHECKLIST='https://docs.google.com/document/d/1eftAk34qjTkBEJeZ4OrAY6yVs4M3Iiv172tRvbelsW8/edit'
-DATE='2026-12-09'
-VERSION='0.1.1'
-APP_VERSION='0.1.1'
+DATE='2026-12-10'
+VERSION='0.1.2'
+APP_VERSION='0.1.2'
 
 def write(path,text):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -119,7 +119,7 @@ def build():
         write(ROOT/'src/assets/apps'/aid/'index.html',app);write(ROOT/'prototypes'/aid/'claude-artifact.html',app)
         write(p/'application/index.html',app);dump(p/'application/input-contract.json',{'appId':aid,'config':m['config'],'data':m['demo'],'fields':m['tables'],'note':'Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved.'})
         write(p/'application/core.mjs',core);dump(p/'application/model.json',m)
-        write(p/'application/README.md',f'# {m["name"]} application 0.1.0\nOpen index.html in a current browser. No installation or network request is required by the app. Work on structured records; it does not read PDFs or connect an LLM. Load the synthetic example to explore, then start blank. Enter case rules and source-linked records, run checks, record human review, explicitly save/read back or export a private checkpoint. Restore reopens review. Personal browser storage is not a shared case system. One editor at a time. Full host installation and business use remain pending.\n')
+        write(p/'application/README.md',f'# {m["name"]} application {APP_VERSION}\nOpen index.html in a current browser. No installation or network request is required by the app. Work on structured records; it does not read PDFs or connect an LLM. Load the synthetic example to explore, then start blank. Enter case rules and source-linked records, run checks, record human review, explicitly save/read back or export a private checkpoint. Restore reopens review. Personal browser storage is not a shared case system. One editor at a time. Full host installation and business use remain pending.\n')
         for dest in [p/'assets',s/'assets']:
             dest.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(ROOT/'src/assets/brand/time-for-important.svg',dest/'icon.svg');shutil.copyfile(ROOT/'src/assets/brand/time-for-important.png',dest/'icon.png')
@@ -153,6 +153,7 @@ def build():
         for f in['MIT.txt','CC-BY-4.0.txt']:(p/'LICENSES').mkdir(exist_ok=True);shutil.copyfile(ROOT/'LICENSES'/f,p/'LICENSES'/f)
         write(p/'sources.md','# Sources and scope\n- Time for Important standard 1.0: https://github.com/integrarobot/timeforimportant/blob/main/AGENT-STANDARD.md\n- Common owner-authorised procedure 1.1: '+PROCEDURE+'\n- Checklist original, 84 + 16 identifiers: '+CHECKLIST+'\n- RICS, record keeping and comparable documentation: https://www.rics.org/regulation/regulatory-schemes/valuer-registration/best-practice-for-registered-valuers\n- IVSC standards overview, data/inputs and documentation: https://ivsc.org/standards/\n\nProfessional sources motivate traceability and professional responsibility; this package does not implement, reproduce or certify their full requirements. Each firm must supply current jurisdiction/client requirements and authorised sources. Links checked 9 December 2026.\n')
         write(p/'CHANGELOG.md','# Changes\n\n## 0.1.0 — 2026-12-09\nInitial supervised procedure and separate deterministic application, specific source-linked checks, human review boundary, private checkpoint transfer, four documentary blocks, 100-criterion template, gates G0–G5 and standard 1.0 continuity/acceptance materials. Account upload, full host installation and business validation are recorded separately.\n')
+        change=p/'CHANGELOG.md';write(change,change.read_text().replace('# Changes\n','# Changes\n\n## 0.1.2 — 2026-12-10\nReject undeclared input fields and hostile configuration keys before restoring state. Validate and migrate supported older checkpoints, discard stale review and include the sandbox-compatible current application. Preserve all earlier ZIPs.\n',1))
         # A reviewed record is written only after verification, via --release.
         validation={'standard_version':'1.0','package_version':VERSION,'package':{'status':'pending','date':None,'evidence':[]},'installation':{'status':'pending','evidence':[],'scope':None,'date':None,'reviewer':None},'use':{'status':'pending','evidence':[],'scope':None,'date':None,'reviewer':None},'limits':'Manual supervised procedure and structured-input application. No connectors, scheduler, full document reading, business pilot or measured saving is established.'}
         existing=p/'validation.json'

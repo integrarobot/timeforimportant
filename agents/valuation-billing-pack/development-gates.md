@@ -3,9 +3,9 @@ Common procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojo
 
 | Gate | Actual decision/status | Evidence | Owner | Date |
 | --- | --- | --- | --- | --- |
-| G0 | Build a bounded synthetic prototype and supervised procedural agent; business readiness pending | requirements.md; user authorised category development | Package author; business owner unassigned | 2026-12-09 |
+| G0 | Build a bounded synthetic prototype and supervised procedural agent; business readiness pending | requirements.md; user authorised category development | Package author; business owner unassigned | 2026-12-10 |
 | G1 | Design recorded; business acceptance contract and baseline pending | acceptance.md; application/input-contract.json | Business owner pending | |
-| G2 | Package review depends on actual checks in tests/RESULTS.md; model/platform checks recorded separately | tests/RESULTS.md | Package author | 2026-12-09 |
+| G2 | Package review depends on actual checks in tests/RESULTS.md; model/platform checks recorded separately | tests/RESULTS.md | Package author | 2026-12-10 |
 | G3 | Pending actual host identity, effective permissions and full applicable C01–C09 | templates/installation-record.md | Installer pending | |
 | G4 | Pending authorised representative parallel pilot and owner decision | templates/development-records.md | Business owner pending | |
 | G5 | Maintenance design only; operating owner/cadence and transition pending | templates/feedback.json | Owner pending | |

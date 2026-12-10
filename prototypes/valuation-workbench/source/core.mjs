@@ -1,5 +1,5 @@
 /* Original software MIT. Deterministic administrative checks, no network or AI calls. */
-export const VERSION='0.1.0';
+export const VERSION='0.1.2';
 export const LIMITS={rows:250,characters:1500000,cell:2000};
 const clean=v=>String(v??'').trim();
 const norm=v=>clean(v).toLowerCase().replace(/\s+/g,' ');
@@ -15,12 +15,16 @@ export function fingerprint(value){let h=2166136261;for(const c of stable(value)
 export function newState(model,demo=false){return {schema:'tfi-valuation-workspace',schemaVersion:1,appId:model.id,appVersion:VERSION,revision:0,config:demo?{...model.config}:Object.fromEntries(Object.keys(model.config).map(k=>[k,''])),data:Object.fromEntries(model.tables.map(t=>[t.key,demo?structuredClone(model.demo[t.key]||[]):[]])),decisions:{},history:[],lastResult:null};}
 export function validateData(model,config,data){
   if(!config||typeof config!=='object'||Array.isArray(config)||!data||typeof data!=='object'||Array.isArray(data))throw Error('Configuration and record tables must be objects.');
+  const allowedConfig=new Set(Object.keys(model.config)),allowedTables=new Set(model.tables.map(t=>t.key));
+  if(Object.keys(config).some(k=>!allowedConfig.has(k)))throw Error('Unknown configuration field. Use the exact input contract.');
+  if(Object.keys(data).some(k=>!allowedTables.has(k)))throw Error('Unknown record table. Use the exact input contract.');
   if(!clean(config.caseId))throw Error('Enter a case or portfolio reference.');
   if(JSON.stringify({config,data}).length>LIMITS.characters)throw Error('Workspace exceeds the 1.5 MB input limit.');
   for(const [k,v] of Object.entries(config)){if(typeof v!=='string'||v.length>LIMITS.cell)throw Error('Configuration values must be text of at most 2,000 characters.');}
   let total=0;
   for(const t of model.tables){const rows=data[t.key];if(!Array.isArray(rows))throw Error('Missing record table: '+t.key);total+=rows.length;const ids=new Set();
-    for(const r of rows){if(!r||typeof r!=='object'||Array.isArray(r)||!clean(r.id))throw Error(t.label+': each row needs an ID.');if(ids.has(clean(r.id)))throw Error(t.label+': duplicate ID '+r.id);ids.add(clean(r.id));
+    const allowedFields=new Set(t.fields.map(f=>f.split('|')[0]));
+    for(const r of rows){if(!r||typeof r!=='object'||Array.isArray(r)||!clean(r.id))throw Error(t.label+': each row needs an ID.');if(Object.keys(r).some(k=>!allowedFields.has(k)))throw Error(t.label+': unknown field; use the exact input contract.');if(ids.has(clean(r.id)))throw Error(t.label+': duplicate ID '+r.id);ids.add(clean(r.id));
       for(const field of t.fields){const [key,options]=field.split('|');if(typeof r[key]!=='string'||r[key].length>LIMITS.cell)throw Error(t.label+': '+key+' must be text (maximum 2,000 characters).');if(options&& !options.split(',').includes(r[key]))throw Error(t.label+': choose a valid '+key+'.');}
     }
   }
@@ -160,7 +164,7 @@ export function review(model,state,reviewer,note,at=new Date().toISOString()){
 }
 export function restore(model,text){
   if(typeof text!=='string'||text.length>LIMITS.characters)throw Error('Snapshot exceeds the input limit.');
-  const s=JSON.parse(text);if(!s||s.schema!=='tfi-valuation-workspace'||s.schemaVersion!==1||s.appId!==model.id||s.appVersion!==VERSION||!Number.isInteger(s.revision)||s.revision<0||!Array.isArray(s.history))throw Error('Invalid or incompatible workspace. Keep the existing safe snapshot.');
+  const s=JSON.parse(text);if(!s||s.schema!=='tfi-valuation-workspace'||s.schemaVersion!==1||s.appId!==model.id||!['0.1.0','0.1.1',VERSION].includes(s.appVersion)||!Number.isInteger(s.revision)||s.revision<0||!Array.isArray(s.history))throw Error('Invalid or incompatible workspace. Keep the existing safe snapshot.');
   validateData(model,s.config,s.data);const next=newState(model);next.revision=s.revision;next.config=structuredClone(s.config);next.data=structuredClone(s.data);next.history=s.history.slice(-50);next.decisions={};next.lastResult=null;return next; // Imported decisions are not authenticated; require fresh review.
 }
 export function handoff(model,state){

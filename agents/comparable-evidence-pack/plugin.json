@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-comparable-evidence-pack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
   "author": {
     "name": "Time for Important",

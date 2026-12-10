@@ -18,4 +18,14 @@ Pending: per-host installed skill invocation, actual identity and permission bou
 
 Public examples and regression checks are development evidence. Private acceptance and installation templates remain pending. A package download or account upload does not advance those stages.
 
+## Independent application edition 0.1.1 — final checks
+
+The hosted application edition now uses an in-page replacement confirmation and exposes complete private checkpoint text before attempting a file download. All nine final Claude iframes passed synthetic checks, nonempty checkpoint text at revision 1, and cancellation of replacement without losing findings. Missing Document Review also passed replacement and restoration of the checkpoint text inside Claude, with open findings retained and prior review invalidated. Native download support is not assumed; copyable JSON and handoff text remain available. Full host installation remains pending.
+
+The 0.1.1 agent ZIPs keep their earlier standalone application 0.1.0 snapshot. These immutable package contents were not retroactively changed for the independently published app edition. The rule engine and snapshot schema are shared. The final wider mobile inspection was interrupted by a browser-control failure; no comprehensive mobile compatibility is claimed.
+
+## Input-contract hardening — 10 December 2026
+
+Version 0.1.2 rejects undeclared configuration keys, record tables and row fields before importing or rendering a snapshot. Configuration attribute names are also escaped in the interface. Two new regression tests check hostile field names and migration of a valid older checkpoint with review invalidation; the deterministic suite now passes 40 tests. Supported 0.1.0/0.1.1 checkpoints are validated and migrated; the procedure and reserved human decisions remain unchanged. Version 0.1.2 agent ZIPs include the current application, unlike the earlier package snapshots. Earlier archives remain immutable.
+
 Specific process: Missing Document Review. Critical scenario: Calling a missing, unreadable, wrong-case or conditionally applicable requirement satisfied.

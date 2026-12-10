@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-valuation-delivery-tracker",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
   "author": {
     "name": "Time for Important",

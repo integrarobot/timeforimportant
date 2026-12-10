@@ -3,5 +3,8 @@
 ## 0.1.1 — 2026-12-09
 Apply the current shared semantic workflow graphic, include its Average font licence and declare the Claude listing icon. The method and application remain unchanged. Version 0.1.0 archives stay immutable.
 
+## 0.1.2 — 2026-12-10
+Reject undeclared input fields and hostile configuration keys before restoring state. Validate and migrate supported older checkpoints, discard stale review and include the sandbox-compatible current application. Preserve all earlier ZIPs.
+
 ## 0.1.0 — 2026-12-09
 Initial supervised procedure and separate deterministic application, specific source-linked checks, human review boundary, private checkpoint transfer, four documentary blocks, 100-criterion template, gates G0–G5 and standard 1.0 continuity/acceptance materials. Account upload, full host installation and business validation are recorded separately.

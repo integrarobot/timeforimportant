@@ -1,6 +1,6 @@
 {
   "name": "tfi-valuation-assignment-coordinator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
   "author": {
     "name": "Time for Important",
