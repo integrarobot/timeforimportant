@@ -1,3 +1,4 @@
+import { propertyMcp } from './property-mcp.mjs';
 import { propertySpain } from './property-spain.mjs';
 import catalog from '../content/catalog.json' with { type: 'json' };
 import { PackageOutbox, emailEnabled } from './outbox.mjs';
@@ -115,6 +116,7 @@ export default {
       if (url.pathname.includes('%')) return json({ error: 'Invalid path' }, 400);
       if (/\/{2,}/.test(url.pathname)) return redirect(url.pathname.replace(/\/{2,}/g, '/') + url.search);
       if (url.pathname === '/register/index.html') return redirect('/register/' + url.search);
+      if (url.pathname === '/mcp/public-property') return propertyMcp(request, env);
       if (url.pathname === '/api/property/spain') return propertySpain(request, env);
       if (url.pathname === '/api/registrations/export') {
         if (request.method !== 'GET') return json({ error: 'Method not allowed' }, 405);
