@@ -3,7 +3,7 @@ name: inbox-zero-continuity
 description: Save and recover state for the Inbox 0 workflow.
 ---
 # Save and recover state
-Version 0.4.1
+Operating method0.3.0; the package version is declared in the manifest.
 ## Activation
 Start, completion, failure and a new session.
 ## Exclusions

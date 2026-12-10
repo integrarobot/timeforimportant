@@ -3,7 +3,7 @@ name: inbox-zero-review
 description: Review the batch and open cases for the Inbox 0 workflow.
 ---
 # Review the batch and open cases
-Version 0.4.1
+Operating method0.3.0; the package version is declared in the manifest.
 ## Activation
 Before delivery and during the weekly review.
 ## Exclusions

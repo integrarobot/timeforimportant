@@ -1657,6 +1657,11 @@
       "url": "/assets/apps/inbox-zero/",
       "version": "1.0.0",
       "scope": "Private manual evidence record only; no domain execution."
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/T9yjfGNBoEuN2Sy94wXbEe",
+      "version": "1.0.0",
+      "summary": "Manual workflow evidence companion: guided first use, source-linked pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
     }
   },
   "daily-focus": {
@@ -2101,6 +2106,11 @@
       "url": "/assets/apps/taleb-decision-coach/",
       "version": "1.0.0",
       "scope": "Private manual evidence record only; no domain execution."
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/W4w8PQkFr4TxqWJVwS8pD2",
+      "version": "1.0.0",
+      "summary": "Manual workflow evidence companion: guided first use, source-linked pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
     }
   },
   "strategy-check-in": {

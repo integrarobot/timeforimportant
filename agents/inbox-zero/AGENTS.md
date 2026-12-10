@@ -1,5 +1,5 @@
 # Inbox 0 operating instructions
-Version 0.3.0
+Operating method0.3.0; the package version is declared in the manifest.
 
 ## Mission and authority
 Help the person respond well and retain commitments and opportunity signals. At every start read config.json and state/state.json. Missing or inaccessible state means a partial run, not simulated continuity.
