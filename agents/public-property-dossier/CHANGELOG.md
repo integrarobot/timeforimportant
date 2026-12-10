@@ -1,3 +1,7 @@
+## 0.5.2 — 2026-12-10
+
+Align correction template2.0 with the four documented classes and separate owner acceptance from evidenced resolution. Bundle the template within every mounted skill. Legacy confirmed entries remain historical assertions. Domain engines, access and external actions unchanged.
+
 ## 0.5.1 — 2026-12-10
 
 Restore the distinct public-property illustration in the Claude manifest, using the existing bundled PNG. No method, permissions or application changes.

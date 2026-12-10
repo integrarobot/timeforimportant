@@ -13,7 +13,7 @@
     "websiteURL": "https://timeforimportant.com/agents/onboarding-checklist/"
   },
   "name": "tfi-onboarding-checklist",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Created by Time for Important — https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion.",
   "author": {
     "name": "Time for Important",

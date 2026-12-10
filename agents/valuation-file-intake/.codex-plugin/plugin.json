@@ -17,7 +17,7 @@
     "websiteURL": "https://timeforimportant.com/agents/valuation-file-intake/"
   },
   "name": "tfi-valuation-file-intake",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Created by Time for Important — https://timeforimportant.com. Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review.",
   "author": {
     "name": "Time for Important",

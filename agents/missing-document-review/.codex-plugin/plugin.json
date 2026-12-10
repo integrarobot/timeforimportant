@@ -13,7 +13,7 @@
     "websiteURL": "https://timeforimportant.com/agents/missing-document-review/"
   },
   "name": "tfi-missing-document-review",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Created by Time for Important — https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request.",
   "author": {
     "name": "Time for Important",
