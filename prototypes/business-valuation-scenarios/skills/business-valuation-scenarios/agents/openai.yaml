@@ -1,0 +1,6 @@
+interface:
+  display_name: "Business Valuation Scenarios · Time for Important"
+  short_description: "Prepare source-linked, conditional business scenarios"
+  icon_small: "./assets/activity.svg"
+  icon_large: "./assets/activity.svg"
+  default_prompt: "Use $business-valuation-scenarios to reconcile the synthetic operating case and keep professional acquisition gates pending."

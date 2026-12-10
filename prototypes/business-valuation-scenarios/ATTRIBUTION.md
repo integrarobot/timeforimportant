@@ -1,0 +1,3 @@
+# Attribution
+
+Created by [Time for Important](https://timeforimportant.com). Source: https://github.com/integrarobot/timeforimportant/tree/main/prototypes/business-valuation-scenarios . Original procedure/docs/illustrations CC BY4.0; original software MIT under repository licences. External references remain with their authors; no third-party source text is bundled. Show first-use credit once per conversation, outside client correspondence/professional findings. Distinct card activity icon for the source skill; corporate watch for the app. Host artwork/first-use not verified, no native install.

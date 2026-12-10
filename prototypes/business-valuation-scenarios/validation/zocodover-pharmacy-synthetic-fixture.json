@@ -1,0 +1,105 @@
+{
+  "fixture_id": "TFI-BVS-ZOCODOVER-SYNTHETIC-01",
+  "as_of": "2026-12-10",
+  "basis": "educational_simulation_only",
+  "currency": "EUR",
+  "fictional": true,
+  "geographical_context": {
+    "area": "Plaza de Zocodover",
+    "municipality": "Toledo",
+    "region": "Castilla-La Mancha",
+    "country": "ES",
+    "scope": "Geography only. No real pharmacy is represented. No exact street number, trade name, owner, or offer."
+  },
+  "deal_context": {
+    "mode": "synthetic_pharmacy_operating_assets",
+    "buyer_eligibility": "unknown",
+    "transfer_authorisation": "unknown",
+    "premises_included": false,
+    "rent_in_operating_costs": true,
+    "stock_scope": "Normal usable inventory is included in normalized working capital; no separate stock premium.",
+    "market_comparables": {
+      "status": "insufficient",
+      "confirmed_transactions": []
+    }
+  },
+  "pnl_fixture": {
+    "period": "fictional twelve months before the demonstration date",
+    "revenue_net_of_indirect_tax": 900000,
+    "cost_of_goods": 630000,
+    "paid_payroll": 88000,
+    "reported_rent": 18000,
+    "other_ordinary_operating_expenses": 32000,
+    "documented_synthetic_nonrecurring_expense": 10000,
+    "included_owner_compensation": 0,
+    "owner_replacement_cost": 45000,
+    "normalized_annual_rent": 24000,
+    "observed_source": "all financial fields are fabricated internal test fixtures; no market inference"
+  },
+  "cashflow_fixture": {
+    "depreciation_amortisation": 9000,
+    "economic_cash_tax_rate": 0.25,
+    "maintenance_and_growth_capex": 12000,
+    "incremental_normalized_working_capital": 4000,
+    "valuation_cashflow_basis": "unlevered operating cash after hypothetical tax and reinvestment, before financing",
+    "forward_assumes_normalized_year1_fcff": 47000,
+    "forecast_years": 5,
+    "explicit_nominal_fcff_growth": 0.02,
+    "illustrative_discount_rate": 0.12,
+    "terminal_nominal_growth": 0.01,
+    "discount_convention": "year-end",
+    "terminal_basis": "illustrative FCFF, no legal transfer or market assumption"
+  },
+  "sensitivity_inputs": {
+    "discount_rates": [
+      0.1,
+      0.12,
+      0.15
+    ],
+    "terminal_growth_rates": [
+      0,
+      0.01,
+      0.02
+    ],
+    "downside_cfads": 25000
+  },
+  "financing_test_only": {
+    "debt_principal": 200000,
+    "annual_rate": 0.06,
+    "years": 7,
+    "repayments": "equal annual, no fees or balloon; purely hypothetical",
+    "base_cfads": 47000,
+    "downside_cfads": 25000,
+    "liquidity_floor": "unverified",
+    "purchase_price": "not supplied",
+    "allowed_real_max_price": null,
+    "one_period_stress_additional_inventory_receivables": 22000,
+    "stress_normalized_ebitda_unchanged": 81000,
+    "stress_operating_dcf_reset": "separate approved operating case only; financing stress alone does not overwrite the baseline enterprise value"
+  },
+  "expected": {
+    "reported_ebitda": 122000,
+    "normalized_ebitda": 81000,
+    "hypothetical_operating_cash_taxes": 18000,
+    "year1_fcff": 47000,
+    "pv_explicit": 175552,
+    "pv_terminal": 265055.68,
+    "conditional_operating_ev": 440607.69,
+    "terminal_share": 0.60156845,
+    "annual_debt_service": 35827,
+    "base_dscr": 1.31185964,
+    "downside_dscr": 0.69779768,
+    "market_comparables_result": null,
+    "venture_capital_result": null,
+    "transaction_ready": false,
+    "market_price": null,
+    "real_equity_value": null
+  },
+  "optional_arithmetic_unit_tests": {
+    "not_market_multiple": 5,
+    "ebitda_times_not_market_multiple": 405000,
+    "only_if_share_deal_explicit_synthetic_financial_debt": 65000,
+    "only_if_share_deal_explicit_synthetic_surplus_cash": 10000,
+    "result_if_share_deal_override": 385607.69
+  }
+}
