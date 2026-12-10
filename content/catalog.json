@@ -1627,8 +1627,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/case-preparation/Case-Preparation-0.5.0-time-for-important.zip",
-        "version": "0.5.0",
+        "file": "packages/case-preparation/Case-Preparation-0.5.1-time-for-important.zip",
+        "version": "0.5.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",

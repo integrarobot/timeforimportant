@@ -29,10 +29,10 @@
   },
   {
     "id": "case-preparation",
-    "version": "0.5.0",
-    "previous": "0.4.1",
+    "version": "0.5.1",
+    "previous": "0.5.0",
     "members": 98,
-    "sha256": "f8d1062621c3a1fecdfeb949a230191f913c17ef20ba9c90405b27a9556fa516"
+    "sha256": "7074672a276c67732371d6a5f24a6edcc15e7cacdd6f67637daec1dc0c309b11"
   },
   {
     "id": "valuation-file-intake",
