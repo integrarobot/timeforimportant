@@ -1,3 +1,6 @@
+# 0.5.1
+Correct current application contract and shipped proposal examples to application0.5.0; add executable import regression. Package-only correction; application bytes remain unchanged. Preserve issued0.5.0 archive.
+
 ##0.5.0 —2026-12-10
 Native case-linked setup/evidence replaces the separate adjunct in the normal route. Adds bounded task packets, frozen comparison plans linked to the existing work ledger, reviewer trial/receipt records with source invalidation, original-free reproduction drafts and read-only preflight. Existing originals/operations retained; upgrade/import trust reopens. Manual host/destination exchange remains. No other agent changed; no new authority, service or savings claim.
 

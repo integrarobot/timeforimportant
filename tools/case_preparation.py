@@ -4,7 +4,8 @@ import json, shutil, sys, zipfile, hashlib
 ROOT=Path(__file__).resolve().parents[1]
 AGENT=ROOT/'agents/case-preparation'
 APP=ROOT/'prototypes/case-preparation'
-VERSION='0.5.0'
+VERSION='0.5.1'
+APP_VERSION='0.5.0'
 def put(name,text):
     p=AGENT/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text.strip()+'\n')
 def build():
@@ -18,7 +19,7 @@ def build():
     shutil.copytree(APP/'source',app/'source',dirs_exist_ok=True)
     diagram()
     details=json.loads((ROOT/'content/agent-details.json').read_text())
-    item=details['case-preparation'];item['interactivePrototype']['version']=VERSION
+    item=details['case-preparation'];item['interactivePrototype']['version']=APP_VERSION
     item['interactivePrototype']['summary']='Guided setup and one native case record with selected task context, frozen comparisons, linked work and reviewer-reported hashed handoff. The same engine powers the private local runtime. Agent exchange remains manual.'
     item['workflowDiagram']['textSteps']=['Recover one common case; follow the guided route and confirm applicable requirements.','Retain/read originals. The decision queue links each uncertainty to its source and affected observations.','People resolve current versions and review or reject observations. Superseded evidence cannot keep a case ready.','Record environment checks and correction outcomes. Administrative acceptance and daily-process output review remain separate decisions.','Prepare task context and a hashed handoff; record observed work and receipts in the same case backup. Recover open work; imports require fresh review.']
     item['workflowDiagram']['alt']='Guided case preparation: current-source review, pending decisions, environment/correction checks, human acceptance, handoff and recovery.'
