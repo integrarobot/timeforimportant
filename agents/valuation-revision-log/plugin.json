@@ -1,27 +1,28 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-valuation-revision-log",
-  "version": "0.1.2",
-  "description": "An observation-by-observation revision log separating located evidence, validation and open work.",
+  "version": "0.1.5",
+  "description": "Created by Time for Important — https://timeforimportant.com. An observation-by-observation revision log separating located evidence, validation and open work.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
   },
+  "keywords": [],
   "homepage": "https://timeforimportant.com/agents/valuation-revision-log/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Valuation Revision Log",
+        "displayName": "Valuation Revision Log · Time for Important",
         "shortDescription": "Review valuation case work",
-        "longDescription": "An observation-by-observation revision log separating located evidence, validation and open work. A located edit is not an accepted correction. The named validator must make and evidence the decision. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. An observation-by-observation revision log separating located evidence, validation and open work. A located edit is not an accepted correction. The named validator must make and evidence the decision. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
         "developerName": "Time for Important",
         "category": "Business & Operations",
         "capabilities": [],
         "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/valuation-revision-log.png",
+        "composerIcon": "./assets/valuation-revision-log.png",
         "brandColor": "#191914",
         "websiteURL": "https://timeforimportant.com/agents/valuation-revision-log/"
       }

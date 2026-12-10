@@ -1,9 +1,10 @@
 interface:
-  display_name: "Valuation Delivery Tracker"
-  short_description: "Review valuation case work"
-  default_prompt: "Apply this procedure to my authorised records and show sources, uncertainty and next actions."
-  icon_small: ./assets/icon.png
-  icon_large: ./assets/icon.png
-  brand_color: "#191914"
+  display_name: Valuation Delivery Tracker · Time for Important
+  short_description: Review valuation case work
+  default_prompt: Apply this procedure to my authorised records and show sources,
+    uncertainty and next actions.
+  icon_small: ./assets/valuation-delivery-tracker.png
+  icon_large: ./assets/valuation-delivery-tracker.png
+  brand_color: '#191914'
 policy:
   allow_implicit_invocation: true

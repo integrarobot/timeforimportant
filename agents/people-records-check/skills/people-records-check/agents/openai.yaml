@@ -1,9 +1,10 @@
 interface:
-  display_name: "People Records Check"
-  short_description: "Prepare people administration"
-  default_prompt: "Apply this procedure to my authorised records and show sources, uncertainty and next actions."
-  icon_small: ./assets/icon.png
-  icon_large: ./assets/icon.png
-  brand_color: "#191914"
+  display_name: "People Records Check · Time for Important"
+  short_description: Prepare people administration
+  default_prompt: Apply this procedure to my authorised records and show sources,
+    uncertainty and next actions.
+  icon_small: ./assets/people-records-check.png
+  icon_large: ./assets/people-records-check.png
+  brand_color: '#191914'
 policy:
   allow_implicit_invocation: true

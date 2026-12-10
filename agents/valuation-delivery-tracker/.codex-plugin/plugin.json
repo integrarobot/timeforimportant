@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "displayName": "Valuation Delivery Tracker \u00b7 Time for Important",
+    "shortDescription": "Review valuation case work",
+    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. An as-of case board with overdue work, missing sign-offs and evidence-backed next actions. A recorded stage is a source assertion. No report is sent and no actual delivery is inferred without a receipt. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+    "logo": "./assets/valuation-delivery-tracker.png",
+    "composerIcon": "./assets/valuation-delivery-tracker.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/valuation-delivery-tracker/"
+  },
+  "name": "tfi-valuation-delivery-tracker",
+  "version": "0.1.5",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "keywords": [],
+  "homepage": "https://timeforimportant.com/agents/valuation-delivery-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "skills": "./skills"
+}

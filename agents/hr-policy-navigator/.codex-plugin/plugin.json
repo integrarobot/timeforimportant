@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "displayName": "HR Policy Navigator \u00b7 Time for Important",
+    "shortDescription": "Prepare people administration",
+    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. Cited approved policy passages, applicability limits and unresolved questions for HR. Source navigation only. No legal advice, entitlement, policy exception or employment decision; absence of a passage is not permission. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+    "logo": "./assets/hr-policy-navigator.png",
+    "composerIcon": "./assets/hr-policy-navigator.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/hr-policy-navigator/"
+  },
+  "name": "tfi-hr-policy-navigator",
+  "version": "0.2.3",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. Cited approved policy passages, applicability limits and unresolved questions for HR.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "keywords": [],
+  "homepage": "https://timeforimportant.com/agents/hr-policy-navigator/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "skills": "./skills"
+}

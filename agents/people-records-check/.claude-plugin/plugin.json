@@ -1,7 +1,7 @@
 {
   "name": "tfi-people-records-check",
-  "version": "0.2.1",
-  "description": "A staff-record discrepancy register preserving original values and correction provenance.",
+  "version": "0.2.3",
+  "description": "Created by Time for Important — https://timeforimportant.com. A staff-record discrepancy register preserving original values and correction provenance.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,5 @@
   "homepage": "https://timeforimportant.com/agents/people-records-check/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/people-records-check.png"
 }

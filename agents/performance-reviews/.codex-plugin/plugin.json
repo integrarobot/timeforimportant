@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "displayName": "Performance Reviews \u00b7 Time for Important",
+    "shortDescription": "Prepare people administration",
+    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A sourced annual evidence brief, conversation guide and explicitly agreed development actions. The manager makes every assessment. No ratings, ranking, pay, promotion or disciplinary decision is produced. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+    "logo": "./assets/performance-reviews.png",
+    "composerIcon": "./assets/performance-reviews.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/performance-reviews/"
+  },
+  "name": "tfi-performance-reviews",
+  "version": "0.2.3",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "keywords": [],
+  "homepage": "https://timeforimportant.com/agents/performance-reviews/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "skills": "./skills"
+}

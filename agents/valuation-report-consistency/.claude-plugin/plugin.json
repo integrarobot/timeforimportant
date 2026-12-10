@@ -1,7 +1,7 @@
 {
   "name": "tfi-valuation-report-consistency",
-  "version": "0.1.2",
-  "description": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
+  "version": "0.1.5",
+  "description": "Created by Time for Important — https://timeforimportant.com. A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,5 @@
   "homepage": "https://timeforimportant.com/agents/valuation-report-consistency/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/valuation-report-consistency.png"
 }

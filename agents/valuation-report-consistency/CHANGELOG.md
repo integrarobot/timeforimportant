@@ -8,3 +8,7 @@ Reject undeclared input fields and hostile configuration keys before restoring s
 
 ## 0.1.0 — 2026-12-09
 Initial supervised procedure and separate deterministic application, specific source-linked checks, human review boundary, private checkpoint transfer, four documentary blocks, 100-criterion template, gates G0–G5 and standard 1.0 continuity/acceptance materials. Account upload, full host installation and business validation are recorded separately.
+
+## 0.1.5 — 2026-12-10
+
+Visible Time for Important creator credit, project link and one first-use credit per conversation. Procedure, permissions, application version and assurance stages unchanged.

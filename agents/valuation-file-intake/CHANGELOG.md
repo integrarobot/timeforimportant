@@ -8,3 +8,7 @@ First supervised intake skill plugin for Claude and ChatGPT, shared deterministi
 
 ## Companion application 0.2.0 — 2026-12-09
 English-only interface and reports. Preserves prior schema-1 browser workspaces, exposes source limitations and requires human acceptance. No automatic connection to the agent.
+
+## 0.1.3 — 2026-12-10
+
+Visible Time for Important creator credit, project link and one first-use credit per conversation. Procedure, permissions, application version and assurance stages unchanged.

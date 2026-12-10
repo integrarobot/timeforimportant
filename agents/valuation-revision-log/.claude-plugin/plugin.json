@@ -1,7 +1,7 @@
 {
   "name": "tfi-valuation-revision-log",
-  "version": "0.1.2",
-  "description": "An observation-by-observation revision log separating located evidence, validation and open work.",
+  "version": "0.1.5",
+  "description": "Created by Time for Important — https://timeforimportant.com. An observation-by-observation revision log separating located evidence, validation and open work.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,5 @@
   "homepage": "https://timeforimportant.com/agents/valuation-revision-log/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/valuation-revision-log.png"
 }

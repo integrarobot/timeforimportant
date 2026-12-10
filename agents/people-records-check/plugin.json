@@ -1,27 +1,28 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-people-records-check",
-  "version": "0.2.1",
-  "description": "A staff-record discrepancy register preserving original values and correction provenance.",
+  "version": "0.2.3",
+  "description": "Created by Time for Important — https://timeforimportant.com. A staff-record discrepancy register preserving original values and correction provenance.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
   },
+  "keywords": [],
   "homepage": "https://timeforimportant.com/agents/people-records-check/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "People Records Check",
+        "displayName": "People Records Check · Time for Important",
         "shortDescription": "Prepare people administration",
-        "longDescription": "A staff-record discrepancy register preserving original values and correction provenance. No master-record update, identity inference, legal compliance certification or collection of unnecessary sensitive data. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. A staff-record discrepancy register preserving original values and correction provenance. No master-record update, identity inference, legal compliance certification or collection of unnecessary sensitive data. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
         "developerName": "Time for Important",
         "category": "Business & Operations",
         "capabilities": [],
         "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/people-records-check.png",
+        "composerIcon": "./assets/people-records-check.png",
         "brandColor": "#191914",
         "websiteURL": "https://timeforimportant.com/agents/people-records-check/"
       }

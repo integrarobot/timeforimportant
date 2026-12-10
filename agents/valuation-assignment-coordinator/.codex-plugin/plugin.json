@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "displayName": "Valuation Assignment Coordinator \u00b7 Time for Important",
+    "shortDescription": "Review valuation case work",
+    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. An explained shortlist, exclusions and pending eligibility checks for coordinator approval. No automatic appointment, employment decision, email or calendar write. Missing eligibility evidence blocks a recommendation. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+    "logo": "./assets/valuation-assignment-coordinator.png",
+    "composerIcon": "./assets/valuation-assignment-coordinator.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/valuation-assignment-coordinator/"
+  },
+  "name": "tfi-valuation-assignment-coordinator",
+  "version": "0.1.5",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "keywords": [],
+  "homepage": "https://timeforimportant.com/agents/valuation-assignment-coordinator/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "skills": "./skills"
+}

@@ -43,3 +43,5 @@ Package availability, account upload, installation continuity and owner-validate
 node scripts/dossier.mjs market --input examples/churchill-road-market.json --out /authorised/private/refreshed-market-dossier.json
 ```
 This queries HM Land Registry and preserves the listing observations' original dates. Subject identity, bedroom count and areas of recorded-sale candidates remain unverified. Read `skills/public-property-dossier/references/market-evidence.md` before using the comparison.
+
+Created by [time for important ...](https://timeforimportant.com).

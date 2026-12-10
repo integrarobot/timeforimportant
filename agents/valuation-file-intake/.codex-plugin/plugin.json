@@ -1,0 +1,32 @@
+{
+  "interface": {
+    "brandColor": "#191914",
+    "capabilities": [],
+    "category": "Business & Operations",
+    "composerIcon": "./assets/valuation-file-intake.png",
+    "defaultPrompt": [
+      "Prepare this valuation case file and show missing documents, uncertainties and next steps.",
+      "Resume my case workspace and keep unresolved items visible.",
+      "Check these incoming documents against the approved client checklist."
+    ],
+    "developerName": "Time for Important",
+    "displayName": "Valuation File Intake \u00b7 Time for Important",
+    "logo": "./assets/valuation-file-intake.png",
+    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. Time for Important helps valuation firms receive documents, match cases, check approved client requirements, identify gaps and versions, and prepare requests and a traceable handoff. This supervised skills plugin works on documents the user supplies. It does not connect mailboxes, send emails, value property or certify legal sufficiency. A separate public browser application visualises the case workspace.",
+    "shortDescription": "Clearer valuation case files",
+    "websiteURL": "https://timeforimportant.com/agents/valuation-file-intake/"
+  },
+  "name": "tfi-valuation-file-intake",
+  "version": "0.1.3",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. Prepare valuation case files from authorised documents, expose missing evidence and draft follow-up for human review.",
+  "author": {
+    "name": "Time for Important",
+    "email": "javier@liderarmente.com",
+    "url": "https://timeforimportant.com"
+  },
+  "keywords": [],
+  "homepage": "https://timeforimportant.com/agents/valuation-file-intake/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "skills": "./skills"
+}

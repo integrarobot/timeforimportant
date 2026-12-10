@@ -1,7 +1,7 @@
 {
   "name": "tfi-comparable-evidence-pack",
-  "version": "0.1.2",
-  "description": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+  "version": "0.1.5",
+  "description": "Created by Time for Important — https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,5 @@
   "homepage": "https://timeforimportant.com/agents/comparable-evidence-pack/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/comparable-evidence-pack.png"
 }

@@ -1,9 +1,12 @@
 interface:
-  display_name: Public Property Dossier
+  display_name: "Public Property Dossier · Time for Important"
   short_description: Spain and England property evidence
-  default_prompt: Prepare a Spain or England public-property dossier. Confirm jurisdiction, recover the checkpoint and keep asking prices, notarial statistics and verified individual sales separate. Use only actual tools, preserve source dates and professional questions, and state collection limits.
+  default_prompt: Prepare a Spain or England public-property dossier. Confirm jurisdiction,
+    recover the checkpoint and keep asking prices, notarial statistics and verified
+    individual sales separate. Use only actual tools, preserve source dates and professional
+    questions, and state collection limits.
   brand_color: '#191914'
-  icon_small: ./assets/icon.png
-  icon_large: ./assets/icon.png
+  icon_small: ./assets/public-property-dossier.png
+  icon_large: ./assets/public-property-dossier.png
 policy:
   allow_implicit_invocation: true

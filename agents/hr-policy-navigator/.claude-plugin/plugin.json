@@ -1,7 +1,7 @@
 {
   "name": "tfi-hr-policy-navigator",
-  "version": "0.2.1",
-  "description": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
+  "version": "0.2.3",
+  "description": "Created by Time for Important — https://timeforimportant.com. Cited approved policy passages, applicability limits and unresolved questions for HR.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,5 @@
   "homepage": "https://timeforimportant.com/agents/hr-policy-navigator/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/hr-policy-navigator.png"
 }
