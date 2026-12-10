@@ -11,6 +11,7 @@ def put(name,text):
     p=AGENT/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text.strip()+'\n')
 def data(name,value):put(name,json.dumps(value,indent=2,ensure_ascii=False))
 def build():
+    if json.loads((AGENT/"plugin.json").read_text())["version"] != VERSION:raise SystemExit("Historical 0.1.0 generator: use current source and tools/valuation_operations.py for 0.2.0.")
     sys.path.insert(0,str(APP));import build as app_build;app_build.build()
     AGENT.mkdir(parents=True,exist_ok=True)
     for folder in ('assets','fonts','LICENSES','templates','validation','tests','references','scripts'):(AGENT/folder).mkdir(exist_ok=True)

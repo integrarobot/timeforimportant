@@ -25,3 +25,8 @@ The [agent page](https://timeforimportant.com/agents/case-preparation/) links th
 The workflow can read personal information in authorised case material and save private state in the host or owner-selected storage. Read the [privacy and data information](https://timeforimportant.com/privacy/) for host processing, companion apps, optional public-source collection and website registration. [Support](https://timeforimportant.com/support/) and [terms and licences](https://timeforimportant.com/terms/) apply to these Time for Important materials. Original instructions and diagrams are CC BY 4.0; original software is MIT. Keep the included licence and third-party notices.
 
 The optional private application uses its own local database, originals and access controls on the machine where the owner runs it. The web/Claude demonstration is a separate personal browser workspace. Agent observations are transferred manually and remain unreviewed until accepted through the documented application checks.
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.

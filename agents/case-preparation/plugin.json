@@ -1,6 +1,6 @@
 {
   "name": "tfi-case-preparation",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Created by Time for Important — https://timeforimportant.com. Prepare a valuation case with shared document intake, applicable requirements, missing evidence and reviewable handoff.",
   "author": {
     "name": "Time for Important",
@@ -27,7 +27,7 @@
         "developerName": "Time for Important",
         "displayName": "Case Preparation · Time for Important",
         "logo": "./assets/case-preparation.png",
-        "longDescription": "Created by Time for Important — https://timeforimportant.com. Two supervised procedures share a valuation case: receive authorised documents, preserve source coverage and versions, review the applicable checklist, expose missing evidence and prepare a human-reviewed handoff. Includes a private local application and a fictional-data browser demonstration. Agent observations transfer manually and remain unreviewed. No mailbox, OCR, scheduler, bank submission or automatic approval is connected.",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. One recoverable valuation case connects intake, missing-document review and eight daily operations. Includes property-scoped records, CSV mapping for existing systems, source-linked findings, explicit reviewer gates, a private local runtime and a fictional-data browser demonstration. AI exchange is manual; no sending, signing, valuation, invoice issue or scheduler is connected.",
         "shortDescription": "Prepare one clear case file",
         "websiteURL": "https://timeforimportant.com/agents/case-preparation/"
       }

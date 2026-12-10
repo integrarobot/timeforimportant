@@ -9,3 +9,8 @@ Visible Time for Important creator credit, project link and one first-use credit
 ## Unreleased — official-directory preparation
 
 Added the listing README, project/support/privacy/licence links and directory icon path. Core procedure and published downloadable ZIPs are unchanged. Official review and organization eligibility remain separate.
+
+<!-- operations-v2 -->
+## 0.2.0 — 2026-12-10
+
+Connected eight daily processes to the existing protected case store. Added property scope, editable records, CSV preview/column mapping, saved process reports, reviewer gates, source-change invalidation, 0.1.0 migration and one operations skill. Preserved distinct artwork, creator attribution, historical releases and existing authorisation boundaries. No new connector, OCR, autonomous action or saving claim.

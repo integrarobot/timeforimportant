@@ -2,3 +2,7 @@
 [hidden]{display:none!important}.doc-head{align-items:flex-start}
 @media(max-width:850px){.workspace{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid #d4d1c6;padding:0 0 12px}.intro{display:block}.intro-actions{max-width:none}.case-button{display:inline-block;width:auto;max-width:100%;margin-right:8px}.rule-edit .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:17px}.brand{font-size:17px}.brand img{width:36px;height:36px}.top{flex-wrap:wrap}footer{display:block}footer span{display:block;margin:10px 0}}
 @media(max-width:450px){.grid,.rule-edit .grid{grid-template-columns:1fr}.full{grid-column:auto}.doc-head{display:block}.toolbar button{width:100%}main{padding-top:25px}.tabs button{padding:7px;font-size:14px}#identity{font-size:12px}.intro h1{font-size:38px}}
+
+.table-scroll{max-width:100%;overflow:auto;margin:12px 0}.op-table input,.op-table select{min-width:145px}.op-table{margin-top:24px;padding-top:12px;border-top:1px solid #dedbce}.op-table td{vertical-align:top}
+
+#case-panel,#operation-form,.op-table,.grid>label{min-width:0}.workspace>section{min-width:0}.op-table{max-width:100%}.table-scroll{width:100%}

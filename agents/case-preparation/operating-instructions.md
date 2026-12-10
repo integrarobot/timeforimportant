@@ -10,3 +10,8 @@ Stop with Ctrl+C; sessions end and no trigger remains. Disable an account throug
 Corrections: record original issue, evidence, scope, owner decision, affected versions, comparable regression and rollback in templates/feedback.json. Do not silently learn across customers. Update procedure, app, skills and diagram together. Do not overwrite released ZIPs.
 
 Measure preparation, review, correction, failures/retries, transfer, upkeep, amortised setup and model/service cost per accepted case. Compare matched cases and report quality/omissions separately. The owner chooses accept/adjust/insufficient evidence/not worthwhile. No time savings or national compatibility is claimed. Common procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit .
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.

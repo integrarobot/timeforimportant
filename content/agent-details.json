@@ -3298,7 +3298,7 @@
     "cadence": "Per case",
     "workflow": [
       "Recover one private case and confirm its client, properties/interests, purpose and source-backed requirements.",
-      "Retain/read originals, review uncertain associations and versions, and check gaps by case/property in the same inventory.",
+      "Retain/read originals, review documentary gaps and run eight property/case-scoped daily processes without re-entering the client and case.",
       "Review proposed observations, record the human administrative decision, save and recover the same open work."
     ],
     "inputs": [
@@ -3307,7 +3307,8 @@
     ],
     "outputs": [
       "Shared document inventory, source coverage and missing-evidence register",
-      "Unsent request, reviewed administrative handoff and recoverable originals/history"
+      "Unsent request, reviewed administrative handoff and recoverable originals/history",
+      "Property-scoped process records, mapped CSVs, saved findings and independent process-output review"
     ],
     "connections": [
       "Private local Node.js 24+ application: authenticated users and SQLite; loopback only.",
@@ -3319,17 +3320,17 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
-      "version": "0.1.0",
-      "summary": "A browser demonstration with fictional data, sharing the private local application engine. The download includes the local runtime, retained originals and two supervised skills. No hosted firm service or live AI connector is installed."
+      "version": "0.2.0",
+      "summary": "One recoverable case connects documents, gap review and eight daily processes, with CSV mapping for existing systems. Browser demo uses fictional data and simulated identity; the package includes a protected local runtime. Agent exchange remains explicit and manual."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
-      "alt": "Five phases: recover and scope, retain originals, review documentary gaps, human administrative gate, handoff and continuation. Exceptions preserve ambiguity, changed evidence and failed writes.",
+      "alt": "One common case: recover, review originals and gaps, prepare scoped operations or mapped CSV, save and review output, continue with explicit human decisions.",
       "summary": "One shared case, two procedures, explicit human review and recoverable originals.",
       "textSteps": [
         "Recover the current case, identities, open work and applicable requirements.",
         "Retain originals and record reading coverage; ambiguous associations and changed versions stay pending.",
-        "Evaluate requirements once per case or per property. Unknown applicability blocks preparation.",
+        "Choose inspection, assignment, comparables, property cross-check, report checks, delivery, revisions or billing. Reuse reviewed property facts or preview and map CSV; reject foreign case rows.",
         "Human review records original checks and observations. An authorised reviewer accepts administrative preparation.",
         "Save/read back and recover the same open queue. Export originals/history; imported decisions require fresh review."
       ],

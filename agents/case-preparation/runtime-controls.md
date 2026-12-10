@@ -9,3 +9,8 @@
 | Stop / retry | Ctrl+C ends listener/sessions. No triggers. After uncertain response reload before retry; replay is deduplicated. | Stop the manual batch. A stopped chat does not stop a separately running local server. |
 | Privacy | Data directory protected by OS; DB not app-encrypted. PDF reader is CDN-loaded; no case content sent by app to CDN. | Public demonstrations use fictional data. User explicitly supplies any model-host files. |
 No hosted service, multi-tenant isolation, independent security audit or jurisdictional compliance certification is claimed.
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.

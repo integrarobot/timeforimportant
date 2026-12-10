@@ -8,3 +8,8 @@ Before firm installation, confirm sources, access, real workload, property/purpo
 G0: construct a bounded supervised prototype using the existing procedures; customer readiness is pending. G1: engineering criteria are in acceptance.md; owner acceptance thresholds are not agreed. G2: versioned component/runtime/browser checks and model regression; reserved firm cases pending. G3: local test identity and restart evidence only; real host/firm installation pending. G4: business pilot and cutover pending. G5: maintenance owner and live monitoring pending. Each firm records owner, date, evidence and decision in templates/installation-record.md and templates/pilot-log.csv.
 
 Apply standard 1.0, procedure 1.1, specification 0.4 and all 100 checklist criteria. Common governing procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit . Four blocks: this file, checklist.csv with original-checklist.json, operating-instructions.md and Case-Preparation-workflow.svg.
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.

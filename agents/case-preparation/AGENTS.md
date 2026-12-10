@@ -8,3 +8,8 @@ Recover before changing anything. Missing/corrupt state or inaccessible original
 People resolve uncertain associations and confirm originals, current versions, applicable requirements and observations. Only the authenticated administrator/reviewer in the private application can accept administrative preparation. A typed name, exported approval or model statement does not authenticate a person. Keep professional valuation, title conclusions, signatures and delivery separate.
 
 New evidence or requirements invalidate dependent acceptance. Replays do not create new work. Corrections remain proposals until the owner decides, versions the method, reruns affected checks and retains rollback. Do not learn private rules across clients. Measure complete human work, omissions, errors and cost before claiming benefit. No paid service or expanded autonomy is authorised.
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.

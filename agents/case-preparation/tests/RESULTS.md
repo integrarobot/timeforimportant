@@ -1,3 +1,17 @@
+# Case Preparation 0.2.0 — engineering verification
+
+10 December 2026. All evaluation inputs are fictional; no firm data or acceptance is represented.
+
+- 270 Node checks pass across the repository and public-property regressions, including 18 new daily-operations tests and the extended private runtime test. Evidence covers all eight process contracts; exact case/property/client scope; role enforcement; stale source invalidation; replay; old-state migration; portable trust reset; CSV quoting/mapping/bounds; formula-neutralised exports; and reviewed-property fact reuse with exact source locators.
+- 65 Python repository checks passed during development. Publication checks are rerun after final package metadata/build; see GitHub's release workflow for the final owning receipt.
+- 22 existing application browser checks pass against the integrated source, including actual PDF extraction, retained originals, source-quoted proposals, fresh-page recovery, portable restore, changed requirements and 320/390/768/1440 layouts.
+- 23 daily-operations browser checks pass: actual semicolon CSV → preview/mapping → unsaved draft → saved process → explicit review → copyable CSV/report/work pack → wrong-case rejection → fresh-page recovery; all eight process views and four responsive widths. No JavaScript exceptions observed. Desktop and mobile screenshots inspected.
+- Private runtime tests use actual loopback HTTP/SQLite and fictitious users: unauthorised reads, same-origin/request-token writes, case access, reviewer permissions, source-byte integrity, revision conflicts, restart recovery of process review, and portable restore that clears process trust.
+
+One CSV-form event bug and a responsive table overflow were found by browser tests and fixed before release. Tested examples are development evidence, not reserved firm acceptance cases. Full actual installed-model continuity, a jurisdiction-specific approved profile, professional review, real-firm complete-work comparison and maintenance ownership remain pending. No time savings, autonomous authority, nationwide compatibility or production acceptance is established.
+
+## Earlier 0.1.0 evidence retained as history
+
 # Engineering evidence — Case Preparation 0.1.0
 
 9 December 2026. Synthetic data only.
