@@ -1448,7 +1448,15 @@
     "review": [
       "The tender lead verifies mandatory constraints, decides whether to bid and controls any submission."
     ],
-    "relatedWorkflows": []
+    "relatedWorkflows": [],
+    "publicSample": {
+      "url": "/assets/apps/tender-readiness/index.html",
+      "version": "0.1.0",
+      "label": "Try a sample tender",
+      "summary": "Supervised, fully synthetic Spain/Asturias-like case. Inspect lots, source-linked requirements and a versioned amendment; export the review matrix. Manual extraction; automatic structured comparison, no PDF parsing.",
+      "coverage": "Only the embedded Spain-like procedure is implemented. England is the next candidate, not available; Scotland is separate and not available. TED is discovery, not a local rule pack.",
+      "procedureUrl": "/assets/apps/tender-readiness/procedure.html"
+    }
   },
   "shipment-document-checklist": {
     "cadence": "Per shipment",
