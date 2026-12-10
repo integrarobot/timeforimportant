@@ -271,7 +271,7 @@ class SiteBuild(unittest.TestCase):
     def test_intake_application_and_agent_are_separate_deliveries(self):
         page = self.pages[os.path.join("agents", "valuation-file-intake", "index.html")]
         self.assertIn("https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4", page)
-        self.assertIn("Try the companion application", page)
+        self.assertIn("Companion application", page)
         self.assertIn("Package available", page)
         self.assertIn("%2Fdownloads%2Fvaluation-file-intake%2F", page)
         self.assertIn("Pending verification", page)
