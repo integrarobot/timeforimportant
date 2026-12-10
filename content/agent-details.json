@@ -3538,11 +3538,11 @@
     ]
   },
   "business-valuation-scenarios": {
-    "cadence": "Per selected case · intended supervised workflow",
+    "cadence": "Per supported case · supervised synthetic scenario",
     "conceptScope": {
       "users": "Qualified finance analysts and accounting or tax advisory teams.",
       "trigger": "A reviewer has approved financial inputs, scope and a scenario method for one business and valuation date.",
-      "boundary": "Business valuation scenarios are separate from property appraisal. Due diligence findings require review before they become model inputs.",
+      "boundary": "Business operating valuation scenarios, separate from property appraisal. The first example is a fictitious mature pharmacy in the geographic setting of Zocodover, Toledo; no real pharmacy, premises price or offer is represented.",
       "evidence": "Trace every input and formula to document/page or workbook/cell, entity, period, unit, currency, valuation date and approval. Keep reported, adjusted and forecast figures, comparable quality and unresolved inputs separate.",
       "limits": [
         "Never provides a definitive or certified valuation, investment recommendation or transaction decision.",
@@ -3550,29 +3550,41 @@
       ]
     },
     "workflow": [
-      "Confirm business scope, valuation date, currency, analyst and approved method.",
-      "Reconcile historical accounts; separate reported, adjusted and forecast figures.",
-      "Check that DCF assumptions or comparable multiples have approved sources and consistent units.",
-      "Model sensitivities and the explicit enterprise-to-equity bridge; preserve formulas and unresolved inputs.",
-      "Prepare a reproducible workbook for analyst review. No scenario becomes a certified value or deal decision."
+      "Confirm entity/assets, purpose, date, currency, country and exact authority/profile; keep actual acquisition gates pending.",
+      "Reconcile reported EBITDA, one-offs, owner replacement and rent once; derive unlevered FCFF after hypothetical tax and reinvestment.",
+      "Select supported lenses: acquisition/operator resilience, PE/buyout economics where documented, and value-investing cash discipline. Do not average them or infer VC suitability.",
+      "Calculate conditional enterprise DCF with year-end flows, discount/terminal sensitivities and terminal concentration. Missing comparables produce no market value.",
+      "Stress stipulated financing cash separately, including a one-period working-capital drain at unchanged EBITDA; never deduct debt service in operating FCFF.",
+      "Separate operating assets, rented premises, stock conventions, seller debts and unresolved equity/price bridge. Preserve source revisions and human review.",
+      "Export a labelled synthetic evidence/scenario pack and recover pending review; no financial result authorizes a pharmacy transfer or recommends an investment."
     ],
     "inputs": [
-      "Authorised historical accounts and reviewed adjustments",
-      "User-approved DCF inputs or comparable multiples and bridge items"
+      "Authorized scope, valuation date/currency/purpose and manually structured source ledger",
+      "Reported P&L, reviewed adjustments and explicit operating cash/DCF assumptions",
+      "Separate hypothetical financing terms; comparable/rights and legal evidence only if actually supplied"
     ],
     "outputs": [
-      "Reproducible scenario workbook with sensitivity and enterprise/equity bridge",
-      "Assumptions, source locators and unresolved input register"
+      "Labelled normalized EBITDA-to-FCFF bridge and conditional operating EV sensitivity",
+      "Independent financing stress, source/gating matrix, human-review audit and safe CSV; no market price"
     ],
     "connections": [
-      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+      "Embedded synthetic fixtures only. No uploads, actual firm data, market feed, accounts, broker contact, signing, filing, native installation or paid service."
     ],
     "review": [
       "A qualified analyst checks assumptions, comparable quality and sign-off; scenario output is not a certified valuation."
     ],
     "relatedWorkflows": [
       "due-diligence-review"
-    ]
+    ],
+    "publicSample": {
+      "heading": "A fictitious business scenario — not a real pharmacy valuation",
+      "url": "/assets/apps/business-valuation/",
+      "version": "0.1.0",
+      "label": "Try the fictitious Zocodover scenario",
+      "summary": "Reconcile 122,000 reported EBITDA to 81,000 normalized EBITDA and 47,000 fictional FCFF; inspect conditional DCF, terminal assumptions and separate debt stress.",
+      "coverage": "Embedded EUR educational fixture only. No verified market comparables, VC result, equity value, acquisition readiness or real professional validation.",
+      "procedureUrl": "/assets/apps/business-valuation/procedure.html"
+    }
   },
   "administrative-notice-response": {
     "cadence": "Per supported procedure case · supervised preparation",

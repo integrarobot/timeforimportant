@@ -1,0 +1,8 @@
+import {SOURCES,FIXTURE} from './fixtures.mjs';import {PROCEDURE} from './procedures.mjs';
+const root=document.getElementById('content');
+if(document.body.dataset.document==='procedure'){
+ const b=document.createElement('button'),p=document.createElement('pre'),status=document.createElement('p');b.id='copy-procedure';b.textContent='Copy procedure';p.textContent=PROCEDURE;status.id='copy-status';status.setAttribute('role','status');root.append(b,status,p);b.onclick=async()=>{try{await navigator.clipboard.writeText(PROCEDURE);status.textContent='Procedure copied. Source text is not verified installation or professional use.';}catch{status.textContent='Clipboard unavailable; select and copy the procedure manually.';}};
+}else{
+ for(const s of SOURCES){const section=document.createElement('section'),h=document.createElement('h2'),meta=document.createElement('p'),body=document.createElement('p');section.id=s.id;h.textContent=s.title;meta.textContent=`${s.kind} · ${s.locator} · version ${s.version} · source date ${s.date} · checked: ${s.checkedAt} · ${s.currency} · ${s.purpose} · owner: ${s.owner}`;body.textContent=s.text;section.append(h,meta,body);if(s.url){const a=document.createElement('a');a.href=s.url;a.textContent='Open context reference — not case evidence or an executable rule';a.target='_blank';a.rel='noopener';section.append(a);}root.append(section);}
+ const section=document.createElement('section'),h=document.createElement('h2'),pre=document.createElement('pre');h.textContent='Embedded fictional input — no real pharmacy';pre.textContent=JSON.stringify(FIXTURE,null,2);section.id='fixture';section.append(h,pre);root.append(section);if(location.hash)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+}
