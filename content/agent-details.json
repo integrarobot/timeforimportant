@@ -2900,46 +2900,50 @@
   "public-property-dossier": {
     "cadence": "Per property, manually triggered",
     "workflow": [
-      "Recover a valid private snapshot and confirm the England asset point and any listed reference.",
-      "Collect official public records; preserve matched, no-match, partial, failed and not-requested coverage with source dates and methods.",
-      "Prepare context and questions, obtain human review, and save/read back a checkpoint while retaining unresolved work."
+      "Recover the latest authorised snapshot. Identify the England property; require a confirmed point only for spatial checks.",
+      "Collect official context or public market facts. Keep asking, Sold STC and registered sales separate with dates and source coverage.",
+      "Declare comparison filters and every exclusion, retain price anomalies and missing measurements, obtain human review and save/read back unresolved work."
     ],
     "inputs": [
       "Confirmed England coordinates, property label and point provenance",
       "Optional checked Historic England reference",
-      "Latest authorised dossier JSON and review questions, when available"
+      "Latest authorised dossier JSON and review questions, when available",
+      "Public listing observations and a declared HM Land Registry search/filter; exact subject number may remain unresolved"
     ],
     "outputs": [
       "Source-linked public planning and heritage context with explicit coverage",
       "Professional questions and separately labelled unverified leads",
-      "Downloadable dossier and JSON continuity snapshot"
+      "Downloadable dossier and JSON continuity snapshot",
+      "Separate asking-price and registered-sale candidate tables, raw descriptive statistics and a rejection log"
     ],
     "connections": [
-      "Public read-only APIs: Planning Data and Environment Agency. No paid service or API key.",
+      "Public read-only APIs: Planning Data, Environment Agency and HM Land Registry Price Paid Data. No paid service or API key.",
       "Browser restrictions may block direct queries; the optional Node collector exports the same JSON format.",
       "No automatic connection between the application and a chat; transfer snapshots explicitly."
     ],
     "review": [
-      "A professional confirms location, listed-entry scope, legal applicability and technical significance. A source match is not a valuation or statutory clearance."
+      "A professional confirms location, listed-entry scope, legal applicability and technical significance. A source match is not a valuation or statutory clearance.",
+      "Candidates are not accepted professional comparables. Confirm identity, size, bedrooms, condition and transaction circumstances; Sold STC is not completion. No automatic adjustment or valuation is produced."
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/C1AYbC6is877MaCDbY59g8",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "buttonLabel": "Open in Claude",
-      "exampleNote": "Dated real-property example: 2 Willow Road, London.",
-      "summary": "An English England-only prototype that queries public heritage and planning sources, exposes coverage gaps, records context review and exports a dossier. Includes a dated public-property case; no private client manuals are required.",
+      "exampleNote": "Dated home-for-sale case: Churchill Road, Norwich (£250,000 asking), plus 2 Willow Road public context.",
+      "summary": "England prototype with public context, separately typed asking and registered-sale evidence, declared candidate filters, rejection reasons, human review and JSON continuity. No private client manual is needed.",
       "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",
-      "alt": "Confirm an England asset, collect official sources, retain failures and uncertainty, prepare public context, obtain human review and recover the exported checkpoint.",
+      "alt": "Recover a property dossier, collect separate public context and price evidence, filter candidates with a rejection log, expose gaps, obtain review and save pending work.",
       "summary": "A supervised public-data procedure with explicit location, coverage, review and continuity boundaries.",
       "textSteps": [
-        "Recover a valid private snapshot and confirm the England asset point and any listed reference.",
-        "Collect official public records; preserve matched, no-match, partial, failed and not-requested coverage with source dates and methods.",
-        "Prepare context and questions, obtain human review, and save/read back a checkpoint while retaining unresolved work.",
-        "Ambiguous assets or malformed state stop dependent work. Failed and partial sources stay visible.",
-        "New source collections reset review and preserve questions for the same asset.",
+        "Recover the latest authorised snapshot. Identify the England property; require a confirmed point only for spatial checks.",
+        "Collect official context or public market facts. Keep asking, Sold STC and registered sales separate with dates and source coverage.",
+        "Declare comparison filters and every exclusion, retain price anomalies and missing measurements, obtain human review and save/read back unresolved work.",
+        "An unlocated market case cannot run point checks. Ambiguous assets stop dependent work; partial sources and unmatched comparisons stay visible.",
+        "Sold STC is a listing observation; sale areas are not imputed. Low-price records are investigated rather than silently removed.",
+        "Refreshing sources resets review and preserves questions. Listing dates are not refreshed by registry queries.",
         "No valuation, title search, submission, signing, payment or scheduled monitoring is installed."
       ],
       "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."

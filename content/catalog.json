@@ -5756,7 +5756,7 @@
     {
       "id": "public-property-dossier",
       "name": "Public Property Dossier",
-      "summary": "Prepare source-linked public property context before the visit.",
+      "summary": "Prepare public property context, asking prices and registered-sale candidates with explicit evidence gaps.",
       "iconObject": "house blueprint",
       "categoryIds": [
         "valuation-firms",
@@ -5765,8 +5765,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/public-property-dossier/Public-Property-Dossier-0.1.2-time-for-important.zip",
-        "version": "0.1.2",
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.2.0-time-for-important.zip",
+        "version": "0.2.0",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -5776,6 +5776,7 @@
           "LICENSES/CC-BY-4.0.txt",
           "LICENSES/MIT.txt",
           "Public-Property-Dossier-workflow.svg",
+          "START.md",
           "THIRD-PARTY-NOTICES.md",
           "acceptance.md",
           "assets/icon.png",
@@ -5783,6 +5784,9 @@
           "checklist-source.md",
           "checklist.csv",
           "examples/2-willow-road.json",
+          "examples/churchill-road-agent-report.md",
+          "examples/churchill-road-dossier.md",
+          "examples/churchill-road-market.json",
           "fonts/Average-OFL.txt",
           "operating-instructions.md",
           "plugin.json",
@@ -5791,10 +5795,12 @@
           "runtime-controls.md",
           "scripts/core.js",
           "scripts/dossier.mjs",
+          "scripts/market.js",
           "skills/public-property-dossier/SKILL.md",
           "skills/public-property-dossier/agents/openai.yaml",
           "skills/public-property-dossier/assets/icon.png",
           "skills/public-property-dossier/assets/icon.svg",
+          "skills/public-property-dossier/references/market-evidence.md",
           "skills/public-property-dossier/references/method.md",
           "templates/config.example.json",
           "templates/feedback.json",
@@ -5802,16 +5808,18 @@
           "templates/pilot-log.csv",
           "tests/RESULTS.md",
           "tests/core.test.mjs",
+          "tests/market-model-regression.json",
+          "tests/market.test.mjs",
           "tests/model-regression-output.json",
-          "validation/continuity-test.md",
-          "validation.json"
+          "validation.json",
+          "validation/continuity-test.md"
         ],
         "requiredTools": [
-          "A confirmed England property point; optional checked Historic England reference",
+          "England property identity; a confirmed point is required only for point-based checks",
           "Actual host browsing or Node.js 22+ for the optional read-only local collector",
           "Explicit JSON transfer and an authorised private output location"
         ],
-        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm my England property point, recover any authorised JSON snapshot, collect only accessible official sources and prepare a dossier with source coverage, dates, findings and professional questions. Distinguish upstream snapshot evidence from sources you actually open. Preserve pending questions, require human review and save/read back a new checkpoint or explain the persistence limit. Do not value, sign, file or send anything.",
+        "launchInstruction": "Read START.md and use the public-property-dossier skill. Recover an authorised JSON snapshot; prepare England property context or public market evidence. Separate asking prices, sale-agreed listings and registered transactions. Preserve candidate criteria, exclusion reasons, source dates and comparability gaps. Require a confirmed point before point checks. Retain open questions, reset review on refresh, and save/read back a checkpoint or state the persistence limit. Do not issue a valuation, impute sale areas, sign, file or send anything.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },

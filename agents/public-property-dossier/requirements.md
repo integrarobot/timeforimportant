@@ -20,3 +20,9 @@ Confirm property label, country, exact coordinates, point provenance, intended u
 **Alternative:** a well-configured general agent can query the same free APIs directly. The prototype tests whether one structured, maintained procedure improves reproducibility and review. No demand, net savings or willingness to pay is established.
 
 Success criteria for prototype testing are in `acceptance.md`. Professional adoption requires an independently agreed representative pilot, including total human work and specialist review. No owner acceptance is presumed.
+
+
+## Market evidence extension — 10 December 2026
+Market-only cases can start from public street/postcode listing evidence while the exact house number remains unknown. No parcel-specific planning result is attached in that mode. Keep asking, Sold STC and registered transfers separate; declare filters and preserve rejected rows. Identify missing sale-specific area, bedrooms and condition. Do not calculate sale £/m² using the subject area, infer independent comparables without checking identity, remove low-priced observations to support an asking price, or present raw ranges as market value. Registry refresh resets review, preserves open work and does not refresh listing observations.
+
+Actual collector sources now include `landregistry.data.gov.uk` over read-only HTTPS. The source query returns at most 200 rows with a 2 MB response/snapshot limit; truncation stays explicit. No bulk portal crawler, commercial feed, paid API, scheduler or property pricing decision is installed. Manual public listing facts may come from cached pages and require freshness checks.
