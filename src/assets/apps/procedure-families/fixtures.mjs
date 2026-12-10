@@ -791,11 +791,11 @@ export const FAMILIES=[
       {
         "id": "DECISION",
         "title": "Synthetic human closure decision",
-        "text": "CES-SAMPLE-01 / Sample Two Sites SL. Authorised fictional human decision: intend to cease Activity A at Site A on 2026-04-30. Activity B at Site B continues. Intended date is not evidence that cessation occurred. No dissolution or whole-company cessation is authorised.",
+        "text": "CES-SAMPLE-01 / Sample Two Sites SL. Authorised fictional human decision dated 2026-04-01: intend to cease Activity A at Site A on 2026-04-30. Activity B at Site B continues. Intended date is not evidence that cessation occurred. No dissolution or whole-company cessation is authorised.",
         "page": "1",
         "section": "§D1",
         "version": 1,
-        "issued": "2026-04-04 (fictional)",
+        "issued": "2026-04-01 (fictional)",
         "checkedAt": "Embedded fixture review: 2026-12-10",
         "location": "/assets/apps/procedure-families/sources.html"
       },
