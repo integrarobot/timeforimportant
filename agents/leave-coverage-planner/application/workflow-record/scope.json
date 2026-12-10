@@ -1,0 +1,18 @@
+{
+  "id": "leave-coverage-planner",
+  "name": "Leave Coverage Planner",
+  "outcome": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm planning dates, timezone, role/shift definitions, baseline on-duty roster, documented minimums, unit convention and current approved absences. Baseline must precede all absences in the input; avoid subtracting the same absence twice.",
+    "Match requests to dated shift/role rows by exact employee reference. Resolve duplicate requests, missing roster rows and invalid units before dependent calculations. Do not infer availability or skills from a person’s name.",
+    "Compute baseline less evidenced approved leave per shift and role. Show each pending request independently against that baseline and show the all-pending scenario; neither means approval. Cross-role substitutions require a separately evidenced roster change.",
+    "Present conflicts, incomplete coverage and alternatives without choosing between workers. The manager checks entitlements, fairness, consultation and local rules, then makes and communicates each decision. Rerun after any roster or approval change.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare leave scenarios compared with explicit role, shift and minimum-coverage rules. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No leave entitlement, legal conclusion, approval, rejection, ranking of workers or roster write is produced. Counts use approved absence only; pending scenarios stay separate.",
+  "unacceptable": "Claim Leave Coverage Planner is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No leave entitlement, legal conclusion, approval, rejection, ranking of workers or roster write is produced. Counts use approved absence only; pending scenarios stay separate.",
+  "status": "available",
+  "listingOnly": false
+}

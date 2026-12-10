@@ -1,12 +1,12 @@
 {
   "id": "taleb-decision-coach",
   "name": "Taleb Decision Coach",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "date": "2026-12-08",
   "category": "management",
   "status": "supervised-pilot-package",
   "language": "en",
-  "response_language": "user-language",
+  "response_language": "en",
   "skills": [
     "taleb-decision-frame",
     "taleb-decision-exposure",

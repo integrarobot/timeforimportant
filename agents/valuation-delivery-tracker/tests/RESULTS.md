@@ -29,3 +29,7 @@ The 0.1.1 agent ZIPs keep their earlier standalone application 0.1.0 snapshot. T
 Version 0.1.2 rejects undeclared configuration keys, record tables and row fields before importing or rendering a snapshot. Configuration attribute names are also escaped in the interface. Two new regression tests check hostile field names and migration of a valid older checkpoint with review invalidation; the deterministic suite now passes 40 tests. Supported 0.1.0/0.1.1 checkpoints are validated and migrated; the procedure and reserved human decisions remain unchanged. Version 0.1.2 agent ZIPs include the current application, unlike the earlier package snapshots. Earlier archives remain immutable.
 
 Specific process: Valuation Delivery Tracker. Critical scenario: Closing an assignment without a delivery receipt, omitting overdue work or presenting a stale source as current.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

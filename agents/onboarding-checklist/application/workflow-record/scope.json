@@ -1,0 +1,18 @@
+{
+  "id": "onboarding-checklist",
+  "name": "Onboarding Checklist",
+  "outcome": "A source-linked induction task board with owners, dates and evidenced completion.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm starter identity, role, start date, work location/timezone, approved induction template and task owners. Keep induction separate from probation or employment eligibility decisions.",
+    "Map required documents, introductions, equipment and role-specific training to the approved plan. Record applicability and dependencies without collecting unnecessary personal information.",
+    "Track each task with a responsible owner, due date and original completion evidence. A tick or promise without evidence remains unverified. Missing access or owner returns to the coordinator.",
+    "Prepare the readiness board and unsent reminders. The coordinator confirms the plan and performs communication; IT/security performs provisioning under its own controls. Carry pending tasks into the next manually invoked run.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a source-linked induction task board with owners, dates and evidenced completion. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No account provisioning, contract execution, eligibility decision, email or calendar invitation is performed.",
+  "unacceptable": "Claim Onboarding Checklist is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No account provisioning, contract execution, eligibility decision, email or calendar invitation is performed.",
+  "status": "available",
+  "listingOnly": false
+}

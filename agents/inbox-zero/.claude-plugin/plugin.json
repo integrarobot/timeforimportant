@@ -1,0 +1,13 @@
+{
+  "name": "tfi-inbox-zero",
+  "version": "0.4.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Prepare better replies and keep commitments, waiting items and opportunities in view.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/inbox-zero/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./assets/activity.png"
+}

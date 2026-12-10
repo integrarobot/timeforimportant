@@ -44,3 +44,7 @@ node scripts/dossier.mjs market --input examples/churchill-road-market.json --ou
 This queries HM Land Registry and preserves the listing observations' original dates. Subject identity, bedroom count and areas of recorded-sale candidates remain unverified. Read `skills/public-property-dossier/references/market-evidence.md` before using the comparison.
 
 Created by [time for important ...](https://timeforimportant.com).
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

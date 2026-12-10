@@ -9,3 +9,7 @@ Four documentary blocks: 01 requirements.md; 02 checklist.csv (84 original IDs +
 Read runtime-controls.md, acceptance.md, development-gates.md, validation/continuity-test.md and tests/RESULTS.md. Installation and use remain pending. Performance Reviews also retains its supplemental scripts/audit_case.py with a separate examples/fictional-case.json contract and regression tests; this is not the application input format. Public synthetic tests do not establish an organisation’s acceptance or savings. Keep employee files, private records and checkpoints outside public distributions.
 
 Created by [time for important ...](https://timeforimportant.com).
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

@@ -1,0 +1,18 @@
+{
+  "id": "inspection-preparation",
+  "name": "Inspection Preparation",
+  "outcome": "A source-linked visit pack, logistics gaps and an on-site question list.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm the property, inspection purpose, visit time with timezone, authorised contact and access arrangements. Distinguish proposed logistics from confirmed arrangements.",
+    "Inventory documents and explicitly record missing plans, inaccessible areas, safety/access information and outstanding questions, with source locations.",
+    "Build a visit sequence and checklist from the instructions. Keep observations, measurements and assumptions separate; do not infer measurements from unscaled drawings or photographs.",
+    "Prepare the pack for the inspecting valuer. After the visit, preserve dated notes/photo identifiers and coverage limits. The valuer confirms evidence and follow-up; no automatic booking or client message.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a source-linked visit pack, logistics gaps and an on-site question list. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access.",
+  "unacceptable": "Claim Inspection Preparation is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No appointment is booked. Photos and unscaled sketches do not establish dimensions, condition or safe access.",
+  "status": "available",
+  "listingOnly": false
+}

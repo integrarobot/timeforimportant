@@ -1,0 +1,27 @@
+{
+  "standard_version": "1.0",
+  "package_version": "0.2.0",
+  "package": {
+    "status": "reviewed",
+    "date": "2026-12-10",
+    "evidence": [
+      "tests/RESULTS.md",
+      "workflow-improvements.md"
+    ]
+  },
+  "installation": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "use": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "limits": "Component and distribution checks only. No live mailbox, named-platform installation, scheduled execution or measured time saving is established."
+}

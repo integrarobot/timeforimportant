@@ -15,3 +15,7 @@ Created by [time for important ...](https://timeforimportant.com).
 Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.
 
 For a first application run choose **How this works**, then a fictional example in the browser edition or a new authorised case in the private edition. Follow Pending decisions; record working environment/reviewer check in Progress & corrections. Export a handoff, review-ledger CSV and private case backup. Reload before treating persistence as complete. See references/first-use-examples.md for correct and blocked outcomes.
+
+
+## Guided first use and improvement records
+Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.

@@ -43,3 +43,9 @@ Validate the CSV shape, exact headers, enum values, nonempty unique IDs, require
 
 ## Current evidence and feedback — 0.3.0
 Use the same case and preserve the applicable source/property scope. Explicitly rejected observations are not reusable facts. Changed evidence or a declared environment change reopens saved process review; inspect current originals/records before refreshing. Administrative handoff and process-output review remain separate decisions. Correction proposals and work-time entries are private case records, not automatic rule changes or evidence of savings. Never mark them applied, approved or received by a destination on a person's behalf.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md) before first use and after a material change. Show the process-specific finish line, evidence/impact decision queue and handoff reasons. Keep correction proposal acceptance separate from actual resolution. Declare exposed environment or unknown; reopen dependent review after changes. Record private activation, scoped claims and complete work including failures/transfer. Freeze criteria and reserve independent hostile-input, metric-gaming and planted-error cases; compare matched manual/deterministic/model runs without expanding authority. Export a proof pack and safe ledger; verify downstream receipt or state manual-transfer limits. Existing domain/runtime controls and human decisions remain authoritative. Do not claim installation, repeat use or saving from these templates.
+
+Use English for new product output; preserve source quotations when their original language is necessary.

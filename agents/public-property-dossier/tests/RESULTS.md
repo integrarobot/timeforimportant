@@ -37,3 +37,7 @@ Earlier version results follow as historical evidence.
 - Not established: source authentication from human-entered claims, independent completed-sale comparables in Toledo, live Spain API/automatic refresh, full host C01–C09, professional acceptance or complete-work savings. Installation and use remain pending.
 
 - Release checks:65repository Python tests and228Node tests passed (including50property-engine checks). The site gate preserves unsupported-rating/saving checks everywhere and package-price checks on marketing pages; sourced property amounts are allowed inside companion data applications. Copyable JSON and pasted-snapshot roundtrip were exercised in browser. Reviewed workflow text bounds remained within the SVG. Public source/ZIP/host receipt checks are recorded in the delivery output, separately from professional acceptance.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

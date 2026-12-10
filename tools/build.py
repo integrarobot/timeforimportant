@@ -262,6 +262,7 @@ def build(out, content_dir):
     pages["support/index.html"] = T.plugin_support(ctx)
     pages["terms/index.html"] = T.plugin_terms(ctx)
     pages["panel/index.html"] = T.panel(ctx)
+    pages["improvements/index.html"] = T.improvements(ctx)
     for c in cats.values():
         pages["categories/%s/index.html" % c["id"]] = T.category(ctx, c)
     for a in agents.values():

@@ -12,3 +12,7 @@
 | Retention | Owner-managed originals and private state. No autonomous deletion. Exported JSON includes extracted case text; keep it private. |
 
 Record the actual host's controls in `templates/installation-record.md`. A successful plugin upload is not a C01–C09 pass or evidence of routine operational readiness.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

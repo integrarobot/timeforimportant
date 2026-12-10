@@ -1,0 +1,18 @@
+{
+  "id": "property-record-cross-check",
+  "name": "Property Record Cross-Check",
+  "outcome": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm a single property and identifiers before comparing. Keep wrong-case records quarantined. Inventory the date and scope of each record and the pages actually read.",
+    "Extract each identifier, address, party and area exactly as documented, with locator and effective date. Keep source wording separate from any normalisation or translation.",
+    "Compare like fields and definitions. Distinguish net/gross/site/constructed areas and units; a differing definition is a comparability issue even when numbers match. Equal values are not proof of authenticity.",
+    "Present discrepancies and possible questions without silently selecting an authoritative value. A professional decides interpretation and any source correction; preserve both originals and the decision's provenance.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a field-by-field discrepancy register preserving all source values, dates and definitions. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No source is declared legally authoritative and no title, ownership or cadastral record is changed.",
+  "unacceptable": "Claim Property Record Cross-Check is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No source is declared legally authoritative and no title, ownership or cadastral record is changed.",
+  "status": "available",
+  "listingOnly": false
+}

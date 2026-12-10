@@ -1,11 +1,12 @@
 {
   "standard_version": "1.0",
-  "package_version": "0.1.6",
+  "package_version": "0.2.0",
   "package": {
     "status": "reviewed",
     "date": "2026-12-10",
     "evidence": [
-      "tests/RESULTS.md"
+      "tests/RESULTS.md",
+      "workflow-improvements.md"
     ]
   },
   "installation": {

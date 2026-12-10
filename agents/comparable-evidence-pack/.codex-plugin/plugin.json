@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Comparable Evidence Pack \u00b7 Time for Important",
+    "displayName": "Comparable Evidence Pack · Time for Important",
     "shortDescription": "Review valuation case work",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review. No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review. No market search, transaction verification, selection of comparables, adjustments or valuation conclusion is performed. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/comparable-evidence-pack/"
   },
   "name": "tfi-comparable-evidence-pack",
-  "version": "0.1.5",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

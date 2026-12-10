@@ -1,0 +1,18 @@
+{
+  "id": "offboarding-checklist",
+  "name": "Offboarding Checklist",
+  "outcome": "An exit coordination board with asset, access and record handoff evidence.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm employee identity, authorised departure instruction, effective date/time, approved exit checklist and HR, IT, security and asset owners. Do not infer a termination decision from an informal message.",
+    "Map assets, access reviews, handovers and necessary records to accountable owners and dates. Respect any documented preservation instruction; do not delete, revoke or promise final pay.",
+    "Check completion evidence per task. Access closure requires actual security-system evidence reviewed by its owner; a checklist label does not prove revocation. Keep unresolved returns and disputed handovers visible.",
+    "Prepare a coordinator handoff and unsent reminders. Authorised systems and people execute changes independently. Retain the latest safe private record, verify a later run still contains open work and recheck changes to the departure date.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare an exit coordination board with asset, access and record handoff evidence. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No dismissal decision, account revocation, deletion, final-pay calculation, legal clearance or external notice is performed.",
+  "unacceptable": "Claim Offboarding Checklist is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No dismissal decision, account revocation, deletion, final-pay calculation, legal clearance or external notice is performed.",
+  "status": "available",
+  "listingOnly": false
+}

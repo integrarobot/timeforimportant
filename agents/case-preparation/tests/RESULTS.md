@@ -27,3 +27,7 @@ A complete named-host C01–C09 installation, firm-approved profile and downstre
 The skills exchange case bundles/proposals or process CSV manually. A download is not receipt by a firm system; there is no new live model connection, OCR, mailbox, scheduling, sending, signing, valuation or invoice-issue authority. No other standalone agent is revised. Public installation/use assurance stays pending.
 
 The 0.1.0 release's separate external synthetic-model attempt was not executed, as its historical record states. This revision does not retroactively convert that blocked attempt into a pass. Actual new-version host checks, if completed, require their own dated receipts.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

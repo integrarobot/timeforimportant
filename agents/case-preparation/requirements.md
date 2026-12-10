@@ -16,3 +16,7 @@ Read [the operations contract](references/operations.md) from the plugin root (o
 
 ## Priority revision 0.3.0
 Javier authorised applying the research priorities to Case Preparation and checking them before extension to other agents on 10 December 2026. G0: improve this existing integrated workflow rather than create another system. G1: package-specific engineering acceptance is in acceptance.md; firm baseline/thresholds remain pending. G2: source-change, malicious-input, correction, environment, handoff and recovery regressions. G3: actual local runtime checks, with named-host skill checks scoped separately. G4: intended-user/pilot-firm use and downstream-system acceptance remain pending. G5: versioned docs/diagram/package, rollback backup and change-trigger regression; live firm owner pending. No broader rollout is authorised by a synthetic pass.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

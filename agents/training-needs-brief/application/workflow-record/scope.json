@@ -1,0 +1,18 @@
+{
+  "id": "training-needs-brief",
+  "name": "Training Needs Brief",
+  "outcome": "Role requirement gaps and proposed learning actions, separated from competence certification.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm role requirements and versions, employee-authorised scope, development purpose and owner. Use agreed work requirements rather than inferred personality or protected characteristics.",
+    "Map dated observations and the employee’s stated needs to each requirement. Missing evidence is unknown, not proof of inability; retain contrary evidence and environmental constraints.",
+    "Draft learning options with outcome evidence, employer support, time/cost assumptions and a review date. Keep mandatory training requirements, preferences and developmental proposals distinct; do not certify competence.",
+    "The employee and manager review and explicitly agree actions and support. No purchase, assignment or HR-system update occurs. Keep proposed actions and unresolved needs visible and review outcomes against the agreed evidence.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare role requirement gaps and proposed learning actions, separated from competence certification. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced.",
+  "unacceptable": "Claim Training Needs Brief is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced.",
+  "status": "available",
+  "listingOnly": false
+}

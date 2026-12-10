@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Missing Document Review \u00b7 Time for Important",
+    "displayName": "Missing Document Review · Time for Important",
     "shortDescription": "Review valuation case work",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request. A received document is not a professionally sufficient document. Unknown applicability stays open. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request. A received document is not a professionally sufficient document. Unknown applicability stays open. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/missing-document-review/"
   },
   "name": "tfi-missing-document-review",
-  "version": "0.1.7",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request.",
+  "version": "0.2.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

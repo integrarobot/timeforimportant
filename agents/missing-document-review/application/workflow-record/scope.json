@@ -1,0 +1,18 @@
+{
+  "id": "missing-document-review",
+  "name": "Missing Document Review",
+  "outcome": "A requirement-by-requirement gap register and an unsent document request.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Confirm the exact case, client checklist, source version and conditional requirements. Inventorying can begin before this, but completeness cannot.",
+    "Map each received record to a confirmed requirement and case. A title match alone cannot resolve conflicting identifiers. Separate received, readable, current and human-reviewed.",
+    "Treat unknown conditions, unreadable pages, superseded records and unreviewed content as unresolved. Record not-applicable only with the owner's explicit reason.",
+    "Prepare a gap table with requirement and document citations. Group the unsent request into missing records and clarification questions; a person decides recipients and sends it.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare a requirement-by-requirement gap register and an unsent document request. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A received document is not a professionally sufficient document. Unknown applicability stays open.",
+  "unacceptable": "Claim Missing Document Review is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A received document is not a professionally sufficient document. Unknown applicability stays open.",
+  "status": "available",
+  "listingOnly": false
+}

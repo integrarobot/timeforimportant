@@ -25,3 +25,7 @@ The agent replaces manual assembly of options, assumptions, sources and review n
 
 ## Failure and exit
 Unreadable or conflicting sources produce explicit partiality, not invented facts. No persistence means manual mode. On withdrawal, export current records, discontinue any separately configured tasks and revoke connections where applicable. Keep configuration, decisions, evidence and execution receipts private and separate from the public package. Retention and deletion periods are chosen by the user.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

@@ -1,6 +1,6 @@
 {
   "name": "tfi-valuation-billing-pack",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "description": "Created by Time for Important — https://timeforimportant.com. A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
   "author": {
     "name": "Time for Important",

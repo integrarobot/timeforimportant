@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-public-property-dossier",
+  "version": "0.5.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain adverts and notarial aggregates with dates and coverage, keeping verified individual-sale evidence separate.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/public-property-dossier/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Public Property Dossier · Time for Important",
+        "shortDescription": "Collect supported Spain adverts and notarial aggregates with dates and coverage, keeping verified individual-sale evidence separate.",
+        "developerName": "Time for Important",
+        "websiteURL": "https://timeforimportant.com/agents/public-property-dossier/",
+        "logo": "./assets/activity.svg",
+        "composerIcon": "./assets/activity.svg",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Use the supervised procedure on my authorised evidence and show the next human action."
+        ]
+      }
+    }
+  }
+}

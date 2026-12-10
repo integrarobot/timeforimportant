@@ -9,3 +9,7 @@ Build checks validate ZIP integrity, declared members, checksum, licence inclusi
 ## Diagram update · 0.1.1
 
 Added a reviewed branching workflow diagram to the public agent page and the package as SVG and PDF. The shared viewer also shows intended-workflow graphics for concepts in development. Website checks distinguish each graphic, required metadata and all-agent coverage; interactive browser review checks zoom, fit, full-size controls and desktop/mobile layout. These are publication checks, not a new claim of model validation.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

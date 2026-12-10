@@ -16,3 +16,7 @@ Current process to confirm with the firm: a person gathers records, checks them,
 | Continuity | Latest private snapshot | Explicit save, read-back and restart | New revision and open queue | Named private writer |
 
 Initial mode: one manual supervised batch. Frequency, volume, baseline, budget and acceptance thresholds remain unset until the firm supplies them. The app is the simpler choice for exact checks; the agent assists document interpretation and explanation without gaining execution authority. No multi-agent system or paid service is introduced.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

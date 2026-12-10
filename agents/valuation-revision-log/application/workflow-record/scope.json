@@ -1,0 +1,18 @@
+{
+  "id": "valuation-revision-log",
+  "name": "Valuation Revision Log",
+  "outcome": "An observation-by-observation revision log separating located evidence, validation and open work.",
+  "steps": [
+    "Confirm the exact case, authorised sources, applicable rules/version and expected result.",
+    "Assign each request a stable identifier and record its author/source, requested version, exact issue and acceptance authority. Split compound requests only with traceable links to the original.",
+    "Locate changes in the supplied current version and cite the revised page/section and original request. If text cannot be found, mark evidence missing; do not infer completion from an author saying done.",
+    "Separate no evidence, evidence located, awaiting validation, accepted and rejected. Accepted needs the authorised validator's explicit decision, its provenance and the exact evidence version. An edit does not self-approve.",
+    "When the report changes, invalidate affected decisions and carry open observations forward. Produce a log, unresolved queue and unsent response draft. The validator decides acceptance; no external register is rewritten.",
+    "Inspect the evidence, open decisions and corrections; check the actual environment.",
+    "Save/export the domain case and this private record separately; recover both in a new session."
+  ],
+  "acceptable": "Fictional example: prepare an observation-by-observation revision log separating located evidence, validation and open work. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A located edit is not an accepted correction. The named validator must make and evidence the decision.",
+  "unacceptable": "Claim Valuation Revision Log is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A located edit is not an accepted correction. The named validator must make and evidence the decision.",
+  "status": "available",
+  "listingOnly": false
+}

@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Training Needs Brief \u00b7 Time for Important",
+    "displayName": "Training Needs Brief · Time for Important",
     "shortDescription": "Prepare people administration",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. Role requirement gaps and proposed learning actions, separated from competence certification. No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Role requirement gaps and proposed learning actions, separated from competence certification. No employee scoring, capability diagnosis, course purchase, training assignment or competence certification is produced. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/training-needs-brief/"
   },
   "name": "tfi-training-needs-brief",
-  "version": "0.2.3",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. Role requirement gaps and proposed learning actions, separated from competence certification.",
+  "version": "0.3.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Role requirement gaps and proposed learning actions, separated from competence certification.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

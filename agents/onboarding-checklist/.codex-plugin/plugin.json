@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Onboarding Checklist \u00b7 Time for Important",
+    "displayName": "Onboarding Checklist · Time for Important",
     "shortDescription": "Prepare people administration",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion. No account provisioning, contract execution, eligibility decision, email or calendar invitation is performed. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion. No account provisioning, contract execution, eligibility decision, email or calendar invitation is performed. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/onboarding-checklist/"
   },
   "name": "tfi-onboarding-checklist",
-  "version": "0.2.3",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion.",
+  "version": "0.3.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. A source-linked induction task board with owners, dates and evidenced completion.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

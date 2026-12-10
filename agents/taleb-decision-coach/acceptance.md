@@ -22,3 +22,7 @@ Record each item as passed, failed or not tested with evidence, environment and 
 - [ ] The owner reviews a real decision against original evidence and judges net effort and usefulness.
 
 Production acceptance: not established. Recurring operation: not configured or tested. Named-platform compatibility: none verified. Do not infer measured benefit or production readiness from release 0.1.0.
+
+
+## Workflow improvement record1.0
+Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.

@@ -12,3 +12,7 @@ A plugin upload is separate from fresh-session recovery in each account host. Ch
 
 ## Branding patch 0.1.1
 Reuses the actual Time for Important favicon as plugin and skill identity. SVG converted to a 512 × 512 PNG and inspected. Icon paths and archive contents checked. Procedure and state engine are unchanged; prior behavioural evidence retains its original scope. Host icon rendering is checked separately after upload.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

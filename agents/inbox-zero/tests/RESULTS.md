@@ -14,3 +14,7 @@ Date: 9 December 2026. Scope: deterministic components and public release materi
 - A representative baseline and owner-reviewed pilot measuring full human effort, quality and service costs.
 
 These checks cannot establish verified installation, validated use, saved time or future safety. Public installation and use stages remain pending. Keep raw installation and pilot evidence private. Record release build, download checksum and deployment receipts in version control or the release record without inserting user data into this template.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

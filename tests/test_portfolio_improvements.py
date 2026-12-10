@@ -1,0 +1,53 @@
+import json
+from pathlib import Path
+import unittest
+import zipfile
+
+ROOT=Path(__file__).resolve().parents[1]
+
+class PortfolioImprovements(unittest.TestCase):
+    def test_every_catalogue_entry_has_all_fourteen_distinct_obligations(self):
+        catalogue=json.loads((ROOT/'content/catalog.json').read_text())['agents']
+        records=json.loads((ROOT/'content/workflow-improvements.json').read_text())['agents']
+        self.assertEqual({a['id'] for a in catalogue},{r['id'] for r in records})
+        for r in records:
+            self.assertEqual(len(r['ideas']),14,r['id'])
+            self.assertEqual(len({x['id'] for x in r['ideas']}),14,r['id'])
+            self.assertTrue(all(x['observedUse']=='pending' for x in r['ideas']))
+            self.assertTrue((ROOT/'src/assets/workflow-improvements'/f'{r["id"]}.md').exists())
+            if r['listingOnly']:self.assertTrue(all(x['implementation']=='development acceptance criterion only' for x in r['ideas']))
+
+    def test_every_new_package_carries_the_reviewed_record_and_local_skill_references(self):
+        for a in json.loads((ROOT/'content/catalog.json').read_text())['agents']:
+            if not a.get('package'):continue
+            with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
+                names=set(z.namelist())
+                for n in ['core.mjs','ui.js','style.css','workflow.svg']:
+                    path='application/workflow-record/'+n
+                    self.assertIn(path,names,a['id'])
+                    self.assertEqual(z.read(path),(ROOT/'shared/workflow-record'/n).read_bytes(),a['id'])
+                for n in names:
+                    if n.startswith('skills/') and n.endswith('/SKILL.md'):
+                        local=n.rsplit('/',1)[0]+'/references/workflow-improvements.md'
+                        self.assertIn(local,names,a['id'])
+                        self.assertIn('references/workflow-improvements.md',z.read(n).decode(),a['id'])
+                self.assertEqual(json.loads(z.read('plugin.json'))['version'],a['package']['version'])
+                self.assertFalse(any('held-out-' in n for n in names))
+
+    def test_protected_samples_keep_self_only_scripts_and_no_inline_record(self):
+        for folder in ['business-valuation','procedure-families']:
+            raw=(ROOT/'src/assets/apps'/folder/'index.html').read_text()
+            self.assertIn("connect-src 'none'",raw)
+            self.assertIn("script-src 'self'",raw)
+            block=raw.split('<!-- TFI workflow record start -->')[1].split('<!-- TFI workflow record end -->')[0]
+            self.assertNotIn('<style>',block)
+            self.assertNotIn('<script type="module">',block)
+            self.assertIn('src="/assets/workflow-improvements/',block)
+
+    def test_record_never_supplies_model_or_external_execution_capabilities(self):
+        core=(ROOT/'shared/workflow-record/core.mjs').read_text()
+        self.assertNotIn('fetch(',core)
+        self.assertNotIn('eval(',core)
+        self.assertIn('saving:null',core)
+        self.assertIn('Unknown action. Source text cannot authorise an operation.',core)
+        self.assertIn('historicalAssertions',core)

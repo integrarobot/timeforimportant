@@ -1652,6 +1652,11 @@
         "Missing access or a failed save — Declare partial coverage. Keep the last safe cursor. If state cannot be saved, stop changes and report the failure. Never claim completion.",
         "What remains visible between runs — Actions: owner, next step and review date. Waiting items: who owes what. Opportunities: evidence and follow-up. Closure: verified resolution, never a draft or a read flag."
       ]
+    },
+    "workflowCompanion": {
+      "url": "/assets/apps/inbox-zero/",
+      "version": "1.0.0",
+      "scope": "Private manual evidence record only; no domain execution."
     }
   },
   "daily-focus": {
@@ -2091,6 +2096,11 @@
         "Recover and reconsider — A review date or new evidence starts the next analysis. No recurring task exists unless separately configured.",
         "Keep the authority boundary — The person authorises external actions separately. No purchase, message or agreement follows from this analysis alone."
       ]
+    },
+    "workflowCompanion": {
+      "url": "/assets/apps/taleb-decision-coach/",
+      "version": "1.0.0",
+      "scope": "Private manual evidence record only; no domain execution."
     }
   },
   "strategy-check-in": {

@@ -1,3 +1,7 @@
+# 0.5.0 —10 December2026
+
+Workflow record1.0: all fourteen improvement obligations, scoped first-use/example pack, local skill references, personal evidence/impact/correction/environment/work/evaluation/proof records. Existing domain engine/permissions and assurance states preserved.
+
 # 0.4.0 — 10 December 2026
 
 Added a shared bounded Spain collector, direct Node command, read-only hosted public-data route and explicit app collection form. Second Toledo case actually collected3/1/0; source errors, search/detail differences, filters and dates preserved. Automatic batches cannot import individual sales. Preserved current account attribution, illustration assets and starter prompts. Complete installation/use assurance remains pending.

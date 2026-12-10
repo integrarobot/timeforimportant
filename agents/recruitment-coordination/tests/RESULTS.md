@@ -18,3 +18,7 @@ Rerun: node --test tests/people-hr-suite.test.mjs; node --test tests/*.test.mjs;
 Application 0.1.1 follow-up: in Chrome the in-page replacement prompt retained work on Keep, replaced it only on Replace workspace, and Export checkpoint exposed complete selectable JSON (schema, version and both source rows read back). This removes dependence on blocked browser confirm() and gives a text fallback when an artifact host blocks downloads. The 124 Node checks passed after this change. All ten packages also include four runnable local development tests, each executed successfully before their candidate release. A 0.1.0 checkpoint imports with current checks/review invalidated; no old approval is reused.
 
 Specific process: Recruitment Coordination. Critical scenario: Ranking or selecting candidates, inferring suitability, claiming an interview confirmed without evidence, or sending a hiring decision.
+
+
+## Workflow record1.0 release
+The added personal record is separate from this domain engine and does not authenticate review or promote installation/use. See repository tests/workflow-record.test.mjs and PORTFOLIO-IMPROVEMENTS.md for independently observed current release checks and limits. Actual firm first/repeated use, matched work comparison and reserved domain acceptance remain pending.

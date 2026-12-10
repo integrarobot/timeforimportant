@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Recruitment Coordination \u00b7 Time for Important",
+    "displayName": "Recruitment Coordination · Time for Important",
     "shortDescription": "Prepare people administration",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Coordination only. No candidate evaluation, score, ranking, inference, eligibility decision, rejection, appointment or automated communication. A supervised skills agent and a separate standalone browser application. No connector, scheduler or cloud store is bundled. Source coverage, human decisions and private checkpoints remain explicit.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -13,8 +13,8 @@
     "websiteURL": "https://timeforimportant.com/agents/recruitment-coordination/"
   },
   "name": "tfi-recruitment-coordination",
-  "version": "0.2.3",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
+  "version": "0.3.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

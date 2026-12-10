@@ -51,3 +51,9 @@ The companion application is https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4 .
 For a host with Node.js and private file access, use the bundled `scripts/intake.mjs` as described in `START.md` at the plugin root. It shares the application's state engine. In a chat without execution tools, use its format as an explicit manual export; do not claim the helper ran. Never install a runtime or connector without task-specific authorisation. Instructions do not enforce permissions; see `runtime-controls.md` at the root.
 
 Corrections start as proposals. Confirm scope and owner acceptance, version procedural changes, rerun affected regression scenarios, and retain a rollback. Do not transfer client data or lessons to another firm.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md) before first use and after a material change. Show the process-specific finish line, evidence/impact decision queue and handoff reasons. Keep correction proposal acceptance separate from actual resolution. Declare exposed environment or unknown; reopen dependent review after changes. Record private activation, scoped claims and complete work including failures/transfer. Freeze criteria and reserve independent hostile-input, metric-gaming and planted-error cases; compare matched manual/deterministic/model runs without expanding authority. Export a proof pack and safe ledger; verify downstream receipt or state manual-transfer limits. Existing domain/runtime controls and human decisions remain authoritative. Do not claim installation, repeat use or saving from these templates.
+
+Use English for new product output; preserve source quotations when their original language is necessary.

@@ -52,3 +52,9 @@ End with scope/coverage, source-linked findings, pending decisions, unsent draft
 The companion application is linked from https://timeforimportant.com/agents/valuation-delivery-tracker/ . It processes entered/imported structured data without document extraction or an AI connection. The person exports/imports snapshots explicitly; there is no automatic connection. Return the exact input-contract field names, original source values and locators, plus a readable report. Do not upload client state to public artifacts or GitHub. App local storage is personal and lacks cross-tab locking; one editor only.
 
 Record corrections as proposals with the original issue, evidence, scope, owner decision, affected versions, regression and rollback. Do not learn private rules across clients. Agree the complete-work acceptance pilot before measurement. Package availability or plugin upload establishes neither complete host compatibility, business validation nor time saved.
+
+
+## Workflow improvement record1.0
+Read [the local record procedure](references/workflow-improvements.md) before first use and after a material change. Show the process-specific finish line, evidence/impact decision queue and handoff reasons. Keep correction proposal acceptance separate from actual resolution. Declare exposed environment or unknown; reopen dependent review after changes. Record private activation, scoped claims and complete work including failures/transfer. Freeze criteria and reserve independent hostile-input, metric-gaming and planted-error cases; compare matched manual/deterministic/model runs without expanding authority. Export a proof pack and safe ledger; verify downstream receipt or state manual-transfer limits. Existing domain/runtime controls and human decisions remain authoritative. Do not claim installation, repeat use or saving from these templates.
+
+Use English for new product output; preserve source quotations when their original language is necessary.
