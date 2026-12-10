@@ -33,3 +33,8 @@ Follow [AGENT-STANDARD.md](AGENT-STANDARD.md), version 1.0, adopted by Javier on
 ## Write for the person using the agent
 
 By Javier’s explicit correction of 10 December 2026, write website copy for a nontechnical client who wants to use a ready-made agent. Explain the job, what to provide, how to start, what the client receives and what they must review. Prefer concrete actions and familiar language. Explain unavoidable technical terms at first use. Describe saving and reopening progress instead of checkpoints or state recovery. Keep implementation details in technical documentation. Apply this review to diagrams, application descriptions and start messages too. State availability and testing limits plainly; planned behaviour is not a proven capability.
+
+
+## Customer-facing language
+
+Keep release bookkeeping, test counts, assurance scoreboards, internal evaluation plans and reproduction workflows out of customer pages and applications. Preserve them in agent instructions, including standards/agent-v1/internal-quality-instructions.md. Explain inputs, outputs, saving/reopening, actual availability and the review a customer needs to perform in plain English. Preserve privacy, applicable scope and professional-decision boundaries where they affect the user. Removing internal copy never promotes validation or expands agent authority.

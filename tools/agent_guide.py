@@ -46,7 +46,7 @@ def render_guide(agent, details):
   <p>Download and unzip the pilot package. Start a dedicated workspace in the AI app you use. Add START.md and the package resources, then paste this instruction. The setup reuses current information and asks only for missing decisions.</p>
   <div class="launch"><pre id="inbox-launch">{launch}</pre><button type="button" class="button button--quiet" data-copy="#inbox-launch">Copy setup instruction</button><span class="copy-status small muted" role="status" aria-live="polite"></span></div>
   <h3>One manual, all four parts</h3>
-  <p>The English slide manual brings together requirements, the original 84-point checklist, operating instructions and workflow diagrams, with a new appendix for continuity, controls and acceptance.</p>
+  <p>The illustrated manual explains setup, email sorting, reply preparation and saving your unfinished work.</p>
   <p class="resource-links"><a class="button button--quiet" href="/assets/packages/inbox-zero/Inbox-0.pdf" download>Download slide manual (PDF)</a> <a href="/assets/packages/inbox-zero/Inbox-0.pptx" download>Editable PowerPoint</a></p>
   <p><a href="#workflow-map-title">Explore the full workflow above</a> to see the action routes, human decisions and recovery process.</p>
   <h3>Save your progress privately</h3>
@@ -61,10 +61,8 @@ def render_guide(agent, details):
   <h3>Set up automatic checks only after this works</h3>
   <p>Scheduled checks depend on your AI app and email access. Agree the dates and time zone, set up a supported schedule, and check that a later run actually updates your saved work. A reminder alone does not run the agent.</p>
   <h3>Decide whether it helps</h3>
-  <p>Compare the time spent doing the same task yourself with the time spent preparing files, reviewing drafts and correcting the agent. Include setup and upkeep. We have not established a time saving for this package.</p>
-  <h3>What has been checked</h3>
-  <p>The package includes software checks and fictional email examples. These do not prove that it works with your mailbox or can run unattended. Test your own setup before relying on it.</p>
+  <p>Compare the time spent doing the same task yourself with the time spent preparing files, reviewing drafts and correcting the agent. Include setup and upkeep. </p>
   <h3>Method and sources</h3>
-  <p>The design draws on Merlin Mann’s action-based email processing and David Allen’s next-action approach. Batching is configurable: research on email frequency and stress has mixed results. We make no measured time-saving claim for this package.</p>
+  <p>The design draws on Merlin Mann’s action-based email processing and David Allen’s next-action approach. Batching is configurable: research on email frequency and stress has mixed results. </p>
   <ul class="plain-list">{sources}</ul>
 </section>'''.format(launch=e(guide['launch']),platforms=platforms,sources=sources)

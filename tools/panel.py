@@ -61,7 +61,7 @@ def agent_row(ctx, agent, category):
     workflow_html = cell(badge('available' if package else 'development', link(agent_url + '#workflow-map-title', 'View diagram')), 'Reviewed package' if package else 'Intended workflow') if diagram else badge('neutral', 'Listing only')
     search = ' '.join([agent['name'], agent['summary'], category['name']] + agent.get('aliases', []))
     return '''<tr data-panel-agent="{aid}" data-panel-search="{search}" data-package="{package}" data-application="{app}" data-runtime="{runtime}">
-<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="Artifact">{artifact}</td><td data-label="Where it runs">{harness}</td><td data-label="Workflow">{workflow}</td><td data-label="Installation">{installation}</td><td data-label="Validated use">{use}</td></tr>'''.format(
+<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="Artifact">{artifact}</td><td data-label="Where it runs">{harness}</td><td data-label="Workflow">{workflow}</td></tr>'''.format(
         aid=e(aid), search=e(search), package='yes' if package else 'no', app='yes' if app_url else 'no', runtime='yes' if runtime else 'no',
         name=link(agent_url, agent['name']), row_status=badge('available' if package else 'development', 'Pilot available' if package else 'In development'), function=e(agent['summary']), pkg=package_html, application=app_html, artifact=artifact_html,
         harness=runtime_html, workflow=workflow_html, installation=stage(agent, 'installation'), use=stage(agent, 'use'))
@@ -72,17 +72,17 @@ def section(ctx, sid, title, intro, categories):
     for cat in categories:
         members = [ctx.agents[aid] for aid in cat['_members']]
         available = sum(bool(a.get('package')) for a in members)
-        priority = ' <span class="panel-priority">Priority firm</span>' if cat['id'] in ctx.catalog['primaryCategoryIds'] else ''
-        groups.append('''<tbody data-panel-category id="panel-{id}"><tr class="panel-category"><th scope="rowgroup" colspan="9">{name}{priority}<span class="panel-category-count">{available} {package_label} · {total} topics</span></th></tr>{rows}</tbody>'''.format(
+        priority = ''
+        groups.append('''<tbody data-panel-category id="panel-{id}"><tr class="panel-category"><th scope="rowgroup" colspan="7">{name}{priority}<span class="panel-category-count">{available} {package_label} · {total} topics</span></th></tr>{rows}</tbody>'''.format(
             id=e(cat['id']), name=link('/categories/%s/' % cat['id'], cat['name']), priority=priority, available=available, package_label='package' if available == 1 else 'packages', total=len(members),
             rows=''.join(agent_row(ctx, a, cat) for a in members)))
     return '''<section class="panel-section" data-panel-section id="{sid}" aria-labelledby="{sid}-heading">
 <h2 id="{sid}-heading">{title}</h2><p class="muted">{intro}</p>
 <div class="panel-table-wrap">
 <table class="panel-table"><caption class="visually-hidden">{title}: topics and agent delivery status</caption>
-<colgroup><col class="panel-topic-col"><col class="panel-function-col"><col span="7"></colgroup>
+<colgroup><col class="panel-topic-col"><col class="panel-function-col"><col span="5"></colgroup>
 <thead><tr>{headers}</tr></thead>{groups}</table></div></section>'''.format(
-        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'Artifact', 'Where it runs', 'Workflow', 'Installation', 'Validated use')), groups=''.join(groups))
+        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'Artifact', 'Where it runs', 'Workflow')), groups=''.join(groups))
 
 
 def render_panel(ctx):
@@ -92,18 +92,18 @@ def render_panel(ctx):
     available = sum(bool(a.get('package')) for a in agents)
     applications = sum(bool(ctx.details[a['id']].get('interactivePrototype')) for a in agents)
     workflows = sum(bool(ctx.details[a['id']].get('_workflowDiagram')) for a in agents)
-    sections = section(ctx, 'firm-types', 'Firm types', 'The five priority professional firm types come first, followed by the other business categories. Topics sit under each firm.', businesses)
+    sections = section(ctx, 'firm-types', 'Firm types', 'Find the tasks relevant to your type of firm.', businesses)
     sections += section(ctx, 'company-areas', 'Company areas', 'Workflows organised by the teams and functions inside a business.', ctx.group_cats('departments'))
     sections += section(ctx, 'shared-topics', 'Shared topics', 'Everyday work that crosses teams and firm types.', ctx.group_cats('topics'))
     return '''<div class="panel-wrap">
 <header class="panel-head"><p class="eyebrow">The content at a glance</p><h1>Panel</h1>
-<p class="lede">What each agent does, what you can open today, and what still needs to be built or verified.</p>
+<p class="lede">Compare tasks, download available agents and open their applications.</p>
 <dl class="panel-totals"><div><dt>Workflows</dt><dd>{total}</dd></div><div><dt>Pilot packages</dt><dd>{available}</dd></div><div><dt>Applications</dt><dd>{applications}</dd></div><div><dt>Workflow diagrams</dt><dd>{workflows}</dd></div></dl>
 <nav class="panel-jumps" aria-label="Panel sections"><a href="#firm-types">Firm types</a><a href="#company-areas">Company areas</a><a href="#shared-topics">Shared topics</a></nav>
 <div class="panel-controls" data-panel-controls hidden><div><label for="panel-query">Find a topic or function</label><input id="panel-query" type="search" placeholder="Try valuation, payroll or evidence"></div>
 <div><label for="panel-filter">Show</label><select id="panel-filter"><option value="all">All workflows</option><option value="package">With a pilot package</option><option value="application">With an application</option><option value="runtime">With separate software to run it</option></select></div><button type="button" class="button button--outline" id="panel-reset">Reset</button></div>
 <p class="panel-results muted" data-panel-results role="status" aria-live="polite">{total} distinct workflows. Shared workflows appear under each relevant category.</p>
-<div class="panel-legend" role="group" aria-label="Status colours"><span class="panel-badge panel-badge--available">Available</span><span class="panel-badge panel-badge--development">In development</span><span class="panel-badge panel-badge--pending">Pending validation</span><span class="panel-badge panel-badge--neutral">Not listed / not tested</span><p>Green means the resource is available. Installation and use still need their own validation.</p></div>
-<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. The application is a separate tool you can open. The Artifact column links to a published application in Claude. “Where it runs” identifies the software used to run it: “Your AI app” means no separate software is listed. “Not listed” means there is no public resource recorded here.</p><p>Pilot packages and applications are available for supervised evaluation. Setup checks and results with real work are recorded separately. A concept’s function and diagram describe its intended behaviour. Each row links to more information about the agent.</p></details></header>
+<div class="panel-legend" role="group" aria-label="Status colours"><span class="panel-badge panel-badge--available">Available</span><span class="panel-badge panel-badge--development">In development</span><span class="panel-badge panel-badge--neutral">Not available</span><p>Available resources can be opened or downloaded. Items in development cannot be downloaded yet.</p></div>
+<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. The application is a separate tool you can open. The Artifact column links to a published application in Claude. “Where it runs” identifies the software used to run it: “Your AI app” means no separate software is listed. “Not listed” means there is no public resource recorded here.</p><p>Review outputs before using them for client work. Items in development describe planned features. Open an agent page for its setup instructions and requirements.</p></details></header>
 <p data-panel-empty hidden>No workflows match these filters. Try another term or reset the panel.</p>
 {sections}</div>'''.format(total=len(agents), available=available, applications=applications, workflows=workflows, sections=sections)

@@ -1558,7 +1558,7 @@
         {
           "name": "Gemini",
           "steps": [
-            "Use a Gem where it supports the required instructions and resources, or a dedicated conversation. Treat SKILL.md files as procedures unless your environment proves another installation mechanism.",
+            "Use a Gem that can read the instructions and supporting files, or add them to a dedicated conversation.",
             "Connect Google Workspace/Gmail if your account permits it. Test that the state location can be updated and recovered. Reading Drive alone is insufficient.",
             "If Scheduled is available and the account meets its requirements, request the agreed recurring action and review the schedule summary and connected apps.",
             "Gemini may prepare scheduled content before delivery time. Show the actual lookup time. If state cannot persist, use manual import/export and do not present a reminder as an autonomous agent."
@@ -1615,7 +1615,7 @@
         "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
         "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution. Installation also requires the separate C01-C09 continuity protocol, control checks and an owner-reviewed pilot before use validation.",
+      "note": "If access or saving fails, keep the last saved copy and export a backup. Check that the reply or task is actually complete before closing the email.",
       "detailNotes": [
         "1. Start a review — Manual request or a verified schedule. Use the agreed account and scope.",
         "2. Recover context and open work — Configuration: response rules, priorities, tone and permissions. State: commitments, waiting items, last processed message and cursor.",
@@ -3304,7 +3304,7 @@
         "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
         "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."
+      "note": "Check each source’s date and coverage before using the information. Review the original records and keep unanswered questions visible."
     }
   },
   "case-preparation": {
@@ -3527,7 +3527,7 @@
       "Independent financing stress, source/gating matrix, human-review audit and safe CSV; no market price"
     ],
     "connections": [
-      "Embedded synthetic fixtures only. No uploads, actual firm data, market feed, accounts, broker contact, signing, filing, native installation or paid service."
+      "This example uses fictional financial records. You cannot upload files or connect financial accounts."
     ],
     "review": [
       "A qualified analyst checks assumptions, comparable quality and sign-off; scenario output is not a certified valuation."
@@ -3589,7 +3589,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "Prepare a response pack from the supplied notice and receipt under a supported exact procedure. Tax Notice Intake is narrower intake; Filing Preparation Tracker is subsequent follow-up. No deadline is inferred from email date.",
-      "coverage": "Supported embedded profile only: Spain · Sample Spanish Administrative Office (fictional) · Missing-annex response preparation (synthetic) · Profile 1.0 — 2026-12-10. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Spain · Fictional request for missing annexes. Explore how to prepare a response from the supplied notice and documents.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=administrative-notice-response"
     }
   },
@@ -3636,7 +3636,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "The reusable family prepares evidence and reconciles amounts. The first example is a Spain-origin / France foreign-VAT file in Model 360 context; it does not generalise those conditions to all refunds or determine recoverability.",
-      "coverage": "Supported embedded profile only: Spain (applicant origin) · AEAT — origin handoff (synthetic case) · Foreign VAT evidence / Model 360 context (synthetic) · Profile 1.0 — 2026-12-10 · France (VAT location) · DGFiP, France — sample context; route applicability unverified. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Spain and France · Fictional foreign VAT case. Prepare the documents for professional review; eligibility and the filing route must be checked separately.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=tax-refund-preparation"
     }
   },
@@ -3684,7 +3684,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "The first slice is a fictional Spanish beneficial-ownership-change preparation. Direct holdings, indirect chains and unverified control remain distinct. Registry-channel applicability is not assumed. Registry Follow-up starts after a submission; due diligence is a different task.",
-      "coverage": "Supported embedded profile only: Spain · Sample Spanish company-records team (fictional) · Beneficial-ownership update preparation; registry channel unverified (synthetic) · Profile 1.0 — 2026-12-10. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Spain · Fictional beneficial-ownership update. Explore how to collect records and prepare questions for the person responsible for filing.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=company-registry-updates"
     }
   },
@@ -3731,7 +3731,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "The first example concerns a fictional unchanged-activity licence-holder transfer in City of Madrid. A different activity, scope or municipality cannot reuse the transfer-only sample as clearance. Permit Checklist concerns a project’s requirements, a different lifecycle step.",
-      "coverage": "Supported embedded profile only: Spain · City of Madrid — reference authority; fictional case · Licence holder change, unchanged activity (synthetic) · Profile 1.0 — 2026-12-10 · Madrid. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Madrid, Spain · Fictional change of licence holder with unchanged activity. Other locations or activity changes require separate checks.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=licence-permit-transfers"
     }
   },
@@ -3780,7 +3780,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "Prepare factual representations for a supported exact stage; do not select an appeal route. Distinct from responding to a request for missing evidence and from court proceedings. This sample supports only a fictional proposed decision.",
-      "coverage": "Supported embedded synthetic profile only: Spain · Sample Spanish Grants Agency (fictional) · Proposed-decision factual representations (synthetic) · Profile 1.0 — 2026-12-10 · Proposed decision — supplied label, not inferred. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Spain · Fictional proposed grant decision. Prepare the factual response; the professional decides the legal grounds and submission.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=administrative-representations-appeals"
     }
   },
@@ -3829,7 +3829,7 @@
       "version": "0.1.0",
       "label": "Try a synthetic workflow",
       "summary": "Preparation for a partial activity/site closure only. This sample does not close the whole business, dissolve an entity, cancel accounts or decide tax treatment. A filing acknowledgement applies to one step only.",
-      "coverage": "Supported embedded synthetic profile only: Spain · AEAT — applicability review only (synthetic) · Partial activity/site closure preparation (synthetic) · Profile 1.0 — 2026-12-10 · Sample Two Sites SL (fictional) · Site A / Activity A (fictional) · Partial activity/site only — Site B continues. Real applicability, installation and professional use remain unverified.",
+      "coverage": "Spain · Fictional partial closure of one site while another continues. Review the steps and continuing obligations for each site.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=business-cessation-deregistration"
     }
   }

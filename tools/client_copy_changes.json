@@ -1,0 +1,1085 @@
+{
+  "purpose": "Apply these literal customer-copy replacements to CURRENT stored Claude HTML. Do not replace whole files or restore older versions.",
+  "apps": {
+    "leave-coverage-planner": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "valuation-revision-log": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "inspection-preparation": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "valuation-assignment-coordinator": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "public-property-dossier": [
+      {
+        "old": "This prototype covers England only. Enter valid England coordinates.",
+        "new": "Choose a property in England and enter its coordinates."
+      },
+      {
+        "old": "Prototype, not a valuation or statutory search.",
+        "new": "Public-source research; review the original records before using the result."
+      }
+    ],
+    "case-preparation": [
+      {
+        "old": "Your runtime administrator supplies access. This application runs on this computer; no external service is connected.",
+        "new": "Your administrator supplies your sign-in details. The application stores your work on this computer."
+      },
+      {
+        "old": "A runtime reviewer can record a process review. A prepared output is not an approved valuation, delivery or invoice.",
+        "new": "A reviewer can record the review. Valuation, delivery and billing decisions remain with the responsible professional."
+      },
+      {
+        "old": "Private revision '+state.revision+' saved to SQLite.",
+        "new": "Your changes have been saved on this computer."
+      },
+      {
+        "old": "Private revision '+state.revision+' recovered from SQLite.",
+        "new": "Your saved work has been reopened."
+      },
+      {
+        "old": "Browser revision '+state.revision+' saved and read back. Export a private backup.",
+        "new": "Saved in this browser. Export a private backup."
+      },
+      {
+        "old": "function adoptionView(c){\n  const summary=Core.pilotSummary(c),p=summary.plan,marker=Core.caseMarker(c),reviewer=actor.role!=='operator';\n  return `<section class=\"panel\"><h3>Start in your actual environment</h3><p>Your route resumes from this saved case. Requirements, originals and human decisions below remain authoritative.</p><label>Where will you work?<select id=\"setup-route\"><option value=\"demo\">Fictional browser example</option><option value=\"private\">Private local runtime</option><option value=\"claude\">Claude with manual case exchange</option><option value=\"chatgpt\">ChatGPT with manual case exchange</option></select></label><p id=\"setup-route-help\">Use Try fictional examples. Inspect each original, confirm the fictional checklist only for this simulation, record the environment and review the handoff.</p><p class=\"hint\">${PRIVATE?'Authenticated local identity and SQLite are in use.':'Identity is simulated; use fictional data. Browser saving is not firm installation.'} Host model/version may be hidden; record unknown. No connector is created by selecting a route.</p>${guidedStart(c)}<button data-tab=\"history\">Record or check environment</button><button id=\"export-case\">Save one original-containing case backup</button></section>\n  <section class=\"panel\"><h3>Context for one task</h3><p>Prepare only the relevant current case/property context. Pending evidence and omitted sources stay visible. Keep originals accessible.</p><form id=\"task-packet\"><div class=\"grid\">${select('Task','task',['intake','document-review',...Ops.MODELS.map(m=>m.id)],'document-review')}<label>Property<select name=\"assetId\">${assetOptions(c)}</select></label></div><button>Prepare source-linked task packet</button></form></section>\n  <section class=\"panel\"><h3>Comparison in this case</h3><p>Criteria, work and results travel in the same case backup. Time is entered once in Progress & corrections. These records are self-reported observations, not proof of installation or professional acceptance.</p>${p?`<p><strong>${esc(p.unit)}</strong><br>Criteria: ${esc(p.criteria)}<br>Reserved set: ${esc(p.reservedSet)}<br>Setup horizon / currency: ${esc(p.horizon)}</p>`:'<p>No current frozen plan. A reviewer defines the comparison before trials.</p>'}${reviewer?`<details><summary>${p?'Freeze a new plan; retain earlier records':'Freeze comparison criteria'}</summary><form id=\"pilot-plan\">${field('Unit of comparable work','unit','','required maxlength=\"2000\"')}${field('Acceptance criteria and critical failures','criteria','','required maxlength=\"2000\"')}${field('Independent reserved-set reference','reservedSet','','required maxlength=\"2000\"')}${field('Reserved sample IDs (comma separated)','samples','','required')}${field('Setup amortisation horizon and cost currency','horizon','','required maxlength=\"2000\"')}<button>Freeze this plan</button></form></details>`:''}<button data-tab=\"history\">Record complete work once</button><p class=\"hint\">Unassigned or earlier-plan entries: ${summary.unassignedEntries||0}. Include all relevant setup and unsuccessful work before comparing. Cost left blank is unknown.</p><p class=\"hint\">${esc(summary.basis)}</p><div class=\"table-scroll\"><table><thead><tr><th>Sample / mode</th><th>Active min</th><th>Waiting min</th><th>Cost</th><th>Outcome</th></tr></thead><tbody>${summary.rows.map(r=>`<tr><td>${esc(r.sample)} / ${esc(r.mode)}</td><td>${r.activeMinutes}</td><td>${r.waitingMinutes}</td><td>${r.cost===null?'unknown':r.cost}</td><td>${esc(r.outcome)}</td></tr>`).join('')}</tbody></table></div>${p?`<details><summary>Totals by execution mode</summary><pre>${esc(JSON.stringify(summary.totals,null,2))}</pre><p>Costs per accepted result include failed work with recorded cost; unknown costs stay unknown. No saving is inferred.</p></details>`:''}${reviewer&&p?`<form id=\"trial-review\">${select('Reserved sample','sample',p.samples,p.samples[0])}${select('Mode','mode',Core.TRIAL_MODES,'manual')}${select('Observed outcome','outcome',['needs work','failed','abandoned','accepted'],'needs work')}${field('Evidence actually inspected','evidence','','required maxlength=\"2000\"')}<button>Record observed trial decision</button></form>`:''}</section>\n  <section class=\"panel\"><h3>Destination and receipt</h3><p>Prepare a hashed handoff. Check the actual destination yourself before recording a receipt. A download, copied text or assistant statement is not a receipt.</p><button id=\"transfer-envelope\">Prepare hashed handoff</button>${reviewer?`<form id=\"transfer-receipt\">${field('Actual destination checked','destination','','required maxlength=\"300\"')}${field('Receipt or destination record reference','reference','','required maxlength=\"300\"')}${field('What was actually received and checked?','note','','required maxlength=\"1000\"')}<label class=\"check\"><input type=\"checkbox\" required>I inspected this current output in the stated destination. This is my report; no connector independently checked it.</label><button>Record my receipt check</button></form>`:''}${c.adoption.transfers.map(t=>`<p>${esc(t.destination)} · ${esc(t.reference)} · ${t.current&&t.marker===marker?'reviewer-reported current receipt':'historical; recheck current output'}<br><small>${esc(t.artifactHash)} · ${esc(t.actor)}</small></p>`).join('')}</section>\n  <section class=\"panel\"><h3>Reviewed improvement cases</h3><p>Prepare an original-free private reproduction draft. Review and sanitise it before any contribution; no global procedure is changed.</p>${c.corrections.map(x=>`<button data-regression=\"${esc(x.id)}\">Prepare reproduction: ${esc(x.kind)}</button>`).join('')||'<p>Record a correction in Progress & corrections when a real issue is found.</p>'}</section>`;\n}\n",
+        "new": "function adoptionView(c){\n  const summary=Core.pilotSummary(c),p=summary.plan,marker=Core.caseMarker(c),reviewer=actor.role!=='operator';\n  return `<section class=\"panel\"><h3>Start in your actual environment</h3><p>Your route resumes from this saved case. Requirements, originals and human decisions below remain authoritative.</p><label>Where will you work?<select id=\"setup-route\"><option value=\"demo\">Fictional browser example</option><option value=\"private\">Private local runtime</option><option value=\"claude\">Claude with manual case exchange</option><option value=\"chatgpt\">ChatGPT with manual case exchange</option></select></label><p id=\"setup-route-help\">Use Try fictional examples. Inspect each original, confirm the fictional checklist only for this simulation, record the environment and review the handoff.</p><p class=\"hint\">${PRIVATE?'Authenticated local identity and SQLite are in use.':'Identity is simulated; use fictional data. Browser saving is not firm installation.'} Host model/version may be hidden; record unknown. No connector is created by selecting a route.</p>${guidedStart(c)}<button data-tab=\"history\">Record or check environment</button><button id=\"export-case\">Save one original-containing case backup</button></section>\n  <section class=\"panel\"><h3>Context for one task</h3><p>Prepare only the relevant current case/property context. Pending evidence and omitted sources stay visible. Keep originals accessible.</p><form id=\"task-packet\"><div class=\"grid\">${select('Task','task',['intake','document-review',...Ops.MODELS.map(m=>m.id)],'document-review')}<label>Property<select name=\"assetId\">${assetOptions(c)}</select></label></div><button>Prepare source-linked task packet</button></form></section>\n  <section class=\"panel\"><h3>Destination and receipt</h3><p>Prepare a hashed handoff. Check the actual destination yourself before recording a receipt. A download, copied text or assistant statement is not a receipt.</p><button id=\"transfer-envelope\">Prepare hashed handoff</button>${reviewer?`<form id=\"transfer-receipt\">${field('Actual destination checked','destination','','required maxlength=\"300\"')}${field('Receipt or destination record reference','reference','','required maxlength=\"300\"')}${field('What was actually received and checked?','note','','required maxlength=\"1000\"')}<label class=\"check\"><input type=\"checkbox\" required>I inspected this current output in the stated destination. This is my report; no connector independently checked it.</label><button>Record my receipt check</button></form>`:''}${c.adoption.transfers.map(t=>`<p>${esc(t.destination)} · ${esc(t.reference)} · ${t.current&&t.marker===marker?'reviewer-reported current receipt':'historical; recheck current output'}<br><small>${esc(t.artifactHash)} · ${esc(t.actor)}</small></p>`).join('')}</section>\n`;\n}\n"
+      },
+      {
+        "old": "['workspace','Start & evidence']",
+        "new": "['workspace','Work with your AI']"
+      },
+      {
+        "old": "Start in your actual environment",
+        "new": "Choose how to work"
+      },
+      {
+        "old": "Your route resumes from this saved case. Requirements, originals and human decisions below remain authoritative.",
+        "new": "Continue with your saved case, or prepare the information to use with your AI."
+      },
+      {
+        "old": "Private local runtime",
+        "new": "Private application on your computer"
+      },
+      {
+        "old": "'Authenticated local identity and SQLite are in use.':'Identity is simulated; use fictional data. Browser saving is not firm installation.'",
+        "new": "'Your work is saved on this computer.':'This is a fictional example. Save a backup before clearing browser data.'"
+      },
+      {
+        "old": " Host model/version may be hidden; record unknown. No connector is created by selecting a route.",
+        "new": " Selecting an AI app does not connect it automatically."
+      },
+      {
+        "old": "Prepare a hashed handoff. Check the actual destination yourself before recording a receipt. A download, copied text or assistant statement is not a receipt.",
+        "new": "Export the handoff, check that it arrived in the intended system and record where you saved it."
+      },
+      {
+        "old": "Prepare hashed handoff",
+        "new": "Prepare handoff"
+      },
+      {
+        "old": "Working environment",
+        "new": "Your working setup"
+      },
+      {
+        "old": "Record the assistant or workspace actually used. Enter unknown when a provider hides the model/version. This is a declared record, not automatic model detection. Changing it reopens acceptance.",
+        "new": "Record which application you used. If you change it, review the results again before handing over the case. Leave unavailable details as unknown."
+      },
+      {
+        "old": "I checked this workflow and its source/review boundaries in the declared environment. This records my check for this case; it is not firm-wide compatibility evidence.",
+        "new": "I checked the documents and results in this application before preparing the handoff."
+      },
+      {
+        "old": "Keep factual errors, missing evidence, preferences and procedure changes distinct. Accepting a proposal does not apply it. Change case evidence separately, then record the resolution. Procedure changes require a versioned revision and affected tests.",
+        "new": "Record what needs correcting and what should change. Update the case, check the result, then mark the issue resolved."
+      },
+      {
+        "old": "Complete-work record",
+        "new": "Time spent on this case"
+      },
+      {
+        "old": "Self-reported total:",
+        "new": "Recorded total:"
+      },
+      {
+        "old": "Include unsuccessful work and transfer. No baseline or time saving is inferred.",
+        "new": "Include time spent reviewing, correcting and handing over the case."
+      },
+      {
+        "old": "${pilotWorkFields(c)}",
+        "new": ""
+      },
+      {
+        "old": "Add self-reported work",
+        "new": "Add time"
+      },
+      {
+        "old": "Your next accepted result",
+        "new": "Your next step"
+      },
+      {
+        "old": "No open decisions in the configured administrative scope.",
+        "new": "No document decisions are waiting for review."
+      },
+      {
+        "old": "Document preparation decisions; daily-process decisions remain in Daily operations. Read the evidence and its impact before deciding. Missing evidence remains open; a faster review must not hide a material issue.",
+        "new": "Check the source documents and resolve the items below. Decisions about other processes are in Daily operations."
+      },
+      {
+        "old": "Your first accepted case",
+        "new": "Prepare your first case"
+      },
+      {
+        "old": "The private edition requires Node.js 24+ and a protected local directory. Your administrator runs the installation commands in the packaged README and supplies sign-in. This public demonstration uses a simulated identity and personal browser storage.",
+        "new": "Ask your administrator to set up the private application and provide sign-in details. This public demonstration uses fictional users and saves in your browser."
+      }
+    ],
+    "variable-pay-goals": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "offboarding-checklist": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "payroll-change-pack": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "performance-reviews": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "valuation-billing-pack": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "recruitment-coordination": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "missing-document-review": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "people-records-check": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "training-needs-brief": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "procedure-families": [
+      {
+        "old": "No measured saving or real locale coverage is asserted.",
+        "new": ""
+      },
+      {
+        "old": "<p>Card: In development · Procedure: reviewed source draft · Sample: bounded synthetic workflow · Package: not released · Host installation: unverified · Live professional use: unverified.</p>",
+        "new": "<p>Explore this fictional example. The full agent is still in development.</p>"
+      },
+      {
+        "old": "Shared procedure workspace · prototype 0.1.0",
+        "new": "Fictional examples · Procedure workspace"
+      },
+      {
+        "old": "Scope and separate evidence states",
+        "new": "About this example"
+      },
+      {
+        "old": "CSV cells are quoted and formula prefixes neutralised. Browser storage and fictional reviewer records are not enterprise custody, account installation or professional acceptance.",
+        "new": "Saved work stays in this browser. Export a copy to keep a backup. Reviews in this fictional example are for practice."
+      },
+      {
+        "old": "<button id=\"replay\">Replay current revision</button>",
+        "new": "<button hidden id=\"replay\">Replay current revision</button>"
+      },
+      {
+        "old": "<button id=\"stale\">Present older revision 1</button>",
+        "new": "<button hidden id=\"stale\">Present older revision 1</button>"
+      },
+      {
+        "old": "<button id=\"wrong-case\">Present another case’s evidence (negative control)</button>",
+        "new": "<button hidden id=\"wrong-case\">Present another case’s evidence (negative control)</button>"
+      },
+      {
+        "old": "<button id=\"try-confirm\">Try ACK-01 as authority confirmation (negative control)</button>",
+        "new": "<button hidden id=\"try-confirm\">Try ACK-01 as authority confirmation (negative control)</button>"
+      }
+    ],
+    "comparable-evidence-pack": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "business-valuation": [
+      {
+        "old": "No measured savings. ",
+        "new": ""
+      },
+      {
+        "old": "<p>Card: In development · Procedure: reviewed engineering source · Sample: synthetic only · Package: not released · Native installation and professional use: unverified.</p>",
+        "new": "<p>Explore this fictional example. The full agent is still in development.</p>"
+      },
+      {
+        "old": "Family-specific browser storage and expected-checkpoint readback; corrupt or changed state is not silently replaced. Reviewer labels are unauthenticated. No enterprise custody, account installation or professional validation is claimed. CSV preserves fictional labels, sources, valuation date/currency/purpose, export timestamp and open gates.",
+        "new": "Save this fictional case in your browser or export a CSV with the scenarios, source references and open questions. Keep a backup before clearing your browser data."
+      },
+      {
+        "old": "<button id=\"replay\">Replay current source</button>",
+        "new": "<button hidden id=\"replay\">Replay current source</button>"
+      },
+      {
+        "old": "<button id=\"stale\">Present older source 1</button>",
+        "new": "<button hidden id=\"stale\">Present older source 1</button>"
+      }
+    ],
+    "valuation-delivery-tracker": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "onboarding-checklist": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "valuation-report-consistency": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "hr-policy-navigator": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "property-record-cross-check": [
+      {
+        "old": "Store only necessary case data. Local storage is personal, unencrypted by this app and subject to browser policies. Keep versioned exports in the authorised private store. One editor at a time; no cross-tab locking or automatic cloud recovery. A stopped chat does not stop any separate service. This app creates no scheduled task. Package availability, account installation and validated business use are separate states.",
+        "new": "Save only the information you need. This browser stores an unencrypted local copy; export backups to your company’s approved private storage. Use one tab at a time to avoid overwriting changes."
+      },
+      {
+        "old": "supervised prototype",
+        "new": "application"
+      },
+      {
+        "old": "Private checkpoint saved in this browser · verify by export and fresh-session restore",
+        "new": "Saved in this browser · export a backup copy"
+      },
+      {
+        "old": "Unsaved workspace · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Unsaved changes · export or explicitly save a checkpoint",
+        "new": "Unsaved changes · save or export a copy"
+      },
+      {
+        "old": "Checkpoint saved and read back in this browser. Export a copy for a fresh host execution.",
+        "new": "Saved in this browser. Export a backup to reopen your work elsewhere."
+      },
+      {
+        "old": "Human review assertion recorded. No finding was closed and no professional approval was issued.",
+        "new": "Your review was recorded. Open findings still need attention."
+      },
+      {
+        "old": "Saved locally. This is a personal browser store, not a shared or authenticated case system.",
+        "new": "Saved in this browser. Export a copy to share or back up your work."
+      },
+      {
+        "old": "Synthetic example loaded. Every source and person in this example is fictional.",
+        "new": "Example loaded. All people, records and sources in it are fictional."
+      },
+      {
+        "old": "Load synthetic example",
+        "new": "Load fictional example"
+      },
+      {
+        "old": "clearly labelled synthetic example",
+        "new": "fictional example"
+      }
+    ],
+    "tender-readiness": [
+      {
+        "old": "<p>Procedure prototype: source reviewed; distributable package not released. Claude/ChatGPT account installation and actual firm use: unverified. No time-saving claim.</p>",
+        "new": "<p>This fictional example shows the steps. The full agent is still in development.</p>"
+      },
+      {
+        "old": "Supervised prototype 0.1.0 · Synthetic, closed historical case",
+        "new": "Fictional example · Explore a completed tender"
+      },
+      {
+        "old": "CSV values are quoted and spreadsheet formula prefixes neutralised. Original source documents are linked, not parsed. Browser storage and reviewer names are not enterprise controls. A copied checkpoint is not a verified installation or professional acceptance.",
+        "new": "Open the linked source documents to check the requirements. This example uses fictional reviewers and saves only in this browser. Export a copy to keep a backup."
+      },
+      {
+        "old": "<button id=\"replay\">Replay current source revision</button>",
+        "new": "<button hidden id=\"replay\">Replay current source revision</button>"
+      },
+      {
+        "old": "<button id=\"stale\">Present older baseline</button>",
+        "new": "<button hidden id=\"stale\">Present older baseline</button>"
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "runtimes": {
     "case-preparation": {
-      "label": "Local Node + SQLite",
-      "description": "Private local runtime with authentication and retained originals. Manual agent handoff; no hosted firm service.",
+      "label": "On your computer",
+      "description": "Private workspace with sign-in and saved original documents. Exchange files with your AI when needed.",
       "url": "https://github.com/integrarobot/timeforimportant/blob/main/prototypes/case-preparation/README.md"
     }
   }

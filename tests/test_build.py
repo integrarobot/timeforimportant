@@ -105,16 +105,17 @@ class SiteBuild(unittest.TestCase):
         for agent in self.catalog['agents']:
             self.assertIn('data-panel-agent="%s"' % agent['id'], text)
 
-    def test_panel_preserves_independent_delivery_and_validation_stages(self):
+    def test_panel_shows_resources_without_internal_validation_columns(self):
         text = self.pages['panel/index.html']
         case = text.split('data-panel-agent="case-preparation"', 1)[1].split('</tr>', 1)[0]
-        self.assertIn('Local Node + SQLite', case)
+        self.assertIn('On your computer', case)
         self.assertIn('claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji', case)
-        self.assertIn('PendingPending', re.sub('<[^>]+>', '', case))
+        self.assertNotIn('data-label="Installation"', text)
+        self.assertNotIn('data-label="Validated use"', text)
         concept = text.split('data-panel-agent="evidence-request-tracker"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('In development', concept)
         self.assertNotIn('Pilot ', concept)
-        self.assertIn('Not testedNot tested', re.sub('<[^>]+>', '', concept))
+        self.assertNotIn('Pending verification', concept)
         hr = text.split('data-panel-agent="performance-reviews"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('/assets/apps/performance-reviews/index.html', hr)
         self.assertNotIn('claude.ai/artifact/', hr)
@@ -272,9 +273,8 @@ class SiteBuild(unittest.TestCase):
         page = self.pages[os.path.join("agents", "valuation-file-intake", "index.html")]
         self.assertIn("https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4", page)
         self.assertIn("Companion application", page)
-        self.assertIn("Package available", page)
+        self.assertNotIn("Evidence and readiness", page)
         self.assertIn("%2Fdownloads%2Fvaluation-file-intake%2F", page)
-        self.assertIn("Not yet verified", page)
 
     def test_no_fake_ratings_or_metrics(self):
         for rel, text in self.pages.items():

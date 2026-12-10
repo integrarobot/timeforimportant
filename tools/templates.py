@@ -1,4 +1,3 @@
-from agent_standard import render as render_evidence
 from agent_guide import render_guide, render_feature
 from panel import render_panel
 """HTML templates. Content comes from /content; this file only arranges it."""
@@ -415,7 +414,7 @@ def category(ctx, c):
   </nav>
 </div>
 """.format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
-           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings, valuation_start=('<section class="valuation-start" aria-labelledby="valuation-start-title"><p class="eyebrow">A practical place to start</p><h2 id="valuation-start-title">Less retyping. One recoverable case.</h2><p>Start with <a href="/agents/case-preparation/">Case Preparation</a> to keep documents, missing evidence and eight daily processes together. Preview and map CSV from Excel or your current system; copy checked records back when your existing tools require manual entry.</p><p><a class="text-link" href="/assets/apps/case-preparation/">Try the fictional case demonstration →</a></p><p class="muted small">The downloadable private application retains originals and enforces local users, case access and reviewer roles. AI exchange is explicit and manual. Firm-specific setup and acceptance remain necessary; no time saving is claimed.</p></section>' if c['id']=='valuation-firms' else ''))
+           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings, valuation_start=('<section class="valuation-start" aria-labelledby="valuation-start-title"><p class="eyebrow">A practical place to start</p><h2 id="valuation-start-title">Less retyping. One recoverable case.</h2><p>Start with <a href="/agents/case-preparation/">Case Preparation</a> to keep documents, missing evidence and eight daily processes together. Preview and map CSV from Excel or your current system; copy checked records back when your existing tools require manual entry.</p><p><a class="text-link" href="/assets/apps/case-preparation/">Try the fictional case demonstration →</a></p><p class="muted small">The private application keeps original documents and gives each user access to their cases. Ask your administrator to set it up; exchange files with your AI when needed.</p></section>' if c['id']=='valuation-firms' else ''))
     crumbs = [("Home", "/"), ("The library", "/library/")]
     if not is_primary:
         crumbs.append((g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]))
@@ -482,8 +481,8 @@ def agent(ctx, a):
         prototype = ('<section class="prototype-panel" aria-label="Supervised static sample" data-public-sample>'
                      '<h2>%s</h2><p>%s</p><p><strong>Coverage:</strong> %s</p>'
                      '<p><a class="button" href="%s">%s</a> <a href="%s">Read the agent procedure</a></p>'
-                     '<p class="small muted">Prototype %s · Embedded fictional sources only. No uploads, portal accounts or submissions. '
-                     'This sample does not make the agent generally available; package, host installation and actual firm use remain unverified.</p></section>') % (
+                     '<p class="small muted">Example %s · Uses fictional documents. You can explore the steps without uploading files. '
+                     'The full agent is still in development.</p></section>') % (
                          e(sample.get("heading", "A supervised Spain sample")), e(sample["summary"]), e(sample["coverage"]), e(sample["url"]), e(sample["label"]), e(sample["procedureUrl"]), e(sample["version"]))
     companion = ""
     if d.get("interactivePrototype"):
@@ -493,7 +492,7 @@ def agent(ctx, a):
                      '<h2 id="companion-h" class="small-heading">Companion application</h2>'
                      '<p><a class="companion-link" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></p>'
                      '%s<details><summary>About the application</summary><p class="small">%s</p>'
-                     '<p class="small muted">Application %s · %s The application is a separate tool. Opening it does not install the agent. Setup and results with your own work still need to be checked.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
+                     '<p class="small muted">Application %s · %s Opening the application does not install the agent. Follow the setup instructions to use it with your AI.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
 
 
     if pkg:
@@ -569,7 +568,6 @@ def agent(ctx, a):
       </section>
 
       {workflow_feature}
-      {evidence}
       {agent_guide}
       <section aria-labelledby="det-h" class="details-group">
         <h2 id="det-h">Package details</h2>
@@ -628,7 +626,7 @@ def agent(ctx, a):
                '<li>Add the package to an AI app that supports it, using that app’s setup steps. Copy the start message shown under Availability into a new conversation.</li>'
                '<li>Provide the items listed below. Start with a small example, answer the agent’s questions and review the result.</li></ol>'
                '<p>You do not need to write the agent or code. Check Compatibility below: the available setup steps depend on your AI app.</p></section>') if pkg else '',
-           evidence=render_evidence(a), agent_guide=render_guide(a, d),
+           agent_guide=render_guide(a, d),
            prototype=prototype, companion=companion, workflow_feature=render_feature(a, d),
            concept_scope=concept_scope,
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
@@ -688,7 +686,7 @@ def search(ctx):
 
 def panel(ctx):
     return page(ctx, path="/panel/", title="Panel",
-                description="Track agent functions, packages, applications, artifacts, runtimes and validation by firm type and company area.",
+                description="Find agents and applications by firm type, task and availability.",
                 body=render_panel(ctx), crumbs=[("Home", "/"), ("Panel", None)], page_class="page-panel",
                 extra_head='<link rel="stylesheet" href="/assets/css/panel.css?v=%s"><script src="/assets/js/panel.js?v=%s" defer></script>' % (ctx.version, ctx.version))
 
