@@ -62,7 +62,7 @@ def render(agent):
         return ''
     record = agent.get('_validation', {})
     rows = []
-    labels = {'package': 'Package available', 'installation': 'Installation verified', 'use': 'Use validated'}
+    labels = {'package': 'Package available', 'installation': 'Setup tested', 'use': 'Tested with real work'}
     for stage, label in labels.items():
         item = record.get(stage, {})
         if stage == 'package':
@@ -72,6 +72,6 @@ def render(agent):
         elif item.get('status') == 'failed':
             value = 'Failed for the recorded scope'
         else:
-            value = 'Pending verification'
+            value = 'Not yet verified'
         rows.append('<div><dt>' + label + '</dt><dd>' + escape(value) + '</dd></div>')
-    return '<section class="review" aria-labelledby="evidence-h"><h2 id="evidence-h">Evidence and readiness</h2><dl class="facts">' + ''.join(rows) + '</dl><p>A download does not establish a working installation or measured benefit. Verification applies only to its recorded version, environment and scope.</p></section>'
+    return '<section class="review" aria-labelledby="evidence-h"><h2 id="evidence-h">What has been checked</h2><dl class="facts">' + ''.join(rows) + '</dl><p>A package being available does not mean it has been tested with your AI app or your firm’s work. Any completed checks apply only to the version and setup stated above.</p></section>'

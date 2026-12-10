@@ -825,7 +825,7 @@
           "AI with access to authorised decision evidence",
           "Private record storage or manual export"
         ],
-        "launchInstruction": "Read START.md and AGENTS.md from the Taleb Decision Coach package. Set it up for my management decisions using current authorised context. Ask one question at a time for material gaps. Define the decision owner, protected unit, horizon, evidence sources and a private record location. Load the four skills through a supported native mechanism or as explicit procedures, saying which. Analyse terminal exposure before comparing benefits; never use an additive safety score. Evaluate any smaller test separately. Prepare a sourced recommendation with loss limits, stop and expansion conditions and a review trigger. Keep your recommendation, my actual decision and outcomes separate. Verify private save and recovery or use manual export. Do not execute commitments or schedule tasks from this setup request. Respond in my language.",
+        "launchInstruction": "Read START.md and help me use Taleb Decision Coach. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -918,10 +918,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the performance-reviews skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Performance Reviews. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1011,10 +1011,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the variable-pay-goals skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Variable Pay Goals. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1104,10 +1104,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the onboarding-checklist skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Onboarding Checklist. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1620,7 +1620,7 @@
     {
       "id": "case-preparation",
       "name": "Case Preparation",
-      "summary": "One case for documents, checks and daily operations — with CSV exchange for existing systems.",
+      "summary": "Keep case documents, missing items and preparation tasks together, so you do not have to enter the same details again.",
       "iconObject": "house blueprint",
       "categoryIds": [
         "valuation-firms"
@@ -1735,7 +1735,7 @@
           "Node.js 24+ and a protected local directory for the private application; browser demo uses personal storage",
           "Actual Claude/ChatGPT host file tools for the supervised skills; manual case/proposal exchange"
         ],
-        "launchInstruction": "Read START.md. Use the intake, document-review and daily-operations skills on the same authorised case bundle. Show source coverage, missing evidence, versions and pending human decisions. Prepare only unsent drafts and unreviewed proposals; do not approve, send, sign, value property or schedule work. Save and read back through the actual authorised private runtime, or state the manual transfer limit.",
+        "launchInstruction": "Read START.md and help me use Case Preparation. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1812,11 +1812,11 @@
           "workflow-improvements.md"
         ],
         "requiredTools": [
-          "Authorised source documents and an approved checklist",
-          "Claude or ChatGPT skill execution; actual host file tools vary",
-          "Private state attachment/export; Node.js 22+ only for the optional local helper"
+          "Your case documents and the client’s approved checklist",
+          "Claude or ChatGPT with support for the package instructions and your document types; check the stated testing limits",
+          "A private place to save and reopen the case record. The optional local software has separate setup instructions."
         ],
-        "launchInstruction": "Read START.md and use the valuation-file-intake skill. Recover my authorised private snapshot, review this document batch against the approved client checklist, and show sources, missing evidence, uncertain associations and proposed next steps. Keep human decisions explicit. Do not send, sign, submit or approve documents on my behalf. Save and read back a new private checkpoint, or explain the manual export limit.",
+        "launchInstruction": "Read START.md and help me use Valuation File Intake. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1903,11 +1903,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the missing-document-review skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Missing Document Review. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -1997,11 +1997,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the inspection-preparation skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Inspection Preparation. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -2463,7 +2463,7 @@
           "Authorised email read access",
           "Private state read/write or manual state export"
         ],
-        "launchInstruction": "Read START.md from the Inbox 0 package and help me set it up. Reuse current authorised information and ask only for missing decisions. Check real email, state and scheduling capabilities. Create a private Inbox-0 workspace without overwriting existing files. Load the five skills through a supported mechanism, or identify them as procedures. Start with fictional cases, then an authorised email sample and reviewable drafts. The person sends. Run the applicable continuity tests in validation/continuity-test.md, including a fresh execution and replay, and record observations privately. Identify which runtime-controls.md protections are actually enforced. Keep affected work supervised when controls are unavailable. Register agreed tasks only after recovery works and verify a later run. Use measurement.md to agree a baseline, targets and complete-work pilot before claiming benefit. Keep corrections proposed until reviewed. Do not claim installation, validation or time saved without scoped evidence.",
+        "launchInstruction": "Read START.md and help me use Inbox Zero. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -2910,10 +2910,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the leave-coverage-planner skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Leave Coverage Planner. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3004,10 +3004,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the training-needs-brief skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Training Needs Brief. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3098,10 +3098,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the recruitment-coordination skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Recruitment Coordination. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3192,10 +3192,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the offboarding-checklist skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Offboarding Checklist. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3286,10 +3286,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the hr-policy-navigator skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use HR Policy Navigator. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3380,10 +3380,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the people-records-check skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use People Records Check. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -3474,10 +3474,10 @@
         ],
         "requiredTools": [
           "Authorised source files and current organisation rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the payroll-change-pack skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Payroll Change Pack. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -4803,11 +4803,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the valuation-assignment-coordinator skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Valuation Assignment Coordinator. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -4894,11 +4894,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the comparable-evidence-pack skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Comparable Evidence Pack. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -4985,11 +4985,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the property-record-cross-check skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Property Record Cross-Check. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -5076,11 +5076,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the valuation-report-consistency skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Valuation Report Consistency. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -5167,11 +5167,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the valuation-delivery-tracker skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Valuation Delivery Tracker. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -5258,11 +5258,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the valuation-revision-log skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Valuation Revision Log. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -5349,11 +5349,11 @@
           "workflow.svg"
         ],
         "requiredTools": [
-          "Authorised source files and current client/firm rules",
-          "A skills-capable host with actual file-reading tools; compatibility must be tested",
-          "Private checkpoint export or authorised storage; browser for the separate structured-input application"
+          "Documents you have permission to use and your current business rules",
+          "An AI app that can use the package instructions and read your files; check compatibility before starting",
+          "A private place to save progress and a browser for the separate application"
         ],
-        "launchInstruction": "Read START.md and use the valuation-billing-pack skill. Confirm my authorised scope and current rules, recover my private checkpoint, process this batch, show source-linked findings and pending human decisions, and save/read back a new checkpoint or explain the saving limit. Do not perform external actions.",
+        "launchInstruction": "Read START.md and help me use Valuation Billing Pack. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },
@@ -6870,7 +6870,7 @@
     {
       "id": "public-property-dossier",
       "name": "Public Property Dossier",
-      "summary": "Collect supported Spain adverts and notarial aggregates with dates and coverage, keeping verified individual-sale evidence separate.",
+      "summary": "Gather public property information for a case and see its sources, dates and limits.",
       "iconObject": "house blueprint",
       "categoryIds": [
         "valuation-firms",
@@ -6964,7 +6964,7 @@
           "England: confirmed point or declared official market search; supported browser/optional Node collector",
           "Authorised private JSON checkpoint destination and attributed human source review"
         ],
-        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm Spain or England and recover the checkpoint. Spain supports a bounded public-source batch or manual observations; check scope, source dates, failed coverage and three separate evidence classes. Automatic collection cannot import or verify individual sales. Keep unknown periods, denominators, area bases and gaps. Retain England collectors. Reset review on changes and save/read back or state persistence limits. No valuation, paid search, contact or unattended operation.",
+        "launchInstruction": "Read START.md and help me use Public Property Dossier. Explain what you need from me, ask for missing details and guide me through one small example. Show the sources behind your findings and anything I need to decide. Help me save progress for next time and check that the saved file can be reopened. Ask before taking any action outside this conversation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },

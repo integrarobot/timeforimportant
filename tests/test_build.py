@@ -274,7 +274,7 @@ class SiteBuild(unittest.TestCase):
         self.assertIn("Companion application", page)
         self.assertIn("Package available", page)
         self.assertIn("%2Fdownloads%2Fvaluation-file-intake%2F", page)
-        self.assertIn("Pending verification", page)
+        self.assertIn("Not yet verified", page)
 
     def test_no_fake_ratings_or_metrics(self):
         for rel, text in self.pages.items():

@@ -75,21 +75,21 @@
     ]
   },
   "performance-reviews": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm unique employee, review period, role changes, source cutoff and dated criteria. Preserve previous assessments in their original cycle; recover open actions separately.",
-      "Read authorised evidence across the whole period. Attribute employee and manager accounts separately from observations and metrics; retain disputes, missing coverage and organisational context. Do not infer traits or score the person.",
-      "Prepare an evidence matrix, coverage gaps, neutral questions and conversation guide. The manager checks originals, corrects factual errors and supplies every assessment; hear the employee account without treating acknowledgment as agreement.",
-      "Record development proposals separately from explicit agreements, employer support, owner, due date and outcome evidence. Keep disagreement visible. No pay, promotion, dismissal or disciplinary recommendation. Save/read back a private revision; source changes require fresh review."
+      "Provide the employee’s role, review period, agreed criteria and relevant records from throughout the year.",
+      "The agent organises examples of work, employee comments and manager notes, showing their sources and any gaps or disagreements.",
+      "Use its questions and conversation guide to prepare the review. The manager checks the evidence, makes the assessment and hears the employee’s view.",
+      "Record the development actions both people actually agree, including support, owners and dates. Save the record for follow-up. The agent does not recommend pay, promotion or dismissal."
     ],
     "inputs": [
       "Review evidence",
       "Development actions",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -102,40 +102,39 @@
       "url": "https://timeforimportant.com/assets/apps/performance-reviews/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/performance-reviews/performance-reviews-v021-workflow.svg",
-      "alt": "Performance Reviews: Confirm annual scope and criteria. Organise attributed evidence. Manager reviews and hears employee. Record explicit development agreements. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Performance Reviews: Prepare annual review evidence, a manager conversation and agreed development actions. You review the result and save progress for next time.",
       "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
       "textSteps": [
-        "Confirm annual scope and criteria",
-        "Organise attributed evidence",
-        "Manager reviews and hears employee",
-        "Record explicit development agreements",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the employee’s role, review period, agreed criteria and relevant records from throughout the year.",
+        "The agent organises examples of work, employee comments and manager notes, showing their sources and any gaps or disagreements.",
+        "Use its questions and conversation guide to prepare the review. The manager checks the evidence, makes the assessment and hears the employee’s view.",
+        "Record the development actions both people actually agree, including support, owners and dates. Save the record for follow-up. The agent does not recommend pay, promotion or dismissal.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "variable-pay-goals": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm period, eligible population, goal definitions, measurement sources, weights, formula, currency, rounding, caps, exceptions and approval authority. Do not infer rules from past payments.",
-      "Draft measurable goals with a controllable measure, owner, baseline, target and evidence source. Test incentives for gaming and conflicting goals with the owner. Never score or rank people or infer protected traits.",
-      "Calculate only the explicitly supplied linear-capped-v1 scenario: weighted attainment; clamp between minimum and maximum, multiply by target award, round half up once to two currency decimals. Minimum/target/maximum are attainment bounds, not guaranteed awards. Other formulas, eligibility, proration and taxes remain out of scope.",
-      "Keep unapproved definitions, missing evidence and hypothetical scenarios separate from decisions. The compensation owner approves goals and the applicable plan; payroll independently confirms any payable amount. Record source versions and save a private checkpoint."
+      "Provide the proposed goals, measurement sources and approved calculation rules, including weights, limits and rounding.",
+      "The agent helps make the goals measurable and flags unclear rules or incentives that could encourage the wrong behaviour.",
+      "Use the separate application to explore the supported weighted, capped calculation. Other formulas, eligibility, taxes and part-period adjustments need separate review.",
+      "Review the goals and hypothetical amounts. The responsible person approves the plan; payroll confirms any payment. Save the agreed rules and open questions."
     ],
     "inputs": [
       "Approved goal definitions",
       "Hypothetical attainment",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "Documented incentive goals and exact linear payout scenarios for human approval.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -148,39 +147,38 @@
       "url": "https://timeforimportant.com/assets/apps/variable-pay-goals/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Documented incentive goals and exact linear payout scenarios for human approval. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "Documented incentive goals and exact linear payout scenarios for human approval. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/variable-pay-goals/variable-pay-goals-workflow.svg",
-      "alt": "Variable Pay Goals: Confirm goal plan and formula. Check definitions and weights. Calculate hypothetical scenarios. Owner approves plan separately. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Variable Pay Goals: Prepare measurable incentive goals and calculation scenarios for human approval. You review the result and save progress for next time.",
       "summary": "Documented incentive goals and exact linear payout scenarios for human approval.",
       "textSteps": [
-        "Confirm goal plan and formula",
-        "Check definitions and weights",
-        "Calculate hypothetical scenarios",
-        "Owner approves plan separately",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the proposed goals, measurement sources and approved calculation rules, including weights, limits and rounding.",
+        "The agent helps make the goals measurable and flags unclear rules or incentives that could encourage the wrong behaviour.",
+        "Use the separate application to explore the supported weighted, capped calculation. Other formulas, eligibility, taxes and part-period adjustments need separate review.",
+        "Review the goals and hypothetical amounts. The responsible person approves the plan; payroll confirms any payment. Save the agreed rules and open questions.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "onboarding-checklist": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm starter identity, role, start date, work location/timezone, approved induction template and task owners. Keep induction separate from probation or employment eligibility decisions.",
-      "Map required documents, introductions, equipment and role-specific training to the approved plan. Record applicability and dependencies without collecting unnecessary personal information.",
-      "Track each task with a responsible owner, due date and original completion evidence. A tick or promise without evidence remains unverified. Missing access or owner returns to the coordinator.",
-      "Prepare the readiness board and unsent reminders. The coordinator confirms the plan and performs communication; IT/security performs provisioning under its own controls. Carry pending tasks into the next manually invoked run."
+      "Provide the new colleague’s role, start date, work location and your approved induction checklist.",
+      "The agent organises documents, equipment, introductions and training into tasks with owners and dates.",
+      "Review missing information and confirm which tasks are actually complete. The agent prepares reminders for you to send; the relevant teams arrange equipment and access.",
+      "Save the list and bring it back when you want to check progress. Unfinished tasks stay on the list."
     ],
     "inputs": [
       "Induction tasks",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "A source-linked induction task board with owners, dates and evidenced completion.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "A with source references induction task board with owners, dates and evidenced completion.",
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -193,22 +191,21 @@
       "url": "https://timeforimportant.com/assets/apps/onboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A source-linked induction task board with owners, dates and evidenced completion. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "A with source references induction task board with owners, dates and evidenced completion. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/onboarding-checklist/onboarding-checklist-workflow.svg",
-      "alt": "Onboarding Checklist: Confirm starter and induction template. Assign tasks and dependencies. Check dates and completion evidence. Coordinator confirms readiness. Exceptions return to the owner; checkpoint recovery retains open work.",
-      "summary": "A source-linked induction task board with owners, dates and evidenced completion.",
+      "alt": "Onboarding Checklist: Coordinate the documents, tasks and reminders a new colleague needs. You review the result and save progress for next time.",
+      "summary": "A with source references induction task board with owners, dates and evidenced completion.",
       "textSteps": [
-        "Confirm starter and induction template",
-        "Assign tasks and dependencies",
-        "Check dates and completion evidence",
-        "Coordinator confirms readiness",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the new colleague’s role, start date, work location and your approved induction checklist.",
+        "The agent organises documents, equipment, introductions and training into tasks with owners and dates.",
+        "Review missing information and confirm which tasks are actually complete. The agent prepares reminders for you to send; the relevant teams arrange equipment and access.",
+        "Save the list and bring it back when you want to check progress. Unfinished tasks stay on the list.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "content-calendar": {
@@ -960,80 +957,70 @@
   "valuation-file-intake": {
     "cadence": "Per case",
     "workflow": [
-      "Recover the authorised private state and confirm the case and versioned client checklist.",
-      "Read selected sources, propose associations and types, and preserve unreadable, contradictory and revised evidence.",
-      "Obtain explicit human decisions, prepare source-linked drafts and a professional handoff, then save and read back a new checkpoint."
+      "Give the agent the case documents and the client’s current list of required documents. If you have worked on this case before, also provide your saved progress.",
+      "The agent lists the documents, suggests which case each belongs to and checks what is missing. It flags pages it cannot read, conflicting details and different versions for you to review.",
+      "Confirm any uncertain matches and which versions to use. The agent prepares a case summary and a draft request for missing documents. You review and send the request.",
+      "Save the updated case record in your private files. Provide it next time so the agent can continue with the outstanding items. Check that the saved file opens before closing your work."
     ],
     "inputs": [
-      "Case register, client and property identifiers, purpose and jurisdiction",
-      "Approved checklist and client instructions with source and version",
-      "Selected documents and the latest private workspace snapshot"
+      "The client and property details for the valuation case",
+      "The client’s current checklist and instructions",
+      "The documents received and your saved case record, if continuing earlier work"
     ],
     "outputs": [
-      "Document register with source coverage, proposed types and case evidence",
-      "Missing evidence, uncertain associations and version decisions for human review",
-      "Unsent document-request draft, professional handoff and private checkpoint"
+      "A document list showing what has been received and checked",
+      "Missing documents, conflicting details and questions for you to resolve",
+      "A case summary, a draft request for missing documents and an updated record to save privately"
     ],
     "connections": [
-      "No mailbox, OCR service, shared database or scheduler is bundled.",
-      "The skill uses actual host document tools; the optional Node helper supports local private JSON and supplied text."
+      "You supply the documents through your chosen AI app. Check that it can read the file types you use.",
+      "Email, shared storage and automatic scheduled checks are not included. The separate application and agent exchange saved files manually."
     ],
     "review": [
-      "A person confirms case associations, current versions, applicable requirements and original-document reviews. The valuer decides substance, valuation, signature and delivery."
+      "You confirm which case each document belongs to, which version to use and what is required. The valuer remains responsible for the valuation, signature and delivery."
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/6a228pnUdHFcoJms2iGvh4",
       "version": "0.2.0",
-      "summary": "An English-only browser application for manual document intake, requirements checks, human review and case handoff. A separate supervised agent plugin processes the documents you supply; snapshots are transferred explicitly."
+      "summary": "Try organising a case, checking required documents and recording your review. The application is separate from the AI agent: you enter information and transfer saved case files yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-file-intake/Valuation-File-Intake-workflow.svg",
-      "alt": "Supervised intake: recover private state, read selected documents, propose case and type, resolve uncertain and unreadable content with a person, check versioned requirements, prepare a draft and handoff, save a checkpoint and recover unresolved work.",
-      "summary": "One supervised administrative procedure, with explicit human review, pending-evidence routes and private continuity.",
+      "alt": "Valuation File Intake: Know what is missing before you review a valuation case. You review the result and save progress for next time.",
+      "summary": "Add the documents, check what is missing, review the questions and save your progress.",
       "textSteps": [
-        "Recover the authorised private state and confirm the case and versioned client checklist.",
-        "Read selected sources, propose associations and types, and preserve unreadable, contradictory and revised evidence.",
-        "Obtain explicit human decisions, prepare source-linked drafts and a professional handoff, then save and read back a new checkpoint.",
-        "Missing state stops dependent mutations; unreadable or contradictory evidence stays pending.",
-        "Replayed input does not create duplicates. Changed documents or requirements invalidate earlier preparation.",
-        "No automatic sending, signing, valuation or scheduling is installed."
+        "Give the agent the case documents and the client’s current list of required documents. If you have worked on this case before, also provide your saved progress.",
+        "The agent lists the documents, suggests which case each belongs to and checks what is missing. It flags pages it cannot read, conflicting details and different versions for you to review.",
+        "Confirm any uncertain matches and which versions to use. The agent prepares a case summary and a draft request for missing documents. You review and send the request.",
+        "Save the updated case record in your private files. Provide it next time so the agent can continue with the outstanding items. Check that the saved file opens before closing your work.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "The application and agent exchange snapshots manually. A package or account upload does not establish full installation continuity or measured usefulness.",
+      "note": "Transfer saved case files between the agent and application yourself. Availability does not mean the tool has been tested with your firm’s documents and working practices.",
       "detailNotes": [
-        "Agree the scope — Owner, client, property, purpose, jurisdiction and approved checklist source/version.",
-        "Recover private state — Read the last checkpoint. Missing or corrupt? Stop mutations; preserve prior state.",
-        "Receive selected sources — Inventory originals, page/section, versions, hash scope and reading coverage.",
-        "Read and propose — Suggest case and type from evidence. Conflicting IDs or unreadable content? Keep pending.",
-        "Human association gate — A person resolves uncertain cases and original checks. Unresolved? Return for evidence.",
-        "Check requirements — Use the approved checklist and its conditions. Contradictions? Ask the owner.",
-        "Show gaps and versions — Separate found from reviewed. Same bytes: replay. Changed source: invalidate acceptance.",
-        "Draft follow-up — Prepare a source-linked missing-document request. The person decides and sends.",
-        "Record human decisions — Named reviewer, original checked, decision source and current version. Never self-approve.",
-        "Preparation gate — Requirements confirmed, every review accepted, inbox resolved? Yes: prepare. No: pending.",
-        "Professional handoff — Issue an administrative dossier. Valuer decides substance, valuation, signature and delivery.",
-        "Save and read back — Single writer, lock, atomic helper write or explicit manual export. Failed? Keep old checkpoint.",
-        "Fresh execution — Recover the checkpoint and unresolved actions. Replayed input must not repeat work.",
-        "Review corrections — Propose a change, obtain owner decision, version and rerun affected tests; keep rollback.",
-        "Stop and measure — Manual batches only. No triggers. Measure review, correction, upkeep and allocated setup."
+        "Check the document belongs to the right client and property before using it.",
+        "Keep the original files and note the page supporting each finding.",
+        "When a document changes, review the conclusions that used the earlier version.",
+        "Keep one person responsible for saving the case at a time. If saving fails, keep the previous working file.",
+        "Before relying on the agent, try reopening a saved case in a new conversation and check that outstanding items are still present."
       ]
     }
   },
   "missing-document-review": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm the exact case, client checklist, source version and conditional requirements. Inventorying can begin before this, but completeness cannot.",
-      "Map each received record to a confirmed requirement and case. A title match alone cannot resolve conflicting identifiers. Separate received, readable, current and human-reviewed.",
-      "Treat unknown conditions, unreadable pages, superseded records and unreviewed content as unresolved. Record not-applicable only with the owner's explicit reason.",
-      "Prepare a gap table with requirement and document citations. Group the unsent request into missing records and clarification questions; a person decides recipients and sends it."
+      "Provide the case documents and the client’s current checklist, including any requirements that apply only to this case.",
+      "The agent compares the documents with the checklist and separates missing items from documents that need clarification, replacement or review.",
+      "Review the list and explain any requirement that does not apply. The agent drafts a request for the remaining items; you choose the recipients and send it."
     ],
     "inputs": [
       "Approved requirements",
       "Received records",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A requirement-by-requirement gap register and an unsent document request.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -1045,40 +1032,37 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/8mhFvmSBa295cjSRTZk1Co",
       "version": "0.1.2",
-      "summary": "Turn confirmed requirements into a traceable request. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Turn confirmed requirements into a traceable request. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/missing-document-review/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/missing-document-review/missing-document-review-workflow.svg",
-      "alt": "Missing Document Review: Confirm checklist and version. Match records to requirements. Separate missing and uncertain. Person reviews the request. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Missing Document Review: Prepare a list of missing case records against confirmed requirements. You review the result and save progress for next time.",
       "summary": "A requirement-by-requirement gap register and an unsent document request.",
       "textSteps": [
-        "Confirm checklist and version",
-        "Match records to requirements",
-        "Separate missing and uncertain",
-        "Person reviews the request",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the case documents and the client’s current checklist, including any requirements that apply only to this case.",
+        "The agent compares the documents with the checklist and separates missing items from documents that need clarification, replacement or review.",
+        "Review the list and explain any requirement that does not apply. The agent drafts a request for the remaining items; you choose the recipients and send it.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "inspection-preparation": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm the property, inspection purpose, visit time with timezone, authorised contact and access arrangements. Distinguish proposed logistics from confirmed arrangements.",
-      "Inventory documents and explicitly record missing plans, inaccessible areas, safety/access information and outstanding questions, with source locations.",
-      "Build a visit sequence and checklist from the instructions. Keep observations, measurements and assumptions separate; do not infer measurements from unscaled drawings or photographs.",
-      "Prepare the pack for the inspecting valuer. After the visit, preserve dated notes/photo identifiers and coverage limits. The valuer confirms evidence and follow-up; no automatic booking or client message."
+      "Provide the property details, visit instructions, available plans, date, contact and access arrangements.",
+      "The agent prepares a visit checklist, gathers the relevant documents and lists missing information, access concerns and questions to ask.",
+      "Check the pack before the visit. Afterwards, add your dated notes and photo references. The valuer decides what needs further investigation; bookings and messages remain with you."
     ],
     "inputs": [
       "Visit preparation",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "A source-linked visit pack, logistics gaps and an on-site question list.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "A with source references visit pack, logistics gaps and an on-site question list.",
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -1090,23 +1074,21 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UFizmXmnq69qU4HdMaVfnK",
       "version": "0.1.2",
-      "summary": "Arrive with the right evidence and the right questions. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Arrive with the right evidence and the right questions. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/inspection-preparation/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/inspection-preparation/inspection-preparation-workflow.svg",
-      "alt": "Inspection Preparation: Confirm property and visit time. Inventory documents and logistics. Build questions and coverage gaps. Valuer confirms the visit pack. Exceptions return to the owner; checkpoint recovery retains open work.",
-      "summary": "A source-linked visit pack, logistics gaps and an on-site question list.",
+      "alt": "Inspection Preparation: Assemble the documents and logistics for a valuation visit. You review the result and save progress for next time.",
+      "summary": "A with source references visit pack, logistics gaps and an on-site question list.",
       "textSteps": [
-        "Confirm property and visit time",
-        "Inventory documents and logistics",
-        "Build questions and coverage gaps",
-        "Valuer confirms the visit pack",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the property details, visit instructions, available plans, date, contact and access arrangements.",
+        "The agent prepares a visit checklist, gathers the relevant documents and lists missing information, access concerns and questions to ask.",
+        "Check the pack before the visit. Afterwards, add your dated notes and photo references. The valuer decides what needs further investigation; bookings and messages remain with you.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "policy-renewal-brief": {
@@ -1453,7 +1435,7 @@
       "url": "/assets/apps/tender-readiness/index.html",
       "version": "0.1.0",
       "label": "Try a sample tender",
-      "summary": "Supervised, fully synthetic Spain/Asturias-like case. Inspect lots, source-linked requirements and a versioned amendment; export the review matrix. Manual extraction; automatic structured comparison, no PDF parsing.",
+      "summary": "Supervised, fully synthetic Spain/Asturias-like case. Inspect lots, with source references requirements and a versioned amendment; export the review matrix. Manual extraction; automatic structured comparison, no PDF parsing.",
       "coverage": "Only the embedded Spain-like procedure is implemented. England is the next candidate, not available; Scotland is separate and not available. TED is discovery, not a local rule pack.",
       "procedureUrl": "/assets/apps/tender-readiness/procedure.html"
     }
@@ -1527,10 +1509,10 @@
   "inbox-zero": {
     "cadence": "Supervised manual batches first. Scheduled reviews only after scoped continuity and a later scheduled run are verified.",
     "workflow": [
-      "Recover the authorised scope, rules and open commitments.",
-      "Read incoming and sent threads and identify every request, deadline and opportunity.",
-      "Prepare priorities, next actions and response drafts for you to review.",
-      "You decide and send. Save and verify the state so waiting items remain visible."
+      "Tell the agent which email conversations it may read, your reply preferences and any outstanding commitments. Provide the saved record from your previous session if you have one.",
+      "The agent reviews the conversations you make available and lists requests, deadlines, waiting items and possible opportunities.",
+      "Review its suggested priorities, next steps and reply drafts. You decide what to do and send the replies.",
+      "Save the updated list of open items and check you can reopen it, so they remain visible next time. Email access and scheduled checks require separate setup and testing."
     ],
     "inputs": [
       "Your own authorised email account and agreed date range",
@@ -1553,7 +1535,7 @@
       "No automatic deletion, archiving, read-status changes or external commitments in this pilot."
     ],
     "setupGuide": {
-      "launch": "Read START.md from the Inbox 0 package and help me set it up. Reuse current authorised information and ask only for missing decisions. Check real email, state and scheduling capabilities. Create a private Inbox-0 workspace without overwriting existing files. Load the five skills through a supported mechanism, or identify them as procedures. Start with fictional cases, then an authorised email sample and reviewable drafts. The person sends. Run the applicable continuity tests in validation/continuity-test.md, including a fresh execution and replay, and record observations privately. Identify which runtime-controls.md protections are actually enforced. Keep affected work supervised when controls are unavailable. Register agreed tasks only after recovery works and verify a later run. Use measurement.md to agree a baseline, targets and complete-work pilot before claiming benefit. Keep corrections proposed until reviewed. Do not claim installation, validation or time saved without scoped evidence.",
+      "launch": "Read START.md and help me use this agent. Explain what I need to provide and guide me through a small fictional example first. Ask for missing information, show what I need to review and help me save progress privately. Check whether my AI app can reopen the saved work in a new conversation. Tell me clearly what has not been tested. Do not send messages or make changes in other systems.",
       "platforms": [
         {
           "name": "ChatGPT",
@@ -1618,7 +1600,7 @@
       "title": "See how Inbox 0 works",
       "src": "/assets/packages/inbox-zero/Inbox-0-workflow.svg",
       "summary": "From your email to a reviewed reply, with every unfinished action kept for the next run.",
-      "alt": "Inbox 0 workflow: recover rules and open actions; read authorised incoming and sent threads; choose reply, plan, delegate, wait, reference or discard proposal; prepare sourced drafts; obtain human review; the person sends; save and verify state. Missing access or a failed save stops dependent work.",
+      "alt": "Inbox Zero: Prepare better replies and keep commitments, waiting items and opportunities in view. You review the result and save progress for next time.",
       "downloads": [
         {
           "href": "/assets/packages/inbox-zero/Inbox-0-workflow.pdf",
@@ -1626,13 +1608,12 @@
         }
       ],
       "textSteps": [
-        "Start: your request or a verified scheduled task, using the authorised account and scope.",
-        "Recover: response rules, tone, permissions, open commitments and the last safe checkpoint.",
-        "Read: current incoming and sent threads, read messages and archived material within scope. Declare inaccessible attachments and partial coverage.",
-        "Decide: split each request and choose reply, plan, delegate, wait, reference or discard proposal. An opportunity is an additional signal with a next action.",
-        "Prepare and review: give the person sourced priorities and drafts, with recipients and missing facts. Correct the draft or keep the case pending if it is not ready.",
-        "Reply: the person decides and sends. Check the actual outcome; a response can leave a promised delivery or meeting open.",
-        "Save and verify: preserve owners, next actions, review dates and receipts. Advance the cursor only through fully persisted coverage. Recover open work in the next run."
+        "Tell the agent which email conversations it may read, your reply preferences and any outstanding commitments. Provide the saved record from your previous session if you have one.",
+        "The agent reviews the conversations you make available and lists requests, deadlines, waiting items and possible opportunities.",
+        "Review its suggested priorities, next steps and reply drafts. You decide what to do and send the replies.",
+        "Save the updated list of open items and check you can reopen it, so they remain visible next time. Email access and scheduled checks require separate setup and testing.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
       "note": "If access or saving fails, declare the limit and keep the last safe state. Never treat a draft, read flag or archive as evidence of resolution. Installation also requires the separate C01-C09 continuity protocol, control checks and an owner-reviewed pilot before use validation.",
       "detailNotes": [
@@ -1641,7 +1622,7 @@
         "3. Read the authorised email — Incoming and sent mail, including read and archived threads within scope. Check the latest thread, recipients, dates and accessible attachments. Declare gaps.",
         "Reply — Draft an answer. Keep open until resolved.",
         "Plan — Next action, owner and review date.",
-        "Delegate — Name an owner and track the handoff.",
+        "Delegate — Name an owner and track the transfer to the person taking over.",
         "Wait — Who owes what, and when to review.",
         "Reference — Keep information without adding a task.",
         "Discard proposal — Propose only. No deletion or unsubscribe.",
@@ -1661,7 +1642,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/T9yjfGNBoEuN2Sy94wXbEe",
       "version": "1.0.0",
-      "summary": "Manual workflow evidence companion: guided first use, source-linked pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
+      "summary": "Manual workflow evidence companion: guided first use, with source references pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
     }
   },
   "daily-focus": {
@@ -1799,7 +1780,7 @@
     "cadence": "Monthly",
     "workflow": [
       "Read approved reference material.",
-      "Build a source-linked guide.",
+      "Build a with source references guide.",
       "Flag outdated documents."
     ],
     "inputs": [
@@ -1930,7 +1911,7 @@
     "cadence": "At each handover",
     "workflow": [
       "Gather context, status and files.",
-      "Assemble a handoff pack.",
+      "Assemble a transfer to the person taking over pack.",
       "List open items."
     ],
     "inputs": [
@@ -1973,7 +1954,7 @@
     "workflow": [
       "Read agreed metrics from sources.",
       "Compare with prior weeks.",
-      "Prepare a source-linked summary."
+      "Prepare a with source references summary."
     ],
     "inputs": [
       "Metric definitions",
@@ -2034,11 +2015,10 @@
   "taleb-decision-coach": {
     "cadence": "On request, with outcome reviews at a recorded date or event. No scheduler is configured.",
     "workflow": [
-      "Frame the decision, owner, horizon and realistic alternatives using authorised context.",
-      "Separate facts, hypotheses and unknowns; examine terminal loss, repeated costs and shared dependencies.",
-      "Compare options and design a separately bounded test when useful.",
-      "Prepare a source-linked recommendation, strongest objection, loss limits and stop or expansion conditions.",
-      "You decide. Preserve the original analysis and review outcomes without rewriting it."
+      "Describe the decision, who will make it, the time frame and the realistic options.",
+      "The agent separates facts from assumptions and unknowns, then examines possible losses, recurring costs and dependencies.",
+      "It compares the options and, where useful, proposes a small test with a clear cost limit and stopping point.",
+      "Review its recommendation, strongest objection and conditions for stopping or expanding. You decide; keep the original analysis so you can compare it with what happens."
     ],
     "inputs": [
       "Decision question, owner, deadline and objectives",
@@ -2059,14 +2039,14 @@
       "The manager decides; the package does not execute commitments.",
       "Unknown or uncontained terminal exposure cannot be offset by a score. A smaller test needs its own assessment.",
       "Based on an independent interpretation of Taleb, without affiliation or endorsement.",
-      "Ten deterministic record tests passed. Fourteen fictional AI cases are supplied; target-platform and model behaviour still need testing.",
+      "Ten rule-based record tests passed. Fourteen fictional AI cases are supplied; target-platform and model behaviour still need testing.",
       "No books, scans, private company data or credentials are included."
     ],
     "workflowDiagram": {
       "title": "See how Taleb Decision Coach works",
       "src": "/assets/packages/taleb-decision-coach/Taleb-Decision-Coach-workflow.svg",
       "summary": "From a management question to a bounded next step, with an explicit exposure gate, human decision and a record you can revisit.",
-      "alt": "Taleb Decision Coach workflow: frame the decision; examine evidence and resolve gaps; map exposure; withhold execution if terminal exposure is unknown or uncontained; compare options and separately assess a smaller test; check responsibility; recommend; the person decides; record, read back and review without rewriting the original.",
+      "alt": "Taleb Decision Coach: Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit. You review the result and save progress for next time.",
       "downloads": [
         {
           "href": "/assets/packages/taleb-decision-coach/Taleb-Decision-Coach-workflow.pdf",
@@ -2074,15 +2054,12 @@
         }
       ],
       "textSteps": [
-        "Frame the question, owner, objectives, protected unit and horizon.",
-        "Examine authorised sources. Resolve material gaps and keep unknowns visible.",
-        "Map irreversible loss, guarantees, cumulative costs, shared reserves and third parties.",
-        "If material terminal exposure is unknown or uncontained, redesign or obtain evidence before recommending execution.",
-        "Compare options and intervention costs. Assess a smaller test separately with its own limit, stop and expansion conditions.",
-        "Check who benefits, who bears losses, their timing and effective control.",
-        "Prepare a sourced recommendation and its strongest objection. The person makes and authorises the actual decision.",
-        "Preserve the analysis, actual human statement and execution evidence as separate events. Read back saved records or use manual export.",
-        "Review outcomes against the original rationale. Append new evidence and revisions; do not rewrite the past."
+        "Describe the decision, who will make it, the time frame and the realistic options.",
+        "The agent separates facts from assumptions and unknowns, then examines possible losses, recurring costs and dependencies.",
+        "It compares the options and, where useful, proposes a small test with a clear cost limit and stopping point.",
+        "Review its recommendation, strongest objection and conditions for stopping or expanding. You decide; keep the original analysis so you can compare it with what happens.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
       "note": "Read the main path from left to right. The diamond is a blocking exposure decision; the person authorises the final choice. Exceptions and later review are shown separately. No external commitments or recurring tasks are executed by this analysis.",
       "detailNotes": [
@@ -2110,7 +2087,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/W4w8PQkFr4TxqWJVwS8pD2",
       "version": "1.0.0",
-      "summary": "Manual workflow evidence companion: guided first use, source-linked pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
+      "summary": "Manual workflow evidence companion: guided first use, with source references pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
     }
   },
   "strategy-check-in": {
@@ -2132,21 +2109,21 @@
     "listingOnly": true
   },
   "leave-coverage-planner": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm planning dates, timezone, role/shift definitions, baseline on-duty roster, documented minimums, unit convention and current approved absences. Baseline must precede all absences in the input; avoid subtracting the same absence twice.",
-      "Match requests to dated shift/role rows by exact employee reference. Resolve duplicate requests, missing roster rows and invalid units before dependent calculations. Do not infer availability or skills from a person’s name.",
-      "Compute baseline less evidenced approved leave per shift and role. Show each pending request independently against that baseline and show the all-pending scenario; neither means approval. Cross-role substitutions require a separately evidenced roster change.",
-      "Present conflicts, incomplete coverage and alternatives without choosing between workers. The manager checks entitlements, fairness, consultation and local rules, then makes and communicates each decision. Rerun after any roster or approval change."
+      "Provide the staff rota before absences, approved leave, new requests and minimum staffing needed for each role and shift.",
+      "The application compares each request with the available staffing and also shows what would happen if all pending requests were approved.",
+      "Review gaps, duplicate requests and missing rota details. The manager considers entitlements, fairness and local rules, then decides and communicates each response.",
+      "Update the rota and run the checks again whenever requests or approvals change."
     ],
     "inputs": [
       "Baseline on-duty staffing by date, shift and role",
       "Leave requests in roster units",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2159,41 +2136,39 @@
       "url": "https://timeforimportant.com/assets/apps/leave-coverage-planner/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/leave-coverage-planner/leave-coverage-planner-workflow.svg",
-      "alt": "Leave Coverage Planner: Confirm roster units and minimums. Match approved and pending requests. Compare coverage scenarios. Manager decides each request. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Leave Coverage Planner: Compare leave requests with agreed staffing and coverage rules. You review the result and save progress for next time.",
       "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
       "textSteps": [
-        "Confirm roster units and minimums",
-        "Match approved and pending requests",
-        "Compare coverage scenarios",
-        "Manager decides each request",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the staff rota before absences, approved leave, new requests and minimum staffing needed for each role and shift.",
+        "The application compares each request with the available staffing and also shows what would happen if all pending requests were approved.",
+        "Review gaps, duplicate requests and missing rota details. The manager considers entitlements, fairness and local rules, then decides and communicates each response.",
+        "Update the rota and run the checks again whenever requests or approvals change.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "training-needs-brief": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm role requirements and versions, employee-authorised scope, development purpose and owner. Use agreed work requirements rather than inferred personality or protected characteristics.",
-      "Map dated observations and the employee’s stated needs to each requirement. Missing evidence is unknown, not proof of inability; retain contrary evidence and environmental constraints.",
-      "Draft learning options with outcome evidence, employer support, time/cost assumptions and a review date. Keep mandatory training requirements, preferences and developmental proposals distinct; do not certify competence.",
-      "The employee and manager review and explicitly agree actions and support. No purchase, assignment or HR-system update occurs. Keep proposed actions and unresolved needs visible and review outcomes against the agreed evidence."
+      "Provide the agreed role requirements, examples of work and the employee’s own development needs.",
+      "The agent links the evidence to each requirement and suggests learning options, support and ways to check progress. A missing example does not prove a lack of ability.",
+      "The employee and manager review the suggestions and agree actions, support and a review date. The agent does not certify competence or book training."
     ],
     "inputs": [
       "Agreed role requirements",
       "Development evidence",
       "Learning proposals",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "Role requirement gaps and proposed learning actions, separated from competence certification.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2206,40 +2181,37 @@
       "url": "https://timeforimportant.com/assets/apps/training-needs-brief/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/training-needs-brief/training-needs-brief-workflow.svg",
-      "alt": "Training Needs Brief: Confirm role requirements. Map development evidence. Draft supported learning options. People agree actions and review. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Training Needs Brief: Turn agreed role requirements and development evidence into a learning plan. You review the result and save progress for next time.",
       "summary": "Role requirement gaps and proposed learning actions, separated from competence certification.",
       "textSteps": [
-        "Confirm role requirements",
-        "Map development evidence",
-        "Draft supported learning options",
-        "People agree actions and review",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the agreed role requirements, examples of work and the employee’s own development needs.",
+        "The agent links the evidence to each requirement and suggests learning options, support and ways to check progress. A missing example does not prove a lack of ability.",
+        "The employee and manager review the suggestions and agree actions, support and a review date. The agent does not certify competence or book training.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "recruitment-coordination": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm requisition, authorised candidate reference list, current hiring steps, interview participants, timezone and record retention owner. Collect only administrative information necessary for coordination.",
-      "Inventory logistics and requested records with source/locator, dates and status. Separate requested, received and reviewed records; do not derive candidate suitability, traits or eligibility.",
-      "Compare explicit-offset interview intervals for participant or candidate overlaps, including proposed slots labelled as proposals. Confirm availability and accessibility arrangements with the coordinator without storing sensitive details unnecessarily.",
-      "Draft a coordination board and unsent messages. Only people evaluate candidates, choose interviewees, make offers and communicate decisions. A confirmed status needs an actual confirmation source; a calendar or email write requires separate authority."
+      "Provide the vacancy, candidate references, hiring steps, interview participants and proposed times.",
+      "The agent organises outstanding documents and interview arrangements, and flags overlapping times or missing confirmations.",
+      "Review its task list and message drafts. People assess candidates, choose interviewees and communicate decisions; the agent does not rank or select candidates."
     ],
     "inputs": [
       "Interview logistics",
       "Administrative records",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2252,39 +2224,37 @@
       "url": "https://timeforimportant.com/assets/apps/recruitment-coordination/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/recruitment-coordination/recruitment-coordination-workflow.svg",
-      "alt": "Recruitment Coordination: Confirm requisition and scope. Organise logistics and missing records. Check times and overlaps. Coordinator confirms communications. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Recruitment Coordination: Keep hiring steps, interview logistics and missing records organised. You review the result and save progress for next time.",
       "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts.",
       "textSteps": [
-        "Confirm requisition and scope",
-        "Organise logistics and missing records",
-        "Check times and overlaps",
-        "Coordinator confirms communications",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the vacancy, candidate references, hiring steps, interview participants and proposed times.",
+        "The agent organises outstanding documents and interview arrangements, and flags overlapping times or missing confirmations.",
+        "Review its task list and message drafts. People assess candidates, choose interviewees and communicate decisions; the agent does not rank or select candidates.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "offboarding-checklist": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm employee identity, authorised departure instruction, effective date/time, approved exit checklist and HR, IT, security and asset owners. Do not infer a termination decision from an informal message.",
-      "Map assets, access reviews, handovers and necessary records to accountable owners and dates. Respect any documented preservation instruction; do not delete, revoke or promise final pay.",
-      "Check completion evidence per task. Access closure requires actual security-system evidence reviewed by its owner; a checklist label does not prove revocation. Keep unresolved returns and disputed handovers visible.",
-      "Prepare a coordinator handoff and unsent reminders. Authorised systems and people execute changes independently. Retain the latest safe private record, verify a later run still contains open work and recheck changes to the departure date."
+      "Provide the authorised departure instruction, leaving date and approved exit checklist.",
+      "The agent lists equipment returns, access checks, handovers and records, with a responsible person and date for each.",
+      "Review completion against actual confirmations. The agent prepares reminders; HR, IT and other owners make the changes in their own systems.",
+      "Save outstanding tasks and check them again when you next run the agent. A completed checklist does not itself remove system access."
     ],
     "inputs": [
       "Exit tasks",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "An exit coordination board with asset, access and record handoff evidence.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "An exit coordination board with asset, access and record transfer to the person taking over evidence.",
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2297,39 +2267,37 @@
       "url": "https://timeforimportant.com/assets/apps/offboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An exit coordination board with asset, access and record handoff evidence. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "An exit coordination board with asset, access and record transfer to the person taking over evidence. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/offboarding-checklist/offboarding-checklist-workflow.svg",
-      "alt": "Offboarding Checklist: Confirm authorised departure scope. Map assets and access tasks. Check receipts and open handovers. Owners confirm execution separately. Exceptions return to the owner; checkpoint recovery retains open work.",
-      "summary": "An exit coordination board with asset, access and record handoff evidence.",
+      "alt": "Offboarding Checklist: Coordinate the records, equipment and access reviews needed when someone leaves. You review the result and save progress for next time.",
+      "summary": "An exit coordination board with asset, access and record transfer to the person taking over evidence.",
       "textSteps": [
-        "Confirm authorised departure scope",
-        "Map assets and access tasks",
-        "Check receipts and open handovers",
-        "Owners confirm execution separately",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the authorised departure instruction, leaving date and approved exit checklist.",
+        "The agent lists equipment returns, access checks, handovers and records, with a responsible person and date for each.",
+        "Review completion against actual confirmations. The agent prepares reminders; HR, IT and other owners make the changes in their own systems.",
+        "Save outstanding tasks and check them again when you next run the agent. A completed checklist does not itself remove system access.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "hr-policy-navigator": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Clarify the actual question, organisation, worker scope, jurisdiction, as-of date and the authorised approved-policy inventory. Recover the private state; do not invent a policy from general knowledge.",
-      "Retrieve and actually read the relevant supplied passages, keeping title, policy ID/version, effective dates, scope and exact locators. Quote minimally and label paraphrases; external material and drafts are separate sources.",
-      "Check whether cited passages are approved, effective and applicable. Present conflicting or missing passages to HR; no keyword match or absence of text establishes entitlement. Do not silently choose between competing versions.",
-      "Return the source-backed passage, a careful explanation bounded by coverage, applicability questions and next human action. HR decides exceptions and employment outcomes; refer legal interpretation to the appropriate person. Reread sources when they change and invalidate prior review."
+      "Ask your question and provide the approved company policies that apply, including their dates and versions.",
+      "The agent finds relevant passages, shows where they came from and explains what they say. It highlights missing information or conflicting rules.",
+      "HR confirms which policy applies and decides any exception. Update the documents and review the answer again when a policy changes."
     ],
     "inputs": [
       "Selected policy passages",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "Cited approved policy passages, applicability limits and unresolved questions for HR.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2342,39 +2310,36 @@
       "url": "https://timeforimportant.com/assets/apps/hr-policy-navigator/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/hr-policy-navigator/hr-policy-navigator-workflow.svg",
-      "alt": "HR Policy Navigator: Confirm question and approved sources. Retrieve exact policy passages. Check dates, scope and conflicts. HR resolves applicability and exceptions. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "HR Policy Navigator: Find the relevant passage in approved people policies and show what remains unclear. You review the result and save progress for next time.",
       "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR.",
       "textSteps": [
-        "Confirm question and approved sources",
-        "Retrieve exact policy passages",
-        "Check dates, scope and conflicts",
-        "HR resolves applicability and exceptions",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Ask your question and provide the approved company policies that apply, including their dates and versions.",
+        "The agent finds relevant passages, shows where they came from and explains what they say. It highlights missing information or conflicting rules.",
+        "HR confirms which policy applies and decides any exception. Update the documents and review the answer again when a policy changes.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "people-records-check": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm the authorised employee ID list, necessary field checklist, record purpose, as-of date and retention owner. Prefer pseudonymous references; do not request bank, health or identity-document data for a completeness demonstration.",
-      "Extract only permitted fields with original values, effective dates, source versions and locators. Quarantine wrong IDs and unread portions; names alone are not a safe match.",
-      "Compare same-person, same-field observations. Separate missing values, different effective dates and conflicts; matching values do not prove authenticity. Never silently choose the latest-looking value or overwrite a master record.",
-      "Prepare correction proposals with every source value, uncertainty, steward decision and affected versions. The steward checks originals and performs any authorised update. Recheck affected cases after correction and preserve prior safe checkpoints."
+      "Provide the staff references, fields you need to check and relevant records. Share only information needed for the task.",
+      "The agent compares records for the same person and flags missing details, different dates and conflicting values, showing each source.",
+      "Review its proposed corrections against the originals. The person responsible updates the staff records and checks the result; the agent does not overwrite them."
     ],
     "inputs": [
       "Staff record observations",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A staff-record discrepancy register preserving original values and correction provenance.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2387,39 +2352,36 @@
       "url": "https://timeforimportant.com/assets/apps/people-records-check/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A staff-record discrepancy register preserving original values and correction provenance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "A staff-record discrepancy register preserving original values and correction provenance. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/people-records-check/people-records-check-workflow.svg",
-      "alt": "People Records Check: Confirm IDs and necessary fields. Inventory original observations. Flag missing or conflicting values. Steward reviews correction proposals. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "People Records Check: Flag incomplete or inconsistent staff administration records for correction. You review the result and save progress for next time.",
       "summary": "A staff-record discrepancy register preserving original values and correction provenance.",
       "textSteps": [
-        "Confirm IDs and necessary fields",
-        "Inventory original observations",
-        "Flag missing or conflicting values",
-        "Steward reviews correction proposals",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the staff references, fields you need to check and relevant records. Share only information needed for the task.",
+        "The agent compares records for the same person and flags missing details, different dates and conflicting values, showing each source.",
+        "Review its proposed corrections against the originals. The person responsible updates the staff records and checks the result; the agent does not overwrite them.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "payroll-change-pack": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm payroll period, cutoff, authorised employees, currency, current request versions, supporting evidence and approval authority. Exclude bank details from the public template; do not infer pay entitlement.",
-      "Match stable change references, employee IDs, recurring versus one-off treatment and effective dates. Detect duplicate references before any candidate handoff; flag off-period or after-cutoff requests for the administrator.",
-      "Check explicit current-version approval, approver, decision provenance, amount precision and supporting source. Approval of an old version is stale. Never invent tax, proration, deduction or net-pay rules; preserve negative corrections as signed amounts without applying them.",
-      "Assemble a review-only pack with candidate records and blocked exceptions. The payroll administrator checks original approvals and executes authorised changes in payroll. A prepared pack is neither a payroll import nor payment evidence; no aggregate payable total is issued."
+      "Provide the payroll period, change requests, supporting documents and approvals for the current version of each request.",
+      "The agent groups the changes and flags duplicates, late requests, missing approvals and unclear amounts.",
+      "The payroll administrator reviews the pack and enters approved changes in payroll. The pack does not calculate take-home pay, import changes or make payments."
     ],
     "inputs": [
       "Payroll change requests",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "An evidence register of payroll change requests, approval gaps and duplicate references.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2432,22 +2394,20 @@
       "url": "https://timeforimportant.com/assets/apps/payroll-change-pack/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending."
+      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/payroll-change-pack/payroll-change-pack-workflow.svg",
-      "alt": "Payroll Change Pack: Confirm period and request versions. Match changes and supporting evidence. Block duplicates and stale approvals. Payroll administrator reviews pack. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Payroll Change Pack: Assemble approved payroll changes and flag missing supporting evidence. You review the result and save progress for next time.",
       "summary": "An evidence register of payroll change requests, approval gaps and duplicate references.",
       "textSteps": [
-        "Confirm period and request versions",
-        "Match changes and supporting evidence",
-        "Block duplicates and stale approvals",
-        "Payroll administrator reviews pack",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the payroll period, change requests, supporting documents and approvals for the current version of each request.",
+        "The agent groups the changes and flags duplicates, late requests, missing approvals and unclear amounts.",
+        "The payroll administrator reviews the pack and enters approved changes in payroll. The pack does not calculate take-home pay, import changes or make payments.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "content-repurposing": {
@@ -2717,20 +2677,19 @@
     "listingOnly": true
   },
   "valuation-assignment-coordinator": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm the assignment's competence, location, client restrictions, independence/conflict rules, capacity and date requirements. Use authorised professional records, never protected personal traits.",
-      "Check each person's declared competence, current credential, conflicts, availability age and capacity independently. Missing or stale evidence is a pending check, not a pass.",
-      "List eligible candidates with source-backed reasons. Explain exclusions separately from missing evidence. If an owner-agreed tiebreaker is absent, show alternatives rather than invent a composite score.",
-      "The coordinator selects and records a decision. A proposed shortlist is not an appointment. Recheck availability/conflicts when sources change; prepare communications only as drafts."
+      "Provide the assignment requirements and current information about valuers’ qualifications, availability, capacity and conflicts of interest.",
+      "The agent prepares a shortlist with reasons, exclusions and checks still needed. Missing or outdated information stays visible.",
+      "The coordinator checks the options, selects the valuer and sends any messages. Recheck availability and conflicts if the information changes."
     ],
     "inputs": [
       "Declared eligibility and capacity",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2742,40 +2701,37 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/MnyjQTjWBK9WhaHkLf9piT",
       "version": "0.1.2",
-      "summary": "See who fits the assignment, and what still needs checking. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "See who fits the assignment, and what still needs checking. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-assignment-coordinator/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-assignment-coordinator/valuation-assignment-coordinator-workflow.svg",
-      "alt": "Valuation Assignment Coordinator: Confirm assignment constraints. Check eligibility and freshness. Explain shortlist and exclusions. Coordinator selects and confirms. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Valuation Assignment Coordinator: Propose assignment options from declared availability and case requirements. You review the result and save progress for next time.",
       "summary": "An explained shortlist, exclusions and pending eligibility checks for coordinator approval.",
       "textSteps": [
-        "Confirm assignment constraints",
-        "Check eligibility and freshness",
-        "Explain shortlist and exclusions",
-        "Coordinator selects and confirms",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the assignment requirements and current information about valuers’ qualifications, availability, capacity and conflicts of interest.",
+        "The agent prepares a shortlist with reasons, exclusions and checks still needed. Missing or outdated information stays visible.",
+        "The coordinator checks the options, selects the valuer and sends any messages. Recheck availability and conflicts if the information changes.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "comparable-evidence-pack": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Record the authorised source, observation date, rights to use the evidence, property characteristics and whether each price is asking, agreed or completed transaction evidence. Do not convert a listing to a sale.",
-      "Keep price, currency, area, unit and area definition together. Show a per-record ratio only when numeric inputs and basis are explicit; do not average incomparable records or assume currency conversion.",
-      "Flag dated, unverified, incomplete and contradictory evidence. Any verification status records the supplied source claim and needs professional confirmation; it is not an independent verification by this agent.",
-      "Produce an evidence pack with limitations and questions. The valuer selects/rejects records, performs justified adjustments and signs the conclusion. No scraping or paid source is installed."
+      "Provide the selected property records with their dates, prices, currencies, areas and sources. Identify asking prices separately from agreed or completed sales.",
+      "The agent organises the records, calculates price per unit of area where the figures allow it, and flags missing or conflicting details.",
+      "The valuer reviews the sources, chooses suitable comparables and decides any adjustments. The agent does not produce or sign a valuation."
     ],
     "inputs": [
       "Supplied comparable records",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2787,40 +2743,37 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/QDN8pMQov2TxbG7aTtZWMw",
       "version": "0.1.2",
-      "summary": "Keep comparable evidence useful without hiding its limits. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Keep comparable evidence useful without hiding its limits. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/comparable-evidence-pack/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/comparable-evidence-pack/comparable-evidence-pack-workflow.svg",
-      "alt": "Comparable Evidence Pack: Inventory authorised evidence. Separate listings and transactions. Calculate only documented ratios. Valuer selects and interprets. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Comparable Evidence Pack: Organise selected comparable records and their documented limitations. You review the result and save progress for next time.",
       "summary": "An evidence register with per-record calculations, type, dates and limitations for a valuer's review.",
       "textSteps": [
-        "Inventory authorised evidence",
-        "Separate listings and transactions",
-        "Calculate only documented ratios",
-        "Valuer selects and interprets",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the selected property records with their dates, prices, currencies, areas and sources. Identify asking prices separately from agreed or completed sales.",
+        "The agent organises the records, calculates price per unit of area where the figures allow it, and flags missing or conflicting details.",
+        "The valuer reviews the sources, chooses suitable comparables and decides any adjustments. The agent does not produce or sign a valuation.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "property-record-cross-check": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm a single property and identifiers before comparing. Keep wrong-case records quarantined. Inventory the date and scope of each record and the pages actually read.",
-      "Extract each identifier, address, party and area exactly as documented, with locator and effective date. Keep source wording separate from any normalisation or translation.",
-      "Compare like fields and definitions. Distinguish net/gross/site/constructed areas and units; a differing definition is a comparability issue even when numbers match. Equal values are not proof of authenticity.",
-      "Present discrepancies and possible questions without silently selecting an authoritative value. A professional decides interpretation and any source correction; preserve both originals and the decision's provenance."
+      "Provide documents for the same property, including the identifiers that link each document to it.",
+      "The agent compares addresses, identifiers, parties and areas, keeping the original values and page references. It distinguishes different area definitions and units.",
+      "Review the differences and decide which need clarification or correction. The agent keeps both original values rather than choosing one for you."
     ],
     "inputs": [
       "Property observations",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A field-by-field discrepancy register preserving all source values, dates and definitions.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2832,42 +2785,39 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/LMwyrpAAbMtS7ZMpRkWCm6",
       "version": "0.1.2",
-      "summary": "Make conflicting property details visible before they travel further. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Make conflicting property details visible before they travel further. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/property-record-cross-check/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/property-record-cross-check/property-record-cross-check-workflow.svg",
-      "alt": "Property Record Cross-Check: Confirm property and source scope. Extract values with definitions. Flag conflicts and comparability. Professional resolves discrepancies. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Property Record Cross-Check: Flag inconsistent property details across authorised case records. You review the result and save progress for next time.",
       "summary": "A field-by-field discrepancy register preserving all source values, dates and definitions.",
       "textSteps": [
-        "Confirm property and source scope",
-        "Extract values with definitions",
-        "Flag conflicts and comparability",
-        "Professional resolves discrepancies",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide documents for the same property, including the identifiers that link each document to it.",
+        "The agent compares addresses, identifiers, parties and areas, keeping the original values and page references. It distinguishes different area definitions and units.",
+        "Review the differences and decide which need clarification or correction. The agent keeps both original values rather than choosing one for you.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "valuation-report-consistency": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Freeze the supplied report version and the reviewed page range, annex inventory, definitions and currency rounding rule. Record unread sections; do not call a partial extraction a full review.",
-      "Compare repeated identifiers, dates and figures only within the same unit and basis. List all occurrences, including conflicting values, with pages. Do not decide which is correct.",
-      "Recalculate supplied arithmetic under the explicit rounding rule, and cross-check stated annex references against the supplied inventory. Keep calculation mismatches separate from unsupported assumptions and valuation judgment.",
-      "Prepare issues with severity, observed/expected values and source. A report reviewer checks the originals and approves corrections. A clean deterministic check never becomes professional sign-off."
+      "Provide the report version you want checked, its annexes and the applicable rounding rules.",
+      "The agent checks repeated figures, dates and identifiers, recalculates supplied arithmetic and flags missing annex references. It tells you which sections it could read.",
+      "Review the list of issues against the report and approve corrections. These checks do not replace the valuer’s professional review or sign-off."
     ],
     "inputs": [
       "Repeated figures",
       "Arithmetic lines (two decimal currency)",
       "Annex references",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2879,40 +2829,37 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/9xB6iCFZJLRV6NArRZs1Ez",
       "version": "0.1.2",
-      "summary": "Find internal mismatches before the professional review. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Find internal mismatches before the professional review. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-report-consistency/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-report-consistency/valuation-report-consistency-workflow.svg",
-      "alt": "Valuation Report Consistency: Freeze report version and scope. Compare figures and definitions. Recalculate and check annex links. Reviewer approves corrections. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Valuation Report Consistency: Check draft report figures and references for internal consistency. You review the result and save progress for next time.",
       "summary": "A traceable issue register for repeated figures, arithmetic and annex references in the supplied report scope.",
       "textSteps": [
-        "Freeze report version and scope",
-        "Compare figures and definitions",
-        "Recalculate and check annex links",
-        "Reviewer approves corrections",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the report version you want checked, its annexes and the applicable rounding rules.",
+        "The agent checks repeated figures, dates and identifiers, recalculates supplied arithmetic and flags missing annex references. It tells you which sections it could read.",
+        "Review the list of issues against the report and approve corrections. These checks do not replace the valuer’s professional review or sign-off.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "valuation-delivery-tracker": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm portfolio scope, as-of time, explicit timezone/offset, due-date rules and update freshness. Read the actual case register and retain its timestamp; no background monitor is installed.",
-      "Separate preparation, review, professional approval and evidenced delivery. A sent email or portal receipt must identify case, version, destination and time; a stage label alone does not prove delivery.",
-      "Flag overdue open work, missing owners, blockers, stale updates and missing sign-offs/receipts. Keep unresolved work visible on a quiet run. Escalate from agreed rules rather than invent urgency or recipients.",
-      "Prepare a coordinator board and unsent follow-up drafts. The person confirms actions and performs delivery. Persist the new checkpoint and reconcile any changed source before carrying forward a decision."
+      "Provide the current assignment list, due dates, responsible people and recorded progress.",
+      "The agent highlights overdue work, blockers, missing reviews and deliveries that lack confirmation. It checks the information you supply when you run it.",
+      "Review the task board and follow-up drafts, then make the updates and send any messages. Save progress for the next check; this package does not monitor work in the background."
     ],
     "inputs": [
       "Assignment commitments",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2924,40 +2871,37 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UUrgWNNMo4NqqRPk5d8X41",
       "version": "0.1.2",
-      "summary": "See the next commitment, the blocker and its owner. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "See the next commitment, the blocker and its owner. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-delivery-tracker/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-delivery-tracker/valuation-delivery-tracker-workflow.svg",
-      "alt": "Valuation Delivery Tracker: Recover board and as-of time. Check stages, dates and freshness. Keep blockers and sign-offs visible. Coordinator confirms next action. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Valuation Delivery Tracker: Keep review stages, due dates and missing sign-offs visible across assignments. You review the result and save progress for next time.",
       "summary": "An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
       "textSteps": [
-        "Recover board and as-of time",
-        "Check stages, dates and freshness",
-        "Keep blockers and sign-offs visible",
-        "Coordinator confirms next action",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the current assignment list, due dates, responsible people and recorded progress.",
+        "The agent highlights overdue work, blockers, missing reviews and deliveries that lack confirmation. It checks the information you supply when you run it.",
+        "Review the task board and follow-up drafts, then make the updates and send any messages. Save progress for the next check; this package does not monitor work in the background.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "valuation-revision-log": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Assign each request a stable identifier and record its author/source, requested version, exact issue and acceptance authority. Split compound requests only with traceable links to the original.",
-      "Locate changes in the supplied current version and cite the revised page/section and original request. If text cannot be found, mark evidence missing; do not infer completion from an author saying done.",
-      "Separate no evidence, evidence located, awaiting validation, accepted and rejected. Accepted needs the authorised validator's explicit decision, its provenance and the exact evidence version. An edit does not self-approve.",
-      "When the report changes, invalidate affected decisions and carry open observations forward. Produce a log, unresolved queue and unsent response draft. The validator decides acceptance; no external register is rewritten."
+      "Provide the requested changes, who requested them and the report versions being reviewed.",
+      "The agent links each request to the relevant revised passage and shows which changes still lack evidence or approval.",
+      "The authorised reviewer accepts or rejects each change. Save unresolved requests for the next version and recheck affected approvals when the report changes."
     ],
     "inputs": [
       "Requested changes and evidence",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "An observation-by-observation revision log separating located evidence, validation and open work.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -2969,41 +2913,38 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/6e2d556ZBD5JmD1MpAG4mU",
       "version": "0.1.2",
-      "summary": "Track the change without confusing it with acceptance. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Track the change without confusing it with acceptance. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-revision-log/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-revision-log/valuation-revision-log-workflow.svg",
-      "alt": "Valuation Revision Log: Register requests and authority. Locate changes in current version. Separate evidence from acceptance. Validator decides; changes reopen. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Valuation Revision Log: Track requested changes and their supporting evidence across report versions. You review the result and save progress for next time.",
       "summary": "An observation-by-observation revision log separating located evidence, validation and open work.",
       "textSteps": [
-        "Register requests and authority",
-        "Locate changes in current version",
-        "Separate evidence from acceptance",
-        "Validator decides; changes reopen",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the requested changes, who requested them and the report versions being reviewed.",
+        "The agent links each request to the relevant revised passage and shows which changes still lack evidence or approval.",
+        "The authorised reviewer accepts or rejects each change. Save unresolved requests for the next version and recheck affected approvals when the report changes.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "valuation-billing-pack": {
-    "cadence": "On request · manual supervised batch",
+    "cadence": "When you choose to run it; review the results yourself",
     "workflow": [
-      "Confirm the client, unique assignment references, fee agreement/version, currency, billing trigger and source dates. Separate net fees, taxes, expenses and payment terms; do not invent applicable tax rules.",
-      "Match delivery and client acceptance evidence to agreed fees and existing non-void invoice lines using exact references. Ambiguous or duplicate references block the affected reconciliation.",
-      "Use exact decimal arithmetic at the agreed precision. Keep currencies separate, identify missing/duplicate invoices and fee differences, and retain every source row. An existing draft is not an issued invoice.",
-      "Prepare a billing candidate pack and exceptions. Administration confirms taxable treatment, legal invoice data, numbering, approval and issuance. Collection communications and accounting changes remain human-controlled."
+      "Provide the assignments, agreed fees, delivery or acceptance records and existing invoice lines.",
+      "The application matches the references and flags missing invoices, duplicates and differences from agreed fees, keeping currencies separate.",
+      "Administration reviews the suggested billable items, confirms taxes and invoice details, and issues invoices in its own system. The agent does not invoice or collect payment."
     ],
     "inputs": [
       "Completed work and agreed fees",
       "Existing invoice lines",
-      "Confirmed case scope, current rule versions and latest private checkpoint"
+      "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
       "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
-      "Source-linked exceptions, human decisions and private checkpoint"
+      "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
       "No live connector, mailbox or scheduler is bundled.",
@@ -3015,23 +2956,21 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/K26FrBquXi1KCeduC2pM8T",
       "version": "0.1.2",
-      "summary": "Reconcile fees before administration issues an invoice. Structured records, source-linked findings, human review and explicit private checkpoint transfer. Synthetic prototype; business validation pending.",
+      "summary": "Reconcile fees before administration issues an invoice. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-billing-pack/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/valuation-billing-pack/valuation-billing-pack-workflow.svg",
-      "alt": "Valuation Billing Pack: Confirm fee terms and version. Match accepted work and invoices. Flag duplicates and differences. Administration approves issuance. Exceptions return to the owner; checkpoint recovery retains open work.",
+      "alt": "Valuation Billing Pack: Match completed assignments and agreed terms for invoicing review. You review the result and save progress for next time.",
       "summary": "A fee reconciliation pack showing billable candidates, duplicates and differences with source references.",
       "textSteps": [
-        "Confirm fee terms and version",
-        "Match accepted work and invoices",
-        "Flag duplicates and differences",
-        "Administration approves issuance",
-        "Missing or conflicting evidence blocks the dependent conclusion.",
-        "Changed sources invalidate review; a fresh execution recovers unresolved work.",
-        "No automatic sending, appointment, signing, billing or scheduling."
+        "Provide the assignments, agreed fees, delivery or acceptance records and existing invoice lines.",
+        "The application matches the references and flags missing invoices, duplicates and differences from agreed fees, keeping currencies separate.",
+        "Administration reviews the suggested billable items, confirms taxes and invoice details, and issues invoices in its own system. The agent does not invoice or collect payment.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "A reviewed package is distribution evidence. Installation and validated business use remain separate."
+      "note": "You can download the package. Setup in your AI app and results with real work still need to be checked."
     }
   },
   "coverage-needs-checklist": {
@@ -3319,11 +3258,10 @@
   "public-property-dossier": {
     "cadence": "Per property, manually triggered",
     "workflow": [
-      "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
-      "England: supported official collectors. Spain: one supported public results page, bounded advert details and the Notariado postcode map, plus manual observations.",
-      "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
-      "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
-      "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint."
+      "Choose Spain or England and identify the property. Provide your saved case file if you are continuing earlier work.",
+      "Use the supported public sources to gather records. In Spain, the application supports selected property adverts and postcode-level notarial statistics; in England, it supports selected official sources.",
+      "Review the dates, sources and missing information. Asking prices, area statistics and evidence of an individual completed sale are kept separate.",
+      "A professional decides what evidence is suitable for the case. Save a private case file and reopen it next time to continue with outstanding questions."
     ],
     "inputs": [
       "Jurisdiction and available property identity; a confirmed England point is required for spatial checks",
@@ -3356,16 +3294,15 @@
     },
     "workflowDiagram": {
       "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",
-      "alt": "Confirm scope, collect supported public sources, keep three evidence classes separate, retain failed coverage and dated evidence, obtain human review and save a recoverable checkpoint.",
+      "alt": "Public Property Dossier: Gather public property information for a case and see its sources, dates and limits. You review the result and save progress for next time.",
       "summary": "Bounded source collection, visible failures, separate professional authority and recoverable state.",
       "textSteps": [
-        "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
-        "England: supported official collectors. Spain: one supported public results page, bounded advert details and the Notariado postcode map, plus manual observations.",
-        "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
-        "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
-        "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint.",
-        "Pending or changed individual claims do not count as verified; aggregates never create individual comparable records.",
-        "No valuation, paid search, account creation, advertiser contact or scheduler."
+        "Choose Spain or England and identify the property. Provide your saved case file if you are continuing earlier work.",
+        "Use the supported public sources to gather records. In Spain, the application supports selected property adverts and postcode-level notarial statistics; in England, it supports selected official sources.",
+        "Review the dates, sources and missing information. Asking prices, area statistics and evidence of an individual completed sale are kept separate.",
+        "A professional decides what evidence is suitable for the case. Save a private case file and reopen it next time to continue with outstanding questions.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
       "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."
     }
@@ -3373,9 +3310,10 @@
   "case-preparation": {
     "cadence": "Per case",
     "workflow": [
-      "Recover one private case and confirm its client, properties/interests, purpose and source-backed requirements.",
-      "Retain/read originals, review documentary gaps and run eight property/case-scoped daily processes without re-entering the client and case.",
-      "Review proposed observations, record the human administrative decision, save and recover the same open work."
+      "Open or create a case, then add the client, property, instructions and required documents.",
+      "Keep the documents and outstanding questions together. Choose the task you need, such as checking missing documents or preparing a visit, using the same case details.",
+      "Review the findings against the original documents and record your decisions. Export a case summary for your colleague or existing system.",
+      "Save a private backup, including the original documents, and check you can reopen it. The agent and application exchange information manually."
     ],
     "inputs": [
       "Authorised originals, instruction and common private case bundle",
@@ -3383,7 +3321,7 @@
     ],
     "outputs": [
       "Shared document inventory, source coverage and missing-evidence register",
-      "Unsent request, reviewed administrative handoff and recoverable originals/history",
+      "Unsent request, reviewed administrative transfer to the person taking over and recoverable originals/history",
       "Property-scoped process records, mapped CSVs, saved findings and independent process-output review"
     ],
     "connections": [
@@ -3397,20 +3335,21 @@
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
       "version": "0.5.0",
-      "summary": "Guided setup and one native case record with selected task context, frozen comparisons, linked work and reviewer-reported hashed handoff. The same engine powers the private local runtime. Agent exchange remains manual."
+      "summary": "Guided setup and one native case record with selected task context, frozen comparisons, linked work and reviewer-reported hashed transfer to the person taking over. The same engine powers the private local software running the agent. Agent exchange remains manual."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
-      "alt": "Guided case preparation: current-source review, pending decisions, environment/correction checks, human acceptance, handoff and recovery.",
-      "summary": "One common case, explicit source/impact decisions, reviewed corrections and recoverable handoff.",
+      "alt": "Case Preparation: Keep case documents, missing items and preparation tasks together, so you do not have to enter the same details again. You review the result and save progress for next time.",
+      "summary": "One common case, explicit source/impact decisions, reviewed corrections and recoverable transfer to the person taking over.",
       "textSteps": [
-        "Recover one common case; follow the guided route and confirm applicable requirements.",
-        "Retain/read originals. The decision queue links each uncertainty to its source and affected observations.",
-        "People resolve current versions and review or reject observations. Superseded evidence cannot keep a case ready.",
-        "Record environment checks and correction outcomes. Administrative acceptance and daily-process output review remain separate decisions.",
-        "Prepare task context and a hashed handoff; record observed work and receipts in the same case backup. Recover open work; imports require fresh review."
+        "Open or create a case, then add the client, property, instructions and required documents.",
+        "Keep the documents and outstanding questions together. Choose the task you need, such as checking missing documents or preparing a visit, using the same case details.",
+        "Review the findings against the original documents and record your decisions. Export a case summary for your colleague or existing system.",
+        "Save a private backup, including the original documents, and check you can reopen it. The agent and application exchange information manually.",
+        "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
+        "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "Node runtime access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
+      "note": "Node software running the agent access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
     }
   },
   "public-aid-finder": {
@@ -3801,7 +3740,7 @@
     "workflow": [
       "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
       "Record each supplied document’s stated proposed/final/unclear stage, issued date and received event separately. Never infer a route from the stage; final or unclear documents block the proposal-only example pending professional classification.",
-      "Build a dated, source-linked chronology and disputed-finding table. Map each factual assertion and counter-evidence to case, document, page/section and version; keep contradictions and missing evidence visible. Do not turn a delivery receipt into notification of the proposal.",
+      "Build a dated, with source references chronology and disputed-finding table. Map each factual assertion and counter-evidence to case, document, page/section and version; keep contradictions and missing evidence visible. Do not turn a delivery receipt into notification of the proposal.",
       "Prepare an editable factual draft and adviser questions. Leave route, admissibility, legal grounds, prospects, statutory clock/deadline and filing to counsel. An issue date alone never establishes a receipt time or deadline.",
       "A replacement annex reopens its factual item and marks the earlier draft stale. Preserve the independent pending deadline/counsel decision and unaffected reviews. Reject another case’s evidence; never submit or move the case to court.",
       "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",

@@ -21,7 +21,7 @@ class StandardTests(unittest.TestCase):
             with zipfile.ZipFile(data) as archive:return S.validate(self.agent,archive)
     def test_pending_installation_and_use_can_ship(self):
         self.assertEqual(self.check(),[])
-        self.assertIn('Pending verification',S.render(self.agent))
+        self.assertIn('Not yet verified',S.render(self.agent))
     def test_claim_needs_scope_reviewer_date_and_real_evidence(self):
         r=copy.deepcopy(self.record);r['installation']['status']='verified'
         self.assertTrue(self.check(r))

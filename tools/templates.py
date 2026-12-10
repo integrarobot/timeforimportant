@@ -103,7 +103,7 @@ def footer(ctx):
   <div class="wrap footer-inner">
     <div>
       <p class="wordmark wordmark--footer">Time for Important</p>
-      <p class="muted small">AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices.</p>
+      <p class="muted small">Ready-made AI agents for audit, valuation, engineering and inspection firms, and notary offices.</p>
       <p class="muted small">Download available pilot packages from their agent pages. Other workflows remain in development; each page states its testing limits.</p>
     </div>
     <nav aria-label="Footer">
@@ -493,7 +493,7 @@ def agent(ctx, a):
                      '<h2 id="companion-h" class="small-heading">Companion application</h2>'
                      '<p><a class="companion-link" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></p>'
                      '%s<details><summary>About the application</summary><p class="small">%s</p>'
-                     '<p class="small muted">Application %s · %s Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
+                     '<p class="small muted">Application %s · %s The application is a separate tool. Opening it does not install the agent. Setup and results with your own work still need to be checked.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
 
 
     if pkg:
@@ -506,12 +506,12 @@ def agent(ctx, a):
 <p class="small muted">{fn} &middot; version {ver} &middot; {kb} KB</p>""".format(
             url=e(pkg["_url"]), label=e(st["action"]), fn=e(pkg["_filename"]), ver=e(pkg["version"]), kb=size_kb)
         launch = """<div class="launch">
-  <p class="small-heading" id="launch-h">Launch instruction</p>
+  <p class="small-heading" id="launch-h">Start message</p>
   <pre id="launch-text" aria-labelledby="launch-h">{text}</pre>
-  <button type="button" class="button button--quiet" data-copy="#launch-text">Copy instruction</button>
+  <button type="button" class="button button--quiet" data-copy="#launch-text">Copy start message</button>
   <span class="copy-status small muted" role="status" aria-live="polite"></span>
 </div>""".format(text=e(pkg["launchInstruction"]))
-        facts = [("Version", pkg["version"]), ("Required tools", ", ".join(pkg["requiredTools"]))]
+        facts = [("Version", pkg["version"]), ("What you need", ", ".join(pkg["requiredTools"]))]
         contents = "<h3>Files in this package</h3>%s<p class='small muted'>SHA-256: <code>%s</code></p>" % (files, e(pkg["_sha256"]))
     else:
         action = '<p class="action-unavailable">%s</p>' % e(st["action"])
@@ -525,7 +525,7 @@ def agent(ctx, a):
         launch = '<p><a href="/assets/packages/inbox-zero/Inbox-0.pdf" download>Download the slide manual (PDF)</a></p><p><a href="/assets/packages/inbox-zero/Inbox-0.pptx" download>Editable PowerPoint</a></p><p><a href="#start-agent-h">Set up with your AI</a></p>'
 
     facts_html = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(k), e(v)) for k, v in
-                         [("Status", st["label"]), ("Intended rhythm", d["cadence"])] + facts)
+                         [("Status", st["label"]), ("When to use it", d["cadence"])] + facts)
 
     related = "".join(
         '<li><a class="related-cat" href="%s">%s<span>%s</span></a></li>' % (cat_url(ctx.cats[cid]), cat_img(ctx.cats[cid], 56, "cat-art cat-art--sm"), e(ctx.cats[cid]["name"]))
@@ -548,13 +548,13 @@ def agent(ctx, a):
   </header>
 
   {prototype}
-  {workflow_feature}
   <div class="agent-layout">
     <div class="agent-main">
       {concept_scope}
+      {getting_started}
       <section aria-labelledby="wf-h">
-        <h2 id="wf-h">How the workflow runs</h2>
-        <p class="muted small">Intended design{dev_note}.</p>
+        <h2 id="wf-h">What the agent does, step by step</h2>
+        <p class="muted small">{workflow_status}</p>
         <ol class="numbered">{workflow}</ol>
       </section>
 
@@ -564,10 +564,11 @@ def agent(ctx, a):
       </div>
 
       <section aria-labelledby="rev-h" class="review">
-        <h2 id="rev-h">Where a person decides</h2>
+        <h2 id="rev-h">What you need to review and decide</h2>
         {review}
       </section>
 
+      {workflow_feature}
       {evidence}
       {agent_guide}
       <section aria-labelledby="det-h" class="details-group">
@@ -585,9 +586,9 @@ def agent(ctx, a):
           {contents}
         </details>
         <details>
-          <summary>Connections it would need</summary>
+          <summary>Files, accounts and access</summary>
           {connections}
-          <p class="small muted">Connections use your own accounts. Each package will state the minimum permissions it asks for.</p>
+          <p class="small muted">Use your own accounts and approve only the access needed for the task.</p>
         </details>
         <details>
           <summary>Compatibility</summary>
@@ -621,7 +622,12 @@ def agent(ctx, a):
 </article>
 """.format(icon=agent_img(a, 112, "agent-icon agent-icon--lg", "Illustration of %s" % a["iconObject"]),
            purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
-           dev_note="; not yet implemented as a package" if not pkg else "",
+           workflow_status="Available to try. Review the results before using them for client work." if pkg else "Planned steps. This agent is still in development and cannot be downloaded yet.",
+           getting_started=('<section aria-labelledby="use-h"><h2 id="use-h">How to use this agent</h2>'
+               '<ol class="numbered"><li>Download and unzip the package. Open <strong>START.md</strong> for this agent’s setup instructions.</li>'
+               '<li>Add the package to an AI app that supports it, using that app’s setup steps. Copy the start message shown under Availability into a new conversation.</li>'
+               '<li>Provide the items listed below. Start with a small example, answer the agent’s questions and review the result.</li></ol>'
+               '<p>You do not need to write the agent or code. Check Compatibility below: the available setup steps depend on your AI app.</p></section>') if pkg else '',
            evidence=render_evidence(a), agent_guide=render_guide(a, d),
            prototype=prototype, companion=companion, workflow_feature=render_feature(a, d),
            concept_scope=concept_scope,
@@ -711,8 +717,8 @@ def privacy(ctx):
                 description="Data handling for Time for Important plugins, companion applications and download registration.",
                 body='''<article class="wrap prose registration-page"><p class="eyebrow">Time for Important</p><h1>Privacy and data handling</h1>
 <p>Updated 10 December 2026.</p>
-<h2>Plugins and companion applications</h2><p>Time for Important plugins provide supervised workflow instructions. Documents, personal information and case checkpoints supplied to Claude, ChatGPT or another host are processed in the environment you choose, under that provider's policies and the permissions you grant. The procedural packages do not install a publisher-operated AI model service, mailbox connector, analytics service or unattended scheduler. They may help you read personal information and save case state in your authorised files, an explicitly exported snapshot or the companion application's local storage. Installing a plugin does not by itself send those case files to Time for Important.</p>
-<p>The standalone and Claude companion demonstrations use browser storage or explicit copy/import/export. The optional private Case Preparation application stores its case database and originals on the machine where its owner runs it; this website does not host that private case database. Deleting a chat, a file, an application checkpoint and a browser's stored data are separate actions managed in those environments. Do not put private case data in public examples, repositories or support messages.</p>
+<h2>Plugins and companion applications</h2><p>Time for Important plugins provide supervised workflow instructions. Documents, personal information and saved case records supplied to Claude, ChatGPT or another host are processed in the environment you choose, under that provider's policies and the permissions you grant. The procedural packages do not install a publisher-operated AI model service, mailbox connector, analytics service or unattended scheduler. They may help you read personal information and save case state in your authorised files, an explicitly exported snapshot or the companion application's local storage. Installing a plugin does not by itself send those case files to Time for Important.</p>
+<p>The standalone and Claude companion demonstrations use browser storage or explicit copy/import/export. The optional private Case Preparation application stores its case database and originals on the machine where its owner runs it; this website does not host that private case database. Deleting a chat, a file, an saved application file and a browser's stored data are separate actions managed in those environments. Do not put private case data in public examples, repositories or support messages.</p>
 <h2>Optional public-property collection</h2><p>Public Property Dossier's optional Spain source collector sends selected public source URLs, postcode and numeric search filters to Time for Important's read-only service. It does not accept a dossier, private documents, reviewer notes or individual-sale records. It requests the supported public source pages; those providers receive ordinary web requests. Public query results may be cached on Cloudflare for up to five minutes. This is separate from case storage. Hosting providers may process network/security logs under their own terms. The local England and Spain helpers make their declared source requests from the environment in which you run them. The plugin and application explain their source scope before collection.</p>
 <h2>Who handles your data</h2><p>Javier Martín, Time for Important, Toledo, Spain. For questions or to request access, correction or deletion, email <a href="mailto:clients@timeforimportant.com">clients@timeforimportant.com</a>. We may ask you to verify control of your email before acting on a request.</p>
 <h2>What we collect and why</h2><p>When you register we store your name, email, registration date, the file you requested, download count and last download date. We use these details to provide registered downloads, email the requested agent package, maintain the registration and understand which agent packages are downloaded. The legal basis is providing the download service you request. We send transactional package emails from clients@timeforimportant.com through Resend, which processes outgoing messages to deliver them. The reply mailbox is hosted by IONOS. Registration does not subscribe you to a newsletter or marketing emails.</p>

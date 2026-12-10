@@ -17,13 +17,13 @@ def render_guide(agent,details):
 <p>Download and unzip the package. Start a dedicated private workspace in the AI app you use, add START.md and the supporting files, then paste this instruction. The AI reuses current company information and asks only for material gaps.</p>
 <div class="launch"><pre id="performance-launch">{launch}</pre><button type="button" class="button button--quiet" data-copy="#performance-launch">Copy setup instruction</button><span class="copy-status small muted" role="status" aria-live="polite"></span></div>
 <h3>One annual process, your company criteria</h3>
-<p>Confirm the review period, evidence cutoff, employee identity, role changes and the criteria that applied during the year. The agent assembles source-linked observations and questions. The manager makes every assessment, and the employee has an opportunity to explain, correct facts and disagree.</p>
+<p>Confirm the review period, evidence cutoff, employee identity, role changes and the criteria that applied during the year. The agent assembles observations with document references and questions. The manager makes every assessment, and the employee has an opportunity to explain, correct facts and disagree.</p>
 <h3>One manual, all four parts</h3>
 <p>The 41-slide English guide combines requirements, all 84 checklist criteria, the operating procedure and workflow graphics. The package also includes editable templates for the review brief, conversation, evidence manifest and development action plan.</p>
 <p class="resource-links"><a class="button button--quiet" href="{base}Performance-Reviews.pdf" download>Download slide manual (PDF)</a><a href="{base}Performance-Reviews.pptx" download>Editable PowerPoint</a></p>
-<h3>Create private memory</h3>
+<h3>Save your review privately</h3>
 <p>Ask the AI to create a private Performance-Reviews folder in a location it can actually read and update. Keep company configuration, approved reference knowledge, versioned annual cases and run records separate. Use one case per company, employee and year. Save a new revision, validate and read it back before making it current. Never store real reviews in this public package or repository. If file writing or recovery is unavailable, use manual import and export.</p>
-<h3>Load the five skills</h3>
+<h3>Use the included task guides</h3>
 <p>Intake confirms scope. Evidence assembles the annual record. Fairness checks gaps, conflicting accounts and context. Conversation prepares the meeting and records explicit human agreements. Continuity preserves revisions and open actions. Install their SKILL.md folders through your app’s actual supported mechanism, or load them as procedures. Files on disk alone do not prove native installation.</p>
 <h3>Choose your platform</h3>
 <details><summary>ChatGPT</summary><p>Use a dedicated workspace able to read the package and authorised evidence. Check actual file writing and private recovery. Use manual exports when those capabilities are unavailable. A project attachment or chat memory alone does not demonstrate a recoverable case store.</p></details>
@@ -35,6 +35,6 @@ def render_guide(agent,details):
 <h3>Optional scheduling after the manual run works</h3>
 <p>Annual preparation and action checks are optional. Agree dates, time zone and the private destination. Create tasks only in a working scheduler after a fresh-session recovery test. Record the actual task ID and next run, then verify a later execution. A reminder proves only that reminder.</p>
 <h3>What has been checked</h3>
-<p>The package includes 21 deterministic audit tests and 22 fictional AI scenarios with expected behaviour. The audit checks declared identities, dates, source versions, references and action status. It never assesses people or verifies the truth of a source. The fictional AI scenarios have not been independently executed. Real HR integrations, native skills installation, recovery, scheduling and production acceptance still need local tests. No measured time saving or compliance certification is claimed.</p>
+<p>The package includes 21 software checks and 22 fictional AI scenarios with expected behaviour. The audit checks declared identities, dates, source versions, references and action status. It never assesses people or verifies the truth of a source. The fictional AI scenarios have not been independently executed. Real HR integrations, native skills installation, recovery, scheduling and production acceptance still need local tests. No measured time saving or compliance certification is claimed.</p>
 <h3>Method and sources</h3>
 <p>The method uses agreed role criteria, specific evidence, the employee’s account and explicit development actions. Acas and CIPD provide general management references. Acas guidance is UK-specific and does not establish legal requirements for another country.</p><ul class="plain-list">{sources}</ul></section>'''.format(launch=e(guide['launch']),base=BASE,sources=sources)

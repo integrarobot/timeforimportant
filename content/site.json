@@ -1,7 +1,7 @@
 {
   "brand": "Time for Important",
   "baseUrl": "https://timeforimportant.com",
-  "defaultDescription": "AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices. Prepare the work around your professional judgement, using your own AI and tools.",
+  "defaultDescription": "Ready-made AI instructions to help professional firms organise documents, check missing information and prepare work for review.",
   "hero": {
     "lead": "time for important",
     "words": [
@@ -16,73 +16,73 @@
     "staticWord": "things",
     "accessibleHeading": "Time for important things: clients, people, work and decisions",
     "subheading": "Less admin. More time for what matters.",
-    "body": "We’re building AI workflow packages for audit, valuation, engineering and inspection firms, and notary offices. Organise documents, evidence and follow-ups with your own AI, so you can focus on the work that needs your professional judgement.",
+    "body": "Use ready-made agents to organise documents, check missing information and prepare drafts with your own AI. Choose a task for your audit, valuation, engineering or inspection firm, or notary office. You review the results and make the decisions.",
     "primaryCta": "Find your firm",
     "secondaryCta": "How it works",
     "supporting": "Your expertise. Your judgement. More time for both."
   },
   "catalogIntro": {
     "heading": "Built around your kind of firm.",
-    "body": "Five types of professional firm. Workflows for the documents, evidence and coordination behind your work. Start with your firm, explore the proposed workflows and check what is available on each page."
+    "body": "Choose your type of firm, then find a task you need help with. Each page explains what the agent does, what you provide and whether you can try it today."
   },
   "steps": [
     {
-      "title": "Choose a workflow.",
-      "body": "Start with your type of firm and choose one recurring administrative job."
+      "title": "Choose a task.",
+      "body": "Find an agent for a job you do regularly, such as checking missing documents or preparing a visit."
     },
     {
-      "title": "Give the package to your AI.",
-      "body": "Follow a guided setup using the information your business already has."
+      "title": "Open it in your AI app.",
+      "body": "Download an available package and follow its setup instructions. You do not need to write the agent yourself."
     },
     {
-      "title": "Make it yours.",
-      "body": "Confirm your rules, connect the required tools and agree where a person reviews the work."
+      "title": "Provide the documents.",
+      "body": "Share the files and your business rules. The agent asks for details it still needs."
     },
     {
-      "title": "Check the first result.",
-      "body": "Test the workflow before making it part of your routine."
+      "title": "Review the result.",
+      "body": "Check the findings and drafts, make the decisions and save your progress for next time."
     }
   ],
   "setupSteps": [
-    "Once a package is released, give it to a supported AI environment and open its start file.",
-    "Your AI checks which files, memory, connectors and scheduling capabilities are available.",
-    "It uses the business information you provide and asks only for missing or conflicting details.",
-    "Confirm your rules, connect the required tools and agree the handoffs and responsibilities.",
-    "Review a first result against its sources and check that it reaches the right place.",
-    "Decide whether the workflow is ready for your routine. Recurring runs depend on the package and environment being tested for them."
+    "Download an available package and unzip it. Open START.md for the instructions for that agent.",
+    "In an AI app that supports the package, add its files or install the plugin using that app’s supported setup steps. Availability and compatibility are shown separately on each agent page.",
+    "Start a new conversation and paste the start message on the agent page. The agent should explain what it needs and ask for missing details.",
+    "Provide only the documents and information you are authorised to use. Confirm the rules and decisions that apply to your business.",
+    "Try a small example and check the result against the original documents before using it for client work.",
+    "Save your progress privately and check that you can reopen it in a new conversation. Repeated or scheduled use needs separate setup and testing."
   ],
   "packageComponents": [
     {
-      "name": "Start file",
-      "body": "The instruction you give your AI to begin the guided setup."
+      "name": "Start here",
+      "body": "A start file explains how to set up and use this agent."
     },
     {
-      "name": "Workflow instructions",
-      "body": "What the agent does, step by step, and where it stops for a person."
+      "name": "Step-by-step instructions",
+      "body": "The task the agent helps with, what it needs from you and when you must decide."
     },
     {
-      "name": "Configuration",
-      "body": "The questions and settings that adapt the workflow to your business."
+      "name": "Business setup",
+      "body": "Questions to adapt the task to your documents and working rules."
     },
     {
-      "name": "Memory structure",
-      "body": "Where your preferences, rules and context are kept between runs."
+      "name": "Saving progress",
+      "body": "Instructions for keeping your case notes and unfinished tasks for next time."
     },
     {
-      "name": "Skills",
-      "body": "Reusable task instructions the workflow relies on."
+      "name": "Task guides",
+      "body": "Instructions for the individual parts of the job."
     },
     {
-      "name": "Connector setup",
-      "body": "Which tools to connect and the minimum permissions to grant."
+      "name": "Tools and permissions",
+      "body": "What your AI app needs to be able to read or do, and what access you need to approve."
     },
     {
-      "name": "Scheduling and runtime guidance",
-      "body": "How to repeat the workflow where your environment allows it."
+      "name": "Using it again",
+      "body": "How to repeat the task. Automatic schedules are included only where explicitly stated and tested."
     },
     {
       "name": "Examples and checks",
-      "body": "Sample inputs and a checklist for reviewing the first result."
+      "body": "Sample material and a checklist to help you review your first result."
     }
   ],
   "principles": [
@@ -91,12 +91,12 @@
       "body": "AI gathers the information and prepares the work. You listen, decide and respond."
     },
     {
-      "title": "Clear work. Clear handoffs. Clear responsibility.",
-      "body": "Each workflow defines the job, the output, the person responsible and the points that need human review."
+      "title": "Know who does what.",
+      "body": "See what the agent prepares, what you need to review and who takes the next action."
     },
     {
-      "title": "Review the first result before you rely on the workflow.",
-      "body": "Check the output against its sources, confirm the handoff and decide whether the workflow is ready for your routine."
+      "title": "Check the first result before relying on it.",
+      "body": "Compare the output with the original documents and decide whether it helps your team."
     },
     {
       "title": "Compatibility you can check.",
@@ -112,7 +112,7 @@
     "available": {
       "label": "Pilot package",
       "action": "Download pilot package",
-      "body": "A reviewed package is available for supervised setup and evaluation. Check the stated testing limits before routine use."
+      "body": "You can download and try this package. Start with a small example and review the results. Setup in your AI app and usefulness for your firm still need to be checked."
     }
   },
   "purpose": {
@@ -123,12 +123,12 @@
     "title": "Your professional judgement stays yours.",
     "body": "AI helps organise the evidence and prepare the work. You assess it, make the professional decision and take responsibility for the result."
   },
-  "howIntro": "How each package is designed to work once it is released.",
-  "howLead": "Your AI. Configured for your business.",
-  "howBody": "Each package brings together instructions and resources for one defined job in your firm. A guided setup adapts it to your documents, tools, local requirements and review rules. You confirm what applies to each engagement.",
-  "setupHeading": "A guided setup, built around your business.",
-  "setupIntro": "The setup is designed to use information your business already has and ask only for what is missing or needs clarification.",
-  "firstResultCheck": "Review the first result before you rely on the workflow. Compare it with the source material, check that the handoff works and agree who reviews exceptions.",
+  "howIntro": "Choose a task, provide your documents and review the result.",
+  "howLead": "Ready-made agents for the work you need to do.",
+  "howBody": "An agent is a set of instructions that helps your AI carry out a specific task. You do not need to design it or write code. Choose an available agent, follow its setup instructions and provide your documents. You check the result and make the professional decisions.",
+  "setupHeading": "Start with one small task.",
+  "setupIntro": "The agent guides you through the information it needs. Setup depends on the AI app you use; each page states what has been tested.",
+  "firstResultCheck": "Compare the result with your original documents. Check missing items, correct errors and confirm who takes the next action. Save your progress and try reopening it before relying on it for regular work.",
   "measurement": {
     "title": "How we will measure usefulness",
     "body": "We will look at manual work removed, net human time recovered and the total cost of a correct result, including setup, review, corrections and maintenance."

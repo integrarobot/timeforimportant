@@ -29,3 +29,7 @@ Build validation rejects missing workflow content, missing reviewed graphics for
 
 ## Required standard for future agents
 Follow [AGENT-STANDARD.md](AGENT-STANDARD.md), version 1.0, adopted by Javier on 9 December 2026. Apply it to Inbox 0 and every new package or release. Start from standards/agent-v1/. Declare a bounded result, enforceable runtime controls, a restart/replay protocol, correction review and complete-work pilot metrics. Separate package availability, verified installation and validated use. No stage can be promoted by passing file tests alone. Preserve the existing four-part manual and workflow graphic requirements and the listingOnly exception. Keep completed private installation records out of the public repository.
+
+## Write for the person using the agent
+
+By Javier’s explicit correction of 10 December 2026, write website copy for a nontechnical client who wants to use a ready-made agent. Explain the job, what to provide, how to start, what the client receives and what they must review. Prefer concrete actions and familiar language. Explain unavoidable technical terms at first use. Describe saving and reopening progress instead of checkpoints or state recovery. Keep implementation details in technical documentation. Apply this review to diagrams, application descriptions and start messages too. State availability and testing limits plainly; planned behaviour is not a proven capability.

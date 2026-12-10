@@ -10,11 +10,11 @@ def render_feature(agent, details):
     resources = ''.join('<a href="' + e(item['href'], quote=True) + '" download>' + e(item['label']) + '</a>' for item in diagram.get('downloads', []))
     note = '<p>' + e(diagram['note']) + '</p>' if diagram.get('note') else ''
     if diagram.get('detailNotes'):
-        note += '<h3>Detailed operating rules</h3><ul>' + ''.join('<li>' + e(rule) + '</li>' for rule in diagram['detailNotes']) + '</ul>'
+        note += '<h3>Checks and saving your progress</h3><ul>' + ''.join('<li>' + e(rule) + '</li>' for rule in diagram['detailNotes']) + '</ul>'
     return '''
 <section class="workflow-feature" aria-labelledby="workflow-map-title" data-workflow-feature>
   <div class="workflow-feature-heading">
-    <div><p class="eyebrow">The workflow at a glance</p><h2 id="workflow-map-title">{title}</h2></div>
+    <div><p class="eyebrow">The steps at a glance</p><h2 id="workflow-map-title">{title}</h2></div>
     <p>{summary}</p>
   </div>
   <div class="workflow-controls" aria-label="Diagram controls">
@@ -28,7 +28,7 @@ def render_feature(agent, details):
   <div class="workflow-canvas" tabindex="0" aria-label="Complete workflow. Zoom to explore details." data-workflow-canvas>
     <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
   </div>
-  <p class="resource-links small">{resources}<a href="{src}" download>Download the scalable diagram (SVG)</a></p>
+  <p class="resource-links small">{resources}<a href="{src}" download>Download diagram (SVG)</a></p>
   <details class="workflow-text"><summary>Read the workflow as text</summary><ol class="numbered">{steps}</ol>{note}</details>
 </section>'''.format(title=e(title), summary=e(diagram['summary']), src=e(diagram['src'], quote=True), width=int(diagram['width']), height=int(diagram['height']), alt=e(diagram['alt'], quote=True), resources=resources, steps=steps, note=note)
 
@@ -49,23 +49,21 @@ def render_guide(agent, details):
   <p>The English slide manual brings together requirements, the original 84-point checklist, operating instructions and workflow diagrams, with a new appendix for continuity, controls and acceptance.</p>
   <p class="resource-links"><a class="button button--quiet" href="/assets/packages/inbox-zero/Inbox-0.pdf" download>Download slide manual (PDF)</a> <a href="/assets/packages/inbox-zero/Inbox-0.pptx" download>Editable PowerPoint</a></p>
   <p><a href="#workflow-map-title">Explore the full workflow above</a> to see the action routes, human decisions and recovery process.</p>
-  <h3>Persistent memory you can recover</h3>
-  <p>Create a private Inbox-0 folder in a location the execution environment can actually read and update. Keep configuration in config.json, approved knowledge in knowledge/, open cases in state/state.json and execution records in runs/. Never overwrite existing files during setup. If your AI cannot write and recover that state, use the manual import/export mode.</p>
-  <h3>Load the five skills</h3>
-  <p>The ZIP contains classification, commitments, replies, review and continuity skills. Install their SKILL.md folders through your app’s supported mechanism when available. Otherwise load them as explicit procedures. Saving files alone does not prove that native skills are installed.</p>
-  <h3>Choose your platform</h3>
-  <p class="small muted">Setup routes checked against provider documentation on 8 December 2026. Package compatibility with each platform still needs a real execution test.</p>
+  <h3>Save your progress privately</h3>
+  <p>Keep your preferences, open email items and reply decisions in a private folder. Ask the agent to help you save them. If your AI app cannot save files, download the record yourself. Open it in a new conversation and check that waiting items are still there.</p>
+  <h3>Follow the setup for your AI app</h3>
+  <p>The package includes five task guides: sorting email, tracking commitments, preparing replies, reviewing results and saving progress. Use your app’s supported plugin setup where available, or add the files as instructions.</p>
   {platforms}
-  <h3>Schedule after the manual run works</h3>
-  <p>Agree your time zone, working days and review times. Two daily batches and a weekly review are starting options. The package includes complete recurring prompts. Create the task in the provider’s scheduler only after a new session can recover and update the state. Record its real ID, schedule and next run, then check a later execution in the destination. A reminder is not proof that the workflow ran.</p>
-  <h3>Prove continuity before routine use</h3>
-  <p>Run the applicable C01-C09 tests in validation/continuity-test.md. Close setup and recover pending work in a fresh execution, repeat a processed input and test failure recovery. Complete templates/installation-record.md privately. Scheduled mode also requires a later scheduled run and a stop/restart check.</p>
-  <h3>Check control and correction rules</h3>
-  <p>Use runtime-controls.md to record the permissions and limits your actual runtime enforces. Keep affected work supervised where necessary controls are unavailable. Record corrections as proposals in templates/feedback.json. Confirm stable preferences and test versioned procedure changes before adopting them.</p>
-  <h3>Measure whether the workflow helps</h3>
-  <p>Agree representative baseline work, targets and quality limits before the pilot. Use measurement.md and templates/pilot-log.csv to record all human work, review, corrections and upkeep, with an explicit allocation of setup. The helper retains negative results and leaves missing comparisons unknown. The process owner decides whether routine use is worthwhile.</p>
+  <h3>Start with a manual check</h3>
+  <p>Use a few fictional conversations first, then a small set of email you are authorised to share. Check the priorities, deadlines, recipients and drafts. You send replies. The agent should tell you what it could not read or save.</p>
+  <h3>Check before using it regularly</h3>
+  <p>Reopen saved work in a new conversation. Check that unfinished items remain and that reading the same email twice does not create duplicate tasks. Review any corrections before making them part of your instructions.</p>
+  <h3>Set up automatic checks only after this works</h3>
+  <p>Scheduled checks depend on your AI app and email access. Agree the dates and time zone, set up a supported schedule, and check that a later run actually updates your saved work. A reminder alone does not run the agent.</p>
+  <h3>Decide whether it helps</h3>
+  <p>Compare the time spent doing the same task yourself with the time spent preparing files, reviewing drafts and correcting the agent. Include setup and upkeep. We have not established a time saving for this package.</p>
   <h3>What has been checked</h3>
-  <p>Ten deterministic state checks cover pending items, duplicate processing, incomplete coverage, stale revisions, account separation, false closures, receipts, atomic saving and concurrency. The package also provides seventeen fictional cases and expected behaviour for testing the AI. Additional component checks exercise fresh-process state recovery and measurement calculations. These checks do not validate a language model, a live mailbox connection or a recurring execution. Installation and use remain pending.</p>
+  <p>The package includes software checks and fictional email examples. These do not prove that it works with your mailbox or can run unattended. Test your own setup before relying on it.</p>
   <h3>Method and sources</h3>
   <p>The design draws on Merlin Mann’s action-based email processing and David Allen’s next-action approach. Batching is configurable: research on email frequency and stress has mixed results. We make no measured time-saving claim for this package.</p>
   <ul class="plain-list">{sources}</ul>
