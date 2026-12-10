@@ -444,3 +444,11 @@ main:focus { outline: none; }
 .inbox-guide details ol { margin-top:1rem; }
 
 .valuation-start{border:1px solid var(--ink,#282820);padding:clamp(20px,4vw,36px);margin:0 0 36px;border-radius:4px}.valuation-start h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin:8px 0 18px}.valuation-start p{max-width:76ch}
+
+/* Companion access belongs with availability, with supporting detail on demand. */
+.companion-app { border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.companion-app > p { margin: 0.6rem 0; }
+.companion-link { font-size: 1.1rem; text-underline-offset: 0.2em; }
+.companion-app details { margin-top: 0.75rem; }
+.companion-app details p { margin-top: 0.75rem; }
+.companion-app summary { font-size: 0.9rem; color: var(--muted); }

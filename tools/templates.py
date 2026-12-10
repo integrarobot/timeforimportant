@@ -485,15 +485,15 @@ def agent(ctx, a):
                      '<p class="small muted">Prototype %s · Embedded fictional sources only. No uploads, portal accounts or submissions. '
                      'This sample does not make the agent generally available; package, host installation and actual firm use remain unverified.</p></section>') % (
                          e(sample.get("heading", "A supervised Spain sample")), e(sample["summary"]), e(sample["coverage"]), e(sample["url"]), e(sample["label"]), e(sample["procedureUrl"]), e(sample["version"]))
+    companion = ""
     if d.get("interactivePrototype"):
         p = d["interactivePrototype"]
-        prototype = ('<section class="prototype-panel" aria-label="Companion application">'
-                     '<h2>Try the companion application</h2><p>%s</p>'
-                     '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">%s</a></p>'
-                     '<p class="small muted">Application %s · %s Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></section>') % (e(p["summary"]), e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
-
-    if d.get("interactivePrototype", {}).get("webUrl"):
-        prototype += '<p><a class="button" href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(d["interactivePrototype"]["webUrl"])
+        standalone = ('<p><a href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(p["webUrl"])) if p.get("webUrl") else ""
+        companion = ('<section class="aside-block companion-app" aria-labelledby="companion-h">'
+                     '<h2 id="companion-h" class="small-heading">Companion application</h2>'
+                     '<p><a class="companion-link" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></p>'
+                     '%s<details><summary>About the application</summary><p class="small">%s</p>'
+                     '<p class="small muted">Application %s · %s Application and agent are separate deliveries; client installation and usefulness remain unverified.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
 
 
     if pkg:
@@ -606,6 +606,7 @@ def agent(ctx, a):
         <dl class="facts">{facts}</dl>
         {launch}
       </div>
+      {companion}
       <div class="aside-block">
         <h2 class="small-heading">Related categories</h2>
         <ul class="related">{related}</ul>
@@ -622,7 +623,7 @@ def agent(ctx, a):
            purl=cat_url(primary), pname=e(primary["name"]), name=e(a["name"]), summary=e(a["summary"]),
            dev_note="; not yet implemented as a package" if not pkg else "",
            evidence=render_evidence(a), agent_guide=render_guide(a, d),
-           prototype=prototype, workflow_feature=render_feature(a, d),
+           prototype=prototype, companion=companion, workflow_feature=render_feature(a, d),
            concept_scope=concept_scope,
            workflow="".join("<li>%s</li>" % e(x) for x in d["workflow"]),
            inputs=_list(d["inputs"]), outputs=_list(d["outputs"]), review=_list(d["review"], "plain-list review-list"),
