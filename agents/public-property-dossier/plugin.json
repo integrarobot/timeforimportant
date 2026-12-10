@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-public-property-dossier",
-  "version": "0.1.2",
-  "description": "Prepare source-linked England property context from public heritage and planning data, with coverage gaps and professional questions.",
+  "version": "0.2.0",
+  "description": "Prepare England property context and public market evidence, separating asking prices, sale-agreed listings and registered transactions.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -15,7 +15,7 @@
       "interface": {
         "displayName": "Public Property Dossier",
         "shortDescription": "Source-linked property context",
-        "longDescription": "A supervised English-language procedure and optional local collector for England public heritage, planning and current flood-alert context. Confirm an asset point, collect official sources, preserve coverage and dates, prepare professional questions and retain a JSON checkpoint. No valuation, title report, scheduled monitoring or hosted API is bundled. Companion browser application available.",
+        "longDescription": "A supervised English-language procedure and optional local collector for England property context and public market evidence. Keep asking prices, Sold STC and registered sales separate, declare candidate filters and rejection reasons, expose missing comparability evidence and retain JSON continuity. No valuation, title report, automatic price adjustments or hosted service is bundled.",
         "developerName": "Time for Important",
         "category": "Business & Operations",
         "capabilities": [],

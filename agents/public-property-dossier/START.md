@@ -1,10 +1,10 @@
-# Public Property Dossier 0.1.2
+# Public Property Dossier 0.2.0
 
 Supervised prototype from **time for important ...**. Prepare England public planning and heritage context for a confirmed property point. All generated work is in English. A professional reviews the findings; no valuation or statutory search is produced.
 
 ## Start
 1. Read `skills/public-property-dossier/SKILL.md`, `requirements.md` and `acceptance.md`.
-2. Open the companion application: https://timeforimportant.com/assets/apps/public-property-dossier/index.html . Choose **Open real-property example**, or confirm an England point and collect live sources. A dated example is not a fresh query.
+2. Open the companion application: https://timeforimportant.com/assets/apps/public-property-dossier/index.html . Choose **Open home-for-sale example** for market evidence, **Open real-property example** for the public heritage case, or confirm an England point and collect live sources. A dated example is not a fresh query.
 3. Export its JSON snapshot to supply to the agent. The application and chat do not synchronise automatically.
 4. Review the dossier, return corrections explicitly and retain the new JSON checkpoint. Browser storage is personal to the origin and device; it is not a shared case archive.
 
@@ -19,6 +19,12 @@ node scripts/dossier.mjs report --input /authorised/private/dossier.json --out /
 The listed reference is supplied, not discovered or automatically associated. Confirm it belongs to the intended property. A missing reference leaves that source unchecked. Existing malformed checkpoints block overwriting; valid prior checkpoints are retained as `.previous.json`. Collection replaces the dossier and resets review, including when a source fails. Old manually checked evidence is not silently carried into a fresh collection.
 
 ## Boundaries
-The England bounding-box input check is a coarse filter, not a country-boundary test: a person must confirm England scope and exact location. This prototype does not retrieve ownership, title, EPC, actual floor area, comparable sales or market value. It has no mailbox, payment, scheduled monitoring or cloud database. Host browsing may permit a supervised manual collection when the CLI is unavailable; never claim it ran.
+The England bounding-box input check is a coarse filter, not a country-boundary test: a person must confirm England scope and exact location. This prototype does not independently verify ownership, title, EPC or measured floor area and does not issue market value. Public transaction candidates and advertised listing facts are available as separate evidence types. It has no mailbox, payment, scheduled monitoring or cloud database. Host browsing may permit a supervised manual collection when the CLI is unavailable; never claim it ran.
 
 Package availability, account upload, installation continuity and owner-validated use are separate. See `validation.json` and `procedure-gates.md`.
+
+## Refresh the public market case
+```sh
+node scripts/dossier.mjs market --input examples/churchill-road-market.json --out /authorised/private/refreshed-market-dossier.json
+```
+This queries HM Land Registry and preserves the listing observations' original dates. Subject identity, bedroom count and areas of recorded-sale candidates remain unverified. Read `skills/public-property-dossier/references/market-evidence.md` before using the comparison.

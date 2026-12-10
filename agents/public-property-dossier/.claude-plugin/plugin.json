@@ -1,7 +1,7 @@
 {
   "name": "tfi-public-property-dossier",
-  "version": "0.1.2",
-  "description": "Prepare source-linked England property context from public heritage and planning data, with coverage gaps and professional questions.",
+  "version": "0.2.0",
+  "description": "Prepare England property context and public market evidence, separating asking prices, sale-agreed listings and registered transactions.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

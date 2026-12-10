@@ -1,6 +1,6 @@
 interface:
   display_name: Public Property Dossier
-  short_description: Source-linked property context
+  short_description: Public context and price facts
   default_prompt: Prepare an England public-property context dossier with official sources, coverage gaps and professional questions. Confirm the location before collecting.
   brand_color: '#191914'
   icon_small: ./assets/icon.png

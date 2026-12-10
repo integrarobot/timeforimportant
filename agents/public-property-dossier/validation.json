@@ -1,12 +1,13 @@
 {
   "standard_version": "1.0",
-  "package_version": "0.1.2",
+  "package_version": "0.2.0",
   "package": {
     "status": "reviewed",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "evidence": [
       "tests/RESULTS.md",
-      "tests/model-regression-output.json"
+      "tests/model-regression-output.json",
+      "tests/market-model-regression.json"
     ]
   },
   "installation": {
@@ -23,5 +24,5 @@
     "date": null,
     "reviewer": null
   },
-  "limits": "Supervised England prototype. Live public collection and component checks are not complete host C01\u2013C09 or firm acceptance. No valuation, paid service, scheduler or authenticated property sources."
+  "limits": "Supervised England prototype. Public market candidates are not professional comparables or a valuation. Full host continuity, independent acceptance and complete-work benefit measurement remain pending."
 }

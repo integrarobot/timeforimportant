@@ -1,4 +1,6 @@
 # Changelog
+## 0.2.0 — 2026-12-10
+Add public market evidence: separate asking, Sold STC and registered transactions; reproducible selection/rejection logs, independent unit-price limits, registry refresh and an ordinary home-for-sale case. Unlocated market-only snapshots are explicit. No valuation or acceptance claim.
 ## 0.1.2 — 2026-12-09
 Apply the current shared semantic workflow visual language: main path, distinct shapes, exception lane and recovery return. No procedure, source engine or evidence-stage change.
 ## 0.1.1 — 2026-12-09

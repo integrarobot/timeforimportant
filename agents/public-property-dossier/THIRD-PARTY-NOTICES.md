@@ -6,3 +6,8 @@ Public example records retain source ownership, terms and attribution: Planning 
 National Trust page is linked with minimal factual metadata; no images or page text are redistributed. Camden weekly-list item is an unverified search-index lead, not a copied PDF or verified decision. No third-party photos, commercial transaction databases, address datasets or private bank manuals are bundled.
 
 The checklist retains 100 original-language source criteria from the user's procedure as quotations, with their identifiers, without claiming their completion. Source: common procedure and checklist links in requirements.md and checklist-source.md.
+
+
+Market case: Contains HM Land Registry data © Crown copyright and database right 2021. This data is licensed under the Open Government Licence v3.0. Address data is displayed for residential property price information, in accordance with the permitted display purpose described at https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads . Other reuse of address data can require separate rights.
+
+OnTheMarket, the listing agents and their media providers retain rights in their content. The case contains minimal factual price/attribute observations and source links, with original comparison notes; no listing photographs, floor plans, copied descriptions or brochures are redistributed. The brochure used for source inspection remains outside the public repository. Listing and sale facts have different timestamps and completeness limits.

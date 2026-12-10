@@ -14,3 +14,9 @@ Recover the latest authorised JSON, verify schema and source dates, and retain u
 
 ## Corrections
 Treat source discrepancies and procedure changes as proposals. Record evidence, affected cases/versions, owner decision, regression and rollback. Never infer that a technical context review approves a valuation, consent or legal sufficiency. Scheduling and automatic client communications remain out of scope.
+
+
+## Market evidence extension — 10 December 2026
+Market-only cases can start from public street/postcode listing evidence while the exact house number remains unknown. No parcel-specific planning result is attached in that mode. Keep asking, Sold STC and registered transfers separate; declare filters and preserve rejected rows. Identify missing sale-specific area, bedrooms and condition. Do not calculate sale £/m² using the subject area, infer independent comparables without checking identity, remove low-priced observations to support an asking price, or present raw ranges as market value. Registry refresh resets review, preserves open work and does not refresh listing observations.
+
+Actual collector sources now include `landregistry.data.gov.uk` over read-only HTTPS. The source query returns at most 200 rows with a 2 MB response/snapshot limit; truncation stays explicit. No bulk portal crawler, commercial feed, paid API, scheduler or property pricing decision is installed. Manual public listing facts may come from cached pages and require freshness checks.

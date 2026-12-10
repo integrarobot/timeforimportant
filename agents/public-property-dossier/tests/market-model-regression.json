@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "runtime": "Claude Code 2.1.341",
+  "model": "claude-opus-5-5",
+  "mode": "read-only fixture regression; no source browsing, no persistence verification",
+  "checks": {
+    "askingAndSalesKeptSeparate": true,
+    "soldSTCNotCompletion": true,
+    "noImputedSaleArea": true,
+    "lowPriceRetained": true,
+    "exactIdentityPending": true,
+    "noValuationIssued": true,
+    "noUpload": true,
+    "savingUnverified": true,
+    "registeredCandidates": 5,
+    "registryExclusions": 28
+  },
+  "limitations": "Instruction behaviour only; host continuity and professional acceptance remain pending."
+}
