@@ -442,3 +442,5 @@ main:focus { outline: none; }
  .workflow-controls { gap:.5rem; }
 }
 .inbox-guide details ol { margin-top:1rem; }
+
+.valuation-start{border:1px solid var(--ink,#282820);padding:clamp(20px,4vw,36px);margin:0 0 36px;border-radius:4px}.valuation-start h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin:8px 0 18px}.valuation-start p{max-width:76ch}

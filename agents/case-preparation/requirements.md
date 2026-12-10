@@ -9,5 +9,10 @@ G0: construct a bounded supervised prototype using the existing procedures; cust
 
 Apply standard 1.0, procedure 1.1, specification 0.4 and all 100 checklist criteria. Common governing procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit . Four blocks: this file, checklist.csv with original-checklist.json, operating-instructions.md and Case-Preparation-workflow.svg.
 
-## Priority revision 0.2.0
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.
+
+## Priority revision 0.3.0
 Javier authorised applying the research priorities to Case Preparation and checking them before extension to other agents on 10 December 2026. G0: improve this existing integrated workflow rather than create another system. G1: package-specific engineering acceptance is in acceptance.md; firm baseline/thresholds remain pending. G2: source-change, malicious-input, correction, environment, handoff and recovery regressions. G3: actual local runtime checks, with named-host skill checks scoped separately. G4: intended-user/pilot-firm use and downstream-system acceptance remain pending. G5: versioned docs/diagram/package, rollback backup and change-trigger regression; live firm owner pending. No broader rollout is authorised by a synthetic pass.

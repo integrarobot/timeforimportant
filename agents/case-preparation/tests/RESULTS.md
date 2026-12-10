@@ -1,17 +1,29 @@
-# Engineering evidence — Case Preparation 0.1.0
+# Engineering evidence — Case Preparation 0.3.0
 
-9 December 2026. Synthetic data only.
+10 December 2026. Synthetic data only. Standard 1.0, procedure 1.1 and specification 0.4 apply.
 
-- 13 deterministic shared-core scenarios: case scope, multi-property requirements, unreadable/ambiguous originals, replay, changed versions, profile applicability, roles, exact-quote facts, stale/forged agent proposals and portable-import trust reset.
-- One actual local-runtime integration test: authenticated roles/membership, same-origin/request-token enforcement, text decoded from retained bytes, forbidden operator approval, conflicting revisions, exact original exports, process restart, rejected tampered/duplicate imports, preserved original bytes and disabled-user session rejection. Node.js 24.22.3.
-- Browser walkthrough: actual PDF.js extraction with page provenance, two property types in one case, shared gap review, agent proposal import requiring new review, handoff, replay, fresh page recovery, original-containing export, import review reset, changed checklist invalidation, untrusted filename escaping and 320/390/768/1440 layouts.
-- Six private UI checks in Chrome: real sign-in gate, server-provided identity, original upload through the API, fresh server process recovery, no JavaScript/CSP exceptions, sign-out. The temporary credentials/data were deleted after testing.
-- Claude Code plugin manifest validation passed with both skills detected. Portable JSON and skill YAML parsed; brand files included at plugin and skill levels. Platform-visible icons require separate account observation.
+## Revision scope and acceptance
 
-## Pending model and business evidence
+The priority changes were accepted for bounded engineering development before implementation: guided first use, source/impact decisions, obsolete-source rejection, classified reviewed corrections, declared environment/recheck, manual complete-work records and safe CSV handoff. The baseline fc220a0 reproduced an old reviewed fact leaving readiness true after its source was superseded. The new regression remains blocked until that observation is rejected/replaced. No user's work or real firm data was used.
 
-A read-only synthetic model regression was prepared as a separate source fixture. It was not executed: the sandbox runtime had no credential and automatic approval review rejected the external Claude test because payload sensitivity and destination authorisation were not established. The user was asked specifically about that fictional-data test. No passing model result is claimed. The held-out payload is excluded from the account-upload ZIP.
+Concurrent published 0.2.2 (main 1105358) was reconciled before publication. Its eight daily processes, three skills, skill-local references, field/ID contracts, current identity/artwork and historical ZIPs are preserved. Rejected observations cannot seed a daily property process; changed evidence/environment reopens saved process review. A 0.2.2 upgrade preserves rows and retains prior decisions as historical evidence.
 
-The skills have no live connection to the private application. Exchange is manual: one case bundle to the user's authorised model host, then unreviewed source-linked proposals back to the app. Actual named-host fresh-session C01–C09, model performance, real-company installation, national requirements, professional acceptance, full private security review and business benefit remain pending. No scheduler, OCR, automatic communications, valuation or bank submission is installed.
+## Completed focused checks
 
-Repository build/package/download checks are run on the assembled release separately. A file check is not an operational or customer validation. Public validation.json keeps installation and use pending.
+- 49 deterministic scenarios passed: the existing 13 intake/gap-review and 19 daily-operation cases plus 17 new priority/migration/integration regressions. They cover source replacement/exclusion, property association, correction classes/roles, proposal-versus-resolution, environment changes, rejected observations, hostile document/proposal input, atomic batch failure, safe CSV, work totals and original-preserving upgrade. A fixture used to fix behaviour is a regression case, not reserved firm acceptance evidence.
+- The actual local HTTP/SQLite integration passed after reconciliation: authenticated roles/membership, source bytes, correction/declared-environment controls, saved daily process, rejected operator review, concurrency, restart recovery, portable original integrity, imported-trust reset and disabled-user sessions. Temporary fixture accounts/directories only.
+- Actual Chrome UI: help and entry route; initially unapproved examples; source/property review; 900-versus-90 planted fact rejection; correction accepted-for-follow-up remaining blocked; separate reviewer resolution and handoff; downloaded CSV/JSON; SHA-256 of three retained originals; reload recovery; 0.3.0 upgrade with reopened acceptance and visible earlier decisions; eight preserved process choices; saved inspection output and 0.3.0 work-pack contract; unmapped received evidence staying association-pending. At 390 px, guide and operations had no root horizontal overflow; normal desktop rendering was inspected. The browser demo identity is simulated. This is not a user-adoption experiment.
+
+Three browser message-channel listener errors appeared in earlier control logs; no app-specific failure was observed in the completed flow. This record does not claim that every browser/extension combination is error-free.
+
+## Final release checks
+
+All 223 Node checks and 65 Python checks passed after reconciliation, including the actual local runtime test. The complete static build passed (309 pages). The reviewed ZIP is checked against every declared member and source byte before publication; its checksum and deployment/account receipts are recorded in the release log. Workflow zoom, fit and textual alternative were exercised in Chrome; full-screen was unavailable in this browser context and the provided full-size SVG fallback opened correctly. Production and account updates are separate deployment steps, not established by these engineering checks.
+
+## Remaining operational evidence
+
+A complete named-host C01–C09 installation, firm-approved profile and downstream system, intended-user first and repeated use, full security/privacy review for that installation, real work baseline, professional acceptance and time savings remain pending. Work times in the browser fixture are explicitly synthetic test inputs, not measured working time. Environment fields are declared and may be unknown; they do not detect hidden model routing.
+
+The skills exchange case bundles/proposals or process CSV manually. A download is not receipt by a firm system; there is no new live model connection, OCR, mailbox, scheduling, sending, signing, valuation or invoice-issue authority. No other standalone agent is revised. Public installation/use assurance stays pending.
+
+The 0.1.0 release's separate external synthetic-model attempt was not executed, as its historical record states. This revision does not retroactively convert that blocked attempt into a pass. Actual new-version host checks, if completed, require their own dated receipts.

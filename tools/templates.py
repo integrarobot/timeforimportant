@@ -398,6 +398,7 @@ def category(ctx, c):
   </div>
 </div>
 <div class="wrap">
+  {valuation_start}
   <ul class="agent-list">{rows}</ul>
   <nav class="siblings" aria-label="Other categories in {group}">
     <h2 class="small-heading">Other categories: {group}</h2>
@@ -405,7 +406,7 @@ def category(ctx, c):
   </nav>
 </div>
 """.format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
-           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings)
+           desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings, valuation_start=('<section class="valuation-start" aria-labelledby="valuation-start-title"><p class="eyebrow">A practical place to start</p><h2 id="valuation-start-title">Less retyping. One recoverable case.</h2><p>Start with <a href="/agents/case-preparation/">Case Preparation</a> to keep documents, missing evidence and eight daily processes together. Preview and map CSV from Excel or your current system; copy checked records back when your existing tools require manual entry.</p><p><a class="text-link" href="/assets/apps/case-preparation/">Try the fictional case demonstration →</a></p><p class="muted small">The downloadable private application retains originals and enforces local users, case access and reviewer roles. AI exchange is explicit and manual. Firm-specific setup and acceptance remain necessary; no time saving is claimed.</p></section>' if c['id']=='valuation-firms' else ''))
     crumbs = [("Home", "/"), ("The library", "/library/")]
     if not is_primary:
         crumbs.append((g["name"], "/library/#%s" % GROUP_ANCHOR[g["id"]]))

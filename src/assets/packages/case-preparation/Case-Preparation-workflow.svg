@@ -127,9 +127,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <circle cx="893" cy="267" r="29" fill="none" stroke="#191914" stroke-width="3"/>
 <path d="M915 289 L942 316" fill="none" stroke="#191914" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="900" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">TWO SHARED PROCEDURES</tspan></text>
-<text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Resolve the decision</tspan><tspan x="900" dy="40.300000000000004">queue</tspan></text>
-<text x="761" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Check evidence and impact.</tspan><tspan x="761" dy="29.900000000000002">Review or reject</tspan><tspan x="761" dy="29.900000000000002">observations. Keep</tspan><tspan x="761" dy="29.900000000000002">corrections explicit.</tspan></text>
+<text x="900" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">SHARED CASE WORK</tspan></text>
+<text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Review case work</tspan></text>
+<text x="761" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Resolve evidence/impact</tspan><tspan x="761" dy="29.900000000000002">decisions. Run the eight</tspan><tspan x="761" dy="29.900000000000002">existing daily processes</tspan><tspan x="761" dy="29.900000000000002">separately in this case.</tspan></text>
 <text x="1260" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">04</tspan></text>
 <g data-workflow-shape="decision" data-workflow-role="human">
 <path d="M1260 180 L1382 274 L1260 368 L1138 274 Z" fill="#f4ead5" stroke="#ae945e" stroke-width="2"/>

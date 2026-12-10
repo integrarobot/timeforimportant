@@ -24,6 +24,7 @@ if(mode!=='serve'||!Number.isInteger(port)||port<1024||port>65535)throw Error('U
 const sessions=new Map(),attempts=new Map();
 const origin='http://127.0.0.1:'+port,host='127.0.0.1:'+port;
 const publicFiles={'/':['index.html','text/html; charset=utf-8'],'/source/core.mjs':['source/core.mjs','text/javascript; charset=utf-8'],'/source/ui.js':['source/ui.js','text/javascript; charset=utf-8'],'/runtime.css':['runtime.css','text/css; charset=utf-8'],'/brand.svg':['brand.svg','image/svg+xml'],'/font.woff':['font.woff','font/woff']};
+for(const name of ['operations.mjs','process-engine.mjs','process-models.mjs'])publicFiles['/source/'+name]=['source/'+name,'text/javascript; charset=utf-8'];
 function reply(res,status,body,headers={}){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY',...headers});res.end(typeof body==='string'||Buffer.isBuffer(body)?body:JSON.stringify(body));}
 async function body(req){let chunks=[],size=0;for await(const chunk of req){size+=chunk.length;if(size>43*1024*1024)throw Error('Request is too large.');chunks.push(chunk);}return JSON.parse(Buffer.concat(chunks).toString('utf8'));}
 const original=(hash)=>db.prepare('SELECT data FROM originals WHERE hash=?').get(hash)?.data;

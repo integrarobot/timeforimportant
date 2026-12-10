@@ -9,3 +9,13 @@
 | Stop / retry | Ctrl+C ends listener/sessions. No triggers. After uncertain response reload before retry; replay is deduplicated. | Stop the manual batch. A stopped chat does not stop a separately running local server. |
 | Privacy | Data directory protected by OS; DB not app-encrypted. PDF reader is CDN-loaded; no case content sent by app to CDN. | Public demonstrations use fictional data. User explicitly supplies any model-host files. |
 No hosted service, multi-tenant isolation, independent security audit or jurisdictional compliance certification is claimed.
+
+<!-- operations-v2 -->
+## Daily operations extension — 0.2.0
+
+Read [the operations contract](references/operations.md) from the plugin root (or `operations.md` within references). The same private case now contains eight process workspaces, property scopes, CSV preview/mapping, saved checks and separate reviewer decisions. Use `case-preparation-operations` for source-backed CSV preparation. Existing intake, gap review, original retention and professional boundaries continue. Migration from 0.1.0 is validated; portable imports reset current process trust. Four documentary blocks and all 100 original criteria are retained; firm installation/use remain pending.
+
+## Priority controls in 0.3.0
+The engine rejects operator environment confirmation and correction decisions/resolutions. Current-case correction proposals stay blocking until rejected or resolved; proposal acceptance is not implementation. Explicit fact rejection is retained and cannot seed reviewed property observations. Changed/excluded originals clear dependent fact review and saved process review. Environment changes reopen administrative acceptance and process review. Model/provider/version fields are declarations, not automatically detected identity. A typed reviewer check does not establish an installation with a firm.
+
+Work records are attributed self-reports, not automatic time tracking or savings. CSV handoff is local output with status, hashes and literal spreadsheet cells; no downstream receipt, sending or import connector is installed. Portable imports reset correction/environment trust. A software upgrade retains old decisions as upgrade evidence and reopens current administrative/process review.

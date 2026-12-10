@@ -1,0 +1,9 @@
+interface:
+  display_name: "Case Preparation · Daily operations · Time for Important"
+  short_description: Prepare a shared valuation case
+  default_prompt: Prepare this case with sources, open work and explicit human review.
+  brand_color: '#191914'
+  icon_small: ./assets/case-preparation.png
+  icon_large: ./assets/case-preparation.png
+policy:
+  allow_implicit_invocation: true

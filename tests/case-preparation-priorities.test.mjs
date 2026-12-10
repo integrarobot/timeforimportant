@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import * as C from '../prototypes/case-preparation/source/core.mjs';
+import * as Ops from '../prototypes/case-preparation/source/operations.mjs';
 
 const reviewer={id:'fixture-reviewer',role:'reviewer'},operator={id:'fixture-operator',role:'operator'};
 const environment={host:'Named synthetic evaluation',mode:'Manual / deterministic',provider:'none',model:'none',modelVersion:'not applicable'};
@@ -132,4 +133,28 @@ test('Received property evidence without a property decision is unresolved assoc
   const d=s.cases[0].documents.at(-1);s=run(s,'reviewDocument',{documentId:d.id,documentType:'property',originalChecked:true,note:'Reviewed original; property not yet mapped.'});
   const r=C.inspect(s.cases[0]);assert.equal(r.ready,false);assert.equal(r.rows[0].status,'Needs property association');assert.equal(r.missing,0);
   assert.ok(C.decisionQueue(s.cases[0]).some(x=>x.documentId===d.id&&x.view==='documents'&&x.reason==='conflicting sources'));
+});
+
+
+test('Rejected observations do not seed a daily property process and reopen its earlier review',()=>{
+  let s=ready(),assetId=s.cases[0].assets[0].id;
+  s=run(s,'addFact',{documentId:s.cases[0].documents[0].id,assetId,field:'Area',value:'90',unit:'m²',basis:'As written',page:1,excerpt:'Area: 90 m².'});
+  const factId=s.cases[0].facts[0].id;s=run(s,'reviewFact',{factId,note:'Fictional exact quote checked.'});
+  let entry=Ops.seed(s.cases[0],'property-record-cross-check',assetId);assert.equal(entry.data.observations.length,1);
+  s=run(s,'saveOperation',{appId:entry.appId,assetId,config:entry.config,data:entry.data});
+  s=run(s,'reviewOperation',{appId:entry.appId,assetId,note:'Synthetic process review.'});
+  s=run(s,'rejectFact',{factId,note:'Observation rejected after a separate source-meaning check.'});
+  assert.equal(Ops.seed(s.cases[0],entry.appId,assetId).data.observations.length,0);
+  assert.equal(s.cases[0].operations[Ops.key(entry.appId,assetId)].review,null);
+  assert.equal(Ops.stale(s.cases[0],s.cases[0].operations[Ops.key(entry.appId,assetId)]),true);
+});
+
+test('A published 0.2.2 workspace keeps process rows while prior review becomes upgrade evidence',()=>{
+  let s=ready(),assetId=s.cases[0].assets[0].id,entry=Ops.seed(s.cases[0],'property-record-cross-check',assetId);
+  s=run(s,'saveOperation',{appId:entry.appId,assetId,config:entry.config,data:entry.data});
+  s=run(s,'reviewOperation',{appId:entry.appId,assetId,note:'Earlier synthetic review.'});
+  const key=Ops.key(entry.appId,assetId),old=structuredClone(s);old.version='0.2.2';delete old.cases[0].environment;
+  const migrated=C.validateState(old);assert.deepEqual(migrated.cases[0].operations[key].data,old.cases[0].operations[key].data);
+  assert.equal(migrated.cases[0].operations[key].review,null);assert.ok(migrated.cases[0].upgradeEvidence.operationReviews[key]);
+  assert.equal(Ops.stale(migrated.cases[0],migrated.cases[0].operations[key]),true);
 });
