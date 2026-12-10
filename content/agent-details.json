@@ -177,7 +177,7 @@
       "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "A with source references induction task board with owners, dates and evidenced completion.",
+      "An induction task list with owners, dates and references showing what has been completed.",
       "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
@@ -191,12 +191,12 @@
       "url": "https://timeforimportant.com/assets/apps/onboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A with source references induction task board with owners, dates and evidenced completion. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "An induction task list with owners, dates and references showing what has been completed. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/onboarding-checklist/onboarding-checklist-workflow.svg",
       "alt": "Onboarding Checklist: Coordinate the documents, tasks and reminders a new colleague needs. You review the result and save progress for next time.",
-      "summary": "A with source references induction task board with owners, dates and evidenced completion.",
+      "summary": "An induction task list with owners, dates and references showing what has been completed.",
       "textSteps": [
         "Provide the new colleague’s role, start date, work location and your approved induction checklist.",
         "The agent organises documents, equipment, introductions and training into tasks with owners and dates.",
@@ -1061,7 +1061,7 @@
       "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "A with source references visit pack, logistics gaps and an on-site question list.",
+      "A visit pack with document references, missing arrangements and questions to ask on site.",
       "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
@@ -1080,7 +1080,7 @@
     "workflowDiagram": {
       "src": "/assets/packages/inspection-preparation/inspection-preparation-workflow.svg",
       "alt": "Inspection Preparation: Assemble the documents and logistics for a valuation visit. You review the result and save progress for next time.",
-      "summary": "A with source references visit pack, logistics gaps and an on-site question list.",
+      "summary": "A visit pack with document references, missing arrangements and questions to ask on site.",
       "textSteps": [
         "Provide the property details, visit instructions, available plans, date, contact and access arrangements.",
         "The agent prepares a visit checklist, gathers the relevant documents and lists missing information, access concerns and questions to ask.",
@@ -1435,7 +1435,7 @@
       "url": "/assets/apps/tender-readiness/index.html",
       "version": "0.1.0",
       "label": "Try a sample tender",
-      "summary": "Supervised, fully synthetic Spain/Asturias-like case. Inspect lots, with source references requirements and a versioned amendment; export the review matrix. Manual extraction; automatic structured comparison, no PDF parsing.",
+      "summary": "Supervised, fully synthetic Spain/Asturias-like case. Inspect lots, requirements linked to their sources and an amendment; export the review matrix. Manual extraction; automatic structured comparison, no PDF parsing.",
       "coverage": "Only the embedded Spain-like procedure is implemented. England is the next candidate, not available; Scotland is separate and not available. TED is discovery, not a local rule pack.",
       "procedureUrl": "/assets/apps/tender-readiness/procedure.html"
     }
@@ -1642,7 +1642,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/T9yjfGNBoEuN2Sy94wXbEe",
       "version": "1.0.0",
-      "summary": "Manual workflow evidence companion: guided first use, with source references pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
+      "summary": "Open the companion tool to keep notes, record decisions and review your progress. It is separate from the AI agent; transfer information yourself. Opening the example does not prove that the agent is set up or useful for your work."
     }
   },
   "daily-focus": {
@@ -1780,7 +1780,7 @@
     "cadence": "Monthly",
     "workflow": [
       "Read approved reference material.",
-      "Build a with source references guide.",
+      "Build a guide with links to the original documents.",
       "Flag outdated documents."
     ],
     "inputs": [
@@ -1911,7 +1911,7 @@
     "cadence": "At each handover",
     "workflow": [
       "Gather context, status and files.",
-      "Assemble a transfer to the person taking over pack.",
+      "Prepare a summary and the files the next person needs.",
       "List open items."
     ],
     "inputs": [
@@ -1954,7 +1954,7 @@
     "workflow": [
       "Read agreed metrics from sources.",
       "Compare with prior weeks.",
-      "Prepare a with source references summary."
+      "Prepare a summary with references to the original documents."
     ],
     "inputs": [
       "Metric definitions",
@@ -2087,7 +2087,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/W4w8PQkFr4TxqWJVwS8pD2",
       "version": "1.0.0",
-      "summary": "Manual workflow evidence companion: guided first use, with source references pending decisions, reviewed correction records and full-work comparisons. It does not execute the agent or establish firm validation."
+      "summary": "Open the companion tool to keep notes, record decisions and review your progress. It is separate from the AI agent; transfer information yourself. Opening the example does not prove that the agent is set up or useful for your work."
     }
   },
   "strategy-check-in": {
@@ -2253,7 +2253,7 @@
       "The case details, current instructions and your saved progress, if any"
     ],
     "outputs": [
-      "An exit coordination board with asset, access and record transfer to the person taking over evidence.",
+      "An exit checklist showing equipment returns, access checks and confirmed transfers of records.",
       "Findings with document references, decisions to review and a saved progress record"
     ],
     "connections": [
@@ -2267,12 +2267,12 @@
       "url": "https://timeforimportant.com/assets/apps/offboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An exit coordination board with asset, access and record transfer to the person taking over evidence. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "An exit checklist showing equipment returns, access checks and confirmed transfers of records. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
     },
     "workflowDiagram": {
       "src": "/assets/packages/offboarding-checklist/offboarding-checklist-workflow.svg",
       "alt": "Offboarding Checklist: Coordinate the records, equipment and access reviews needed when someone leaves. You review the result and save progress for next time.",
-      "summary": "An exit coordination board with asset, access and record transfer to the person taking over evidence.",
+      "summary": "An exit checklist showing equipment returns, access checks and confirmed transfers of records.",
       "textSteps": [
         "Provide the authorised departure instruction, leaving date and approved exit checklist.",
         "The agent lists equipment returns, access checks, handovers and records, with a responsible person and date for each.",
@@ -3321,7 +3321,7 @@
     ],
     "outputs": [
       "Shared document inventory, source coverage and missing-evidence register",
-      "Unsent request, reviewed administrative transfer to the person taking over and recoverable originals/history",
+      "Unsent request, reviewed case summary and a saved copy of the originals and previous work",
       "Property-scoped process records, mapped CSVs, saved findings and independent process-output review"
     ],
     "connections": [
@@ -3335,12 +3335,12 @@
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
       "version": "0.5.0",
-      "summary": "Guided setup and one native case record with selected task context, frozen comparisons, linked work and reviewer-reported hashed transfer to the person taking over. The same engine powers the private local software running the agent. Agent exchange remains manual."
+      "summary": "Keep the case details, original documents and outstanding tasks together. Follow the setup questions, choose the task you need and review the findings. Save a private backup to continue later. Transfer information to and from the agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
       "alt": "Case Preparation: Keep case documents, missing items and preparation tasks together, so you do not have to enter the same details again. You review the result and save progress for next time.",
-      "summary": "One common case, explicit source/impact decisions, reviewed corrections and recoverable transfer to the person taking over.",
+      "summary": "One case for your documents, checks, decisions and outstanding tasks.",
       "textSteps": [
         "Open or create a case, then add the client, property, instructions and required documents.",
         "Keep the documents and outstanding questions together. Choose the task you need, such as checking missing documents or preparing a visit, using the same case details.",
@@ -3349,7 +3349,7 @@
         "Review unresolved questions before using the result. If your documents or rules change, check the affected conclusions again.",
         "Keep your saved work private. Reopen it in a new conversation to check that outstanding tasks are still there."
       ],
-      "note": "Node software running the agent access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
+      "note": "The browser example uses fictional data. The optional software for private use has its own setup and access checks. Neither proves that your AI app has the permissions needed to work with real documents."
     }
   },
   "public-aid-finder": {
@@ -3740,7 +3740,7 @@
     "workflow": [
       "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
       "Record each supplied document’s stated proposed/final/unclear stage, issued date and received event separately. Never infer a route from the stage; final or unclear documents block the proposal-only example pending professional classification.",
-      "Build a dated, with source references chronology and disputed-finding table. Map each factual assertion and counter-evidence to case, document, page/section and version; keep contradictions and missing evidence visible. Do not turn a delivery receipt into notification of the proposal.",
+      "Build a dated chronology with document references and disputed-finding table. Map each factual assertion and counter-evidence to case, document, page/section and version; keep contradictions and missing evidence visible. Do not turn a delivery receipt into notification of the proposal.",
       "Prepare an editable factual draft and adviser questions. Leave route, admissibility, legal grounds, prospects, statutory clock/deadline and filing to counsel. An issue date alone never establishes a receipt time or deadline.",
       "A replacement annex reopens its factual item and marks the earlier draft stale. Preserve the independent pending deadline/counsel decision and unaffected reviews. Reject another case’s evidence; never submit or move the case to court.",
       "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
