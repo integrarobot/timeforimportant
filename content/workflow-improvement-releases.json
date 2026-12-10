@@ -1,10 +1,10 @@
 [
   {
     "id": "taleb-decision-coach",
-    "version": "0.2.0",
-    "previous": "0.1.1",
-    "members": 72,
-    "sha256": "fc3478d28b031c0081fb715fd327efa78b1bee89ec17384c2691dfeca94948a6"
+    "version": "0.2.1",
+    "previous": "0.2.0",
+    "members": 116,
+    "sha256": "ec93afe797288e27493853b0e7b8498938e2fa5b1bc2bdbe432f29be4f17704b"
   },
   {
     "id": "performance-reviews",
@@ -57,10 +57,10 @@
   },
   {
     "id": "inbox-zero",
-    "version": "0.4.0",
-    "previous": "0.3.0",
-    "members": 83,
-    "sha256": "f2d0292b179b77d9411edbb3779c2996b8dfa0f5a2c42a37a149522cc15e0b40"
+    "version": "0.4.1",
+    "previous": "0.4.0",
+    "members": 133,
+    "sha256": "3e7835b1eb853740ea91508bd5273f86520f7f55e2b359ad8b3a8ef930b17396"
   },
   {
     "id": "leave-coverage-planner",

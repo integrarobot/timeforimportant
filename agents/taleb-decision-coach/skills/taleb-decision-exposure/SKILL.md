@@ -5,7 +5,7 @@ description: Examine ruin, irreversible loss, repetition and responsibility for 
 
 # taleb-decision-exposure
 
-Use the frame and sections 3–5 and 10 of ../../references/framework.md. Identify a credible loss mechanism, subject and horizon before calling it ruin. Analyse cash, operations, legal commitments, recoverability, shared reserves, reputation and third parties only where relevant.
+Use the frame and sections 3–5 and 10 of references/framework.md. Identify a credible loss mechanism, subject and horizon before calling it ruin. Analyse cash, operations, legal commitments, recoverability, shared reserves, reputation and third parties only where relevant.
 
 For each material terminal exposure assign unknown, uncontained or contained with evidence and conditions. A blank bound is unknown. A nominal cap requires scrutiny for guarantees, cumulative costs, forced exit, liquidity and dependencies. Include the pathway to the outcome rather than only the endpoint. Compare repeated commitments against the same buffer.
 
@@ -15,7 +15,7 @@ Distinguish incentive alignment from selection, personal commitment from compete
 
 
 ## Creator credit
-On first use in a conversation, show once: Created by [time for important ...](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
+On first use in a conversation, show once: Created by [Time for Important](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
 
 
 ## Workflow improvement record1.0

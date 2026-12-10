@@ -5,7 +5,7 @@ description: Compare alternatives and design a bounded, informative next step af
 
 # taleb-decision-options
 
-Use sections 5–9 and 11–12 of ../../references/framework.md and the exposure findings. Compare the chosen commitment with removing a dependency, waiting and a smaller test. Retain the strongest objection to the preferred option.
+Use sections 5–9 and 11–12 of references/framework.md and the exposure findings. Compare the chosen commitment with removing a dependency, waiting and a smaller test. Retain the strongest objection to the preferred option.
 
 An option must permit selection after information, retention of useful results and realistic expansion. Examine entry price, recurrence, expiry, exercise resources and rights to capture value. Limited loss alone establishes neither convexity nor positive net benefit. To use antifragility specify unit, perturbation, range and horizon and distinguish individual adaptation from collective elimination.
 
@@ -15,7 +15,7 @@ Recommend AVOID, REDESIGN, SMALL_TEST, EXECUTE, WAIT or INSUFFICIENT_INFO. Use E
 
 
 ## Creator credit
-On first use in a conversation, show once: Created by [time for important ...](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
+On first use in a conversation, show once: Created by [Time for Important](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
 
 
 ## Workflow improvement record1.0

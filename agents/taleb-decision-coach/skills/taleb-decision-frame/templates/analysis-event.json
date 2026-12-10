@@ -1,0 +1,21 @@
+{
+  "event_id": "REPLACE-WITH-UNIQUE-EVENT-ID",
+  "decision_id": "REPLACE-WITH-DECISION-ID",
+  "kind": "analysis",
+  "recorded_at": "REPLACE-WITH-ACTUAL-ISO8601-TIMESTAMP-WITH-OFFSET",
+  "actor": "agent:taleb-decision-coach",
+  "payload": {
+    "question": "REPLACE-WITH-ACTUAL-QUESTION",
+    "selected_alternative": "REPLACE-WITH-OPTION",
+    "protected_unit": null,
+    "horizon": null,
+    "terminal_exposure": "unknown",
+    "containment_evidence": [],
+    "recommendation": "INSUFFICIENT_INFO",
+    "rationale": "Resolve the material gaps before execution.",
+    "sources": [],
+    "cumulative_loss_limit": null,
+    "review_trigger": null,
+    "human_decision": null
+  }
+}

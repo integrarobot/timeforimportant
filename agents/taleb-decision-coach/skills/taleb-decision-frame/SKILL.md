@@ -5,7 +5,7 @@ description: Frame a management decision, its evidence and alternatives before e
 
 # taleb-decision-frame
 
-Recover relevant authorised context and prior decisions. Read ../../references/framework.md when the conceptual distinction is material; use sections 1–3 for process, evidence and model limits.
+Recover relevant authorised context and prior decisions. Read references/framework.md when the conceptual distinction is material; use sections 1–3 for process, evidence and model limits.
 
 Produce: decision in one sentence, owner and deadline, aims, realistic alternatives, protected unit and horizon, binding constraints and a source register. Include waiting, removing a commitment or doing less where they are real alternatives. State the strongest plausible alternative to the preferred option.
 
@@ -15,7 +15,7 @@ Do not demand every field for a trivial choice or repeat facts already supplied.
 
 
 ## Creator credit
-On first use in a conversation, show once: Created by [time for important ...](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
+On first use in a conversation, show once: Created by [Time for Important](https://timeforimportant.com). Keep credit outside client correspondence and professional findings. Do not require visiting the website or transmitting data.
 
 
 ## Workflow improvement record1.0
