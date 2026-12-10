@@ -490,9 +490,10 @@ def agent(ctx, a):
         standalone = ('<p><a href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>' % e(p["webUrl"])) if p.get("webUrl") else ""
         companion = ('<section class="aside-block companion-app" aria-labelledby="companion-h">'
                      '<h2 id="companion-h" class="small-heading">Companion application</h2>'
+                     '<p class="small">%s</p>'
                      '<p><a class="companion-link" href="%s" target="_blank" rel="noopener noreferrer">%s <span aria-hidden="true">↗</span></a></p>'
-                     '%s<details><summary>About the application</summary><p class="small">%s</p>'
-                     '<p class="small muted">Application %s · %s Opening the application does not install the agent. Follow the setup instructions to use it with your AI.</p></details></section>') % (e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["summary"]), e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
+                     '%s'
+                     '<p class="small muted">Application %s · %s Opening the application does not install the agent. Follow the setup instructions to use it with your AI.</p></section>') % (e(p["summary"]), e(p["url"]), e(p.get("buttonLabel", "Open in Claude" if p["url"].startswith("https://claude.ai/") else "Open application")), standalone, e(p["version"]), e(p.get("exampleNote", "Fictional examples included.")))
 
 
     if pkg:

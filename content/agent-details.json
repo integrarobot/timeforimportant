@@ -102,7 +102,7 @@
       "url": "https://timeforimportant.com/assets/apps/performance-reviews/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/performance-reviews/performance-reviews-v021-workflow.svg",
@@ -147,7 +147,7 @@
       "url": "https://timeforimportant.com/assets/apps/variable-pay-goals/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Documented incentive goals and exact linear payout scenarios for human approval. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "Documented incentive goals and exact linear payout scenarios for human approval. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/variable-pay-goals/variable-pay-goals-workflow.svg",
@@ -191,7 +191,7 @@
       "url": "https://timeforimportant.com/assets/apps/onboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An induction task list with owners, dates and references showing what has been completed. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "An induction task list with owners, dates and references showing what has been completed. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/onboarding-checklist/onboarding-checklist-workflow.svg",
@@ -1032,7 +1032,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/8mhFvmSBa295cjSRTZk1Co",
       "version": "0.1.2",
-      "summary": "Turn confirmed requirements into a traceable request. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Turn confirmed requirements into a traceable request. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/missing-document-review/index.html"
     },
     "workflowDiagram": {
@@ -1074,7 +1074,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UFizmXmnq69qU4HdMaVfnK",
       "version": "0.1.2",
-      "summary": "Arrive with the right evidence and the right questions. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Arrive with the right evidence and the right questions. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/inspection-preparation/index.html"
     },
     "workflowDiagram": {
@@ -1642,7 +1642,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/T9yjfGNBoEuN2Sy94wXbEe",
       "version": "1.0.0",
-      "summary": "Open the companion tool to keep notes, record decisions and review your progress. It is separate from the AI agent; transfer information yourself. Opening the example does not prove that the agent is set up or useful for your work."
+      "summary": "A separate tool to keep notes, record decisions and review progress. Transfer information to and from the AI agent yourself."
     }
   },
   "daily-focus": {
@@ -2087,7 +2087,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/W4w8PQkFr4TxqWJVwS8pD2",
       "version": "1.0.0",
-      "summary": "Open the companion tool to keep notes, record decisions and review your progress. It is separate from the AI agent; transfer information yourself. Opening the example does not prove that the agent is set up or useful for your work."
+      "summary": "A separate tool to keep notes, record decisions and review progress. Transfer information to and from the AI agent yourself."
     }
   },
   "strategy-check-in": {
@@ -2136,7 +2136,7 @@
       "url": "https://timeforimportant.com/assets/apps/leave-coverage-planner/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "Leave scenarios compared with explicit role, shift and minimum-coverage rules. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/leave-coverage-planner/leave-coverage-planner-workflow.svg",
@@ -2181,7 +2181,7 @@
       "url": "https://timeforimportant.com/assets/apps/training-needs-brief/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "Role requirement gaps and proposed learning actions, separated from competence certification. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/training-needs-brief/training-needs-brief-workflow.svg",
@@ -2224,7 +2224,7 @@
       "url": "https://timeforimportant.com/assets/apps/recruitment-coordination/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "A hiring logistics board with missing records, interview conflicts and unsent coordination drafts. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/recruitment-coordination/recruitment-coordination-workflow.svg",
@@ -2267,7 +2267,7 @@
       "url": "https://timeforimportant.com/assets/apps/offboarding-checklist/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An exit checklist showing equipment returns, access checks and confirmed transfers of records. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "An exit checklist showing equipment returns, access checks and confirmed transfers of records. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/offboarding-checklist/offboarding-checklist-workflow.svg",
@@ -2310,7 +2310,7 @@
       "url": "https://timeforimportant.com/assets/apps/hr-policy-navigator/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "Cited approved policy passages, applicability limits and unresolved questions for HR. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/hr-policy-navigator/hr-policy-navigator-workflow.svg",
@@ -2352,7 +2352,7 @@
       "url": "https://timeforimportant.com/assets/apps/people-records-check/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "A staff-record discrepancy register preserving original values and correction provenance. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "A staff-record discrepancy register preserving original values and correction provenance. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/people-records-check/people-records-check-workflow.svg",
@@ -2394,7 +2394,7 @@
       "url": "https://timeforimportant.com/assets/apps/payroll-change-pack/index.html",
       "version": "0.1.1",
       "buttonLabel": "Open application",
-      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified."
+      "summary": "An evidence register of payroll change requests, approval gaps and duplicate references. Enter details, review results and save progress; transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/payroll-change-pack/payroll-change-pack-workflow.svg",
@@ -2701,7 +2701,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/MnyjQTjWBK9WhaHkLf9piT",
       "version": "0.1.2",
-      "summary": "See who fits the assignment, and what still needs checking. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "See who fits the assignment, and what still needs checking. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-assignment-coordinator/index.html"
     },
     "workflowDiagram": {
@@ -2743,7 +2743,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/QDN8pMQov2TxbG7aTtZWMw",
       "version": "0.1.2",
-      "summary": "Keep comparable evidence useful without hiding its limits. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Keep comparable evidence useful without hiding its limits. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/comparable-evidence-pack/index.html"
     },
     "workflowDiagram": {
@@ -2785,7 +2785,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/LMwyrpAAbMtS7ZMpRkWCm6",
       "version": "0.1.2",
-      "summary": "Make conflicting property details visible before they travel further. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Make conflicting property details visible before they travel further. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/property-record-cross-check/index.html"
     },
     "workflowDiagram": {
@@ -2829,7 +2829,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/9xB6iCFZJLRV6NArRZs1Ez",
       "version": "0.1.2",
-      "summary": "Find internal mismatches before the professional review. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Find internal mismatches before the professional review. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-report-consistency/index.html"
     },
     "workflowDiagram": {
@@ -2871,7 +2871,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/UUrgWNNMo4NqqRPk5d8X41",
       "version": "0.1.2",
-      "summary": "See the next commitment, the blocker and its owner. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "See the next commitment, the blocker and its owner. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-delivery-tracker/index.html"
     },
     "workflowDiagram": {
@@ -2913,7 +2913,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/6e2d556ZBD5JmD1MpAG4mU",
       "version": "0.1.2",
-      "summary": "Track the change without confusing it with acceptance. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Track the change without confusing it with acceptance. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-revision-log/index.html"
     },
     "workflowDiagram": {
@@ -2956,7 +2956,7 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/K26FrBquXi1KCeduC2pM8T",
       "version": "0.1.2",
-      "summary": "Reconcile fees before administration issues an invoice. Enter or import the case details, review the findings against their sources, and save your progress. Includes fictional examples; effectiveness in a real firm has not yet been verified.",
+      "summary": "Reconcile fees before administration issues an invoice. Enter details, review results and save progress; transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/valuation-billing-pack/index.html"
     },
     "workflowDiagram": {
@@ -3289,7 +3289,7 @@
       "version": "0.4.0",
       "buttonLabel": "Open in Claude",
       "exampleNote": "Spain automatic Toledo case: EUR195,000 asking, three adverts, one notarial aggregate and zero verified individual sales. Original Toledo and England examples retained.",
-      "summary": "Supervised automatic source collection and manual evidence in Spain, with three separate evidence classes, dates, failures, review and JSON continuity. Supported England collectors retained.",
+      "summary": "Collect public property evidence in Spain or England, review sources and save progress. Transfer information to and from the AI agent yourself.",
       "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
     },
     "workflowDiagram": {
@@ -3335,7 +3335,7 @@
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
       "version": "0.5.0",
-      "summary": "Keep the case details, original documents and outstanding tasks together. Follow the setup questions, choose the task you need and review the findings. Save a private backup to continue later. Transfer information to and from the agent yourself."
+      "summary": "A workspace for case details, documents and outstanding tasks. Review findings and save a private backup to continue later. Transfer information to and from the AI agent yourself."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
