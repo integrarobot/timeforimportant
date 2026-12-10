@@ -3,3 +3,5 @@
 .table-scroll{overflow-x:auto;max-width:100%;margin:16px 0 24px}table{border-collapse:collapse;font-size:14px;min-width:720px;width:100%;text-align:left}th,td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e7edf3;font-weight:400}td:last-child{min-width:75px}h3{margin-top:22px}@media print{.table-scroll{overflow:visible}table{min-width:0;font-size:9px}td,th{padding:5px}}
 
 dialog{background:var(--paper,#faf9f5);color:var(--ink,#191914);border:1px solid #ccc9be;border-radius:12px;padding:24px;max-width:min(500px,90vw);box-shadow:0 12px 60px #0003}dialog::backdrop{background:#19191466}
+
+.layout > *{min-width:0}
