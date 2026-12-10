@@ -1,0 +1,6 @@
+interface:
+  display_name: "Public Tender Readiness · Time for Important"
+  short_description: "Review a synthetic tender and changed requirements"
+  icon_small: "./assets/tender-readiness.svg"
+  icon_large: "./assets/tender-readiness.svg"
+  default_prompt: "Use $public-tender-readiness to inspect the Spain sample, its selected lots, source revisions and pending human checks."

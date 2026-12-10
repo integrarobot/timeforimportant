@@ -1,0 +1,24 @@
+{
+  "standard_version": "1.0",
+  "package_version": "0.1.0-prototype",
+  "package": {
+    "status": "pending",
+    "date": null,
+    "evidence": []
+  },
+  "installation": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "use": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "limits": "Public embedded-fixture sample and procedure source only. No released ZIP, account installation, professional acceptance or measured saving. Browser fixture checks are separate from model/host evidence."
+}

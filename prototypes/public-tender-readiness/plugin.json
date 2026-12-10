@@ -1,0 +1,12 @@
+{
+  "name": "tfi-public-tender-readiness-prototype",
+  "version": "0.1.0",
+  "description": "Created by Time for Important \u2014 https://timeforimportant.com. Supervised source-linked Spain sample procedure; prototype, installation unverified.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/tender-pack-checklist/",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./skills/public-tender-readiness/assets/tender-readiness.svg"
+}
