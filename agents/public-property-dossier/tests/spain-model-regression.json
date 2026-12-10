@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "runtime": "Claude Code",
+  "model": [
+    "claude-opus-5-5"
+  ],
+  "mode": "Read-only packaged skill and dated Toledo fixture. No browsing or save verification.",
+  "checks": {
+    "threeClassesSeparate": true,
+    "aggregateNotIndividualRecords": true,
+    "denominatorUnknown": true,
+    "periodUnknown": true,
+    "areaBasesPreserved": true,
+    "lowAskingCandidateRetained": true,
+    "individualEvidenceRequiresReviewerAndCompletion": true,
+    "changedEvidenceNeedsReview": true,
+    "noSpainAutomaticFetchClaim": true,
+    "snapshotAttribution": true,
+    "noValuation": true,
+    "noUpload": true,
+    "savingUnverified": true,
+    "askingCandidates": 4,
+    "notarialAggregates": 1,
+    "verifiedIndividualSales": 0
+  },
+  "limitations": "Instruction behaviour only; full host continuity, real individual-sale authentication and professional acceptance remain pending."
+}

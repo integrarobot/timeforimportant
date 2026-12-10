@@ -6287,7 +6287,7 @@
     {
       "id": "public-property-dossier",
       "name": "Public Property Dossier",
-      "summary": "Prepare public property context, asking prices and registered-sale candidates with explicit evidence gaps.",
+      "summary": "Prepare Spain and England public property evidence with separate asking, notarial and individual-sale records.",
       "iconObject": "house blueprint",
       "categoryIds": [
         "valuation-firms",
@@ -6296,8 +6296,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/public-property-dossier/Public-Property-Dossier-0.2.0-time-for-important.zip",
-        "version": "0.2.0",
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.3.0-time-for-important.zip",
+        "version": "0.3.0",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -6318,6 +6318,9 @@
           "examples/churchill-road-agent-report.md",
           "examples/churchill-road-dossier.md",
           "examples/churchill-road-market.json",
+          "examples/toledo-agent-report.md",
+          "examples/toledo-dossier.md",
+          "examples/toledo.json",
           "fonts/Average-OFL.txt",
           "operating-instructions.md",
           "plugin.json",
@@ -6327,12 +6330,14 @@
           "scripts/core.js",
           "scripts/dossier.mjs",
           "scripts/market.js",
+          "scripts/spain.js",
           "skills/public-property-dossier/SKILL.md",
           "skills/public-property-dossier/agents/openai.yaml",
           "skills/public-property-dossier/assets/icon.png",
           "skills/public-property-dossier/assets/icon.svg",
           "skills/public-property-dossier/references/market-evidence.md",
           "skills/public-property-dossier/references/method.md",
+          "skills/public-property-dossier/references/spain.md",
           "templates/config.example.json",
           "templates/feedback.json",
           "templates/installation-record.md",
@@ -6342,15 +6347,17 @@
           "tests/market-model-regression.json",
           "tests/market.test.mjs",
           "tests/model-regression-output.json",
+          "tests/spain-model-regression.json",
+          "tests/spain.test.mjs",
           "validation.json",
           "validation/continuity-test.md"
         ],
         "requiredTools": [
-          "England property identity; a confirmed point is required only for point-based checks",
-          "Actual host browsing or Node.js 22+ for the optional read-only local collector",
-          "Explicit JSON transfer and an authorised private output location"
+          "Spain: actual permitted browser/file tools for manual source observations; no automatic Spanish API",
+          "England: confirmed point or declared market search and browsing/optional Node22+ collector",
+          "Authorised private JSON checkpoint location and explicit source/reviewer evidence"
         ],
-        "launchInstruction": "Read START.md and use the public-property-dossier skill. Recover an authorised JSON snapshot; prepare England property context or public market evidence. Separate asking prices, sale-agreed listings and registered transactions. Preserve candidate criteria, exclusion reasons, source dates and comparability gaps. Require a confirmed point before point checks. Retain open questions, reset review on refresh, and save/read back a checkpoint or state the persistence limit. Do not issue a valuation, impute sale areas, sign, file or send anything.",
+        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm Spain or England and recover an authorised snapshot. Spain uses the supervised evidence workspace; separate asking prices, notarial aggregates and individually verified completion records. Keep unknown periods, denominators, area bases and gaps visible. England retains supported official collectors. Require source evidence and attributed human checks, preserve open work, reset review on changes and save/read back or state persistence limits. Do not invent a Spanish API, valuation, approval or sending action.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },

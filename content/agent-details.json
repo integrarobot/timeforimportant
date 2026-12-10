@@ -3243,51 +3243,53 @@
   "public-property-dossier": {
     "cadence": "Per property, manually triggered",
     "workflow": [
-      "Recover the latest authorised snapshot. Identify the England property; require a confirmed point only for spatial checks.",
-      "Collect official context or public market facts. Keep asking, Sold STC and registered sales separate with dates and source coverage.",
-      "Declare comparison filters and every exclusion, retain price anomalies and missing measurements, obtain human review and save/read back unresolved work."
+      "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
+      "England: collect supported official context/registry records. Spain: record actual manual source observations with date, territory, filters and period.",
+      "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
+      "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
+      "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint."
     ],
     "inputs": [
-      "Confirmed England coordinates, property label and point provenance",
-      "Optional checked Historic England reference",
-      "Latest authorised dossier JSON and review questions, when available",
-      "Public listing observations and a declared HM Land Registry search/filter; exact subject number may remain unresolved"
+      "Jurisdiction and available property identity; a confirmed England point is required for spatial checks",
+      "Actual source observations/URLs, dates, area bases, notarial filters and known/unknown period",
+      "Individual completion evidence with identity, consideration, date, source reference and attributed human checks, where available",
+      "Latest authorised dossier JSON and unresolved questions"
     ],
     "outputs": [
-      "Source-linked public planning and heritage context with explicit coverage",
-      "Professional questions and separately labelled unverified leads",
-      "Downloadable dossier and JSON continuity snapshot",
-      "Separate asking-price and registered-sale candidate tables, raw descriptive statistics and a rejection log"
+      "Separate asking-price, notarial-statistic and verified individual-sale registers",
+      "Source-linked uncertainty and rejection log with professional questions",
+      "Dossier report and explicit JSON continuity snapshot"
     ],
     "connections": [
-      "Public read-only APIs: Planning Data, Environment Agency and HM Land Registry Price Paid Data. No paid service or API key.",
-      "Browser restrictions may block direct queries; the optional Node collector exports the same JSON format.",
-      "No automatic connection between the application and a chat; transfer snapshots explicitly."
+      "England read-only collectors: Planning Data, Environment Agency and HM Land Registry; no paid service/key.",
+      "Spain is a manual source-evidence workspace. No automatic Spanish API, cadastral/registry request, planning/flood check or notarial refresh is installed.",
+      "No automatic app/chat connection. Transfer JSON explicitly; Claude sandbox may restrict source requests, download and print."
     ],
     "review": [
-      "A professional confirms location, listed-entry scope, legal applicability and technical significance. A source match is not a valuation or statutory clearance.",
-      "Candidates are not accepted professional comparables. Confirm identity, size, bedrooms, condition and transaction circumstances; Sold STC is not completion. No automatic adjustment or valuation is produced."
+      "Human-attributed individual evidence verification is not software source authentication or professional acceptance as a comparable.",
+      "Adverts and statistical counters cannot establish individual completions. Preserve source observation dates, unknown periods/denominators and different area definitions.",
+      "A professional decides applicability, independence and suitability. No valuation, legal sufficiency or automatic price adjustments."
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/C1AYbC6is877MaCDbY59g8",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "buttonLabel": "Open in Claude",
-      "exampleNote": "Dated home-for-sale case: Churchill Road, Norwich (£250,000 asking), plus 2 Willow Road public context.",
-      "summary": "England prototype with public context, separately typed asking and registered-sale evidence, declared candidate filters, rejection reasons, human review and JSON continuity. No private client manual is needed.",
+      "exampleNote": "Spain: Toledo (EUR155,000 asking), four adverts, one notarial aggregate and zero individual verified sales. England examples retained.",
+      "summary": "Spain and England evidence workspace in English. Spain supports manual source observations, three separate evidence classes, attributed human checks, review and JSON continuity. England retains supported official collectors.",
       "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",
-      "alt": "Recover a property dossier, collect separate public context and price evidence, filter candidates with a rejection log, expose gaps, obtain review and save pending work.",
-      "summary": "A supervised public-data procedure with explicit location, coverage, review and continuity boundaries.",
+      "alt": "Confirm jurisdiction, recover a dossier, collect supported England sources or manual Spain observations, separate three evidence classes, obtain human evidence/context review and save pending work.",
+      "summary": "Spain manual evidence and England collectors share source dates, human authority and recoverable state.",
       "textSteps": [
-        "Recover the latest authorised snapshot. Identify the England property; require a confirmed point only for spatial checks.",
-        "Collect official context or public market facts. Keep asking, Sold STC and registered sales separate with dates and source coverage.",
-        "Declare comparison filters and every exclusion, retain price anomalies and missing measurements, obtain human review and save/read back unresolved work.",
-        "An unlocated market case cannot run point checks. Ambiguous assets stop dependent work; partial sources and unmatched comparisons stay visible.",
-        "Sold STC is a listing observation; sale areas are not imputed. Low-price records are investigated rather than silently removed.",
-        "Refreshing sources resets review and preserves questions. Listing dates are not refreshed by registry queries.",
-        "No valuation, title search, submission, signing, payment or scheduled monitoring is installed."
+        "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
+        "England: collect supported official context/registry records. Spain: record actual manual source observations with date, territory, filters and period.",
+        "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
+        "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
+        "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint.",
+        "Pending or changed individual claims do not count as verified; an aggregate never becomes individual comparable records.",
+        "No valuation, paid search, account creation, advertiser contact or scheduler is installed."
       ],
       "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."
     }

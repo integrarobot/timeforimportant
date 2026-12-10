@@ -277,9 +277,15 @@ class SiteBuild(unittest.TestCase):
         self.assertIn("Pending verification", page)
 
     def test_no_fake_ratings_or_metrics(self):
-        joined = "\n".join(self.pages.values()).lower()
-        for bad in ("aggregaterating", "ratingvalue", "testimonial", "hours saved", "€", "$/mo"):
-            self.assertNotIn(bad, joined)
+        for rel, text in self.pages.items():
+            lower = text.lower()
+            for bad in ("aggregaterating", "ratingvalue", "testimonial", "hours saved"):
+                self.assertFalse(bad in lower, "%s contains unsupported claim %s" % (rel, bad))
+            # Companion apps display sourced property prices; those are not package fees.
+            # Retain the marketing-price guard on the catalogue and other site pages.
+            if not rel.startswith("assets/apps/"):
+                for bad in ("€", "$/mo"):
+                    self.assertFalse(bad in lower, "%s contains package pricing %s" % (rel, bad))
 
 
 class PackagePath(unittest.TestCase):

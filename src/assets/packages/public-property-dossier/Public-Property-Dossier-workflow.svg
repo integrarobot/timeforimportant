@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="display:block;max-height:100vh" viewBox="0 0 1800 1160" data-layout="semantic-process" role="img" aria-labelledby="title desc">
-<title id="title">From public sources to a reviewable property dossier</title><desc id="desc">Public Property Dossier · England pilot · Source matches and professional decisions remain separate</desc><metadata>Copyright 2012 The Average Project Authors (https://github.com/etunni/average)
+<title id="title">From public sources to a reviewable property dossier</title><desc id="desc">Choose the jurisdiction and recover state. England uses supported official collectors; Spain records dated manual observations. Keep asking adverts, notarial aggregates and property-level completion evidence separate. A person reviews individual evidence; changed, pending or unsupported claims are not verified. Context and professional comparable acceptance are separate. Reset review on changes and preserve unresolved work. Save, read back and recover. No valuation, paid search, contact or scheduler.</desc><metadata>Copyright 2012 The Average Project Authors (https://github.com/etunni/average)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -96,7 +96,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#77766d"/></marker></defs>
 <rect width="1800" height="1160" fill="#f3f1ec"/>
 <text x="48" y="54" font-size="40" text-anchor="start" fill="#191914"><tspan x="48" dy="0">From public sources to a reviewable property dossier</tspan></text>
-<text x="48" y="95" font-size="23" text-anchor="start" fill="#6e6c63"><tspan x="48" dy="0">Public Property Dossier · England pilot · Source matches and professional decisions remain separate</tspan></text>
+<text x="48" y="95" font-size="23" text-anchor="start" fill="#6e6c63"><tspan x="48" dy="0">Public Property Dossier · Spain and England · Evidence checks and professional acceptance remain separate</tspan></text>
 <polyline points="308,274 412,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)"/>
 <polyline points="668,274 772,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)"/>
 <polyline points="1028,274 1132,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)"/>
@@ -108,7 +108,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 </g>
 <text x="180" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="180" dy="0">SCOPE AND CONTINUITY</tspan></text>
 <text x="180" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="180" dy="0">Confirm the asset</tspan></text>
-<text x="41" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="41" dy="0">Recover the checkpoint. A</tspan><tspan x="41" dy="29.900000000000002">person confirms the England</tspan><tspan x="41" dy="29.900000000000002">point and any listed</tspan><tspan x="41" dy="29.900000000000002">reference.</tspan></text>
+<text x="41" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="41" dy="0">Recover the checkpoint.</tspan><tspan x="41" dy="29.900000000000002">Choose Spain or England;</tspan><tspan x="41" dy="29.900000000000002">confirm available property</tspan><tspan x="41" dy="29.900000000000002">identity.</tspan></text>
 <text x="540" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="540" dy="0">02</tspan></text>
 <g data-workflow-shape="documents" data-workflow-role="input">
 <rect x="476" y="196" width="130" height="150" rx="7" fill="#e5eeea" stroke="#80988b" stroke-width="1.5" transform="rotate(-8 540 274)"/>
@@ -120,7 +120,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 </g>
 <text x="540" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="540" dy="0">PUBLIC EVIDENCE</tspan></text>
 <text x="540" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="540" dy="0">Collect official</tspan><tspan x="540" dy="40.300000000000004">records</tspan></text>
-<text x="401" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="401" dy="0">Read official context or</tspan><tspan x="401" dy="29.900000000000002">registered sales. Keep</tspan><tspan x="401" dy="29.900000000000002">dated listing facts</tspan><tspan x="401" dy="29.900000000000002">separate.</tspan></text>
+<text x="401" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="401" dy="0">England: supported APIs.</tspan><tspan x="401" dy="29.900000000000002">Spain: manual source</tspan><tspan x="401" dy="29.900000000000002">observations with dates and</tspan><tspan x="401" dy="29.900000000000002">filters.</tspan></text>
 <text x="900" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">03</tspan></text>
 <g data-workflow-shape="analysis" data-workflow-role="process">
 <circle cx="900" cy="274" r="76" fill="#ece7f1" stroke="#9c89aa" stroke-width="2"/>
@@ -129,7 +129,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 </g>
 <text x="900" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">AGENT PREPARATION</tspan></text>
 <text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Prepare the context</tspan></text>
-<text x="761" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Separate asking and sale</tspan><tspan x="761" dy="29.900000000000002">evidence. Filter</tspan><tspan x="761" dy="29.900000000000002">candidates; retain gaps and</tspan><tspan x="761" dy="29.900000000000002">rejections.</tspan></text>
+<text x="761" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Separate adverts, notarial</tspan><tspan x="761" dy="29.900000000000002">aggregates and individual</tspan><tspan x="761" dy="29.900000000000002">sales. Retain gaps and</tspan><tspan x="761" dy="29.900000000000002">rejections.</tspan></text>
 <text x="1260" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">04</tspan></text>
 <g data-workflow-shape="decision" data-workflow-role="human">
 <path d="M1260 180 L1382 274 L1260 368 L1138 274 Z" fill="#f4ead5" stroke="#ae945e" stroke-width="2"/>
@@ -137,7 +137,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 </g>
 <text x="1260" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">HUMAN DECISION</tspan></text>
 <text x="1260" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1260" dy="0">Context reviewed?</tspan></text>
-<text x="1121" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1121" dy="0">A person checks scope and</tspan><tspan x="1121" dy="29.900000000000002">records decisions. Pending</tspan><tspan x="1121" dy="29.900000000000002">questions remain explicit.</tspan></text>
+<text x="1121" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1121" dy="0">A person checks individual</tspan><tspan x="1121" dy="29.900000000000002">completion evidence and</tspan><tspan x="1121" dy="29.900000000000002">context. Comparable</tspan><tspan x="1121" dy="29.900000000000002">acceptance stays separate.</tspan></text>
 <text x="1620" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1620" dy="0">05</tspan></text>
 <g data-workflow-shape="output" data-workflow-role="output">
 <rect x="1556" y="196" width="130" height="150" rx="7" fill="#e8edde" stroke="#87966e" stroke-width="1.5" transform="rotate(-8 1620 274)"/>
@@ -158,13 +158,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <text x="68" y="740" font-size="17" text-anchor="start" fill="#6e6c63"><tspan x="68" dy="0">EXCEPTIONS &amp; ALTERNATIVE PATHS</tspan></text>
 <path d="M68 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="86" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="86" dy="0">Unclear asset or invalid state</tspan></text>
-<text x="86" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="86" dy="0">Stop point checks; allow explicitly</tspan><tspan x="86" dy="27.3">unlocated market evidence. Recover valid</tspan><tspan x="86" dy="27.3">state.</tspan></text>
+<text x="86" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="86" dy="0">Stop dependent work. Spain has no point</tspan><tspan x="86" dy="27.3">collector; recover valid state.</tspan></text>
 <path d="M634 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="652" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="652" dy="0">No → keep review pending</tspan></text>
-<text x="652" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="652" dy="0">Keep a draft. Sold STC is not completion;</tspan><tspan x="652" dy="27.3">missing areas block sale unit prices.</tspan></text>
+<text x="652" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="652" dy="0">Keep a draft. Aggregates and adverts cannot</tspan><tspan x="652" dy="27.3">create verified individual sales.</tspan></text>
 <path d="M1200 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="1218" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Source or evidence changes</tspan></text>
-<text x="1218" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Reset review. Carry open questions forward</tspan><tspan x="1218" dy="27.3">for the same asset; recheck manual</tspan><tspan x="1218" dy="27.3">evidence.</tspan></text>
+<text x="1218" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Reset review. Changed individual evidence</tspan><tspan x="1218" dy="27.3">leaves the verified count until checked</tspan><tspan x="1218" dy="27.3">again.</tspan></text>
 <polyline points="1620,650 1770,650 1770,912 72,912 72,943" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
 <polyline points="48,1001 30,1001 30,274 101,274" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
 <rect x="48" y="943" width="1704" height="155" rx="24" fill="#e6e5e0"/>

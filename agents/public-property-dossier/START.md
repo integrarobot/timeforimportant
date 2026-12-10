@@ -1,4 +1,19 @@
-# Public Property Dossier 0.2.0
+# Public Property Dossier 0.3.0
+
+Prepare supervised Spain or England property evidence in English. Open the companion application: https://timeforimportant.com/assets/apps/public-property-dossier/index.html . Use **Open Toledo example** for the dated Spain case, or select **Spain** and **Start Spain dossier**. Keep the three evidence classes separate.
+
+Spain: record or update subject facts, asking-price observations and notarial aggregates through the forms, with actual source dates and observer. Add an individual completion record only with its own source; pending claims are not verified. Human evidence verification is not comparable acceptance. No automatic Spanish fetch or refresh exists. JSON transfer to/from agents is explicit. Use Show copyable JSON / Paste JSON snapshot when the host blocks downloads. Never upload private customer evidence to public examples.
+
+Optional Node report from a saved Spain snapshot (no network):
+```sh
+node scripts/dossier.mjs report --input /authorised/toledo.json --out /authorised/report.md
+```
+
+England modes, limits and collector commands follow below. `market` refresh is England-only. New observations reset context review and retain open questions. Export/read back state before moving hosts; full installation and enterprise usefulness remain pending.
+
+---
+
+# Public Property Dossier 0.3.0
 
 Supervised prototype from **time for important ...**. Prepare England public planning and heritage context for a confirmed property point. All generated work is in English. A professional reviews the findings; no valuation or statutory search is produced.
 

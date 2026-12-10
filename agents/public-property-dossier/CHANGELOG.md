@@ -1,4 +1,6 @@
 # Changelog
+## 0.3.0 — 2026-12-10
+Support Spain manual evidence dossiers and the dated Toledo case. Separate asking, notarial aggregates and individually verified completion evidence; source metadata, named human evidence checks, pending claims, change detection, review reset and JSON continuity. Preserve England collectors and old snapshots. No automatic Spanish API, valuation or professional acceptance.
 ## 0.2.0 — 2026-12-10
 Add public market evidence: separate asking, Sold STC and registered transactions; reproducible selection/rejection logs, independent unit-price limits, registry refresh and an ordinary home-for-sale case. Unlocated market-only snapshots are explicit. No valuation or acceptance claim.
 ## 0.1.2 — 2026-12-09

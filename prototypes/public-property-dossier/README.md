@@ -1,10 +1,13 @@
-# Public Property Dossier 0.2.0
-English supervised England prototype. Build with `python3 prototypes/public-property-dossier/build.py` at repository root; the self-contained HTML is also copied to src/assets/apps/public-property-dossier/index.html for static publication. No JavaScript dependencies or paid APIs.
+# Public Property Dossier 0.3.0
 
-Real case: 2 Willow Road, London NW3 1TH. Source snapshot and manual evidence are explicitly dated. Browser and optional Node collector share the same source engine. A supplied point is not a parcel and a no-match is not a clean search. See the agent package for method, limits, continuity and acceptance.
+English companion application for Spain and England. Build: `python3 prototypes/public-property-dossier/build.py`. Self-contained HTML is copied to `src/assets/apps/public-property-dossier/index.html`; a readable Claude artifact edition is also generated. No JavaScript dependency, Spanish API or paid source service is introduced.
 
-The collector does not include comparable sales or price calculations. Direct browser requests may be restricted by a provider or Claude's network sandbox; use the local collector and explicit JSON transfer where necessary. Snapshot mode stays labelled and never claims live data.
+Spain: choose the jurisdiction to start a dossier, or open the dated Toledo case. Record subject facts, asking observations and notarial statistics with source dates. Keep individual completion evidence separate; pending/rejected/changed records do not count as verified. Verification is a named human assertion and a structural/change check, not source authentication, legal sufficiency or acceptance as a professional comparable. Source updates reset review and preserve open work; opening links is not refreshing data. Export/import JSON and download a report. Toledo starts with four adverts, one aggregate and zero individual verified sales.
 
-Original software MIT; original documentation CC BY 4.0; source data and Average font keep their own terms (see the agent's THIRD-PARTY-NOTICES.md and bundled Average-OFL.txt).
+England: preserve 2 Willow Road official public context and Churchill Road asking/registered-sale evidence, supported read-only point/registry collectors and explicit failure/partial states. Confirm an England point before spatial checks. No-match is not clearance.
 
-Market extension: examples/churchill-road-market.json is a dated ordinary home-for-sale case with separate price evidence and a complete selection/rejection log. The collector can refresh registered sales; portal listings are manual, dated observations. No valuation or automatic homogenisation is produced.
+`spain.js` is shared byte-for-byte by app and optional Node report helper. Snapshot schema remains `tfi.public-property-dossier/1`, with explicit Spain mode and old England compatibility. Earlier `tfi.public-market-research/1` Spain snapshots can be imported and converted without creating verified sales.
+
+Standalone web supports downloads and live England queries, subject to provider access. Claude's sandbox has restricted direct source requests and download/print; use the web edition for those operations. Spain supports manual evidence entries in either edition. Show copyable JSON / Paste JSON snapshot provides an in-page transfer path where file downloads are blocked. Full host continuity and firm benefit remain pending.
+
+Original software MIT; original content CC BY4.0. Preserve Average font licence and publisher rights. No private documents, portal media or full third-party method PDFs are bundled.

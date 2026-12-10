@@ -1,7 +1,7 @@
 interface:
   display_name: Public Property Dossier
-  short_description: Public context and price facts
-  default_prompt: Prepare an England public-property context dossier with official sources, coverage gaps and professional questions. Confirm the location before collecting.
+  short_description: Spain and England property evidence
+  default_prompt: Prepare a Spain or England public-property dossier. Confirm jurisdiction, recover the checkpoint and keep asking prices, notarial statistics and verified individual sales separate. Use only actual tools, preserve source dates and professional questions, and state collection limits.
   brand_color: '#191914'
   icon_small: ./assets/icon.png
   icon_large: ./assets/icon.png

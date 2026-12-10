@@ -5,3 +5,5 @@
 dialog{background:var(--paper,#faf9f5);color:var(--ink,#191914);border:1px solid #ccc9be;border-radius:12px;padding:24px;max-width:min(500px,90vw);box-shadow:0 12px 60px #0003}dialog::backdrop{background:#19191466}
 
 .layout > *{min-width:0}
+
+#json-transfer{width:min(760px,94vw);max-width:94vw}#transfer-text{font:12px/1.4 monospace;min-height:220px}.evidence-values{display:grid;grid-template-columns:1fr 1fr;gap:8px}.evidence-values dd{margin:0}form button{margin-top:16px}

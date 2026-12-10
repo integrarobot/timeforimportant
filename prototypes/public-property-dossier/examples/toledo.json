@@ -1,0 +1,275 @@
+{
+  "schema": "tfi.public-property-dossier/1",
+  "appVersion": "0.3.0",
+  "caseId": "spain-112883581",
+  "createdAt": "2026-12-10T05:58:07.204584+00:00",
+  "property": {
+    "label": "Calle Río Tiétar, Santa María de Benquerencia, Toledo 45007",
+    "country": "Spain",
+    "postalCode": "45007",
+    "latitude": null,
+    "longitude": null,
+    "locationConfirmed": false,
+    "listedReference": "",
+    "pointBasis": "Spain evidence dossier. Exact subject identity requires professional confirmation; no point checks run."
+  },
+  "mode": "spain-public-evidence",
+  "sourceChecks": [],
+  "manualEvidence": [],
+  "spainEvidence": {
+    "version": "1",
+    "country": "Spain",
+    "subject": {
+      "id": "112883581",
+      "kind": "asking-price",
+      "sourceUrl": "https://www.idealista.com/inmueble/112883581/",
+      "label": "Calle Río Tiétar, Santa María de Benquerencia, Toledo 45007",
+      "priceEUR": 155000,
+      "areaSqm": 82,
+      "areaBasis": "Advertised constructed area including common parts",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "floor": 1,
+      "lift": false,
+      "observedDate": "2026-12-10",
+      "availability": "Public sale page observed; not confirmed with advertiser",
+      "notes": [
+        "Advertiser reports good condition, furnished, year 1974 and storage. No independent survey or title check.",
+        "Exact building number undisclosed; no point, parcel, subject past sale or cadastral reference inferred.",
+        "77 m² dwelling excluding common parts and82 m² including common parts are claims in the advertisement; the cadastral record was not independently opened."
+      ],
+      "askingEURPerSqm": 1890.24,
+      "alternativeAreas": [
+        {
+          "areaSqm": 77,
+          "basis": "Advertiser says dwelling constructed area excluding common parts, according to Catastro; not independently verified",
+          "askingEURPerSqm": 2012.99
+        }
+      ],
+      "agentReference": "15883",
+      "exactNumber": null,
+      "coordinates": null,
+      "cadastralReference": null,
+      "postcode": "45007"
+    },
+    "askingRecords": [
+      {
+        "id": "112713536",
+        "kind": "asking-price",
+        "sourceUrl": "https://www.idealista.com/inmueble/112713536/",
+        "label": "Calle Río Tiétar",
+        "priceEUR": 139900,
+        "areaSqm": 85,
+        "areaBasis": "Advertised constructed area; inclusion of common parts not verified",
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "floor": 3,
+        "lift": false,
+        "observedDate": "2026-12-10",
+        "availability": "Public sale page observed; not confirmed with advertiser",
+        "notes": [
+          "Same named street; two floors higher without lift; advert reports updated kitchen/plumbing. Exact number and independent condition unknown."
+        ],
+        "askingEURPerSqm": 1645.88
+      },
+      {
+        "id": "112852260",
+        "kind": "asking-price",
+        "sourceUrl": "https://www.idealista.com/inmueble/112852260/",
+        "label": "Calle Río Valdespino",
+        "priceEUR": 154900,
+        "areaSqm": 85,
+        "areaBasis": "Advertised constructed area; inclusion of common parts not verified",
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "floor": 2,
+        "lift": false,
+        "observedDate": "2026-12-10",
+        "availability": "Public sale page observed; not confirmed with advertiser",
+        "notes": [
+          "Headline/basic data 85 m²; narrative 84 m² constructed and 80 m² usable: preserve all three values until resolved.",
+          "Communal outdoor parking; do not treat as an independently deeded garage. Refurbishment and floor differ."
+        ],
+        "askingEURPerSqm": 1822.35
+      },
+      {
+        "id": "113243946",
+        "kind": "asking-price",
+        "sourceUrl": "https://www.idealista.com/inmueble/113243946/",
+        "label": "Calle Río Puentesecas, 4",
+        "priceEUR": 144500,
+        "areaSqm": 78,
+        "areaBasis": "Advertised constructed area; inclusion of common parts not verified",
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "floor": 2,
+        "lift": false,
+        "observedDate": "2026-12-10",
+        "availability": "Public sale page observed; not confirmed with advertiser",
+        "notes": [
+          "Communal residents surface parking and central heating; second floor without lift.",
+          "Advert says available from January without a verified year; current availability requires confirmation."
+        ],
+        "askingEURPerSqm": 1852.56
+      },
+      {
+        "id": "112710207",
+        "kind": "asking-price",
+        "sourceUrl": "https://www.idealista.com/inmueble/112710207/",
+        "label": "Santa María de Benquerencia — renovation candidate",
+        "priceEUR": 129900,
+        "areaSqm": 93,
+        "areaBasis": "Advertised constructed area; inclusion of common parts not verified",
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "floor": 3,
+        "lift": false,
+        "observedDate": "2026-12-10",
+        "availability": "Public sale page observed; not confirmed with advertiser",
+        "notes": [
+          "Renovation needed; communal outdoor parking; third floor without lift. Retain the lower price and investigate differences; no automatic condition adjustment."
+        ],
+        "askingEURPerSqm": 1396.77
+      }
+    ],
+    "notarialStatistics": [
+      {
+        "id": "notariado-45007-used-flats",
+        "kind": "notarial-statistic",
+        "provider": "Consejo General del Notariado — Portal Estadístico del Notariado",
+        "sourceUrl": "https://www.penotariado.com/inmobiliario/buscador-precio-vivienda?constructionType=9&propertyType=14&locationType=CP&kpi=pricePerSqm&locationCode=45007&withStatistics=true",
+        "territory": "45007",
+        "propertyType": "Pisos",
+        "construction": "Segunda mano",
+        "periodLabel": "Last 12 months available; exact months not established",
+        "periodStart": null,
+        "periodEnd": null,
+        "observedDate": "2026-12-10",
+        "observedBy": "Time for Important source research, 10 December 2026",
+        "reportedTransactionCount": 136,
+        "meanPriceEURPerSqm": 1459,
+        "meanConsiderationEUR": 152825,
+        "meanAreaSqm": 105,
+        "priceIndicatorDenominator": null,
+        "areaBasis": "Official user manual p10: constructed area excluding common parts",
+        "limits": [
+          "Aggregate statistics, not 136 individual comparable records. No addresses, property-level considerations or transfer dates were disclosed in the consulted view.",
+          "The exact start/end months were not shown in this public view; do not label it calendar 2026 or the latest 12 calendar months.",
+          "The published methodology copy applies additional quality/right filters for price/amount/area; the reported count need not be the denominator of the price mean.",
+          "No filters for 3 bedrooms, floor, no lift, age, condition or precise 82/77 m² size cohort were applied.",
+          "Exact price method/current version requires confirmation with the provider; consulted methodology PDF is CTNotariado-branded but hosted on a third-party domain.",
+          "Advanced statistics required registration. No account created and no terms accepted."
+        ]
+      }
+    ],
+    "individualRecords": [],
+    "rejections": [
+      {
+        "sourceUrl": "https://www.indomio.es/anuncios/102857625/",
+        "kind": "stale-unverified-listing",
+        "priceSeenInSearchIndexEUR": 199000,
+        "reason": "Search index returned a plausible property; actual browser page returned404. Not used as a live property or comparable."
+      },
+      {
+        "sourceUrl": "https://www.idealista.com/inmueble/113152821/",
+        "kind": "asking-price",
+        "priceEUR": 250000,
+        "evidenceLevel": "Neighbourhood search result card",
+        "reason": "Advertised VPO/protected property, with garage and lift; regime and amenities differ. Not automatically comparable to the subject."
+      },
+      {
+        "sourceUrl": "https://www.idealista.com/inmueble/112305039/",
+        "kind": "asking-price",
+        "priceEUR": 105000,
+        "evidenceLevel": "Neighbourhood search result card",
+        "reason": "Advertised exclusively for professional investors. Possession, inspection and financing conditions not verified; not accepted as a normal-market comparison. No assumption of occupation."
+      },
+      {
+        "sourceUrl": "https://www.idealista.com/inmueble/112752410/",
+        "kind": "asking-price",
+        "priceEUR": 324900,
+        "evidenceLevel": "Neighbourhood search result card",
+        "reason": "New-build promoted in Santa Bárbara, outside the selected used-flat submarket. Not used in the candidate pool."
+      }
+    ],
+    "sources": [
+      {
+        "id": "notariado-map",
+        "url": "https://www.penotariado.com/inmobiliario/buscador-precio-vivienda?constructionType=9&propertyType=14&locationType=CP&kpi=pricePerSqm&locationCode=45007&withStatistics=true",
+        "status": "read",
+        "level": "primary live public UI",
+        "finding": "45007 / Segunda mano / Pisos:1459€/m²,136reported transactions,152825€ mean amount,105m² mean area."
+      },
+      {
+        "id": "notariado-manual",
+        "url": "https://www.penotariado.com/inmobiliario/assets/documents/Manual_Usuario.pdf",
+        "status": "read",
+        "level": "primary official PDF",
+        "finding": "Dated27February2026; p6 rolling12months; p7–10 indicator definitions; p10 constructed area excludes common parts; p13 report offers exact period."
+      },
+      {
+        "id": "notariado-method-copy",
+        "url": "https://bloy-dawson.com/wp-content/uploads/2026/03/Metodologia-PIN-CTNotariado-1.pdf",
+        "status": "read",
+        "level": "third-party-hosted CTNotariado-branded methodology copy; current official version not verified",
+        "finding": "pp5–9: count versus price indicator universes differ; exclusion/rights/quality rules; VPO excluded from property indicators."
+      },
+      {
+        "id": "mivau-catalogue",
+        "url": "https://datos.gob.es/es/catalogo/e05233601-transacciones-inmobiliarias-de-vivienda",
+        "status": "read",
+        "level": "official metadata",
+        "finding": "CCBY4 metadata; quarterly aggregated number/value data, not a transaction-address register."
+      },
+      {
+        "id": "mivau-csv",
+        "url": "https://cdn.mivau.gob.es/portal-web-mivau/Datos_MIVAU/CSV/VDP003_01.csv",
+        "status": "downloaded-and-read",
+        "level": "primary official CSV",
+        "finding": "26,962 rows,541 province 45 rows,latest 2026 Q2; no property address or transaction ID. Toledo here is the province.3,279 free used-home transactions in the count row; not municipal comparables. Separate price/count rows use zero placeholders; duplicate protected row and readme unit ambiguity require reconciliation before price import."
+      },
+      {
+        "id": "mivau-readme",
+        "url": "https://cdn.mivau.gob.es/portal-web-mivau/Datos_MIVAU/Info/Readme_VDP003_01.pdf",
+        "status": "read",
+        "level": "primary official PDF",
+        "finding": "Aggregated statistical territory/time observations. Units and copied labels ambiguous; not used to assign a property price."
+      },
+      {
+        "id": "catastro",
+        "url": "https://www.catastro.hacienda.gob.es/es-es/faqs.html",
+        "status": "read",
+        "level": "primary official reference",
+        "finding": "Public physical/cadastral descriptors and annually derived reference-value modules are different evidence from a particular achieved consideration. Exact subject record not queried because identity unresolved."
+      },
+      {
+        "id": "registradores",
+        "url": "https://www.registradores.org/-/cuando-cuesta-una-nota-simple-en-un-registro-de-la-propiedad",
+        "status": "read",
+        "level": "primary official service description",
+        "finding": "Individual notes are a charged service; none ordered. No free property-level price obtained. A note is not assumed to supply an appropriate historical consideration."
+      }
+    ],
+    "method": "Dated public browser observations. Spain source entries are manual; opening a link does not refresh evidence."
+  },
+  "pendingQuestions": [
+    "Confirm exact subject address, cadastral reference, protection regime and legal extent before property-specific checks.",
+    "Resolve constructed-with-common / constructed-without-common / usable area for the subject and every candidate.",
+    "Confirm availability, condition, charges, parking rights, furniture and any transaction-specific restrictions with authorised evidence.",
+    "Obtain current official notarial methodology and exact rolling period; do not equate count 136 with the price denominator.",
+    "Obtain lawful independent completed-sale evidence if the intended valuation needs it; this public dossier has none at property level.",
+    "Measure preparation/review time and professional acceptance with a firm; no savings or willingness-to-pay claim."
+  ],
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "note": "",
+    "at": null
+  },
+  "limits": [
+    "Spain supervised evidence preparation, not a valuation, title search or statutory clearance.",
+    "Asking prices, notarial aggregates and individually verified completion evidence are separate. No pooled mean or automatic adjustment.",
+    "Manual evidence verification is an attributed human assertion, not a software certification or acceptance as a professional comparable.",
+    "No automatic Spain collection or refresh, paid registry search, account creation, submission or contacting an advertiser is installed."
+  ]
+}

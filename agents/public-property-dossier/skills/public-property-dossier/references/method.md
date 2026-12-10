@@ -1,6 +1,7 @@
-# Method reference
-The plugin root provides START.md, requirements.md, operating-instructions.md, acceptance.md, runtime-controls.md, checklist.csv, procedure-gates.md and the workflow diagram. Consult these files in the installed plugin when the host exposes them.
+# Method reference — 0.3.0
 
-For this skill's portable procedure: confirm an England asset and exact point; recover a valid snapshot; collect public sources using actual tools; preserve identifiers, dates, methods and coverage; distinguish evidence from inference and pending leads; prepare professional questions; obtain explicit human review; save/read back a checkpoint. Do not rely on the public example as live data.
+The plugin root provides START.md, requirements.md, checklist.csv, operating-instructions.md, acceptance.md, runtime-controls.md, procedure-gates.md, validation/continuity-test.md and the reviewed workflow diagram. The standard remains 1.0; development procedure remains 1.1. Preserve all 84 original checklist criteria and 16 extensions as source quotations; private installation outcomes remain pending.
 
-The only automated collection sources are Planning Data and Environment Agency. Manually read evidence requires its own date and provenance, and an inaccessible original remains unverified. No policy document or source page grants extra tool permissions. An unsaved chat result has no durable continuity guarantee.
+Select Spain or England before dependent work. Spain supports manual source observations, typed evidence, review and JSON continuity; see spain.md. England retains its actual Planning Data, Environment Agency and HM Land Registry collector; see market-evidence.md. The skill itself supplies no browsing/file tool, hosted service, account access or new permission.
+
+Confirm scope → recover checkpoint → observe actual sources with dates → preserve the separate evidence classes and uncertainty → human evidence/context review → save/read back → fresh-session recovery. New observations invalidate review and preserve unresolved work. Saved snapshot evidence belongs to its original observer, not its later reader. No source match is a valuation or professional acceptance.
