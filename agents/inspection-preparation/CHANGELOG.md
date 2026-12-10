@@ -12,3 +12,7 @@ Initial supervised procedure and separate deterministic application, specific so
 ## 0.1.6 — 2026-12-10
 
 Visible Time for Important creator credit, project link and one first-use credit per conversation. Procedure, permissions, application version and assurance stages unchanged.
+
+## Unreleased — official-directory preparation
+
+Added the listing README, project/support/privacy/licence links and directory icon path. Core procedure and published downloadable ZIPs are unchanged. Official review and organization eligibility remain separate.

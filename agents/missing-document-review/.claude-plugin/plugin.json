@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/missing-document-review/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/missing-document-review.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Missing Document Review",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/missing-document-review/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "missing-document-review"
+  ]
 }

@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/case-preparation/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/case-preparation.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Case Preparation",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/case-preparation/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "case-preparation"
+  ]
 }

@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/public-property-dossier/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/public-property-dossier.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Public Property Dossier",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/public-property-dossier/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "public-property-dossier"
+  ]
 }

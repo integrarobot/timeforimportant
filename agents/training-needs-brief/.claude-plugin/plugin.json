@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/training-needs-brief/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/training-needs-brief.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Training Needs Brief",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/training-needs-brief/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "training-needs-brief"
+  ]
 }

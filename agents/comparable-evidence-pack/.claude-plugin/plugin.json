@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/comparable-evidence-pack/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/comparable-evidence-pack.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Comparable Evidence Pack",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/comparable-evidence-pack/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "comparable-evidence-pack"
+  ]
 }

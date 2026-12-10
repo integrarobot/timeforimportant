@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/payroll-change-pack/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/payroll-change-pack.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Payroll Change Pack",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/payroll-change-pack/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "payroll-change-pack"
+  ]
 }

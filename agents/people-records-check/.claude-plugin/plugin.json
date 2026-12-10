@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/people-records-check/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/people-records-check.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "People Records Check",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/people-records-check/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "people-records-check"
+  ]
 }

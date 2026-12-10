@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/offboarding-checklist/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/offboarding-checklist.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Offboarding Checklist",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/offboarding-checklist/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "offboarding-checklist"
+  ]
 }

@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/valuation-billing-pack/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/valuation-billing-pack.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Valuation Billing Pack",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/valuation-billing-pack/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "valuation-billing-pack"
+  ]
 }

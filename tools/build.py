@@ -246,6 +246,8 @@ def build(out, content_dir):
     pages["404.html"] = T.not_found(ctx)
     pages["register/index.html"] = T.registration(ctx)
     pages["privacy/index.html"] = T.privacy(ctx)
+    pages["support/index.html"] = T.plugin_support(ctx)
+    pages["terms/index.html"] = T.plugin_terms(ctx)
     pages["panel/index.html"] = T.panel(ctx)
     for c in cats.values():
         pages["categories/%s/index.html" % c["id"]] = T.category(ctx, c)

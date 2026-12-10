@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/leave-coverage-planner/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/leave-coverage-planner.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Leave Coverage Planner",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/leave-coverage-planner/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "leave-coverage-planner"
+  ]
 }

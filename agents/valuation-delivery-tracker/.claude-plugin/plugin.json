@@ -1,7 +1,7 @@
 {
   "name": "tfi-valuation-delivery-tracker",
   "version": "0.1.5",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
+  "description": "Created by Time for Important — https://timeforimportant.com. An as-of case board with overdue work, missing sign-offs and evidence-backed next actions.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"
@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/valuation-delivery-tracker/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/valuation-delivery-tracker.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Valuation Delivery Tracker",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/valuation-delivery-tracker/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "valuation-delivery-tracker"
+  ]
 }

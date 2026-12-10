@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/inspection-preparation/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/inspection-preparation.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Inspection Preparation",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/inspection-preparation/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "inspection-preparation"
+  ]
 }

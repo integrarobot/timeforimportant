@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/valuation-report-consistency/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/valuation-report-consistency.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Valuation Report Consistency",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/valuation-report-consistency/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "valuation-report-consistency"
+  ]
 }

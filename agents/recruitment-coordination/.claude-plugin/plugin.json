@@ -9,5 +9,15 @@
   "homepage": "https://timeforimportant.com/agents/recruitment-coordination/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "icon": "./assets/recruitment-coordination.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Recruitment Coordination",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/recruitment-coordination/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "recruitment-coordination"
+  ]
 }
