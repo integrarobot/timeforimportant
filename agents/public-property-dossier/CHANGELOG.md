@@ -1,3 +1,7 @@
+# 0.4.0 — 10 December 2026
+
+Added a shared bounded Spain collector, direct Node command, read-only hosted public-data route and explicit app collection form. Second Toledo case actually collected3/1/0; source errors, search/detail differences, filters and dates preserved. Automatic batches cannot import individual sales. Preserved current account attribution, illustration assets and starter prompts. Complete installation/use assurance remains pending.
+
 # Changelog
 ## 0.3.0 — 2026-12-10
 Support Spain manual evidence dossiers and the dated Toledo case. Separate asking, notarial aggregates and individually verified completion evidence; source metadata, named human evidence checks, pending claims, change detection, review reset and JSON continuity. Preserve England collectors and old snapshots. No automatic Spanish API, valuation or professional acceptance.

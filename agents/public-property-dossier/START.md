@@ -1,19 +1,18 @@
-# Public Property Dossier 0.3.0
+# Public Property Dossier 0.4.0
 
-Prepare supervised Spain or England property evidence in English. Open the companion application: https://timeforimportant.com/assets/apps/public-property-dossier/index.html . Use **Open Toledo example** for the dated Spain case, or select **Spain** and **Start Spain dossier**. Keep the three evidence classes separate.
+Created by [time for important ...](https://timeforimportant.com).
 
-Spain: record or update subject facts, asking-price observations and notarial aggregates through the forms, with actual source dates and observer. Add an individual completion record only with its own source; pending claims are not verified. Human evidence verification is not comparable acceptance. No automatic Spanish fetch or refresh exists. JSON transfer to/from agents is explicit. Use Show copyable JSON / Paste JSON snapshot when the host blocks downloads. Never upload private customer evidence to public examples.
+Open https://timeforimportant.com/assets/apps/public-property-dossier/ . Select **Open automatic Toledo case** for the dated Santa Bárbara result (3 asking adverts,1 notarial aggregate,0 individually verified sales). The original **Open Toledo example** remains4/1/0.
 
-Optional Node report from a saved Spain snapshot (no network):
-```sh
-node scripts/dossier.mjs report --input /authorised/toledo.json --out /authorised/report.md
-```
+To collect again, expand **Collect Spanish adverts and notarial statistics**, check the public subject/search URLs and postcode, choose numeric filters, confirm scope and run the bounded batch. Review source coverage and all differences. Another property needs a separate Spain dossier. Failed sources retain older observations and dates; a missing advert never proves completion. Individual completion evidence is reviewed separately by a person.
+
+The web sends only public URLs and filters to the read-only collector. No case notes, private records or individual-sale ledger are transmitted. No paid search, account creation, advertiser contact or background service is installed. JSON chat transfer is explicit; use Show copyable JSON / Paste JSON snapshot when downloads are restricted. See `skills/public-property-dossier/references/spain-collection.md` for the optional direct Node command and source limits.
 
 England modes, limits and collector commands follow below. `market` refresh is England-only. New observations reset context review and retain open questions. Export/read back state before moving hosts; full installation and enterprise usefulness remain pending.
 
 ---
 
-# Public Property Dossier 0.3.0
+# England collector and continuity
 
 Supervised prototype from **time for important ...**. Prepare England public planning and heritage context for a confirmed property point. All generated work is in English. A professional reviews the findings; no valuation or statutory search is produced.
 
@@ -34,7 +33,7 @@ node scripts/dossier.mjs report --input /authorised/private/dossier.json --out /
 The listed reference is supplied, not discovered or automatically associated. Confirm it belongs to the intended property. A missing reference leaves that source unchecked. Existing malformed checkpoints block overwriting; valid prior checkpoints are retained as `.previous.json`. Collection replaces the dossier and resets review, including when a source fails. Old manually checked evidence is not silently carried into a fresh collection.
 
 ## Boundaries
-The England bounding-box input check is a coarse filter, not a country-boundary test: a person must confirm England scope and exact location. This prototype does not independently verify ownership, title, EPC or measured floor area and does not issue market value. Public transaction candidates and advertised listing facts are available as separate evidence types. It has no mailbox, payment, scheduled monitoring or cloud database. Host browsing may permit a supervised manual collection when the CLI is unavailable; never claim it ran.
+The England bounding-box input check is a coarse filter, not a country-boundary test: a person must confirm England scope and exact location. This prototype does not independently verify ownership, title, EPC or measured floor area and does not issue market value. Public transaction candidates and advertised listing facts are available as separate evidence types. It has no mailbox, payment or scheduled monitoring. The Spain hosted collector caches public source results for up to five minutes; it stores no private case archive. Host browsing may permit a supervised manual collection when the CLI is unavailable; never claim it ran.
 
 Package availability, account upload, installation continuity and owner-validated use are separate. See `validation.json` and `procedure-gates.md`.
 

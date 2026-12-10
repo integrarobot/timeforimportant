@@ -15,3 +15,6 @@ OnTheMarket, the listing agents and their media providers retain rights in their
 
 ## Spain case and source observations
 Minimal public listing facts and source links are transcribed; no portal photos, plans, seller contacts or descriptions are reproduced. The notarial indicators are a dated manual observation with provider/filter/period limits. The portal and official guide retain publisher terms; no bulk reuse/API permission is claimed. MIVAU metadata indicates CC BY4.0, with its source and unit cautions retained. No full third-party PDFs or CSV are bundled. A methodology copy on a third-party host is labelled as such, with current official identity unverified. Original analysis and code retain the project licences.
+
+
+0.4.0: Pisos.com asking facts and the Notariado public ArcGIS map metrics retain publisher rights; public access is not a reuse licence. Included examples contain only minimal factual observations, dates, source links and original analysis. No source photographs, floorplans, marketing prose, site code, cookies, account credentials or full third-party PDFs are included. Collector code is original MIT. Exact source field mappings, estimation flags and schema instability are documented in references/spain-collection.md.

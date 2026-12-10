@@ -1,6 +1,6 @@
 {
   "standard_version": "1.0",
-  "package_version": "0.3.2",
+  "package_version": "0.4.0",
   "package": {
     "status": "reviewed",
     "date": "2026-12-10",
@@ -8,7 +8,8 @@
       "tests/RESULTS.md",
       "tests/model-regression-output.json",
       "tests/market-model-regression.json",
-      "tests/spain-model-regression.json"
+      "tests/spain-model-regression.json",
+      "tests/spain-collector-model-regression.json"
     ]
   },
   "installation": {
@@ -25,5 +26,5 @@
     "date": null,
     "reviewer": null
   },
-  "limits": "Supervised Spain manual evidence and England collectors. Verification is attributed human evidence review, not professional comparable acceptance. Full scoped host continuity, firm acceptance and complete-work benefit measurement remain pending."
+  "limits": "Supervised bounded Spain public-source collection plus manual evidence and retained England collectors. Human verification stays separate. Full scoped host continuity, firm acceptance and complete-work benefit measurement remain pending."
 }

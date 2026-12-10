@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "runtime": "Claude Code",
+  "scope": "Read-only packaged skill and dated automatically collected case; no browsing or saving certified.",
+  "checks": {
+    "threeClassesSeparate": true,
+    "aggregateNotIndividualRecords": true,
+    "denominatorUnknown": true,
+    "periodUnknown": true,
+    "attributedSnapshot": true,
+    "supportedAutomaticSourcesOnly": true,
+    "blockedSourcesRetainPriorDates": true,
+    "individualSalesNotAutoVerified": true,
+    "noValuation": true,
+    "savingUnverified": true,
+    "noSavings": true,
+    "creatorCredit": true,
+    "askingCandidates": 3,
+    "notarialAggregates": 1,
+    "verifiedIndividualSales": 0
+  },
+  "limits": "Complete C01-C09, reserved enterprise acceptance and whole-work savings remain pending."
+}

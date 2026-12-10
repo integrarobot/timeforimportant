@@ -6417,7 +6417,7 @@
     {
       "id": "public-property-dossier",
       "name": "Public Property Dossier",
-      "summary": "Prepare Spain and England public property evidence with separate asking, notarial and individual-sale records.",
+      "summary": "Collect supported Spain adverts and notarial aggregates with dates and coverage, keeping verified individual-sale evidence separate.",
       "iconObject": "house blueprint",
       "categoryIds": [
         "valuation-firms",
@@ -6426,8 +6426,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/public-property-dossier/Public-Property-Dossier-0.3.2-time-for-important.zip",
-        "version": "0.3.2",
+        "file": "packages/public-property-dossier/Public-Property-Dossier-0.4.0-time-for-important.zip",
+        "version": "0.4.0",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -6454,16 +6454,18 @@
           "examples/churchill-road-market.json",
           "examples/toledo-agent-report.md",
           "examples/toledo-dossier.md",
+          "examples/toledo-santa-barbara-dossier.md",
+          "examples/toledo-santa-barbara.json",
           "examples/toledo.json",
           "fonts/Average-OFL.txt",
           "operating-instructions.md",
-          "plugin.json",
           "procedure-gates.md",
           "requirements.md",
           "runtime-controls.md",
           "scripts/core.js",
           "scripts/dossier.mjs",
           "scripts/market.js",
+          "scripts/spain-collector.js",
           "scripts/spain.js",
           "skills/public-property-dossier/SKILL.md",
           "skills/public-property-dossier/agents/openai.yaml",
@@ -6473,6 +6475,7 @@
           "skills/public-property-dossier/assets/public-property-dossier.svg",
           "skills/public-property-dossier/references/market-evidence.md",
           "skills/public-property-dossier/references/method.md",
+          "skills/public-property-dossier/references/spain-collection.md",
           "skills/public-property-dossier/references/spain.md",
           "templates/config.example.json",
           "templates/feedback.json",
@@ -6483,17 +6486,19 @@
           "tests/market-model-regression.json",
           "tests/market.test.mjs",
           "tests/model-regression-output.json",
+          "tests/spain-collector-model-regression.json",
+          "tests/spain-collector.test.mjs",
           "tests/spain-model-regression.json",
           "tests/spain.test.mjs",
           "validation.json",
           "validation/continuity-test.md"
         ],
         "requiredTools": [
-          "Spain: actual permitted browser/file tools for manual source observations; no automatic Spanish API",
-          "England: confirmed point or declared market search and browsing/optional Node22+ collector",
-          "Authorised private JSON checkpoint location and explicit source/reviewer evidence"
+          "Spain: supported public Pisos.com results/subject URLs, confirmed postcode and numeric filters; hosted web collector or optional Node22+",
+          "England: confirmed point or declared official market search; supported browser/optional Node collector",
+          "Authorised private JSON checkpoint destination and attributed human source review"
         ],
-        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm Spain or England and recover an authorised snapshot. Spain uses the supervised evidence workspace; separate asking prices, notarial aggregates and individually verified completion records. Keep unknown periods, denominators, area bases and gaps visible. England retains supported official collectors. Require source evidence and attributed human checks, preserve open work, reset review on changes and save/read back or state persistence limits. Do not invent a Spanish API, valuation, approval or sending action.",
+        "launchInstruction": "Read START.md and use the public-property-dossier skill. Confirm Spain or England and recover the checkpoint. Spain supports a bounded public-source batch or manual observations; check scope, source dates, failed coverage and three separate evidence classes. Automatic collection cannot import or verify individual sales. Keep unknown periods, denominators, area bases and gaps. Retain England collectors. Reset review on changes and save/read back or state persistence limits. No valuation, paid search, contact or unattended operation.",
         "standardVersion": "1.0",
         "assuranceFile": "validation.json"
       },

@@ -1,5 +1,5 @@
 interface:
-  display_name: "Public Property Dossier · Time for Important"
+  display_name: Public Property Dossier · Time for Important
   short_description: Spain and England property evidence
   default_prompt: Prepare a Spain or England public-property dossier. Confirm jurisdiction,
     recover the checkpoint and keep asking prices, notarial statistics and verified

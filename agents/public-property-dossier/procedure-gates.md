@@ -13,3 +13,6 @@ Common procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojo
 A limited prototype can be published while G3–G5 remain pending. A gate does not promote installation or use by itself.
 
 0.3.0 scope decision (G0): retain separate England and Spain modes rather than invent a Spanish individual-sale feed. G1 development checks are frozen in tests/spain.test.mjs before model/UI evaluation. Reserved enterprise acceptance is not agreed; synthetic verification fixtures remain clearly labelled and separate from the Toledo public example. G2 results are recorded in tests/RESULTS.md. G3–G5 stay pending as above. Roll back to immutable0.2.0 archive/source if this extension is rejected.
+
+
+0.4.0 G0: limited public Pisos.com and anonymous Notariado map access observed; direct CLI real case3/1/0. G1: development criteria are in tests/spain-collector.test.mjs and repository tests/property-spain.test.mjs before hosted/browser checks. Reserved enterprise acceptance is not agreed. G2: build, package, live source, API and model/UI checks are recorded in tests/RESULTS.md and the delivery receipts. G3–G5 stay pending as above. Route stop switch and immutable0.3.0 rollback are documented; no scheduled service or new paid subscription.

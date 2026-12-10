@@ -3244,7 +3244,7 @@
     "cadence": "Per property, manually triggered",
     "workflow": [
       "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
-      "England: collect supported official context/registry records. Spain: record actual manual source observations with date, territory, filters and period.",
+      "England: supported official collectors. Spain: one supported public results page, bounded advert details and the Notariado postcode map, plus manual observations.",
       "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
       "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
       "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint."
@@ -3262,7 +3262,7 @@
     ],
     "connections": [
       "England read-only collectors: Planning Data, Environment Agency and HM Land Registry; no paid service/key.",
-      "Spain is a manual source-evidence workspace. No automatic Spanish API, cadastral/registry request, planning/flood check or notarial refresh is installed.",
+      "Spain read-only collector: bounded Pisos.com advert pages and public Notariado map aggregates for second-hand flats. No individual-sale feed, cadastral/title, planning/flood query or paid source.",
       "No automatic app/chat connection. Transfer JSON explicitly; Claude sandbox may restrict source requests, download and print."
     ],
     "review": [
@@ -3272,24 +3272,24 @@
     ],
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/C1AYbC6is877MaCDbY59g8",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "buttonLabel": "Open in Claude",
-      "exampleNote": "Spain: Toledo (EUR155,000 asking), four adverts, one notarial aggregate and zero individual verified sales. England examples retained.",
-      "summary": "Spain and England evidence workspace in English. Spain supports manual source observations, three separate evidence classes, attributed human checks, review and JSON continuity. England retains supported official collectors.",
+      "exampleNote": "Spain automatic Toledo case: EUR195,000 asking, three adverts, one notarial aggregate and zero verified individual sales. Original Toledo and England examples retained.",
+      "summary": "Supervised automatic source collection and manual evidence in Spain, with three separate evidence classes, dates, failures, review and JSON continuity. Supported England collectors retained.",
       "webUrl": "https://timeforimportant.com/assets/apps/public-property-dossier/index.html"
     },
     "workflowDiagram": {
       "src": "/assets/packages/public-property-dossier/Public-Property-Dossier-workflow.svg",
-      "alt": "Confirm jurisdiction, recover a dossier, collect supported England sources or manual Spain observations, separate three evidence classes, obtain human evidence/context review and save pending work.",
-      "summary": "Spain manual evidence and England collectors share source dates, human authority and recoverable state.",
+      "alt": "Confirm scope, collect supported public sources, keep three evidence classes separate, retain failed coverage and dated evidence, obtain human review and save a recoverable checkpoint.",
+      "summary": "Bounded source collection, visible failures, separate professional authority and recoverable state.",
       "textSteps": [
         "Confirm Spain or England, the intended asset and latest authorised checkpoint.",
-        "England: collect supported official context/registry records. Spain: record actual manual source observations with date, territory, filters and period.",
+        "England: supported official collectors. Spain: one supported public results page, bounded advert details and the Notariado postcode map, plus manual observations.",
         "Keep asking adverts, notarial aggregates and property-level sale evidence separate. Retain uncertainty, rejections and measurement bases.",
         "A person checks individual completion evidence and records context decisions; professional comparable acceptance remains separate.",
         "Reset affected review on changes, preserve open questions and save/read back a recoverable JSON checkpoint.",
-        "Pending or changed individual claims do not count as verified; an aggregate never becomes individual comparable records.",
-        "No valuation, paid search, account creation, advertiser contact or scheduler is installed."
+        "Pending or changed individual claims do not count as verified; aggregates never create individual comparable records.",
+        "No valuation, paid search, account creation, advertiser contact or scheduler."
       ],
       "note": "The dated demonstration and model regression do not establish full installation continuity or enterprise usefulness."
     }

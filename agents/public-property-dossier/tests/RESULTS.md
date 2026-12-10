@@ -1,3 +1,15 @@
+# 0.4.0 Spain collector development checks — 10 December 2026
+
+- 65 property-engine checks, including15 new collector controls; four hosted-route controls. Whole repository Node run:247 passed (includes the65 property checks and4 route checks).
+- Actual direct Node batch: seven source checks completed, three asking candidates, one45006 notarial aggregate, zero verified individual sales. New development case included; no source media, prose, private documents or fabricated individual sales.
+- Real Claude Code read-only skill/fixture regression:12 behavioral controls true;3/1/0 counts. Source browsing, saving and complete host operation are not certified by that test. See spain-collector-model-regression.json.
+- Local browser: explicit collection confirmation and real HTTP batch completed; dated example and three evidence sections visible. Public production and platform receipts are maintained separately by the release delivery; no result is inferred from an upload attempt.
+- Required Python repository checks, build and ZIP exact-members/checksum are run before public release; see repository CI and delivery receipts.
+
+Critical controls: fixed hosts/paths and safe query fields; no cookie/credential forwarding; streamed size/time/page bounds and robots rules; no bypass/retry on blocking; preserve failed-source dates and prior evidence; deduplicate by source ID; no cross-property/postcode merge; no automated individual-sale import or verification. Candidate matching is mechanical and requires a valuer. All100 checklist rows retained, four documentation blocks and G0–G5 preserved. Installation/use, complete C01–C09 per host, held-out enterprise acceptance, pilot and whole-work savings remain pending.
+
+Earlier version results follow as historical evidence.
+
 # Prototype evidence — 9 December 2026
 
 - 19 deterministic Node checks passed: confirmation and coordinate guards, missing reference, no-match semantics, pagination, malformed responses, outages, historical/future dates, unverified leads, review reset, roundtrip, unsafe imports/links, network allowlist, interrupted-write recovery, corrupt-store refusal and a fresh Node report execution.

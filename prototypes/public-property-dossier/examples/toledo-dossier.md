@@ -1,3 +1,5 @@
+Historical 0.3.0 research snapshot. Runtime limits below describe that edition; 0.4.0 adds bounded supported-source collection without refreshing these observations.
+
 # Public Property Dossier
 
 Calle Río Tiétar, Santa María de Benquerencia, Toledo 45007

@@ -1,8 +1,8 @@
 {
   "interface": {
-    "displayName": "Public Property Dossier \u00b7 Time for Important",
+    "displayName": "Public Property Dossier · Time for Important",
     "shortDescription": "Source-linked property context",
-    "longDescription": "Created by Time for Important \u2014 https://timeforimportant.com. A supervised English-language procedure and companion application for Spain and England. Spain has manual source observations, separate asking/notarial/individual-sale evidence, attributed human checks, reports and JSON continuity, including a dated Toledo case. England retains supported official collectors. No automatic Spanish API, valuation, title report, paid search or unattended service is installed.",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Supervised source collection for Spain: one supported Pisos.com results page, bounded advert detail checks and the public Notariado postcode map for second-hand flats. Keep asking, aggregate and individually verified sale evidence separate, with dates, failures, review and JSON continuity. England collectors remain. No valuation, paid search, account creation or unattended operation.",
     "developerName": "Time for Important",
     "category": "Business & Operations",
     "capabilities": [],
@@ -16,8 +16,8 @@
     "brandColor": "#191914"
   },
   "name": "tfi-public-property-dossier",
-  "version": "0.3.2",
-  "description": "Created by Time for Important \u2014 https://timeforimportant.com. Prepare Spain and England property evidence, keeping asking prices, notarial statistics and verified individual completion evidence separate.",
+  "version": "0.4.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain public adverts and notarial aggregates while keeping verified individual-sale evidence separate.",
   "author": {
     "name": "Time for Important",
     "url": "https://timeforimportant.com"

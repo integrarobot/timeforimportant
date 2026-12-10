@@ -85,12 +85,12 @@ SPECS={
   subtitle='Public Property Dossier · Spain and England · Evidence checks and professional acceptance remain separate',
   stages=[
    ('Confirm the asset','Recover the checkpoint. Choose Spain or England; confirm available property identity.','start','context','Scope and continuity'),
-   ('Collect official records','England: supported APIs. Spain: manual source observations with dates and filters.','documents','input','Public evidence'),
-   ('Prepare the context','Separate adverts, notarial aggregates and individual sales. Retain gaps and rejections.','analysis','process','Agent preparation'),
+   ('Collect official records','England: supported APIs. Spain: bounded public adverts and postcode statistics.','documents','input','Public evidence'),
+   ('Prepare the context','Keep three evidence classes separate. Preserve filters, errors, dates and rejections.','analysis','process','Agent preparation'),
    ('Context reviewed?','A person checks individual completion evidence and context. Comparable acceptance stays separate.','decision','human','Human decision'),
    ('Deliver the dossier','YES: hand off context, coverage and open questions. No valuation or legal clearance.','output','output','Reviewed context'),
   ],
-  exceptions=[('Unclear asset or invalid state','Stop dependent work. Spain has no point collector; recover valid state.'),('No → keep review pending','Keep a draft. Aggregates and adverts cannot create verified individual sales.'),('Source or evidence changes','Reset review. Changed individual evidence leaves the verified count until checked again.')],
+  exceptions=[('Unclear asset or invalid state','Stop dependent work. No Spain point check. Blocked sources keep prior evidence and dates.'),('No → keep review pending','Keep a draft. Aggregates and adverts cannot create verified individual sales.'),('Source or evidence changes','Reset review. Changed individual evidence leaves the verified count until checked again.')],
   continuity=[('Save → read back','Keep the prior safe version. Use atomic local save or explicit browser JSON export.'),('Recover → retain open work','A fresh execution restores sources, review status and unresolved questions.'),('Correct → compare','Owner reviews corrections. Version and retest. Measure full human work; no scheduler or paid service.')]),
 
  'valuation-file-intake':dict(
