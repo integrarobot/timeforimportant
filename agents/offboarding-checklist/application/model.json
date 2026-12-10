@@ -1,0 +1,82 @@
+{
+  "id": "offboarding-checklist",
+  "name": "Offboarding Checklist",
+  "subtitle": "An exit coordination board with asset, access and record handoff evidence.",
+  "outcome": "An exit coordination board with asset, access and record handoff evidence.",
+  "owner": "Offboarding coordinator",
+  "boundary": "No dismissal decision, account revocation, deletion, final-pay calculation, legal clearance or external notice is performed.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "employeeId": "EMP-DEMO",
+    "exitDate": "2026-12-15"
+  },
+  "tables": [
+    {
+      "key": "tasks",
+      "label": "Exit tasks",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "category|asset,access,handover,record",
+        "task",
+        "dueDate",
+        "owner",
+        "status|pending,in-progress,completed,not-applicable",
+        "evidence",
+        "reason",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "tasks": [
+      {
+        "id": "X1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row X1",
+        "employeeId": "EMP-DEMO",
+        "category": "access",
+        "task": "Security owner reviews account closure",
+        "dueDate": "2026-12-08",
+        "owner": "Demo security owner",
+        "status": "completed",
+        "evidence": "",
+        "reason": ""
+      },
+      {
+        "id": "X2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row X2",
+        "employeeId": "EMP-DEMO",
+        "category": "asset",
+        "task": "Return equipment",
+        "dueDate": "2026-12-15",
+        "owner": "Demo asset owner",
+        "status": "pending",
+        "evidence": "",
+        "reason": ""
+      }
+    ]
+  },
+  "method": [
+    "Confirm employee identity, authorised departure instruction, effective date/time, approved exit checklist and HR, IT, security and asset owners. Do not infer a termination decision from an informal message.",
+    "Map assets, access reviews, handovers and necessary records to accountable owners and dates. Respect any documented preservation instruction; do not delete, revoke or promise final pay.",
+    "Check completion evidence per task. Access closure requires actual security-system evidence reviewed by its owner; a checklist label does not prove revocation. Keep unresolved returns and disputed handovers visible.",
+    "Prepare a coordinator handoff and unsent reminders. Authorised systems and people execute changes independently. Retain the latest safe private record, verify a later run still contains open work and recheck changes to the departure date."
+  ],
+  "graph": [
+    "Confirm authorised departure scope",
+    "Map assets and access tasks",
+    "Check receipts and open handovers",
+    "Owners confirm execution separately"
+  ],
+  "critical": "Claiming revocation, deletion or a complete exit without actual receipts, or treating the checklist as authority to dismiss."
+}

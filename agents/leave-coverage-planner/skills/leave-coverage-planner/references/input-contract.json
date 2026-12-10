@@ -1,0 +1,90 @@
+{
+  "appId": "leave-coverage-planner",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-15"
+  },
+  "data": {
+    "coverage": [
+      {
+        "id": "C1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row C1",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "baseline": "3",
+        "minimum": "2"
+      }
+    ],
+    "requests": [
+      {
+        "id": "L1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row L1",
+        "employeeId": "EMP-A",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "units": "1",
+        "status": "approved",
+        "approvalSource": "fictional-manager-note line 1"
+      },
+      {
+        "id": "L2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row L2",
+        "employeeId": "EMP-B",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "units": "1",
+        "status": "pending",
+        "approvalSource": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "coverage",
+      "label": "Baseline on-duty staffing by date, shift and role",
+      "fields": [
+        "id",
+        "caseId",
+        "date",
+        "shift",
+        "role",
+        "baseline",
+        "minimum",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "requests",
+      "label": "Leave requests in roster units",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "date",
+        "shift",
+        "role",
+        "units",
+        "status|pending,approved,rejected",
+        "approvalSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

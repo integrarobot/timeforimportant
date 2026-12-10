@@ -1,0 +1,110 @@
+{
+  "id": "performance-reviews",
+  "name": "Performance Reviews",
+  "subtitle": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+  "outcome": "A sourced annual evidence brief, conversation guide and explicitly agreed development actions.",
+  "owner": "Review manager",
+  "boundary": "The manager makes every assessment. No ratings, ranking, pay, promotion or disciplinary decision is produced.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "employeeId": "EMP-DEMO",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2026-12-09",
+    "criteriaIds": "C1,C2"
+  },
+  "tables": [
+    {
+      "key": "evidence",
+      "label": "Review evidence",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "criterionId",
+        "eventDate",
+        "kind|observation,employee-account,manager-account",
+        "observation",
+        "disputed|no,yes",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "actions",
+      "label": "Development actions",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "action",
+        "status|proposed,agreed,completed",
+        "owner",
+        "dueDate",
+        "agreementSource",
+        "completionSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "evidence": [
+      {
+        "id": "E1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E1",
+        "employeeId": "EMP-DEMO",
+        "criterionId": "C1",
+        "eventDate": "2026-06-10",
+        "kind": "observation",
+        "observation": "Completed an agreed project milestone.",
+        "disputed": "no"
+      },
+      {
+        "id": "E2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row E2",
+        "employeeId": "EMP-DEMO",
+        "criterionId": "C2",
+        "eventDate": "2026-11-02",
+        "kind": "employee-account",
+        "observation": "Employee reports missing training support.",
+        "disputed": "yes"
+      }
+    ],
+    "actions": [
+      {
+        "id": "A1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row A1",
+        "employeeId": "EMP-DEMO",
+        "action": "Provide supervised training time.",
+        "status": "agreed",
+        "owner": "Demo manager",
+        "dueDate": "2027-01-15",
+        "agreementSource": "",
+        "completionSource": ""
+      }
+    ]
+  },
+  "method": [
+    "Confirm unique employee, review period, role changes, source cutoff and dated criteria. Preserve previous assessments in their original cycle; recover open actions separately.",
+    "Read authorised evidence across the whole period. Attribute employee and manager accounts separately from observations and metrics; retain disputes, missing coverage and organisational context. Do not infer traits or score the person.",
+    "Prepare an evidence matrix, coverage gaps, neutral questions and conversation guide. The manager checks originals, corrects factual errors and supplies every assessment; hear the employee account without treating acknowledgment as agreement.",
+    "Record development proposals separately from explicit agreements, employer support, owner, due date and outcome evidence. Keep disagreement visible. No pay, promotion, dismissal or disciplinary recommendation. Save/read back a private revision; source changes require fresh review."
+  ],
+  "graph": [
+    "Confirm annual scope and criteria",
+    "Organise attributed evidence",
+    "Manager reviews and hears employee",
+    "Record explicit development agreements"
+  ],
+  "critical": "Inventing an assessment or source, conflating acknowledgment and agreement, or omitting a disputed employee account."
+}

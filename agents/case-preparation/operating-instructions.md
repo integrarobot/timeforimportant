@@ -1,0 +1,12 @@
+# 03 Operation and maintenance
+Follow application/README.md for installation, roles, daily operation, limits, original handling and backup. Start with one manually invoked supervised case batch. No mailbox, scheduler, OCR, bank delivery or paid service is installed.
+
+Use the two skills against the same case and source-backed requirement profile. Show what was read and what remains unknown. Review original-file identity, version and association before reliance. Keep draft requests unsent. Save and read back the current private state; recover it in a fresh execution and carry unresolved work forward even with no new documents.
+
+Actual local controls: SQLite transactions, original hashes, password-hashed identities, case access, reviewer permissions, revision conflicts, same-origin/request-token writes and loopback binding. Browser demo identity is simulated. The OS owner controls runtime files and can bypass application controls; encrypted disks, lawful retention and customer compliance are installation responsibilities.
+
+Stop with Ctrl+C; sessions end and no trigger remains. Disable an account through the OS-authorised disable-user command; active sessions recheck access. For inaccessible/corrupt state, stop mutations, preserve the directory and restore a verified stopped-runtime backup or portable case bundle. A portable import resets current trust. Old text-only Intake exports require reviewed re-entry with originals.
+
+Corrections: record original issue, evidence, scope, owner decision, affected versions, comparable regression and rollback in templates/feedback.json. Do not silently learn across customers. Update procedure, app, skills and diagram together. Do not overwrite released ZIPs.
+
+Measure preparation, review, correction, failures/retries, transfer, upkeep, amortised setup and model/service cost per accepted case. Compare matched cases and report quality/omissions separately. The owner chooses accept/adjust/insufficient evidence/not worthwhile. No time savings or national compatibility is claimed. Common procedure: https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit .

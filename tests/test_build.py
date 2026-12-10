@@ -140,7 +140,14 @@ class SiteBuild(unittest.TestCase):
             p = LinkParser()
             p.feed(text)
             for ref in p.refs:
-                if ref.startswith(("http://", "https://", "mailto:", "data:")):
+                if ref.startswith('data:'):
+                    import base64, xml.etree.ElementTree as ET
+                    self.assertTrue(ref.startswith('data:image/svg+xml;base64,'))
+                    svg = ET.fromstring(base64.b64decode(ref.split(',', 1)[1], validate=True))
+                    self.assertEqual(svg.tag, '{http://www.w3.org/2000/svg}svg')
+                    continue
+                if ref.startswith(("http://", "https://", "mailto:")):
+
                     continue
                 path, _, frag = ref.partition("#")
                 path = path.split("?")[0]
@@ -312,6 +319,17 @@ class PackagePath(unittest.TestCase):
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(details, f)
         with self.assertRaisesRegex(build.BuildError, 'reviewed workflowDiagram'):
+            build.build(os.path.join(self.tmp, 'dist'), self.content)
+
+    def test_available_diagram_requires_exact_filename_case(self):
+        path = os.path.join(self.content, 'agent-details.json')
+        with open(path, encoding='utf-8') as f:
+            details = json.load(f)
+        diagram = details['performance-reviews']['workflowDiagram']
+        diagram['src'] = diagram['src'].replace('v021-workflow.svg', 'v021-Workflow.svg')
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(details, f)
+        with self.assertRaisesRegex(build.BuildError, 'workflow asset (not found|filename case mismatch)'):
             build.build(os.path.join(self.tmp, 'dist'), self.content)
 
     def test_missing_workflow_cannot_silently_hide_graph(self):

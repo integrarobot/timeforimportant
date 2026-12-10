@@ -1,0 +1,93 @@
+{
+  "appId": "variable-pay-goals",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "currency": "EUR",
+    "formula": "linear-capped-v1",
+    "minimum": "0.00",
+    "target": "100.00",
+    "maximum": "120.00",
+    "targetAward": "1000.00"
+  },
+  "data": {
+    "goals": [
+      {
+        "id": "G1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row G1",
+        "goal": "Team quality target",
+        "metric": "Accepted team outputs",
+        "unit": "percent",
+        "weightPercent": "60.00",
+        "approved": "yes",
+        "approvalSource": "fictional-board-note section 2"
+      },
+      {
+        "id": "G2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row G2",
+        "goal": "Documented process improvement",
+        "metric": "Verified completion",
+        "unit": "percent",
+        "weightPercent": "40.00",
+        "approved": "unknown",
+        "approvalSource": ""
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "S1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row S1",
+        "goalId": "G1",
+        "attainmentPercent": "110.00"
+      },
+      {
+        "id": "S2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row S2",
+        "goalId": "G2",
+        "attainmentPercent": "90.00"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "goals",
+      "label": "Approved goal definitions",
+      "fields": [
+        "id",
+        "caseId",
+        "goal",
+        "metric",
+        "unit",
+        "weightPercent",
+        "approved|yes,no,unknown",
+        "approvalSource",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "scenarios",
+      "label": "Hypothetical attainment",
+      "fields": [
+        "id",
+        "caseId",
+        "goalId",
+        "attainmentPercent",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

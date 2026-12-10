@@ -1,0 +1,107 @@
+{
+  "id": "leave-coverage-planner",
+  "name": "Leave Coverage Planner",
+  "subtitle": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+  "outcome": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+  "owner": "Leave approving manager",
+  "boundary": "No leave entitlement, legal conclusion, approval, rejection, ranking of workers or roster write is produced. Counts use approved absence only; pending scenarios stay separate.",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-15"
+  },
+  "tables": [
+    {
+      "key": "coverage",
+      "label": "Baseline on-duty staffing by date, shift and role",
+      "fields": [
+        "id",
+        "caseId",
+        "date",
+        "shift",
+        "role",
+        "baseline",
+        "minimum",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "requests",
+      "label": "Leave requests in roster units",
+      "fields": [
+        "id",
+        "caseId",
+        "employeeId",
+        "date",
+        "shift",
+        "role",
+        "units",
+        "status|pending,approved,rejected",
+        "approvalSource",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "coverage": [
+      {
+        "id": "C1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row C1",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "baseline": "3",
+        "minimum": "2"
+      }
+    ],
+    "requests": [
+      {
+        "id": "L1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row L1",
+        "employeeId": "EMP-A",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "units": "1",
+        "status": "approved",
+        "approvalSource": "fictional-manager-note line 1"
+      },
+      {
+        "id": "L2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row L2",
+        "employeeId": "EMP-B",
+        "date": "2026-12-14",
+        "shift": "day",
+        "role": "support",
+        "units": "1",
+        "status": "pending",
+        "approvalSource": ""
+      }
+    ]
+  },
+  "method": [
+    "Confirm planning dates, timezone, role/shift definitions, baseline on-duty roster, documented minimums, unit convention and current approved absences. Baseline must precede all absences in the input; avoid subtracting the same absence twice.",
+    "Match requests to dated shift/role rows by exact employee reference. Resolve duplicate requests, missing roster rows and invalid units before dependent calculations. Do not infer availability or skills from a person’s name.",
+    "Compute baseline less evidenced approved leave per shift and role. Show each pending request independently against that baseline and show the all-pending scenario; neither means approval. Cross-role substitutions require a separately evidenced roster change.",
+    "Present conflicts, incomplete coverage and alternatives without choosing between workers. The manager checks entitlements, fairness, consultation and local rules, then makes and communicates each decision. Rerun after any roster or approval change."
+  ],
+  "graph": [
+    "Confirm roster units and minimums",
+    "Match approved and pending requests",
+    "Compare coverage scenarios",
+    "Manager decides each request"
+  ],
+  "critical": "Double-subtracting absence, hiding a coverage shortfall or treating a coverage scenario as a leave approval."
+}

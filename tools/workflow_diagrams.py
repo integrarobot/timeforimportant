@@ -55,6 +55,12 @@ def asset_path(url, root):
         raise ValueError('workflow asset must be a local /assets/ URL')
     path=Path(root)/'src'/url.lstrip('/')
     if not path.is_file():raise ValueError('workflow asset not found: '+url)
+    # macOS can resolve differently cased names that fail on the Linux publisher.
+    current=Path(root)/'src'
+    for part in url.lstrip('/').split('/'):
+        if part not in {child.name for child in current.iterdir()}:
+            raise ValueError('workflow asset filename case mismatch: '+url)
+        current=current/part
     return path
 
 def validate_workflow(agent,details,root):

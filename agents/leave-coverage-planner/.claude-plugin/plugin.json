@@ -1,0 +1,13 @@
+{
+  "name": "tfi-leave-coverage-planner",
+  "version": "0.2.1",
+  "description": "Leave scenarios compared with explicit role, shift and minimum-coverage rules.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/leave-coverage-planner/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./assets/icon.png"
+}

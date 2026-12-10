@@ -33,7 +33,7 @@ def render_feature(agent, details):
 </section>'''.format(title=e(title), summary=e(diagram['summary']), src=e(diagram['src'], quote=True), width=int(diagram['width']), height=int(diagram['height']), alt=e(diagram['alt'], quote=True), resources=resources, steps=steps, note=note)
 
 def render_guide(agent, details):
-    if agent["id"] == "performance-reviews":
+    if agent["id"] == "performance-reviews" and details.get("setupGuide"):
         from performance_guide import render_guide as annual_render_guide
         return annual_render_guide(agent, details)
     guide=details.get('setupGuide')

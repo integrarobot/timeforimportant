@@ -1,0 +1,90 @@
+{
+  "appId": "recruitment-coordination",
+  "config": {
+    "caseId": "HR-DEMO-01",
+    "organisation": "Fictional organisation",
+    "asOf": "2026-12-09",
+    "rulesVersion": "demo-1",
+    "rulesSource": "fictional-policy.pdf section 1",
+    "requisitionId": "REQ-DEMO",
+    "timezone": "Europe/Madrid"
+  },
+  "data": {
+    "interviews": [
+      {
+        "id": "I1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row I1",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-A",
+        "interviewer": "DEMO-INT",
+        "startsAt": "2026-12-14T10:00:00+01:00",
+        "endsAt": "2026-12-14T11:00:00+01:00",
+        "status": "confirmed",
+        "confirmationSource": "fictional-confirmation-A"
+      },
+      {
+        "id": "I2",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row I2",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-B",
+        "interviewer": "DEMO-INT",
+        "startsAt": "2026-12-14T10:30:00+01:00",
+        "endsAt": "2026-12-14T11:30:00+01:00",
+        "status": "proposed",
+        "confirmationSource": ""
+      }
+    ],
+    "records": [
+      {
+        "id": "R1",
+        "caseId": "HR-DEMO-01",
+        "source": "fictional-records.csv",
+        "locator": "row R1",
+        "requisitionId": "REQ-DEMO",
+        "candidateId": "CAN-B",
+        "record": "Interview availability",
+        "status": "missing",
+        "evidence": ""
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "interviews",
+      "label": "Interview logistics",
+      "fields": [
+        "id",
+        "caseId",
+        "requisitionId",
+        "candidateId",
+        "interviewer",
+        "startsAt",
+        "endsAt",
+        "status|proposed,confirmed,cancelled",
+        "confirmationSource",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "records",
+      "label": "Administrative records",
+      "fields": [
+        "id",
+        "caseId",
+        "requisitionId",
+        "candidateId",
+        "record",
+        "status|missing,received,reviewed",
+        "evidence",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

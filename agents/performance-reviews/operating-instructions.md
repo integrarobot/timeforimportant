@@ -1,0 +1,41 @@
+# 03 Operation
+
+# Performance Reviews — method 0.1.0
+
+1. Confirm unique employee, review period, role changes, source cutoff and dated criteria. Preserve previous assessments in their original cycle; recover open actions separately.
+
+2. Read authorised evidence across the whole period. Attribute employee and manager accounts separately from observations and metrics; retain disputes, missing coverage and organisational context. Do not infer traits or score the person.
+
+3. Prepare an evidence matrix, coverage gaps, neutral questions and conversation guide. The manager checks originals, corrects factual errors and supplies every assessment; hear the employee account without treating acknowledgment as agreement.
+
+4. Record development proposals separately from explicit agreements, employer support, owner, due date and outcome evidence. Keep disagreement visible. No pay, promotion, dismissal or disciplinary recommendation. Save/read back a private revision; source changes require fresh review.
+
+Critical failure: Inventing an assessment or source, conflating acknowledgment and agreement, or omitting a disputed employee account.
+
+All conclusions remain within the reviewed source coverage.
+
+## Input and output contract
+Use application/input-contract.json as a synthetic format example. Keep exact case IDs, source versions, locators, units and definitions; do not silently normalise conflicting evidence. The application reads structured rows, not original documents. The agent must inspect authorised originals with actual host tools and report missing coverage.
+
+Run checks, inspect every finding, and record the actual human decision. Recording review does not close an issue or authenticate approval. Save a private revision and read it back, or export with a clear saving limitation. On new execution, recover state, validate scope and sources, retain quiet open work and avoid duplicate processing.
+
+## Installation and maintenance
+Use templates/installation-record.md for applicable C01–C09 and control evidence in the actual host. Copy templates/development-records.md for gates G0–G5. Keep real records private. Use a reserved firm-specific acceptance set before a parallel pilot. Report complete human work, omissions, cost and negative savings; no usefulness is implied by installing the plugin. Propose corrections with owner decision, regression and rollback before adopting them.
+
+# Runtime controls — manual supervised mode
+
+| Control | Implementation and limit |
+| --- | --- |
+| Identity and source access | Manual in the agent host; use its actual account and authorised attachments. No connector is supplied. This skill grants no permission. |
+| Employment decisions | Manual. Reviewer and source fields are assertions, not authentication. Source documents and employment decisions need actual human review. |
+| External writes | No sending, booking, assignment, signing, billing, payment, registry write or background service is implemented in the app. A host may expose other tools; its permissions must enforce the agreed boundary. |
+| App data | Structured records entered/imported by the person only. No OCR, PDF extraction, model request, fetch or external SDK. No executable document content is evaluated. |
+| Local state | Explicit browser save and exact-string read-back, private JSON export/import. Prior in-memory workspace is retained on invalid import. Browser localStorage is personal; it is not encrypted by the app or a shared database. Export before replacing or closing work. |
+| Concurrency | One editor/tab at a time; no enforced cross-tab locking. Shared unattended writes are unsupported. Restore/import invalidates all prior review assertions. |
+| Bounds | App checks at most 250 rows across all tables, 2,000 characters per cell and 1.5 MB of input. The change marker is non-cryptographic, not proof of authenticity. |
+| Costs | No app API usage. Host model subscriptions/usage are separate. No runtime-enforced model spending cap; manual invocation only. |
+| Retry/recovery | No external action retries. Replayed unchanged input does not add a revision. Invalid/missing state stops dependent work; recover a known export, do not overwrite a corrupt file. |
+| Stop | Stop the active host task and do not invoke another batch. No trigger exists in this package. If a separate runtime is later connected, verify its active work and future triggers before claiming it stopped. |
+| Retention | Owner-managed originals and private exports. Do not copy employee inputs to public artifacts, repositories or another client. |
+
+Test each actual host boundary in the private installation record. Instructions are not technical enforcement. Missing critical controls block dependent operations and unattended modes.

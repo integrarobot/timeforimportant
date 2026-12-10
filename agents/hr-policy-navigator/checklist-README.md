@@ -1,0 +1,2 @@
+# 02 Development checklist
+100 criteria: original IDs 0.01–7.11 (84 criteria) and 8.01–8.16 (16 additions). English working translation, preserving IDs and meaning; [source checklist](https://docs.google.com/document/d/1eftAk34qjTkBEJeZ4OrAY6yVs4M3Iiv172tRvbelsW8/edit). All business-instance fields start P (pending). D = defined, PR = tested, V = owner-validated, NA = not applicable with reason. Record evidence, owner and date for every change. Package checks do not automatically satisfy an installation or business criterion.
