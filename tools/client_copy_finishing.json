@@ -1,0 +1,41 @@
+{
+  "purpose": "Final plain-language save/review/handoff labels; literal replacements only.",
+  "replacements": [
+    {
+      "old": "A reviewer name is an assertion, not an authenticated signature. Recording review does not resolve open findings, make an employment decision, change payroll, send a request or provision access.",
+      "new": "This records your review, not a digital signature. Open findings still need attention; decisions and actions in other systems remain with the responsible person."
+    },
+    {
+      "old": "A reviewer name is an assertion, not an authenticated signature. Recording review does not resolve open findings, issue a valuation, book a visit, allocate work, deliver a report or create an invoice.",
+      "new": "This records your review, not a digital signature. Open findings still need attention; decisions and actions in other systems remain with the responsible professional."
+    },
+    {
+      "old": "Export a private checkpoint and supply it with the authorised source files to the companion agent. Bring back structured inputs or a checkpoint explicitly. There is no automatic connection. Imported checkpoints require fresh checks and human review.",
+      "new": "Export your case and give it, with the original documents, to the agent in your AI app. Import the result here and review it. You transfer the files yourself."
+    },
+    {
+      "old": "Save private checkpoint",
+      "new": "Save in this browser"
+    },
+    {
+      "old": "Export checkpoint",
+      "new": "Export case"
+    },
+    {
+      "old": "Restore a private JSON checkpoint",
+      "new": "Restore a saved case (JSON)"
+    },
+    {
+      "old": "Structured input for the companion agent",
+      "new": "Case data for your agent"
+    },
+    {
+      "old": "Operating method and limits",
+      "new": "How this tool works"
+    },
+    {
+      "old": "Move between the application and agent",
+      "new": "Continue with your agent"
+    }
+  ]
+}
