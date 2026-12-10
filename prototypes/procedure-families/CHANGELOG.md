@@ -1,3 +1,7 @@
+## 2026-12-10 — selected representations and partial cessation extension
+
+Two in-development cards, source procedures and embedded workflows added to the existing shell. Additive fictional draft/action-evidence capability; prior four profiles and tender preserved. No package or host/use promotion. See appeals-and-cessation.md.
+
 # Changelog
 
 ## 0.1.0 — 10 December 2026

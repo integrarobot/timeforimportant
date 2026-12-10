@@ -16,3 +16,7 @@ Critical tests: (1) amended annex reopens only affected review, stale old source
 Development fixtures/regressions are not independent professional hold-outs. Future reserved acceptance needs a qualified owner, exact supported procedure/version, clean/changed/missing-conflicting packs and no source leakage from tuning. Once used for tuning, a case must be replaced as a hold-out. No claim is made that synthetic engineering review validates real local law or entitlement.
 
 Before a real pilot, agree a complete-work comparison: same cases and sources; manual preparation versus app/agent including extraction, review, corrections, transfer/export, reopening, upkeep and setup allocation. Retain failures, unmatched coverage and negative results. Separately count omissions and false clearance. Record actual model/host/version when observed, otherwise unknown. A professional decides accepted / adjust / insufficient evidence / not worthwhile; no savings or pricing is inferred here.
+
+## Selected follow-up: representations and partial cessation
+
+The original four-family scope above remains the PR #3 baseline. Two further authorised families now reuse this shell: Administrative Representations & Appeals and Business Cessation & Deregistration. Read [the extension contract](appeals-and-cessation.md) for their exact profiles, methods, standard gates, source/draft/action-state controls and independent limits. Earlier scenarios and assurance records are not upgraded. No other idea is mounted.

@@ -151,7 +151,9 @@
         "process-bottleneck-review",
         "purchase-request-preparation",
         "administrative-notice-response",
-        "licence-permit-transfers"
+        "licence-permit-transfers",
+        "administrative-representations-appeals",
+        "business-cessation-deregistration"
       ],
       "art": {
         "object": "gears"
@@ -222,7 +224,9 @@
         "insolvency-case-preparation",
         "due-diligence-review",
         "administrative-notice-response",
-        "company-registry-updates"
+        "company-registry-updates",
+        "administrative-representations-appeals",
+        "business-cessation-deregistration"
       ],
       "art": {
         "object": "balance-scales"
@@ -269,7 +273,9 @@
         "annual-accounts-document-pack",
         "business-valuation-scenarios",
         "administrative-notice-response",
-        "tax-refund-preparation"
+        "tax-refund-preparation",
+        "administrative-representations-appeals",
+        "business-cessation-deregistration"
       ],
       "art": {
         "object": "stack-of-ledgers"
@@ -6769,6 +6775,50 @@
       "status": "in-development",
       "package": null,
       "verifiedCompatibility": []
+    },
+    {
+      "id": "administrative-representations-appeals",
+      "name": "Administrative Representations & Appeals",
+      "summary": "Assemble chronology, disputed findings, source-backed factual arguments and an editable draft review pack; a professional decides route, grounds and filing.",
+      "categoryIds": [
+        "legal",
+        "operations",
+        "accounting-tax-advisory"
+      ],
+      "art": {
+        "object": "balance-scales",
+        "motif": "pen"
+      },
+      "iconObject": "disputed findings scales and factual draft pen",
+      "aliases": [
+        "alegaciones",
+        "recursos administrativos"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
+    },
+    {
+      "id": "business-cessation-deregistration",
+      "name": "Business Cessation & Deregistration",
+      "summary": "Prepare a scoped activity or site cessation plan, separating draft, submitted and authority-confirmed evidence while keeping remaining obligations open.",
+      "categoryIds": [
+        "legal",
+        "operations",
+        "accounting-tax-advisory"
+      ],
+      "art": {
+        "object": "date-stamp",
+        "motif": "branch"
+      },
+      "iconObject": "partial closure record with continuing activity branch",
+      "aliases": [
+        "bajas",
+        "ceses"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": []
     }
   ],
   "primaryCategoryIds": [
@@ -6803,12 +6853,14 @@
     {
       "id": "administrative-procedure-families",
       "name": "Administrative & Company Procedures",
-      "description": "Four reusable preparation families. Each has a bounded synthetic example, source procedure and distinct human decision boundary; all remain in development.",
+      "description": "Reusable preparation families with bounded synthetic examples, source procedures and distinct human decision boundaries; all remain in development.",
       "agentIds": [
         "administrative-notice-response",
         "tax-refund-preparation",
         "company-registry-updates",
-        "licence-permit-transfers"
+        "licence-permit-transfers",
+        "administrative-representations-appeals",
+        "business-cessation-deregistration"
       ]
     }
   ]

@@ -15,3 +15,7 @@ In the notice example, Annex A becomes Annex B (not supplied); receipt/deadline 
 Save the embedded sample and confirm write/readback. Reopen in a fresh document or execution; family-specific keys and schema checks preserve boundaries. A corrupt or concurrently changed saved record is not silently replaced. Export the evidence/action matrix, change log and (VAT only, supported scope) supplied totals CSV. Inspect actual downloaded rows, source locators, scope, pending flags and neutralised formulas. No external import exists. Browser state and fictional reviewer labels are not authenticated custody or installation.
 
 Stop by ending interaction; no background portal work runs. Preserve an export before version changes. Corrections begin as proposals with evidence, owner decision, scoped regression and rollback. Use the existing PR/CI lane for a release; no direct production edits or released-ZIP rewrites.
+
+## Selected follow-up: representations and partial cessation
+
+The original four-family scope above remains the PR #3 baseline. Two further authorised families now reuse this shell: Administrative Representations & Appeals and Business Cessation & Deregistration. Read [the extension contract](appeals-and-cessation.md) for their exact profiles, methods, standard gates, source/draft/action-state controls and independent limits. Earlier scenarios and assurance records are not upgraded. No other idea is mounted.
