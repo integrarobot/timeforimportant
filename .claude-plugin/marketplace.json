@@ -135,7 +135,7 @@
       "name": "tfi-public-property-dossier",
       "source": "./agents/public-property-dossier",
       "description": "Created by Time for Important — https://timeforimportant.com. Collect supported Spain public adverts and notarial aggregates while keeping verified individual-sale evidence separate.",
-      "version": "0.5.0"
+      "version": "0.5.1"
     }
   ]
 }
