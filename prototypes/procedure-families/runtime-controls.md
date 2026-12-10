@@ -13,3 +13,7 @@
 | Stop / rollback | No scheduler or background work. Stop interaction, preserve export and revert the scoped PR through normal CI if needed. No issued ZIP is changed. |
 
 Instructions do not enforce permissions outside this sample. Actual professional use requires reviewed source rights, exact procedure, environment identity/isolation, an appropriate owner and separately observed host/pilot tests. No cost, account access or professional clearance is introduced.
+
+## Selected follow-up: representations and partial cessation
+
+The original four-family scope above remains the PR #3 baseline. Two further authorised families now reuse this shell: Administrative Representations & Appeals and Business Cessation & Deregistration. Read [the extension contract](appeals-and-cessation.md) for their exact profiles, methods, standard gates, source/draft/action-state controls and independent limits. Earlier scenarios and assurance records are not upgraded. No other idea is mounted.

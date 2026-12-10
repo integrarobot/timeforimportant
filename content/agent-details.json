@@ -3763,5 +3763,103 @@
       "coverage": "Supported embedded profile only: Spain · City of Madrid — reference authority; fictional case · Licence holder change, unchanged activity (synthetic) · Profile 1.0 — 2026-12-10 · Madrid. Real applicability, installation and professional use remain unverified.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=licence-permit-transfers"
     }
+  },
+  "administrative-representations-appeals": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Record each supplied document’s stated proposed/final/unclear stage, issued date and received event separately. Never infer a route from the stage; final or unclear documents block the proposal-only example pending professional classification.",
+      "Build a dated, source-linked chronology and disputed-finding table. Map each factual assertion and counter-evidence to case, document, page/section and version; keep contradictions and missing evidence visible. Do not turn a delivery receipt into notification of the proposal.",
+      "Prepare an editable factual draft and adviser questions. Leave route, admissibility, legal grounds, prospects, statutory clock/deadline and filing to counsel. An issue date alone never establishes a receipt time or deadline.",
+      "A replacement annex reopens its factual item and marks the earlier draft stale. Preserve the independent pending deadline/counsel decision and unaffected reviews. Reject another case’s evidence; never submit or move the case to court.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied human decision or agency document with case history and exact country/authority/procedure/version",
+      "Authorised supporting evidence, source locators, stated document stage and review history"
+    ],
+    "outputs": [
+      "Source-linked chronology / scoped action plan and editable draft review pack",
+      "Separate factual reviews, unresolved professional decisions, safe CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "administrative-notice-response",
+      "filing-preparation-tracker"
+    ],
+    "conceptScope": {
+      "users": "Administration teams and professional advisers preparing a factual review pack.",
+      "trigger": "An authorised notice, proposal or final resolution and its case history are supplied.",
+      "boundary": "Prepare factual representations for a supported exact stage; do not select an appeal route. Distinct from responding to a request for missing evidence and from court proceedings. This sample supports only a fictional proposed decision.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=administrative-representations-appeals",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "Prepare factual representations for a supported exact stage; do not select an appeal route. Distinct from responding to a request for missing evidence and from court proceedings. This sample supports only a fictional proposed decision.",
+      "coverage": "Supported embedded synthetic profile only: Spain · Sample Spanish Grants Agency (fictional) · Proposed-decision factual representations (synthetic) · Profile 1.0 — 2026-12-10 · Proposed decision — supplied label, not inferred. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=administrative-representations-appeals"
+    }
+  },
+  "business-cessation-deregistration": {
+    "cadence": "Per supported procedure case · supervised preparation",
+    "workflow": [
+      "Confirm the exact country, authority/channel, procedure and dated profile before substantive checks.",
+      "Start from a supplied human decision and identify legal entity, exact site/activity, intended effective date and remaining activities. Keep intended cessation separate from an observed actual event; partial closure is not whole-business cessation, inactivity or dissolution.",
+      "Build a plan of separate actions: responsible owner, applicable authority/record, dependencies, evidence and next authority-check date. A professional verifies applicability and route; no automatic Model 036 or municipal treatment is inferred.",
+      "Keep draft/prepared, submitted and authority-confirmed states per action, with source evidence. A supplied acknowledgement proves receipt for its own step only, not confirmation, other actions, remaining reporting or closure of the entity. Missing confirmation and dates stay unknown.",
+      "On changed evidence reopen affected factual checks, retain unaffected actions and independent open obligations. Mismatched entity, authority/country, all-activities or dissolution scope requires professional review and blocks this partial-site sample. No workforce decisions/messages, payments, account changes, cancellation, signing or filing.",
+      "A source revision reopens affected items only; retain prior review, unaffected IDs and independent gaps.",
+      "Save/read back the case and recover open work in a fresh execution. Export the indexed matrix and audit without submitting anything."
+    ],
+    "inputs": [
+      "Supplied human decision or agency document with case history and exact country/authority/procedure/version",
+      "Authorised supporting evidence, source locators, stated document stage and review history"
+    ],
+    "outputs": [
+      "Source-linked chronology / scoped action plan and editable draft review pack",
+      "Separate factual reviews, unresolved professional decisions, safe CSV and change log"
+    ],
+    "connections": [
+      "No live connector, upload, accounts, submission, signing, paid service or professional clearance."
+    ],
+    "review": [
+      "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
+    ],
+    "relatedWorkflows": [
+      "filing-preparation-tracker",
+      "licence-permit-transfers"
+    ],
+    "conceptScope": {
+      "users": "Company administration teams and advisers planning a specified activity or site closure.",
+      "trigger": "A supplied human decision specifies the entity, activity or site and intended date.",
+      "boundary": "Preparation for a partial activity/site closure only. This sample does not close the whole business, dissolve an entity, cancel accounts or decide tax treatment. A filing acknowledgement applies to one step only.",
+      "evidence": "Retain document ID/location, page/section, source issued/checked-at date, version, uncertainty and responsible reviewer. The current interactive profile is synthetic; it does not establish real locale coverage.",
+      "limits": [
+        "Never files, signs, communicates with clients, spends or accesses portals/real identity records.",
+        "No unsupported country/authority/profile or unknown deadline/eligibility/control is treated as clearance."
+      ]
+    },
+    "publicSample": {
+      "heading": "A synthetic example of this procedure family",
+      "url": "/assets/apps/procedure-families/?family=business-cessation-deregistration",
+      "version": "0.1.0",
+      "label": "Try a synthetic workflow",
+      "summary": "Preparation for a partial activity/site closure only. This sample does not close the whole business, dissolve an entity, cancel accounts or decide tax treatment. A filing acknowledgement applies to one step only.",
+      "coverage": "Supported embedded synthetic profile only: Spain · AEAT — applicability review only (synthetic) · Partial activity/site closure preparation (synthetic) · Profile 1.0 — 2026-12-10 · Sample Two Sites SL (fictional) · Site A / Activity A (fictional) · Partial activity/site only — Site B continues. Real applicability, installation and professional use remain unverified.",
+      "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=business-cessation-deregistration"
+    }
   }
 }

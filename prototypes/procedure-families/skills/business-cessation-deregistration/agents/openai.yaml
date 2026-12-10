@@ -1,0 +1,6 @@
+interface:
+  display_name: "Business Cessation & Deregistration · Time for Important"
+  short_description: "Prepare a bounded, source-linked review pack"
+  icon_small: "./assets/activity.svg"
+  icon_large: "./assets/activity.svg"
+  default_prompt: "Use $business-cessation-deregistration to inspect the supported synthetic workflow and retain open professional decisions."

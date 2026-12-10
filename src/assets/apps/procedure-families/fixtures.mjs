@@ -590,6 +590,362 @@ export const FAMILIES=[
     ],
     "reference": "https://sede.madrid.es/portal/site/tramites/menuitem.62876cb64654a55e2dbd7003a8a409a0/?vgnextchannel=20a638a2f56e1710VgnVCM1000001d4a900aRCRD&vgnextfmt=default&vgnextoid=b730b6fb35a15710VgnVCM1000001d4a900aRCRD",
     "referenceLabel": "City of Madrid: Cambio de titular de una licencia o de una declaración responsable — reference only"
+  },
+  {
+    "id": "administrative-representations-appeals",
+    "name": "Administrative Representations & Appeals",
+    "kind": "representations",
+    "summary": "Assemble chronology, disputed findings, source-backed factual arguments and an editable draft review pack; a professional decides route, grounds and filing.",
+    "categoryIds": [
+      "legal",
+      "operations",
+      "accounting-tax-advisory"
+    ],
+    "art": {
+      "object": "balance-scales",
+      "motif": "pen"
+    },
+    "iconObject": "disputed findings scales and factual draft pen",
+    "aliases": [
+      "alegaciones",
+      "recursos administrativos"
+    ],
+    "users": "Administration teams and professional advisers preparing a factual review pack.",
+    "trigger": "An authorised notice, proposal or final resolution and its case history are supplied.",
+    "boundary": "Prepare factual representations for a supported exact stage; do not select an appeal route. Distinct from responding to a request for missing evidence and from court proceedings. This sample supports only a fictional proposed decision.",
+    "context": {
+      "country": "Spain",
+      "authority": "Sample Spanish Grants Agency (fictional)",
+      "procedure": "Proposed-decision factual representations (synthetic)",
+      "procedureVersion": "Profile 1.0 — 2026-12-10",
+      "documentStage": "Proposed decision — supplied label, not inferred"
+    },
+    "sources": [
+      {
+        "id": "PROPOSAL",
+        "title": "Synthetic proposed decision AP-SAMPLE-01",
+        "text": "AP-SAMPLE-01. Document explicitly labelled PROPOSED DECISION, issued 2026-04-04. Finding F1 states delivery on 2026-03-19. No notification receipt or statutory clock is supplied. This is not a final resolution.",
+        "page": "1",
+        "section": "§P1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "ANNEX",
+        "title": "Synthetic delivery annex v1",
+        "text": "AP-SAMPLE-01 receipt R-01 records delivery on 2026-03-18, differing from proposal finding F1. This is a delivery receipt, not receipt of notification of the proposal. Manual fixture transcription only.",
+        "page": "1",
+        "section": "§A1",
+        "version": 1,
+        "issued": "2026-03-18 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "CLOCK",
+        "title": "Synthetic notification and counsel inventory",
+        "text": "AP-SAMPLE-01. Proposal issue date is supplied; notification receipt time is UNKNOWN. Deadline, available route, admissibility, legal grounds, prospects and filing decision remain for counsel. No day count is implemented.",
+        "page": "1",
+        "section": "§C1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "INDEX",
+        "title": "Synthetic chronology and source index",
+        "text": "AP-SAMPLE-01. Delivery event on 2026-03-18 (annex v1), proposed decision issued 2026-04-04; notification receipt unknown. Documents retain proposed/final label, issued/received distinction and pending review.",
+        "page": "1",
+        "section": "§I1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "AMENDMENT",
+        "title": "Synthetic replacement delivery annex v2",
+        "text": "AP-SAMPLE-01. Replace ANNEX v1: corrected supplied delivery record now states 2026-03-17. Only factual finding F1 changes. The proposal stays proposed, its notification receipt remains unknown, and the deadline/counsel decision remain open.",
+        "page": "1",
+        "section": "§A1",
+        "version": 2,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "WRONG-CASE",
+        "title": "Negative control: another case annex",
+        "text": "AP-OTHER-02, not AP-SAMPLE-01. Must never replace this case’s annex.",
+        "page": "1",
+        "section": "§X1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "FINAL-CONTROL",
+        "title": "Negative control: final or unclear stage",
+        "text": "A final-resolution label or an unclear stage cannot use the proposal-only example. Human classification and a separately reviewed profile are required; do not infer an appeal type.",
+        "page": "1",
+        "section": "§X2",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      }
+    ],
+    "items": [
+      {
+        "id": "APP-FINDING",
+        "label": "F1: disputed delivery-date finding",
+        "sourceId": "ANNEX",
+        "observation": "matched",
+        "action": "Compare the proposal date 2026-03-19 with supplied receipt 2026-03-18. Draft only the factual discrepancy for counsel.",
+        "humanOnly": false,
+        "finding": "F1 — proposal delivery date: 2026-03-19",
+        "eventDate": "2026-03-18 (fictional)",
+        "dateBasis": "Delivery record; not notification receipt",
+        "documentStage": "Supporting annex",
+        "received": "Notification receipt unknown"
+      },
+      {
+        "id": "APP-INDEX",
+        "label": "Chronology and document index",
+        "sourceId": "INDEX",
+        "observation": "matched",
+        "action": "Retain the proposal issue date and supplied document labels. Do not equate issued with received.",
+        "humanOnly": false,
+        "eventDate": "2026-04-04 (fictional)",
+        "dateBasis": "Proposal issue date only",
+        "documentStage": "Proposed decision",
+        "received": "Unknown"
+      },
+      {
+        "id": "APP-CLOCK",
+        "label": "Notification receipt and deadline",
+        "sourceId": "CLOCK",
+        "observation": "unknown",
+        "action": "Obtain verified notification event and counsel’s exact rule/version; leave time and deadline unknown.",
+        "humanOnly": true
+      },
+      {
+        "id": "APP-COUNSEL",
+        "label": "Route, admissibility, grounds and filing decision",
+        "sourceId": "CLOCK",
+        "observation": "human-only",
+        "action": "Counsel decides stage, route, grounds, prospects and whether to file. No legal claim is generated.",
+        "humanOnly": true
+      }
+    ],
+    "revision2": {
+      "APP-FINDING": {
+        "sourceId": "AMENDMENT",
+        "action": "Replacement annex records 2026-03-17 versus proposal 2026-03-19. Recheck this factual discrepancy only; independent clock and counsel questions remain open.",
+        "eventDate": "2026-03-17 (fictional)"
+      }
+    },
+    "related": [
+      "administrative-notice-response",
+      "filing-preparation-tracker"
+    ],
+    "reference": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+    "referenceLabel": "BOE Ley 39/2015 — articles 76 and 112 onward illustrate different stages; reference only, no executable rules"
+  },
+  {
+    "id": "business-cessation-deregistration",
+    "name": "Business Cessation & Deregistration",
+    "kind": "cessation",
+    "summary": "Prepare a scoped activity or site cessation plan, separating draft, submitted and authority-confirmed evidence while keeping remaining obligations open.",
+    "categoryIds": [
+      "legal",
+      "operations",
+      "accounting-tax-advisory"
+    ],
+    "art": {
+      "object": "date-stamp",
+      "motif": "branch"
+    },
+    "iconObject": "partial closure record with continuing activity branch",
+    "aliases": [
+      "bajas",
+      "ceses"
+    ],
+    "users": "Company administration teams and advisers planning a specified activity or site closure.",
+    "trigger": "A supplied human decision specifies the entity, activity or site and intended date.",
+    "boundary": "Preparation for a partial activity/site closure only. This sample does not close the whole business, dissolve an entity, cancel accounts or decide tax treatment. A filing acknowledgement applies to one step only.",
+    "context": {
+      "country": "Spain",
+      "authority": "AEAT — applicability review only (synthetic)",
+      "procedure": "Partial activity/site closure preparation (synthetic)",
+      "procedureVersion": "Profile 1.0 — 2026-12-10",
+      "entity": "Sample Two Sites SL (fictional)",
+      "site": "Site A / Activity A (fictional)",
+      "closureScope": "Partial activity/site only — Site B continues"
+    },
+    "sources": [
+      {
+        "id": "DECISION",
+        "title": "Synthetic human closure decision",
+        "text": "CES-SAMPLE-01 / Sample Two Sites SL. Authorised fictional human decision dated 2026-04-01: intend to cease Activity A at Site A on 2026-04-30. Activity B at Site B continues. Intended date is not evidence that cessation occurred. No dissolution or whole-company cessation is authorised.",
+        "page": "1",
+        "section": "§D1",
+        "version": 1,
+        "issued": "2026-04-01 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "INVENTORY",
+        "title": "Synthetic Site A inventory v1",
+        "text": "CES-SAMPLE-01 / Site A inventory is supplied and indexed. Applicable AEAT route and any Toledo municipal record remain for the responsible adviser to verify; no Model 036 treatment is encoded.",
+        "page": "1",
+        "section": "§I1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "ACK",
+        "title": "Synthetic acknowledgement for action CES-RECORD",
+        "text": "CES-SAMPLE-01 / Sample Two Sites SL / Site A / CES-RECORD only. Acknowledgement ACK-01 records receipt of a fictional draft-example filing on 2026-04-03 by the sample AEAT context. Status: submitted, NOT authority-confirmed. No real submission has occurred; this embedded record does not confirm cessation or other obligations.",
+        "page": "1",
+        "section": "§R1",
+        "version": 1,
+        "issued": "2026-04-03 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "OPEN",
+        "title": "Synthetic continuing obligations register",
+        "text": "Site B / Activity B remains operating. Reporting review is OPEN and assigned to Morgan Authority Reviewer (fictional); applicability and due date are unverified. Worker, agreement and other obligations are outside this sample and are not cleared. Municipal applicability for Site A in Toledo remains unverified.",
+        "page": "1",
+        "section": "§O1",
+        "version": 1,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      },
+      {
+        "id": "AMENDMENT",
+        "title": "Synthetic replacement Site A inventory v2",
+        "text": "CES-SAMPLE-01 / Site A. Replacement inventory identifies missing final meter evidence. Reopen CES-INVENTORY only. ACK-01 still concerns CES-RECORD only and cannot clear reporting, Site B or confirm cessation.",
+        "page": "1",
+        "section": "§I1",
+        "version": 2,
+        "issued": "2026-04-04 (fictional)",
+        "checkedAt": "Embedded fixture review: 2026-12-10",
+        "location": "/assets/apps/procedure-families/sources.html"
+      }
+    ],
+    "items": [
+      {
+        "id": "CES-DECISION",
+        "label": "Scoped human decision and intended date",
+        "sourceId": "DECISION",
+        "observation": "matched",
+        "action": "Index the supplied partial decision and intended 2026-04-30 date. Actual cessation event remains unverified.",
+        "humanOnly": false
+      },
+      {
+        "id": "CES-INVENTORY",
+        "label": "Site A supporting inventory",
+        "sourceId": "INVENTORY",
+        "observation": "matched",
+        "action": "Prepare Site A evidence only; do not include Site B in the closure scope.",
+        "humanOnly": false
+      },
+      {
+        "id": "CES-ACK",
+        "label": "Acknowledgement is one submitted step",
+        "sourceId": "ACK",
+        "observation": "matched",
+        "action": "Record supplied ACK-01 against CES-RECORD only. It is not authority confirmation.",
+        "humanOnly": false
+      },
+      {
+        "id": "CES-EVENT",
+        "label": "Actual cessation event",
+        "sourceId": "DECISION",
+        "observation": "unknown",
+        "action": "Intention is not an actual event; keep event date and confirmation unresolved.",
+        "humanOnly": false
+      },
+      {
+        "id": "CES-OBLIGATIONS",
+        "label": "Remaining reporting and Site B obligations",
+        "sourceId": "OPEN",
+        "observation": "unknown",
+        "action": "Morgan Authority Reviewer must check applicable authority and date; keep open regardless of ACK-01.",
+        "humanOnly": true
+      },
+      {
+        "id": "CES-APPLICABILITY",
+        "label": "Authority, tax route and municipal applicability",
+        "sourceId": "OPEN",
+        "observation": "human-only",
+        "action": "Professional checks exact authority/record, including whether Toledo municipal action applies. No automatic tax or closure classification.",
+        "humanOnly": true
+      }
+    ],
+    "revision2": {
+      "CES-INVENTORY": {
+        "sourceId": "AMENDMENT",
+        "observation": "missing",
+        "action": "Obtain final meter evidence for Site A; this gap does not close or alter other actions."
+      }
+    },
+    "related": [
+      "filing-preparation-tracker",
+      "licence-permit-transfers"
+    ],
+    "reference": "https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-empresarios-profesionales-retenedores/preguntas-frecuentes-modelos-036-037/baja-censo-empresarios-profesionales-retenedores.html",
+    "referenceLabel": "AEAT census cessation FAQ — reference only; partial activity, inactivity and extinction must not be conflated",
+    "actions": [
+      {
+        "id": "CES-RECORD",
+        "label": "Prepare activity/site record review",
+        "authority": "AEAT — applicability unverified",
+        "owner": "Morgan Authority Reviewer (fictional)",
+        "dependency": "Human partial decision; qualified authority/route review",
+        "sourceId": "ACK"
+      },
+      {
+        "id": "CES-MUNICIPAL",
+        "label": "Check Site A municipal applicability",
+        "authority": "Ayuntamiento de Toledo — applicability unverified",
+        "owner": "Morgan Authority Reviewer (fictional)",
+        "dependency": "Confirm whether a municipal record applies",
+        "sourceId": "OPEN"
+      },
+      {
+        "id": "CES-REPORTING",
+        "label": "Retain outstanding reporting review",
+        "authority": "Applicable reporting authority — unverified",
+        "owner": "Morgan Authority Reviewer (fictional)",
+        "dependency": "Keep Site B operating and all remaining obligations open",
+        "sourceId": "OPEN"
+      }
+    ],
+    "proofs": [
+      {
+        "id": "ACK-01",
+        "sourceId": "ACK",
+        "caseId": "business-cessation-deregistration-sample-01",
+        "entity": "Sample Two Sites SL (fictional)",
+        "site": "Site A / Activity A (fictional)",
+        "actionId": "CES-RECORD",
+        "authority": "AEAT — applicability unverified",
+        "kind": "acknowledgement",
+        "status": "submitted"
+      }
+    ]
   }
 ];
 export const BY_ID=Object.fromEntries(FAMILIES.map(f=>[f.id,f]));
