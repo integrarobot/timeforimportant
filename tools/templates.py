@@ -480,11 +480,11 @@ def agent(ctx, a):
     if d.get("publicSample"):
         sample = d["publicSample"]
         prototype = ('<section class="prototype-panel" aria-label="Supervised static sample" data-public-sample>'
-                     '<h2>A supervised Spain sample</h2><p>%s</p><p><strong>Coverage:</strong> %s</p>'
+                     '<h2>%s</h2><p>%s</p><p><strong>Coverage:</strong> %s</p>'
                      '<p><a class="button" href="%s">%s</a> <a href="%s">Read the agent procedure</a></p>'
                      '<p class="small muted">Prototype %s · Embedded fictional sources only. No uploads, portal accounts or submissions. '
                      'This sample does not make the agent generally available; package, host installation and actual firm use remain unverified.</p></section>') % (
-                         e(sample["summary"]), e(sample["coverage"]), e(sample["url"]), e(sample["label"]), e(sample["procedureUrl"]), e(sample["version"]))
+                         e(sample.get("heading", "A supervised Spain sample")), e(sample["summary"]), e(sample["coverage"]), e(sample["url"]), e(sample["label"]), e(sample["procedureUrl"]), e(sample["version"]))
     if d.get("interactivePrototype"):
         p = d["interactivePrototype"]
         prototype = ('<section class="prototype-panel" aria-label="Companion application">'

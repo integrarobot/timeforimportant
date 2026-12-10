@@ -1,0 +1,98 @@
+{
+  "administrative-notice-response": {
+    "standard_version": "1.0",
+    "package_version": "0.1.0-procedure-source",
+    "package": {
+      "status": "pending",
+      "date": null,
+      "evidence": []
+    },
+    "installation": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "use": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "limits": "Card/source procedure and embedded synthetic workflow only. Package, native host installation, real locale coverage and professional use remain pending."
+  },
+  "tax-refund-preparation": {
+    "standard_version": "1.0",
+    "package_version": "0.1.0-procedure-source",
+    "package": {
+      "status": "pending",
+      "date": null,
+      "evidence": []
+    },
+    "installation": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "use": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "limits": "Card/source procedure and embedded synthetic workflow only. Package, native host installation, real locale coverage and professional use remain pending."
+  },
+  "company-registry-updates": {
+    "standard_version": "1.0",
+    "package_version": "0.1.0-procedure-source",
+    "package": {
+      "status": "pending",
+      "date": null,
+      "evidence": []
+    },
+    "installation": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "use": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "limits": "Card/source procedure and embedded synthetic workflow only. Package, native host installation, real locale coverage and professional use remain pending."
+  },
+  "licence-permit-transfers": {
+    "standard_version": "1.0",
+    "package_version": "0.1.0-procedure-source",
+    "package": {
+      "status": "pending",
+      "date": null,
+      "evidence": []
+    },
+    "installation": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "use": {
+      "status": "pending",
+      "evidence": [],
+      "scope": null,
+      "date": null,
+      "reviewer": null
+    },
+    "limits": "Card/source procedure and embedded synthetic workflow only. Package, native host installation, real locale coverage and professional use remain pending."
+  }
+}
