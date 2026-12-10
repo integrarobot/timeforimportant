@@ -65,6 +65,7 @@ const server=http.createServer(async(req,res)=>{
             const d=action.document,x=decodeOriginal(input.original,d?.hash);blobs.set(x.hash,x.bytes);action.document={...d,hash:x.hash,size:x.bytes.length};
             if(/\.(txt|csv)$/i.test(d.name)){const text=x.bytes.toString('utf8');action.document.text=text.slice(0,Core.LIMITS.text);action.document.pages=[{page:1,text:text.slice(0,Core.LIMITS.text)}];action.document.reading=text.length>Core.LIMITS.text?'partial':text.trim().length?'read':'unreadable';action.document.method='UTF-8 decoded from retained original by local runtime';action.document.coverage=text.length>Core.LIMITS.text?'Text truncated at 150,000 characters':'Entire UTF-8 text file';}
           }
+          if(action?.type==='recordReceipt'){const c=s.cases.find(c=>c.id===action.caseId);if(!c||!Core.canSee(c,actor))throw Error('Case not found.');if(action.artifactHash!==createHash('sha256').update(JSON.stringify(Core.transferDescriptor(c))).digest('hex'))throw Error('Handoff digest differs from the current case.');}
           result=Core.dispatch(s,action,actor);next=result.state;
         }
         if(JSON.stringify(next).length>12*1024*1024)throw Error('Metadata limit reached. Export and review retention.');

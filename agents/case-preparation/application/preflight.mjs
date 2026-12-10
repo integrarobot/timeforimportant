@@ -1,0 +1,6 @@
+/* Read-only environment check. Original software MIT, Time for Important. */
+import fs from 'node:fs';import path from 'node:path';
+const args=process.argv.slice(2),i=args.indexOf('--data');if(i<0||!args[i+1]||!path.isAbsolute(args[i+1]))throw Error('Use node preflight.mjs --data /absolute/authorised/private/path');
+const data=args[i+1],exists=fs.existsSync(data),parent=exists?data:path.dirname(data);let writable=false;try{fs.accessSync(parent,fs.constants.W_OK);writable=true;}catch{}
+const checks={node24:Number(process.versions.node.split('.')[0])>=24,absolutePrivatePath:path.isAbsolute(data),parentExists:fs.existsSync(parent),writable,existingWorkspace:fs.existsSync(path.join(data,'workspace.sqlite'))};
+console.log(JSON.stringify({version:'0.5.0',checks,next:!checks.node24?'Install Node.js24+':!checks.parentExists||!writable?'Choose an authorised writable private directory':checks.existingWorkspace?'Back up the stopped runtime; start serve and sign in':'Run documented init, then serve; the initial password stays in the private directory',limits:'Read-only path/version check. It creates no folder, opens no database, tests no model/connector and proves no installation.'},null,2));if(!checks.node24||!checks.parentExists||!writable)process.exitCode=1;

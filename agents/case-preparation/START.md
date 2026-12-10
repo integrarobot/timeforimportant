@@ -1,4 +1,4 @@
-# Case Preparation 0.3.0
+# Case Preparation0.5.0
 Read AGENTS.md. Use **case-preparation-intake** to scope and inventory selected sources, then **case-preparation-document-review** to check requirements and prepare the handoff. Both use the same exported case bundle, never separate case ledgers.
 
 For the application, read application/README.md. The private runtime uses Node.js 24+ and authorised local storage. The browser demonstration uses fictional data and simulated identity. No connection is installed by loading these skills.
@@ -19,3 +19,7 @@ For a first application run choose **How this works**, then a fictional example 
 
 ## Guided first use and improvement records
 Read [the case-specific workflow improvement procedure](workflow-improvements.md). Use the companion record with the existing domain application; save/export both separately. The record does not execute the agent or authenticate review. Real pilot acceptance remains pending.
+
+
+## Native setup, context and case evidence0.5.0
+Read [the scoped adoption procedure](references/adoption.md). Start & evidence, task packets, frozen comparison plans, linked work, reviewed trials and receipt reports are in the same private case backup. This replaces the separate adjunct in the normal Case Preparation route. All domain review/authority gates remain; installation, real use and savings remain pending.

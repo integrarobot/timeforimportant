@@ -26,3 +26,7 @@ Record the declared host/model/version, with unknown when hidden, and the affect
 
 ## Workflow improvement record1.0
 Apply the case-specific workflow-improvements.md alongside this block. Preserve source/authority gates, original100 criteria and common procedure1.1. Guide first use, classify handoff/corrections, review actual evidence, declare/recheck environment, freeze independent evaluations, compare complete work and preserve failed/abandoned cases. Private observed first/repeated use and supported downstream receipt remain necessary; templates do not promote assurance.
+
+
+## Native setup, context and case evidence0.5.0
+Read [the scoped adoption procedure](references/adoption.md). Start & evidence, task packets, frozen comparison plans, linked work, reviewed trials and receipt reports are in the same private case backup. This replaces the separate adjunct in the normal Case Preparation route. All domain review/authority gates remain; installation, real use and savings remain pending.
