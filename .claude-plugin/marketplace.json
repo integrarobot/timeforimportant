@@ -108,7 +108,8 @@
     {
       "name": "tfi-case-preparation",
       "source": "./agents/case-preparation",
-      "description": "Created by Time for Important — https://timeforimportant.com. Prepare a valuation case with shared document intake, applicable requirements, missing evidence and reviewable handoff."
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare a valuation case with shared document intake, applicable requirements, missing evidence and reviewable handoff.",
+      "version": "0.2.0"
     },
     {
       "name": "tfi-public-property-dossier",

@@ -107,8 +107,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <path d="M153 306 V238 M153 242 Q174 225 207 244 V277 Q184 261 153 276" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text x="180" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="180" dy="0">CONTEXT</tspan></text>
-<text x="180" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="180" dy="0">Recover one case</tspan></text>
-<text x="41" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="41" dy="0">Confirm client, properties,</tspan><tspan x="41" dy="29.900000000000002">purpose and checklist</tspan><tspan x="41" dy="29.900000000000002">source/version. Recover</tspan><tspan x="41" dy="29.900000000000002">open work.</tspan></text>
+<text x="180" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="180" dy="0">Follow the guided</tspan><tspan x="180" dy="40.300000000000004">route</tspan></text>
+<text x="41" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="41" dy="0">Recover one case, confirm</tspan><tspan x="41" dy="29.900000000000002">its scope and checklist</tspan><tspan x="41" dy="29.900000000000002">source/version.</tspan></text>
 <text x="540" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="540" dy="0">02</tspan></text>
 <g data-workflow-shape="documents" data-workflow-role="input">
 <rect x="476" y="196" width="130" height="150" rx="7" fill="#e5eeea" stroke="#80988b" stroke-width="1.5" transform="rotate(-8 540 274)"/>
@@ -128,8 +128,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <path d="M915 289 L942 316" fill="none" stroke="#191914" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text x="900" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">TWO SHARED PROCEDURES</tspan></text>
-<text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Review documentary</tspan><tspan x="900" dy="40.300000000000004">gaps</tspan></text>
-<text x="761" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Apply the checklist by</tspan><tspan x="761" dy="29.900000000000002">case/property. Import</tspan><tspan x="761" dy="29.900000000000002">source-quoted proposals as</tspan><tspan x="761" dy="29.900000000000002">unreviewed facts.</tspan></text>
+<text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Resolve the decision</tspan><tspan x="900" dy="40.300000000000004">queue</tspan></text>
+<text x="761" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Check evidence and impact.</tspan><tspan x="761" dy="29.900000000000002">Review or reject</tspan><tspan x="761" dy="29.900000000000002">observations. Keep</tspan><tspan x="761" dy="29.900000000000002">corrections explicit.</tspan></text>
 <text x="1260" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">04</tspan></text>
 <g data-workflow-shape="decision" data-workflow-role="human">
 <path d="M1260 180 L1382 274 L1260 368 L1138 274 Z" fill="#f4ead5" stroke="#ae945e" stroke-width="2"/>
@@ -137,7 +137,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 </g>
 <text x="1260" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">HUMAN AUTHORITY</tspan></text>
 <text x="1260" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1260" dy="0">Ready for handoff?</tspan></text>
-<text x="1121" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1121" dy="0">Every required record and</tspan><tspan x="1121" dy="29.900000000000002">observation reviewed? The</tspan><tspan x="1121" dy="29.900000000000002">authenticated reviewer</tspan><tspan x="1121" dy="29.900000000000002">decides.</tspan></text>
+<text x="1121" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1121" dy="0">Current evidence,</tspan><tspan x="1121" dy="29.900000000000002">correction outcomes and</tspan><tspan x="1121" dy="29.900000000000002">declared environment</tspan><tspan x="1121" dy="29.900000000000002">checked? A reviewer</tspan><tspan x="1121" dy="29.900000000000002">decides.</tspan></text>
 <text x="1620" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1620" dy="0">05</tspan></text>
 <g data-workflow-shape="output" data-workflow-role="output">
 <rect x="1556" y="196" width="130" height="150" rx="7" fill="#e8edde" stroke="#87966e" stroke-width="1.5" transform="rotate(-8 1620 274)"/>
@@ -149,8 +149,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <path d="M1604 325 l14 13 l29 -30" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text x="1620" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="1620" dy="0">RECOVERABLE RESULT</tspan></text>
-<text x="1620" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1620" dy="0">Prepare and continue</tspan></text>
-<text x="1481" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1481" dy="0">YES: hand off the</tspan><tspan x="1481" dy="29.900000000000002">administrative file and</tspan><tspan x="1481" dy="29.900000000000002">unsent request. Save</tspan><tspan x="1481" dy="29.900000000000002">originals, history and open</tspan><tspan x="1481" dy="29.900000000000002">work.</tspan></text>
+<text x="1620" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1620" dy="0">Export and continue</tspan></text>
+<text x="1481" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1481" dy="0">YES: handoff, CSV ledger</tspan><tspan x="1481" dy="29.900000000000002">and original-containing</tspan><tspan x="1481" dy="29.900000000000002">backup. Record complete</tspan><tspan x="1481" dy="29.900000000000002">human work.</tspan></text>
 <text x="1440" y="253" font-size="19" text-anchor="middle" fill="#6e6c63"><tspan x="1440" dy="0">Yes</tspan></text>
 <text x="1260" y="676" font-size="18" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">No / unclear</tspan></text>
 <polyline points="1260,682 1260,699" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
@@ -163,8 +163,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</metadata>
 <text x="652" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="652" dy="0">No → obtain evidence</tspan></text>
 <text x="652" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="652" dy="0">Unknown conditions, missing reviews or</tspan><tspan x="652" dy="27.3">conflicting versions prevent acceptance.</tspan></text>
 <path d="M1200 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1218" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Evidence or requirements change</tspan></text>
-<text x="1218" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Invalidate preparation. Keep old versions.</tspan><tspan x="1218" dy="27.3">Same bytes create no duplicate.</tspan></text>
+<text x="1218" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Evidence or environment changes</tspan></text>
+<text x="1218" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Reopen dependent acceptance.</tspan><tspan x="1218" dy="27.3">Superseded-source observations need</tspan><tspan x="1218" dy="27.3">rejection or replacement.</tspan></text>
 <polyline points="1620,650 1770,650 1770,912 72,912 72,943" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
 <polyline points="48,1001 30,1001 30,274 101,274" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
 <rect x="48" y="943" width="1704" height="155" rx="24" fill="#e6e5e0"/>

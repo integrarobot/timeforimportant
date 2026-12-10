@@ -1,8 +1,12 @@
-# Common case contract, schema 1 / application 0.1.0
-The authoritative executable contract is application/source/core.mjs. A case bundle has format `tfi-case-bundle`, bundleVersion 1, workspace schema `tfi-case-preparation`, schemaVersion 1 and version 0.1.0. It contains exactly one case, its history and `originals` with byte-verified SHA-256/base64. Do not manufacture a complete bundle from an old text-only export.
+# Common case contract, schema 1 / application 0.2.0
+The authoritative executable contract is application/source/core.mjs. A case bundle has format `tfi-case-bundle`, bundleVersion 1, workspace schema `tfi-case-preparation`, schemaVersion 1 and version 0.2.0. It contains exactly one case, its history and `originals` with byte-verified SHA-256/base64. Do not manufacture a complete bundle from an old text-only export.
 
 Case: internal ID, external reference, client, country/region, purpose, instructionDate, valuationDate, members, assets, profile, documents, facts and administrative approval. Asset: ID, label, kind, interest, identifier and location. Profile: source/version, country/types, effective dates, requirements and a current human confirmation. Requirements: ID, label, document type, scope case/asset, applicability required/optional/unresolved/not-applicable, and exclusion reason.
 
 Original-backed document: ID, name, hash, byte size, text/pages, coverage/method, reading status, proposed type/association, property scope, version status and review evidence. Facts retain source ID/hash, quote, page, value, unit/basis and separate review. No supplied proposal field can set review or approval.
 
 Countries and custom property types are configurable. The application does not establish national legal compliance or interpret all property interests. PDF.js has no OCR; manual original review is required for unreadable/partial pages.
+
+Application 0.2.0 adds environment (declared host/mode/provider/model/version plus reviewer check), corrections (class/reason/source hash/proposal/decision/resolution), workLog (category/minutes/note/actor/time) and fact disposition (proposed/accepted/rejected). Changed/excluded originals invalidate dependent fact review. A rejected observation is retained, labelled and excluded from reliance. Current-case corrections block acceptance until rejected or resolved. Accepted proposals never mutate facts or procedure automatically. Work entries do not invalidate acceptance.
+
+The validator accepts schema-1 application 0.1.0 workspaces, preserves prior acceptance as upgradeEvidence and reopens it. Portable imports preserve historical assertions and reset profile/document/fact, correction and environment trust. The CSV is a version-scoped review ledger with source hashes, quotes and unresolved status, not a live system connection. Spreadsheet formula-like cells are prefixed as literals; original values remain in the JSON bundle.

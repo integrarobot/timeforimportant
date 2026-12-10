@@ -3319,19 +3319,19 @@
     "interactivePrototype": {
       "url": "https://claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji",
       "webUrl": "https://timeforimportant.com/assets/apps/case-preparation/",
-      "version": "0.1.0",
-      "summary": "A browser demonstration with fictional data, sharing the private local application engine. The download includes the local runtime, retained originals and two supervised skills. No hosted firm service or live AI connector is installed."
+      "version": "0.2.0",
+      "summary": "Guided fictional-data demonstration with an evidence/impact decision queue, reviewed corrections, declared environment checks, manual work records and spreadsheet handoff. The same engine powers the private local runtime. Agent exchange remains manual."
     },
     "workflowDiagram": {
       "src": "/assets/packages/case-preparation/Case-Preparation-workflow.svg",
-      "alt": "Five phases: recover and scope, retain originals, review documentary gaps, human administrative gate, handoff and continuation. Exceptions preserve ambiguity, changed evidence and failed writes.",
-      "summary": "One shared case, two procedures, explicit human review and recoverable originals.",
+      "alt": "Guided case preparation: current-source review, pending decisions, environment/correction checks, human acceptance, handoff and recovery.",
+      "summary": "One common case, explicit source/impact decisions, reviewed corrections and recoverable handoff.",
       "textSteps": [
-        "Recover the current case, identities, open work and applicable requirements.",
-        "Retain originals and record reading coverage; ambiguous associations and changed versions stay pending.",
-        "Evaluate requirements once per case or per property. Unknown applicability blocks preparation.",
-        "Human review records original checks and observations. An authorised reviewer accepts administrative preparation.",
-        "Save/read back and recover the same open queue. Export originals/history; imported decisions require fresh review."
+        "Recover one common case; follow the guided route and confirm applicable requirements.",
+        "Retain/read originals. The decision queue links each uncertainty to its source and affected observations.",
+        "People resolve current versions and review or reject observations. Superseded evidence cannot keep a case ready.",
+        "Record declared environment checks and reviewed correction outcomes; a reviewer separately accepts administrative preparation.",
+        "Export the handoff, safe CSV ledger and original-containing backup. Recover open work; imported decisions require fresh review."
       ],
       "note": "Node runtime access controls are separate from the fictional-data browser demonstration and actual model-host permissions."
     }

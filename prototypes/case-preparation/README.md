@@ -1,4 +1,4 @@
-# Case Preparation 0.1.0
+# Case Preparation 0.2.0
 
 One common case for document intake and missing-document review. Country, property types, interests, purpose, source-backed requirements, originals, observations, decisions and open work travel together. English product UI; source documents retain their language. Configuration is not certification of local compliance.
 
@@ -31,9 +31,24 @@ Sign in as the runtime administrator and grant that existing user case access fr
 1. Create a case and its first property/interest; add more properties if needed.
 2. Set the approved checklist source, version, country, property types and effective dates. Requirements can apply to the whole case or to each property. Unknown applicability blocks preparation; exclusions need reasons.
 3. Add files or paste text. Download/check originals; resolve associations and select changed versions. Classify and map property-specific documents. Received, readable, reviewed and applicable are distinct.
-4. Open Review & handoff. Resolve missing evidence, optionally add exact-quote observations or import an agent proposal, then explicitly review those observations.
-5. A reviewer accepts administrative preparation. Read/download the handoff and unsent document-request draft. Signing, valuation and delivery remain separate.
-6. Export a private case bundle with exact original bytes and history. Reopen the runtime to continue. Portable import retains earlier decisions as historical assertions and resets current reviews, checklist confirmation and acceptance.
+4. Follow Pending decisions. Each item states why a person is needed, its source/impact and a route to the relevant record. Confirm or reject observations; superseded or excluded sources cannot leave an old observation ready.
+5. In Progress & corrections record the actual workspace/assistant, visible model details (or unknown) and a reviewer check. A changed environment reopens acceptance. Record corrections as proposals, separately decide them and record a resolution after changing/rechecking the case. A preference cannot overwrite a requirement.
+6. A reviewer accepts administrative preparation. Read/download the handoff, safe review-ledger CSV and unsent document-request draft. A download is not receipt by a firm system; inspect the target fields and record actual transfer work separately. Signing, valuation and delivery remain separate.
+7. Export a private case bundle with exact original bytes and history. Reopen the runtime to continue. Portable import retains earlier decisions as historical assertions and resets current reviews, checklist confirmation and acceptance.
+
+## Guided examples and complete-work records
+
+Choose **How this works** for the entry route. In a fresh demonstration, **Try fictional examples** loads a Spanish residential example with three retained text originals and a UK industrial example with deliberately unresolved applicability/missing evidence. Neither example is approved. Existing cases are preserved; an old example is not silently rewritten with new documents. The guide marks recorded steps, not professional or legal acceptance.
+
+Progress & corrections keeps factual errors, missing evidence, preferences and procedure changes distinct. A current-case issue remains blocking while proposed or accepted for follow-up; only a reviewer can reject it or record a resolution. The app does not apply the proposed rule or make a model learn. The reviewer must change and recheck actual evidence separately. A procedure change still requires a reviewed package revision and regression.
+
+The complete-work log is private and self-reported: setup, preparation, waiting, review, correction, transfer and maintenance. Include unsuccessful work. Totals have no inferred baseline, saving or observed adoption rate. Exported bundles retain the log and correction evidence; portable import resets current correction decisions/environment checks and retains earlier decisions as history.
+
+## Upgrade and rollback
+
+Application 0.1.0 schema-1 cases remain readable. The application preserves original bytes, inventory, quotes and history while moving the version to 0.2.0. Earlier administrative acceptance is retained as upgrade evidence and reopened; a current environment check is required. Back up the stopped private runtime before upgrading. Keep the 0.1.0 package and that backup for rollback; do not open a newly saved 0.2.0 workspace in the old binary. New agent proposals must use the current exported version/revision.
+
+Environment details are explicitly declared, not automatically detected. Model routing can be hidden: record unknown rather than invent a version. Repeat representative reserved cases after a known/suspected material model, host, tool or procedure change. This record is a reviewer attestation, not automatic host-wide compatibility evidence.
 
 ## Agent/app exchange
 
