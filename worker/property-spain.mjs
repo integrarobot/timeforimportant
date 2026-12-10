@@ -3,7 +3,7 @@ import '../prototypes/public-property-dossier/source/spain-collector.js';
 const P=globalThis.SpainPublicCollector;
 const HEADERS={'Content-Type':'application/json; charset=utf-8','Access-Control-Allow-Origin':'*','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
 const reply=(body,status=200)=>new Response(JSON.stringify(body),{status,headers:HEADERS});
-export async function upstream(url){if(!P.allowed(url))throw Error('Source outside fixed allowlist.');return fetch(url,{headers:{'User-Agent':'TimeForImportant-PublicProperty/0.4 (+https://timeforimportant.com)','Accept':'text/html,application/json,text/plain'},redirect:'error',signal:AbortSignal.timeout(12000)});}
+export async function upstream(url){if(!P.allowed(url))throw Error('Source outside fixed allowlist.');return fetch(url,{headers:{'User-Agent':'TimeForImportant-PublicProperty/0.4 (+https://timeforimportant.com)','Accept':'text/html,application/json,text/plain'},redirect:'manual',signal:AbortSignal.timeout(12000)});}
 // A read-only, bounded public-data service; no arbitrary destination, credential or case file is accepted.
 export async function propertySpain(request,env={},options={}){
  if(env.SPAIN_SEARCH_ENABLED==='false')return reply({error:'Spain collection is temporarily disabled. Prior evidence is unchanged.'},503);
