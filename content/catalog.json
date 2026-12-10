@@ -2316,8 +2316,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/inbox-zero/Inbox-0-0.4.2-time-for-important.zip",
-        "version": "0.4.2",
+        "file": "packages/inbox-zero/Inbox-0-0.4.3-time-for-important.zip",
+        "version": "0.4.3",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",

@@ -1,3 +1,7 @@
+## 0.4.3 — 2026-12-10
+
+Label the unchanged email method edition separately from the package version. No workflow, correction contract, application, permissions or execution changes.
+
 ## 0.4.2 — 2026-12-10
 
 Align correction template2.0 with the four documented classes and separate owner acceptance from evidenced resolution. Bundle the template within every mounted skill. Legacy confirmed entries remain historical assertions. Domain engines, access and external actions unchanged.
