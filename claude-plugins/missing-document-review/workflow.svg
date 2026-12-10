@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="display:block;max-height:100vh" viewBox="0 0 1800 1160" data-layout="semantic-process" role="img" aria-labelledby="title desc">
+<title id="title">Missing Document Review</title><desc id="desc">A requirement-by-requirement gap register and an unsent document request. A received document is not a professionally sufficient document. Unknown applicability stays open. Confirm the exact case, client checklist, source version and conditional requirements. Inventorying can begin before this, but completeness cannot. Map each received record to a confirmed requirement and case. A title match alone cannot resolve conflicting identifiers. Separate received, readable, current and human-reviewed. Treat unknown conditions, unreadable pages, superseded records and unreviewed content as unresolved. Record not-applicable only with the owner's explicit reason. Prepare a gap table with requirement and document citations. Group the unsent request into missing records and clarification questions; a person decides recipients and sends it. Missing evidence stops dependent conclusions; private save and recovery retain unresolved work.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#77766d" /></marker></defs>
+<rect width="1800" height="1160" fill="#f3f1ec" />
+<text x="48" y="54" font-size="40" text-anchor="start" fill="#191914"><tspan x="48" dy="0">Missing Document Review</tspan></text>
+<text x="48" y="95" font-size="23" text-anchor="start" fill="#6e6c63"><tspan x="48" dy="0">Supervised procedure · Source-linked findings · Professional decisions remain human</tspan></text>
+<polyline points="308,274 412,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)" />
+<polyline points="668,274 772,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)" />
+<polyline points="1028,274 1132,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)" />
+<polyline points="1388,274 1492,274" fill="none" stroke="#77766d" stroke-width="1.6" marker-end="url(#arrow)" />
+<text x="180" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="180" dy="0">01</tspan></text>
+<g data-workflow-shape="start" data-workflow-role="context">
+<circle cx="180" cy="274" r="76" fill="#e7edf3" stroke="#8295a5" stroke-width="2" />
+<path d="M153 306 V238 M153 242 Q174 225 207 244 V277 Q184 261 153 276" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="180" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="180" dy="0">SCOPE AND CONTINUITY</tspan></text>
+<text x="180" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="180" dy="0">Confirm checklist and</tspan><tspan x="180" dy="40.300000000000004">version</tspan></text>
+<text x="41" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="41" dy="0">Recover private state.</tspan><tspan x="41" dy="29.900000000000002">Confirm owner, case scope</tspan><tspan x="41" dy="29.900000000000002">and current rules.</tspan></text>
+<text x="540" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="540" dy="0">02</tspan></text>
+<g data-workflow-shape="documents" data-workflow-role="input">
+<rect x="476" y="196" width="130" height="150" rx="7" fill="#e5eeea" stroke="#80988b" stroke-width="1.5" transform="rotate(-8 540 274)" />
+<path d="M479 200 H572 L606 234 V352 H479 Z" fill="#e5eeea" stroke="#80988b" stroke-width="2" />
+<path d="M572 200 V234 H606" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M503 261 H577" fill="none" stroke="#80988b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M503 284 H577" fill="none" stroke="#80988b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M503 307 H577" fill="none" stroke="#80988b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="540" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="540" dy="0">SUPPLIED EVIDENCE</tspan></text>
+<text x="540" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="540" dy="0">Match records to</tspan><tspan x="540" dy="40.300000000000004">requirements</tspan></text>
+<text x="401" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="401" dy="0">Read authorised records.</tspan><tspan x="401" dy="29.900000000000002">Retain versions, dates,</tspan><tspan x="401" dy="29.900000000000002">locators and coverage.</tspan></text>
+<text x="900" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">03</tspan></text>
+<g data-workflow-shape="analysis" data-workflow-role="process">
+<circle cx="900" cy="274" r="76" fill="#ece7f1" stroke="#9c89aa" stroke-width="2" />
+<circle cx="893" cy="267" r="29" fill="none" stroke="#191914" stroke-width="3" />
+<path d="M915 289 L942 316" fill="none" stroke="#191914" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="900" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="900" dy="0">ADMINISTRATIVE PREPARATION</tspan></text>
+<text x="900" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="900" dy="0">Separate missing and</tspan><tspan x="900" dy="40.300000000000004">uncertain</tspan></text>
+<text x="761" y="546.6" font-size="23" text-anchor="start" fill="#191914"><tspan x="761" dy="0">Apply this process method.</tspan><tspan x="761" dy="29.900000000000002">Separate findings,</tspan><tspan x="761" dy="29.900000000000002">uncertainty and pending</tspan><tspan x="761" dy="29.900000000000002">work.</tspan></text>
+<text x="1260" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">04</tspan></text>
+<g data-workflow-shape="decision" data-workflow-role="human">
+<path d="M1260 180 L1382 274 L1260 368 L1138 274 Z" fill="#f4ead5" stroke="#ae945e" stroke-width="2" />
+<text x="1260" y="288" font-size="54" text-anchor="middle" fill="#191914"><tspan x="1260" dy="0">?</tspan></text>
+</g>
+<text x="1260" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">HUMAN AUTHORITY</tspan></text>
+<text x="1260" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1260" dy="0">Human review recorded?</tspan></text>
+<text x="1121" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1121" dy="0">Case administrator checks</tspan><tspan x="1121" dy="29.900000000000002">findings. Record the actual</tspan><tspan x="1121" dy="29.900000000000002">decision and its source.</tspan></text>
+<text x="1620" y="161" font-size="24" text-anchor="middle" fill="#6e6c63"><tspan x="1620" dy="0">05</tspan></text>
+<g data-workflow-shape="output" data-workflow-role="output">
+<rect x="1556" y="196" width="130" height="150" rx="7" fill="#e8edde" stroke="#87966e" stroke-width="1.5" transform="rotate(-8 1620 274)" />
+<path d="M1559 200 H1652 L1686 234 V352 H1559 Z" fill="#e8edde" stroke="#87966e" stroke-width="2" />
+<path d="M1652 200 V234 H1686" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1583 261 H1657" fill="none" stroke="#87966e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1583 284 H1657" fill="none" stroke="#87966e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1583 307 H1657" fill="none" stroke="#87966e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1604 325 l14 13 l29 -30" fill="none" stroke="#191914" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="1620" y="401" font-size="16" text-anchor="middle" fill="#6e6c63"><tspan x="1620" dy="0">REVIEWABLE RESULT</tspan></text>
+<text x="1620" y="443" font-size="31" text-anchor="middle" fill="#191914"><tspan x="1620" dy="0">Prepare the handoff</tspan></text>
+<text x="1481" y="506.3" font-size="23" text-anchor="start" fill="#191914"><tspan x="1481" dy="0">Show findings and open</tspan><tspan x="1481" dy="29.900000000000002">work. No sending,</tspan><tspan x="1481" dy="29.900000000000002">appointment, signing or</tspan><tspan x="1481" dy="29.900000000000002">billing.</tspan></text>
+<text x="1440" y="253" font-size="19" text-anchor="middle" fill="#6e6c63"><tspan x="1440" dy="0">Yes</tspan></text>
+<text x="1260" y="676" font-size="18" text-anchor="middle" fill="#6e6c63"><tspan x="1260" dy="0">No / unclear</tspan></text>
+<polyline points="1260,682 1260,699" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)" />
+<path d="M48 705 H1752 V876 H48 Z" fill="#f2e3dc" opacity=".55" />
+<text x="68" y="740" font-size="17" text-anchor="start" fill="#6e6c63"><tspan x="68" dy="0">EXCEPTIONS &amp; ALTERNATIVE PATHS</tspan></text>
+<path d="M68 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="86" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="86" dy="0">Unresolved process evidence</tspan></text>
+<text x="86" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="86" dy="0">Wrong case, unreadable record or unclear</tspan><tspan x="86" dy="27.3">applicability stays pending.</tspan></text>
+<path d="M634 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="652" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="652" dy="0">No / unclear → ask the owner</tspan></text>
+<text x="652" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="652" dy="0">Retain the finding. Do not invent a</tspan><tspan x="652" dy="27.3">decision or silently close work.</tspan></text>
+<path d="M1200 765 V850" fill="none" stroke="#b28b76" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1218" y="783" font-size="25" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Missing state or access</tspan></text>
+<text x="1218" y="819" font-size="21" text-anchor="start" fill="#191914"><tspan x="1218" dy="0">Stop dependent changes. Recover a safe</tspan><tspan x="1218" dy="27.3">checkpoint or state the limit.</tspan></text>
+<polyline points="1620,650 1770,650 1770,912 72,912 72,943" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)" />
+<polyline points="48,1001 30,1001 30,274 101,274" fill="none" stroke="#77766d" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#arrow)" />
+<rect x="48" y="943" width="1704" height="155" rx="24" fill="#e6e5e0" />
+<text x="72" y="978" font-size="25" text-anchor="start" fill="#191914"><tspan x="72" dy="0">Save → read back</tspan></text>
+<text x="72" y="1013" font-size="21" text-anchor="start" fill="#191914"><tspan x="72" dy="0">Keep private state, source versions,</tspan><tspan x="72" dy="27.3">decisions and open work. Export if no store</tspan><tspan x="72" dy="27.3">exists.</tspan></text>
+<text x="638" y="978" font-size="25" text-anchor="start" fill="#191914"><tspan x="638" dy="0">New execution → recover</tspan></text>
+<text x="638" y="1013" font-size="21" text-anchor="start" fill="#191914"><tspan x="638" dy="0">Recover unresolved work without relying on</tspan><tspan x="638" dy="27.3">the old chat. Replayed input stays one case.</tspan></text>
+<text x="1204" y="978" font-size="25" text-anchor="start" fill="#191914"><tspan x="1204" dy="0">Changed source → review again</tspan></text>
+<text x="1204" y="1013" font-size="21" text-anchor="start" fill="#191914"><tspan x="1204" dy="0">Invalidate affected review. Corrections need</tspan><tspan x="1204" dy="27.3">owner decision, regression and rollback.</tspan></text>
+<text x="48" y="1135" font-size="18" text-anchor="start" fill="#6e6c63"><tspan x="48" dy="0">Left to right · Diamond: decision · Person: human authority · Dashed return: save, then recover</tspan></text>
+<text x="1752" y="1135" font-size="18" text-anchor="end" fill="#6e6c63"><tspan x="1752" dy="0">time for important ... · CC BY 4.0</tspan></text>
+</svg>

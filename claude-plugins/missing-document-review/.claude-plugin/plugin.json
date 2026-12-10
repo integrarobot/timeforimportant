@@ -1,0 +1,23 @@
+{
+  "name": "tfi-missing-document-review",
+  "version": "0.2.2",
+  "description": "Created by Time for Important — https://timeforimportant.com. A requirement-by-requirement gap register and an unsent document request.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/missing-document-review/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Missing Document Review",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/",
+  "termsOfServiceUrl": "https://timeforimportant.com/terms/",
+  "documentationUrl": "https://timeforimportant.com/agents/missing-document-review/",
+  "keywords": [
+    "time-for-important",
+    "supervised-workflow",
+    "missing-document-review"
+  ]
+}
