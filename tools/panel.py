@@ -61,7 +61,7 @@ def agent_row(ctx, agent, category):
     workflow_html = cell(badge('available' if package else 'development', link(agent_url + '#workflow-map-title', 'View diagram')), 'Reviewed package' if package else 'Intended workflow') if diagram else badge('neutral', 'Listing only')
     search = ' '.join([agent['name'], agent['summary'], category['name']] + agent.get('aliases', []))
     return '''<tr data-panel-agent="{aid}" data-panel-search="{search}" data-package="{package}" data-application="{app}" data-runtime="{runtime}">
-<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="Artifact">{artifact}</td><td data-label="Where it runs">{harness}</td><td data-label="Workflow">{workflow}</td></tr>'''.format(
+<th scope="row">{name}<span class="panel-row-status">{row_status}</span></th><td class="panel-function" data-label="Function">{function}</td><td data-label="Agent package">{pkg}</td><td data-label="Application">{application}</td><td data-label="In Claude">{artifact}</td><td data-label="Where it runs">{harness}</td><td data-label="Workflow">{workflow}</td></tr>'''.format(
         aid=e(aid), search=e(search), package='yes' if package else 'no', app='yes' if app_url else 'no', runtime='yes' if runtime else 'no',
         name=link(agent_url, agent['name']), row_status=badge('available' if package else 'development', 'Pilot available' if package else 'In development'), function=e(agent['summary']), pkg=package_html, application=app_html, artifact=artifact_html,
         harness=runtime_html, workflow=workflow_html, installation=stage(agent, 'installation'), use=stage(agent, 'use'))
@@ -82,7 +82,7 @@ def section(ctx, sid, title, intro, categories):
 <table class="panel-table"><caption class="visually-hidden">{title}: topics and agent delivery status</caption>
 <colgroup><col class="panel-topic-col"><col class="panel-function-col"><col span="5"></colgroup>
 <thead><tr>{headers}</tr></thead>{groups}</table></div></section>'''.format(
-        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'Artifact', 'Where it runs', 'Workflow')), groups=''.join(groups))
+        sid=sid, title=e(title), intro=e(intro), headers=''.join('<th scope="col">%s</th>' % label for label in ('Topic / agent', 'Function', 'Agent package', 'Application', 'In Claude', 'Where it runs', 'Workflow')), groups=''.join(groups))
 
 
 def render_panel(ctx):
@@ -104,6 +104,6 @@ def render_panel(ctx):
 <div><label for="panel-filter">Show</label><select id="panel-filter"><option value="all">All workflows</option><option value="package">With a pilot package</option><option value="application">With an application</option><option value="runtime">With separate software to run it</option></select></div><button type="button" class="button button--outline" id="panel-reset">Reset</button></div>
 <p class="panel-results muted" data-panel-results role="status" aria-live="polite">{total} distinct workflows. Shared workflows appear under each relevant category.</p>
 <div class="panel-legend" role="group" aria-label="Status colours"><span class="panel-badge panel-badge--available">Available</span><span class="panel-badge panel-badge--development">In development</span><span class="panel-badge panel-badge--neutral">Not available</span><p>Available resources can be opened or downloaded. Items in development cannot be downloaded yet.</p></div>
-<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. The application is a separate tool you can open. The Artifact column links to a published application in Claude. “Where it runs” identifies the software used to run it: “Your AI app” means no separate software is listed. “Not listed” means there is no public resource recorded here.</p><p>Review outputs before using them for client work. Items in development describe planned features. Open an agent page for its setup instructions and requirements.</p></details></header>
+<details class="panel-key"><summary>How to read the panel</summary><p>An agent package contains instructions and resources for your own AI. The application is a separate tool you can open. The In Claude column opens the application in Claude. “Where it runs” identifies the software used to run it: “Your AI app” means no separate software is listed. “Not listed” means there is no public resource recorded here.</p><p>Review outputs before using them for client work. Items in development describe planned features. Open an agent page for its setup instructions and requirements.</p></details></header>
 <p data-panel-empty hidden>No workflows match these filters. Try another term or reset the panel.</p>
 {sections}</div>'''.format(total=len(agents), available=available, applications=applications, workflows=workflows, sections=sections)

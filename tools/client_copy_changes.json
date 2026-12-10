@@ -307,6 +307,50 @@
       {
         "old": "The private edition requires Node.js 24+ and a protected local directory. Your administrator runs the installation commands in the packaged README and supplies sign-in. This public demonstration uses a simulated identity and personal browser storage.",
         "new": "Ask your administrator to set up the private application and provide sign-in details. This public demonstration uses fictional users and saves in your browser."
+      },
+      {
+        "old": "Record or check environment",
+        "new": "Review your setup"
+      },
+      {
+        "old": "Save one original-containing case backup",
+        "new": "Back up case and original files"
+      },
+      {
+        "old": "Use Try fictional examples. Inspect each original, confirm the fictional checklist only for this simulation, record the environment and review the handoff.",
+        "new": "Open a fictional example, review its documents and checklist, then prepare a handoff."
+      },
+      {
+        "old": "I inspected this current output in the stated destination. This is my report; no connector independently checked it.",
+        "new": "I checked that the current output arrived in the intended system."
+      },
+      {
+        "old": "Context for one task",
+        "new": "Prepare a task for your AI"
+      },
+      {
+        "old": "Prepare only the relevant current case/property context. Pending evidence and omitted sources stay visible. Keep originals accessible.",
+        "new": "Choose the task and property. The export includes the relevant documents, open questions and source references."
+      },
+      {
+        "old": "Prepare source-linked task packet",
+        "new": "Prepare task for your AI"
+      },
+      {
+        "old": "Destination and receipt",
+        "new": "Confirm the handoff arrived"
+      },
+      {
+        "old": "Hashed handoff — receipt still unknown",
+        "new": "Handoff — check receipt in the destination"
+      },
+      {
+        "old": "${esc(x.detail)}</p><button data-tab=",
+        "new": "${esc(x.view==='history'&&x.id==='environment'?'Record the application you used and review the results before handing over the case.':x.detail.replace(/ SHA-256 [a-f0-9]{64}/g,''))}</p><button data-tab="
+      },
+      {
+        "old": "${esc(x.label)}</button></li>`).join('')}</ol>",
+        "new": "${esc(x.label.replace('Check environment and corrections','Review setup and corrections'))}</button></li>`).join('')}</ol>"
       }
     ],
     "variable-pay-goals": [
