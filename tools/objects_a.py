@@ -256,8 +256,10 @@ def _open_ledger(D, y=40, rows=6, cols=True):
 def magnifier_over_ledger(D):
     D.shadow(50, 88, 46, 4)
     _open_ledger(D, 38)
-    D.push("rotate(38 72 48)")
-    D.shape(rect(70, 46, 7, 24, 3), dark=True)
+    # Keep grip and collar on the lens's radial axis, behind its rim.
+    D.push("rotate(-38 58 34)")
+    D.shape(rect(54.5, 52, 7, 24, 3), dark=True)
+    D.shape(rect(54, 48, 8, 8, 1), 0.6)
     D.pop()
     D.shape(ell(58, 34, 17), 0.55)
     D.shape(ell(58, 34, 13.5), 0.0)
