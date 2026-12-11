@@ -257,6 +257,13 @@ def build(out, content_dir):
                     agents=agents, details=details, version=version, panel_data=panel_data)
     pages = {}
     pages["index.html"] = T.home(ctx)
+    # A stable sharing URL with its own card identity avoids an earlier cached
+    # homepage card. Render the same public content; never redirect crawlers.
+    pages["share/index.html"] = pages["index.html"].replace(
+        'href="' + site["baseUrl"] + '/"',
+        'href="' + site["baseUrl"] + '/share/"', 1).replace(
+        '<meta property="og:url" content="' + site["baseUrl"] + '/">',
+        '<meta property="og:url" content="' + site["baseUrl"] + '/share/">')
     pages["library/index.html"] = T.library(ctx)
     pages["how-it-works/index.html"] = T.how_it_works(ctx)
     pages["search/index.html"] = T.search(ctx)
