@@ -81,7 +81,7 @@ class PortfolioImprovements(unittest.TestCase):
 
     def test_inbox_zero_remains_agent_only(self):
         details=json.loads((ROOT/'content/agent-details.json').read_text())['inbox-zero']
-        self.assertEqual(details['interactivePrototype']['webUrl'],'https://timeforimportant.com/assets/apps/audit-workspace/index.html')
+        self.assertNotIn('interactivePrototype',details)
         self.assertNotIn('workflowCompanion',details)
         for path in ['src/assets/apps/inbox-zero','prototypes/inbox-zero','agents/inbox-zero/application']:
             self.assertFalse((ROOT/path).exists(),path)
