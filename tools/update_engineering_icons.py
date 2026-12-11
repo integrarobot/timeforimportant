@@ -4,7 +4,7 @@ Original software MIT. Never overwrite an existing versioned archive.
 from pathlib import Path
 import hashlib,json,shutil,zipfile
 R=Path(__file__).resolve().parents[1]
-VERSION='0.1.3'
+VERSION='0.2.2'
 IDS=['planning-permission-applications','construction-site-records']
 def dump(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
 def main():
@@ -24,8 +24,8 @@ def main():
     interface['logo']='./assets/icon.png';interface['composerIcon']='./assets/icon.png'
    dump(p,v)
   p=root/'skills'/aid/'agents/openai.yaml';p.write_text(p.read_text().replace('./assets/icon.svg','./assets/icon.png'))
-  p=root/'START.md';p.write_text(p.read_text().replace('0.1.2',VERSION))
-  p=root/'CHANGELOG.md';p.write_text(p.read_text().replace('# Changes\n','# Changes\n\n## '+VERSION+' — 2026-12-11\nUse the approved distinct activity illustrations as square512px PNGs for plugin and skill icons. Preserve the SVG originals, procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.\n',1))
+  p=root/'START.md';p.write_text(p.read_text().replace('0.2.1',VERSION))
+  p=root/'CHANGELOG.md';p.write_text(p.read_text().replace('# Changes\n','# Changes\n\n## '+VERSION+' — 2026-12-11\nRe-upload the complete package through the native web editor to register the approved PNG artwork for plugin and skill icons. Preserve procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.\n',1))
   p=root/'validation.json';v=json.loads(p.read_text());v['package_version']=VERSION;dump(p,v)
   p=root/'tests/RESULTS.md';p.write_text(p.read_text()+'\nPresentation-only0.1.3:512px PNG assets rendered from the approved original catalogue SVGs and visually inspected. Plugin and skill manifests reference contained PNGs. Method/application/permissions and pending installation/use assurance are unchanged. Actual host rendering is recorded separately in the delivery status.\n')
   files=sorted(p.relative_to(root).as_posix()for p in root.rglob('*')if p.is_file()and '__pycache__'not in p.parts)

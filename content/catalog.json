@@ -8071,8 +8071,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/planning-permission-applications/Planning-Permission-Applications-0.1.3-time-for-important.zip",
-        "version": "0.1.3",
+        "file": "packages/planning-permission-applications/Planning-Permission-Applications-0.2.2-time-for-important.zip",
+        "version": "0.2.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",
@@ -8162,8 +8162,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/construction-site-records/Construction-Site-Records-0.1.3-time-for-important.zip",
-        "version": "0.1.3",
+        "file": "packages/construction-site-records/Construction-Site-Records-0.2.2-time-for-important.zip",
+        "version": "0.2.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/plugin.json",

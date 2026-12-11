@@ -1,5 +1,11 @@
 # Changes
 
+## 0.2.2 — 2026-12-11
+Re-upload the complete package through the native web editor to register the approved PNG artwork for plugin and skill icons. Preserve procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.
+
+## 0.2.1 — 2026-12-11
+Re-upload the complete package through the native web editor to register the approved PNG artwork for plugin and skill icons. Preserve procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.
+
 ## 0.1.3 — 2026-12-11
 Use the approved distinct activity illustrations as square512px PNGs for plugin and skill icons. Preserve the SVG originals, procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.
 
