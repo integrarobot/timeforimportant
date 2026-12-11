@@ -7,15 +7,25 @@
     "words": [
       "clients",
       "people",
-      "things",
-      "work",
-      "questions",
       "decisions",
-      "choices"
+      "problems",
+      "questions"
     ],
-    "staticWord": "things",
-    "accessibleHeading": "Time for important things: clients, people, work and decisions",
-    "subheading": "Less admin. More time for what matters.",
+    "staticWord": "clients",
+    "accessibleHeading": "Time for important clients, people, decisions, problems and questions",
+    "subheading": "The simplest way to run the businesses of the future",
+    "methodSteps": [
+      {
+        "title": "Automate everything.",
+        "body": "Keep client relationships human.",
+        "illustration": "operations"
+      },
+      {
+        "title": "Focus on people.",
+        "body": "Your clients are the most important people in your business.",
+        "illustration": "people-hr"
+      }
+    ],
     "body": "Use ready-made agents to organise documents, check missing information and prepare drafts with your own AI. Choose a task for your audit, valuation, engineering or inspection firm, or notary office. You review the results and make the decisions.",
     "primaryCta": "Find your firm",
     "secondaryCta": "How it works",

@@ -220,7 +220,20 @@ def home(ctx, *, path="/", title=None, description=None):
     h = s["hero"]
     words = h["words"]
     sizers = "".join('<span class="rotor-sizer">%s</span>' % e(w) for w in words + ["..."])
-    firms = "".join(category_card(ctx, c) for c in ctx.primary_cats())
+    method_steps = "".join(
+        '<li class="hero-method-step"><div class="hero-method-figure">'
+        '%s<span class="hero-method-number" aria-hidden="true">%d</span></div>'
+        '<div><h3>%s</h3><p>%s</p></div></li>'
+        % (cat_img(ctx.cats[step["illustration"]], 104, "hero-method-art"), number,
+           e(step["title"]), e(step["body"]))
+        for number, step in enumerate(h["methodSteps"], 1))
+    firms = "".join(category_card(ctx, c, "h4") for c in ctx.primary_cats())
+    departments = "".join(
+        '<li><a href="%s">%s</a></li>' % (cat_url(c), e(c["name"]))
+        for c in ctx.group_cats("departments"))
+    special_cases = "".join(
+        '<li><a href="/library/#%s">%s</a></li>' % (e(c["id"]), e(c["name"]))
+        for c in ctx.catalog.get("collections", []))
     steps = "".join(
         '<li class="step"><span class="step-num" aria-hidden="true">%d</span><h3>%s</h3><p>%s</p></li>'
         % (i + 1, e(st["title"]), e(st["body"])) for i, st in enumerate(s["steps"]))
@@ -230,8 +243,11 @@ def home(ctx, *, path="/", title=None, description=None):
     <span class="visually-hidden">{a11y}</span>
     <span class="hero-visual" aria-hidden="true"><span class="hero-lead">{lead}</span> <span class="rotor" data-rotor data-words='{words}' data-static="{static}">{sizers}<span class="rotor-current is-word">{static}</span></span></span>
   </h1>
+  <section class="hero-method" aria-labelledby="hero-method-title">
+    <h2 class="hero-sub" id="hero-method-title">{sub}</h2>
+    <ol class="hero-method-steps" role="list">{method_steps}</ol>
+  </section>
   <div class="hero-copy">
-    <p class="hero-sub">{sub}</p>
     <p class="hero-body">{body}</p>
     <div class="hero-actions">
       <a class="button" href="#library">{cta}</a>
@@ -248,7 +264,18 @@ def home(ctx, *, path="/", title=None, description=None):
       <p class="muted">{cb}</p>
       {search}
     </div>
-    <div class="cat-grid primary-categories" data-primary-categories>{firms}</div>
+    <section aria-labelledby="home-business-title">
+      <h3 id="home-business-title">By business type</h3>
+      <div class="cat-grid primary-categories" data-primary-categories>{firms}</div>
+    </section>
+    <section class="jump home-catalog-links" aria-labelledby="home-department-title">
+      <h3 id="home-department-title">By department</h3>
+      <ul>{departments}</ul>
+    </section>
+    <section class="jump home-catalog-links" aria-labelledby="home-special-cases-title">
+      <h3 id="home-special-cases-title">Special cases</h3>
+      <ul>{special_cases}</ul>
+    </section>
     <p class="library-secondary-link"><a href="/library/#shared-workflows">Explore shared workflows and the full directory <span aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
@@ -266,9 +293,11 @@ def home(ctx, *, path="/", title=None, description=None):
 </section>
 """.format(a11y=e(h["accessibleHeading"]), lead=e(h["lead"]),
            words=e(json.dumps(words)), static=e(h["staticWord"]), sizers=sizers,
-           sub=e(h["subheading"]), body=e(h["body"]), cta=e(h["primaryCta"]), cta2=e(h["secondaryCta"]),
+           sub=e(h["subheading"]), method_steps=method_steps, body=e(h["body"]),
+           cta=e(h["primaryCta"]), cta2=e(h["secondaryCta"]),
            support=e(h["supporting"]), ch=e(s["catalogIntro"]["heading"]), cb=e(s["catalogIntro"]["body"]),
            search=search_form("home-search", compact=True), firms=firms,
+           departments=departments, special_cases=special_cases,
            steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
            relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
     return page(ctx, path=path, title=title or s["brand"],

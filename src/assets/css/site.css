@@ -135,21 +135,62 @@ main:focus { outline: none; }
 .rotor-current.is-dots { animation: blink 0.34s steps(2, jump-none) 3 alternate; }
 @keyframes blink { 0% { opacity: 1; } 100% { opacity: 0.25; } }
 
-.hero-copy { max-width: 40rem; }
+.hero-copy, .hero-method { max-width: 62rem; }
 .hero-sub { font-size: clamp(1.4rem, 2.4vw, 1.75rem); line-height: 1.3; margin-bottom: 0.75rem; }
 .hero-body { font-size: 1.2rem; color: #33332c; }
+.hero-method { margin-bottom: clamp(1.5rem, 4vw, 2.5rem); }
+.hero-method-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+.hero-method-step {
+  --method-accent: #72552d;
+  display: grid;
+  grid-template-columns: clamp(4rem, 9vw, 6.5rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  background: #ede6d9;
+  border-top: 2px solid var(--method-accent);
+}
+.hero-method-step + .hero-method-step { --method-accent: #4a6047; background: #e3e8df; }
+.hero-method-figure { position: relative; }
+.hero-method-art { width: 100%; aspect-ratio: 1; }
+.hero-method-number {
+  position: absolute;
+  inset: -0.15rem auto auto -0.15rem;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--paper);
+  border-radius: 50%;
+  background: var(--method-accent);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1;
+}
+.hero-method-step h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); margin: 0 0 0.25rem; }
+.hero-method-step p { font-size: 1.05rem; line-height: 1.4; margin: 0; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; margin: 1.75rem 0 1.25rem; }
 .hero-support { font-size: 1.05rem; font-style: italic; margin: 0; }
 
 @media (max-width: 640px) {
   .hero-lead { display: block; }
   .rotor { display: grid; justify-items: start; }
+  .hero-method-steps { grid-template-columns: 1fr; }
 }
 
 /* ---------------------------------------------------------------- catalog */
 .catalog { border-top: 1px solid var(--rule); padding: var(--space) 0; }
 .section-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; max-width: 46rem; margin-bottom: 2.5rem; }
 .section-head p { margin-bottom: 1rem; }
+.home-catalog-links { border-top: 1px solid var(--rule); padding: 1.5rem 0; }
+.page-home .cat-card-title { font-weight: 400; line-height: 1.15; letter-spacing: -0.005em; }
 
 .search-form label { display: block; font-size: 1rem; color: var(--muted); margin-bottom: 0.35rem; }
 .search-row { display: flex; gap: 0; max-width: 32rem; }
