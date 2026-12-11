@@ -1611,8 +1611,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/evidence-request-tracker/evidence-request-tracker-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/evidence-request-tracker/evidence-request-tracker-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1692,8 +1692,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/working-paper-index/working-paper-index-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/working-paper-index/working-paper-index-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -1773,8 +1773,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/review-notes-tracker/review-notes-tracker-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/review-notes-tracker/review-notes-tracker-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -4875,8 +4875,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/confirmation-request-preparation/confirmation-request-preparation-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/confirmation-request-preparation/confirmation-request-preparation-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -4957,8 +4957,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/audit-sample-preparation/audit-sample-preparation-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/audit-sample-preparation/audit-sample-preparation-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5039,8 +5039,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/audit-exception-register/audit-exception-register-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/audit-exception-register/audit-exception-register-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -5311,8 +5311,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/audit-file-completion-check/audit-file-completion-check-0.1.0-time-for-important.zip",
-        "version": "0.1.0",
+        "file": "packages/audit-file-completion-check/audit-file-completion-check-0.1.1-time-for-important.zip",
+        "version": "0.1.1",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",
@@ -7818,8 +7818,8 @@
       ],
       "status": "available",
       "package": {
-        "file": "packages/due-diligence-review/due-diligence-review-0.1.1-time-for-important.zip",
-        "version": "0.1.1",
+        "file": "packages/due-diligence-review/due-diligence-review-0.1.2-time-for-important.zip",
+        "version": "0.1.2",
         "startFile": "START.md",
         "includedFiles": [
           ".claude-plugin/icon.png",

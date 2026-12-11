@@ -126,3 +126,28 @@ class PortfolioImprovements(unittest.TestCase):
             for path in ['scripts/team_schedule.py','scripts/planning.py','scripts/roll_forward.py','skills/engagement-milestone-tracker/templates/team-and-deadlines.md']:
                 self.assertIn(path,z.namelist())
             self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())
+
+    def test_audit_agent_only_packages_fit_claude_display_name_limit(self):
+        ids = ['audit-exception-register', 'audit-file-completion-check', 'audit-sample-preparation', 'confirmation-request-preparation', 'due-diligence-review', 'evidence-request-tracker', 'review-notes-tracker', 'working-paper-index']
+        agents = json.loads((ROOT/'content/catalog.json').read_text())['agents']
+        for a in agents:
+            if a['id'] not in ids: continue
+            with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
+                manifest = json.loads(z.read('.claude-plugin/plugin.json'))
+                self.assertLessEqual(len(manifest['displayName']),64,a['id'])
+                self.assertIn('Time for Important',manifest['displayName'])
+                self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
+                self.assertIn('skills/'+a['id']+'/templates/register.csv',z.namelist())
+                self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())
+
+    def test_remaining_audit_records_do_not_instruct_an_unavailable_companion(self):
+        ids = ['evidence-request-tracker', 'working-paper-index', 'audit-sample-preparation', 'confirmation-request-preparation', 'audit-exception-register', 'review-notes-tracker', 'audit-file-completion-check', 'due-diligence-review']
+        agents = json.loads((ROOT/'content/catalog.json').read_text())['agents']
+        for a in agents:
+            if a['id'] not in ids: continue
+            with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
+                root=z.read('workflow-improvements.md').decode()
+                self.assertNotIn("Use the companion application's",root)
+                self.assertNotIn("domain application's original-containing checkpoint",root)
+                self.assertNotIn('Development criteria only',root)
+                self.assertEqual(root,z.read('skills/'+a['id']+'/references/workflow-improvements.md').decode())

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-audit-exception-register",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Created by Time for Important — https://timeforimportant.com. Source-linked exception and explanation register. Open evidence requests, adjustment distinctions and auditor decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
   "author": {
     "name": "Time for Important",

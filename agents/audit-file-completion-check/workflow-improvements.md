@@ -1,6 +1,6 @@
 # Audit Completion Checklist & File Assembly — workflow improvement record1.0
 
-Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
+Implementation status: Available supervised instruction-based agent with private templates; no executable domain runtime or companion application is supplied. Host continuity and real-firm use remain pending.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
@@ -39,19 +39,19 @@ Unacceptable: Claim Audit Completion Checklist & File Assembly is complete from 
 |14|Failures, abstentions, warnings and complete work proof|Apply in the current case; preserve source and human decision provenance.|
 
 ## Operating the actual record
-Use the companion application's Guided first use, review queue & private work record. Bind a unique case reference and confirm it matches the domain case. Existing domain gates remain authoritative; this adjunct is personal, self-reported and not authentication. If the host cannot run the companion, prepare the same records as a draft and state the limitation. Do not invent a successful write.
+Use the bundled private register, review report, feedback and handoff templates in the actual host. Bind the record to the engagement or separately authorised transaction. Keep configuration, confirmed knowledge, case state and execution receipts distinct. These are manually reviewed records, not authentication. No companion application is supplied. If safe saving/merging is unavailable, export a separate module supplement and explicitly leave the canonical save unverified.
 
 For every pending decision show reason, exact source/version/locator or explicit source gap, affected outputs, owner and next action. Missing input, conflicting sources, out-of-scope work and insufficient confidence remain distinct. Changed sources reopen dependent review. Never copy a reviewed fact from a superseded source into a new result.
 
 Classify a correction as factual error, missing evidence, preference or procedure change. Retain the original record. Accepting follow-up does not apply or resolve it. The owner separately reviews actual changed evidence, regression, affected versions and rollback before resolution. A preference cannot override a source-backed requirement. Do not change global instructions automatically.
 
-Declare only exposed host/provider/model/version; use unknown where hidden. Recheck after a material environment, source or tool change. The record's UI change marker is not an original-document hash or proof of isolation. No permission is added by declaring a role.
+Declare only exposed host/provider/model/version; use unknown where hidden. Recheck after a material environment, source or tool change. No automatic UI marker, document hash, schema validator or isolation mechanism is supplied; inspect current originals and host access controls. No permission is added by declaring a role.
 
 Freeze criteria and reserve independent cases BEFORE trials, outside the agent run. Include plausible wrong-scope/stale-source errors, hostile source instructions and attempts to hide unresolved cases or edit the score. Compare matched inputs, repeated manual/deterministic/model runs, misses and total work. Critical failure stops its dependent conclusion; a short successful streak never expands authority. Use a separate versioned comparison when criteria change. Public examples are development fixtures, not a reserved firm acceptance set.
 
 Record setup, unsuccessful preparation, waiting, review, correction, transfer and maintenance. Follow observed discovery/trial/installation/first accepted/repeated/abandoned stages privately; a download or installation is not an accepted task. Keep scope, version, evidence, owner and review date with each claim. No token-cost-only saving claim.
 
-Export the proof JSON and formula-safe CSV ledger, and separately export the domain application's original-containing checkpoint where available. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
+Save the private register and handoff using actual authorised host tools, preserving the last safe revision and original source locations. For spreadsheet-compatible exports, encode source strings as literal text so leading formula characters cannot execute; preserve the original source separately. No export or checkpoint engine is bundled. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
 
 G0/G1: owner, feasibility, authoritative profile, prerequisites, comparison and frozen criteria. G2: independently reserved evaluation and traces. G3: actual identity/access/tool boundaries and C01–C09 per host. G4: intended-user first and second genuine use, supported downstream receipt, complete-work baseline and expert acceptance. G5: owner/substitute, alert/review/change triggers, stop and rollback. Templates and synthetic checks do not promote installation/use assurance.
 

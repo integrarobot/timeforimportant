@@ -1,5 +1,8 @@
 # Changes
 
+## 0.1.2 — 2026-12-11
+Removed inherited references to a companion application from the internal workflow record; private manual templates and separate supplements are the implemented route. Domain method unchanged.
+
 ## 0.1.1 — 2026-12-11
 Shortened platform display name to fit Claude 64-character limit; procedure unchanged. 0.1.0 archives retained.
 

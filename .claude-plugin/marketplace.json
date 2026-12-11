@@ -171,49 +171,49 @@
       "name": "tfi-audit-document-requests",
       "source": "./agents/evidence-request-tracker",
       "description": "Created by Time for Important — https://timeforimportant.com. Source-linked client request register. Unsent follow-ups and evidence gaps for auditor review. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-working-papers",
       "source": "./agents/working-paper-index",
       "description": "Created by Time for Important — https://timeforimportant.com. Working-paper and evidence index. Broken-link, duplicate-reference and version decision list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-sample-preparation",
       "source": "./agents/audit-sample-preparation",
       "description": "Created by Time for Important — https://timeforimportant.com. Population reconciliation and data-quality exceptions. Traceable proposed sample sheet or explicit blocked-selection questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-confirmation-requests",
       "source": "./agents/confirmation-request-preparation",
       "description": "Created by Time for Important — https://timeforimportant.com. Unsent confirmation drafts and control register. Nonresponse, provenance and difference follow-up list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "name": "tfi-audit-exception-register",
       "source": "./agents/audit-exception-register",
       "description": "Created by Time for Important — https://timeforimportant.com. Source-linked exception and explanation register. Open evidence requests, adjustment distinctions and auditor decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-review-notes",
       "source": "./agents/review-notes-tracker",
       "description": "Created by Time for Important — https://timeforimportant.com. Review-note board with response and clearance separated. Response pack and overdue/reopened decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-file-completion",
       "source": "./agents/audit-file-completion-check",
       "description": "Created by Time for Important — https://timeforimportant.com. Evidence-linked completion gap list. Proposed file assembly index and partner decision handoff. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-transaction-due-diligence",
       "source": "./agents/due-diligence-review",
       "description": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   ]
 }
