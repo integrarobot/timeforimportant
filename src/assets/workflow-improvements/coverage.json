@@ -30519,6 +30519,220 @@
           "evidence": "/assets/workflow-improvements/business-cessation-deregistration.md"
         }
       ]
+    },
+    {
+      "id": "planning-permission-applications",
+      "status": "in-development",
+      "listingOnly": true,
+      "finishLine": "Prepare municipal building-permit applications: find official forms, draft application details, organise supporting documents and track fees, submission receipts and requests for further information. Signing, payment and submission require human review and authorisation.",
+      "review": [],
+      "ideas": [
+        {
+          "id": "guided-first-use",
+          "title": "Guided first accepted result",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "downstream-transfer",
+          "title": "Explicit downstream transfer and receipt",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "decision-impact",
+          "title": "Evidence and impact decision queue",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "acceptance-examples",
+          "title": "Acceptable / unacceptable examples",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "correction-classes",
+          "title": "Classified reviewed corrections",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "activation",
+          "title": "Private activation and repeated-use record",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "claim-register",
+          "title": "Scoped versioned claims",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "simpler-comparison",
+          "title": "Matched manual / deterministic / model comparison",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "niche-demo",
+          "title": "Problem-specific demonstration",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "review-error-test",
+          "title": "Planted-error review comparison",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "handoff-reason",
+          "title": "Classified handoff reasons",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "environment-regression",
+          "title": "Declared environment and recheck",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "hostile-and-gaming",
+          "title": "Protected hostile-input / metric-gaming evaluation",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        },
+        {
+          "id": "proof-pack",
+          "title": "Failures, abstentions, warnings and complete work proof",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/planning-permission-applications.md"
+        }
+      ]
+    },
+    {
+      "id": "construction-site-records",
+      "status": "in-development",
+      "listingOnly": true,
+      "finishLine": "Turn site-visit notes into draft visit reports, observations, agreed corrective actions and communications to the site manager or client. Keep dates, responsibilities and follow-up actions linked for professional review; statutory site records remain under the responsible professional’s authority.",
+      "review": [],
+      "ideas": [
+        {
+          "id": "guided-first-use",
+          "title": "Guided first accepted result",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "downstream-transfer",
+          "title": "Explicit downstream transfer and receipt",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "decision-impact",
+          "title": "Evidence and impact decision queue",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "acceptance-examples",
+          "title": "Acceptable / unacceptable examples",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "correction-classes",
+          "title": "Classified reviewed corrections",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "activation",
+          "title": "Private activation and repeated-use record",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "claim-register",
+          "title": "Scoped versioned claims",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "simpler-comparison",
+          "title": "Matched manual / deterministic / model comparison",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "niche-demo",
+          "title": "Problem-specific demonstration",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "review-error-test",
+          "title": "Planted-error review comparison",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "handoff-reason",
+          "title": "Classified handoff reasons",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "environment-regression",
+          "title": "Declared environment and recheck",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "hostile-and-gaming",
+          "title": "Protected hostile-input / metric-gaming evaluation",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        },
+        {
+          "id": "proof-pack",
+          "title": "Failures, abstentions, warnings and complete work proof",
+          "implementation": "development acceptance criterion only",
+          "observedUse": "pending",
+          "evidence": "/assets/workflow-improvements/construction-site-records.md"
+        }
+      ]
     }
   ]
 }
