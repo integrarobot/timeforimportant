@@ -1386,28 +1386,6 @@
       "The project lead confirms the register."
     ]
   },
-  "permit-checklist": {
-    "cadence": "Per project",
-    "workflow": [
-      "Take the project-specific requirements a professional provides.",
-      "Build a checklist.",
-      "Track status."
-    ],
-    "inputs": [
-      "Requirements list",
-      "Project details"
-    ],
-    "outputs": [
-      "Permit checklist",
-      "Status summary"
-    ],
-    "connections": [
-      "Spreadsheet (read and write)"
-    ],
-    "review": [
-      "Professionals determine requirements; the agent does not interpret regulations."
-    ]
-  },
   "design-change-log": {
     "cadence": "As changes occur",
     "workflow": [
@@ -3421,9 +3399,6 @@
   "tenancy-handover-checklist": {
     "listingOnly": true
   },
-  "design-brief-checklist": {
-    "listingOnly": true
-  },
   "technical-query-register": {
     "listingOnly": true
   },
@@ -3433,13 +3408,7 @@
   "design-coordination-brief": {
     "listingOnly": true
   },
-  "specification-consistency-review": {
-    "listingOnly": true
-  },
   "design-fee-preparation": {
-    "listingOnly": true
-  },
-  "project-submission-pack": {
     "listingOnly": true
   },
   "site-progress-brief": {
@@ -4108,9 +4077,7 @@
     "review": [
       "The company, professional or authorised representative owns substantive applicability, filing and decisions. Missing or unknown evidence stays open."
     ],
-    "relatedWorkflows": [
-      "permit-checklist"
-    ],
+    "relatedWorkflows": [],
     "conceptScope": {
       "users": "Business operators, property teams and advisers reviewing a licence or permit holder change.",
       "trigger": "A proposed holder/operator change affects an existing supplied licence or permit.",

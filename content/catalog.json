@@ -503,20 +503,16 @@
       "description": "Coordinate civil and structural project documents, revisions and submissions around your professional judgement.",
       "iconObject": "drafting compass",
       "agentIds": [
+        "planning-permission-applications",
+        "construction-site-records",
+        "public-property-dossier",
         "project-document-register",
-        "permit-checklist",
         "design-change-log",
-        "design-brief-checklist",
         "technical-query-register",
         "drawing-issue-check",
         "design-coordination-brief",
-        "specification-consistency-review",
         "design-fee-preparation",
-        "project-submission-pack",
-        "tender-pack-checklist",
-        "licence-permit-transfers",
-        "planning-permission-applications",
-        "construction-site-records"
+        "tender-pack-checklist"
       ],
       "art": {
         "object": "drafting-compass"
@@ -2446,21 +2442,6 @@
         "options": {
           "sheet": true
         }
-      }
-    },
-    {
-      "id": "permit-checklist",
-      "name": "Permit Checklist",
-      "summary": "Track project-specific requirements provided by the professional.",
-      "iconObject": "rolled blueprint",
-      "categoryIds": [
-        "architecture-engineering"
-      ],
-      "status": "in-development",
-      "package": null,
-      "verifiedCompatibility": [],
-      "art": {
-        "object": "rolled-blueprint"
       }
     },
     {
@@ -6476,22 +6457,6 @@
       }
     },
     {
-      "id": "design-brief-checklist",
-      "name": "Design Brief Checklist",
-      "summary": "Compare project inputs with the requirements needed to begin design work.",
-      "iconObject": "drafting compass with question symbol",
-      "categoryIds": [
-        "architecture-engineering"
-      ],
-      "status": "in-development",
-      "package": null,
-      "verifiedCompatibility": [],
-      "art": {
-        "object": "drafting-compass",
-        "motif": "question"
-      }
-    },
-    {
       "id": "technical-query-register",
       "name": "Technical Query Register",
       "summary": "Keep design queries, responses and affected drawings connected.",
@@ -6540,22 +6505,6 @@
       }
     },
     {
-      "id": "specification-consistency-review",
-      "name": "Specification Consistency Review",
-      "summary": "Flag conflicting requirements across project specifications and schedules.",
-      "iconObject": "folding rule with search symbol",
-      "categoryIds": [
-        "architecture-engineering"
-      ],
-      "status": "in-development",
-      "package": null,
-      "verifiedCompatibility": [],
-      "art": {
-        "object": "folding-rule",
-        "motif": "search"
-      }
-    },
-    {
       "id": "design-fee-preparation",
       "name": "Design Fee Preparation",
       "summary": "Assemble scope, assumptions and resource estimates for a fee proposal.",
@@ -6569,22 +6518,6 @@
       "art": {
         "object": "drafting-compass",
         "motif": "coins"
-      }
-    },
-    {
-      "id": "project-submission-pack",
-      "name": "Project Submission Pack",
-      "summary": "Organise approved drawings and documents for a planned submission.",
-      "iconObject": "rolled blueprint with folder symbol",
-      "categoryIds": [
-        "architecture-engineering"
-      ],
-      "status": "in-development",
-      "package": null,
-      "verifiedCompatibility": [],
-      "art": {
-        "object": "rolled-blueprint",
-        "motif": "folder"
       }
     },
     {
@@ -7999,8 +7932,7 @@
       "summary": "Prepare a holder/operator-change handoff from supplied licence and site records, flagging changes that need a separate professional route.",
       "categoryIds": [
         "operations",
-        "property-management",
-        "architecture-engineering"
+        "property-management"
       ],
       "art": {
         "object": "key-tag",
