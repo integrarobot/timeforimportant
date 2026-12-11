@@ -285,24 +285,98 @@
       "id": "audit-firms",
       "group": "businesses",
       "name": "Audit Firms",
-      "description": "Keep evidence requests, working papers and review notes ready for the engagement team.",
+      "description": "Follow a financial statement audit from engagement acceptance and planning through evidence collection, testing, review and file completion. Explore related firm administration separately.",
       "iconObject": "magnifier over ledger",
       "agentIds": [
+        "roll-forward-checklist",
+        "audit-planning-pack",
+        "engagement-milestone-tracker",
         "evidence-request-tracker",
         "working-paper-index",
-        "review-notes-tracker",
-        "audit-planning-pack",
-        "confirmation-request-preparation",
         "audit-sample-preparation",
+        "confirmation-request-preparation",
         "audit-exception-register",
-        "roll-forward-checklist",
-        "engagement-milestone-tracker",
+        "review-notes-tracker",
         "audit-file-completion-check",
         "due-diligence-review"
       ],
       "art": {
         "object": "magnifier-over-ledger"
-      }
+      },
+      "workflowGroups": [
+        {
+          "title": "1. Prepare and plan the audit",
+          "agentIds": [
+            "roll-forward-checklist",
+            "audit-planning-pack",
+            "engagement-milestone-tracker"
+          ]
+        },
+        {
+          "title": "2. Request client records and organise the audit file",
+          "agentIds": [
+            "evidence-request-tracker",
+            "working-paper-index"
+          ]
+        },
+        {
+          "title": "3. Prepare audit tests and external confirmations",
+          "agentIds": [
+            "audit-sample-preparation",
+            "confirmation-request-preparation"
+          ]
+        },
+        {
+          "title": "4. Resolve findings and review comments",
+          "agentIds": [
+            "audit-exception-register",
+            "review-notes-tracker"
+          ]
+        },
+        {
+          "title": "5. Complete and archive the audit file",
+          "agentIds": [
+            "audit-file-completion-check"
+          ]
+        },
+        {
+          "title": "Separate service: transaction due diligence",
+          "agentIds": [
+            "due-diligence-review"
+          ]
+        }
+      ],
+      "workflowIntroduction": "Before planning: the firm accepts or renews the engagement, checks independence and conflicts, and agrees the scope, fees and engagement letter. These preliminary activities are not yet covered by a dedicated agent here. The stages below are a practical navigation order: planning, document requests and review continue throughout the engagement. Audit judgements, conclusions and the signed opinion remain with the responsible auditors.",
+      "administrativeProposals": [
+        {
+          "name": "Client Acceptance, Independence & Engagement Letters",
+          "summary": "Gather onboarding records, track independence declarations and prepare engagement-letter drafts for authorised approval."
+        },
+        {
+          "name": "Audit Fees, Time Budgets & Work in Progress",
+          "summary": "Reconcile time entries against engagement budgets and flag overruns or unbilled work for the manager."
+        },
+        {
+          "name": "Audit Billing & Receivables Follow-Up",
+          "summary": "Prepare billing milestones, reconcile approved fees and expenses, and draft payment reminders for staff review."
+        },
+        {
+          "name": "Audit Team Capacity & Assignment Planning",
+          "summary": "Coordinate busy-season availability, leave, skills and assignments across engagements; flag conflicts for the scheduler."
+        },
+        {
+          "name": "Secure Client Access & Document Permissions",
+          "summary": "Track authorised contacts, portal invitations, access changes and end-of-engagement access removal."
+        },
+        {
+          "name": "Audit Training & Professional Development Records",
+          "summary": "Track courses, attendance, certificates and deadlines against requirements supplied by the firm."
+        },
+        {
+          "name": "Client Renewal & Next-Year Handover",
+          "summary": "Prepare renewal reminders, updated contacts, outstanding administrative actions and a handover for the next engagement."
+        }
+      ]
     },
     {
       "id": "notary-offices",
@@ -1529,8 +1603,8 @@
     },
     {
       "id": "evidence-request-tracker",
-      "name": "Evidence Request Tracker",
-      "summary": "Track evidence requests, received files and outstanding items.",
+      "name": "Client Document Requests & Follow-Up",
+      "summary": "Track the documents requested from the client, files received, owners, due dates and missing or incomplete responses.",
       "iconObject": "envelope stack",
       "categoryIds": [
         "audit-firms"
@@ -1540,12 +1614,15 @@
       "verifiedCompatibility": [],
       "art": {
         "object": "envelope-stack"
-      }
+      },
+      "aliases": [
+        "Evidence Request Tracker"
+      ]
     },
     {
       "id": "working-paper-index",
-      "name": "Working Paper Index",
-      "summary": "Index audit working papers and their source references.",
+      "name": "Audit Working Papers & Evidence Index",
+      "summary": "Link working papers to source documents, audit areas and current file versions so the team can find the supporting evidence.",
       "iconObject": "index cards",
       "categoryIds": [
         "audit-firms"
@@ -1555,12 +1632,15 @@
       "verifiedCompatibility": [],
       "art": {
         "object": "index-cards"
-      }
+      },
+      "aliases": [
+        "Working Paper Index"
+      ]
     },
     {
       "id": "review-notes-tracker",
-      "name": "Review Notes Tracker",
-      "summary": "Organise reviewer comments, responses and unresolved points.",
+      "name": "Manager & Partner Review Notes Follow-Up",
+      "summary": "Track reviewer questions, assigned responses, supporting evidence and points still awaiting reviewer clearance.",
       "iconObject": "red pencil",
       "categoryIds": [
         "audit-firms"
@@ -1570,7 +1650,10 @@
       "verifiedCompatibility": [],
       "art": {
         "object": "red-pencil"
-      }
+      },
+      "aliases": [
+        "Review Notes Tracker"
+      ]
     },
     {
       "id": "deed-file-checklist",
@@ -4498,8 +4581,8 @@
     },
     {
       "id": "audit-planning-pack",
-      "name": "Audit Planning Pack",
-      "summary": "Organise engagement context and source records for the audit planning meeting.",
+      "name": "Audit Scope, Risks & Planning Brief",
+      "summary": "Organise business changes, source records, proposed timetable and risk questions for the auditor to set the strategy, materiality and audit plan.",
       "iconObject": "magnifier over ledger with folder symbol",
       "categoryIds": [
         "audit-firms"
@@ -4510,12 +4593,15 @@
       "art": {
         "object": "magnifier-over-ledger",
         "motif": "folder"
-      }
+      },
+      "aliases": [
+        "Audit Planning Pack"
+      ]
     },
     {
       "id": "confirmation-request-preparation",
-      "name": "Confirmation Request Preparation",
-      "summary": "Prepare the source details and tracking register for external confirmations.",
+      "name": "Bank, Customer & Supplier Confirmation Requests",
+      "summary": "Prepare external confirmation details and track replies and follow-up. The auditor retains control over sending, receipt and assessment.",
       "iconObject": "sealed envelope with pen symbol",
       "categoryIds": [
         "audit-firms"
@@ -4526,12 +4612,15 @@
       "art": {
         "object": "sealed-envelope",
         "motif": "pen"
-      }
+      },
+      "aliases": [
+        "Confirmation Request Preparation"
+      ]
     },
     {
       "id": "audit-sample-preparation",
-      "name": "Audit Sample Preparation",
-      "summary": "Prepare a traceable population file and sample candidates under auditor-supplied rules.",
+      "name": "Audit Test Population & Sample Preparation",
+      "summary": "Prepare and reconcile the population of records and document sample candidates using selection rules supplied by the auditor.",
       "iconObject": "ruled spreadsheet with search symbol",
       "categoryIds": [
         "audit-firms"
@@ -4542,12 +4631,15 @@
       "art": {
         "object": "ruled-spreadsheet",
         "motif": "search"
-      }
+      },
+      "aliases": [
+        "Audit Sample Preparation"
+      ]
     },
     {
       "id": "audit-exception-register",
-      "name": "Audit Exception Register",
-      "summary": "Keep exceptions, source records and unresolved explanations organised.",
+      "name": "Audit Test Exceptions & Client Explanations",
+      "summary": "Record test exceptions, supporting evidence, client explanations and unresolved items for auditor assessment.",
       "iconObject": "red pencil with warning symbol",
       "categoryIds": [
         "audit-firms"
@@ -4558,12 +4650,15 @@
       "art": {
         "object": "red-pencil",
         "motif": "warning"
-      }
+      },
+      "aliases": [
+        "Audit Exception Register"
+      ]
     },
     {
       "id": "roll-forward-checklist",
-      "name": "Roll-Forward Checklist",
-      "summary": "Identify prior-period working papers and assumptions needing current evidence.",
+      "name": "Prior-Year Audit File Roll-Forward",
+      "summary": "Identify prior-year working papers to carry forward, flag outdated assumptions and list the current-year evidence needed.",
       "iconObject": "ring binder with arrow symbol",
       "categoryIds": [
         "audit-firms"
@@ -4574,12 +4669,15 @@
       "art": {
         "object": "ring-binder",
         "motif": "arrow"
-      }
+      },
+      "aliases": [
+        "Roll-Forward Checklist"
+      ]
     },
     {
       "id": "engagement-milestone-tracker",
-      "name": "Engagement Milestone Tracker",
-      "summary": "Coordinate audit deliverables, reviewer availability and unresolved dependencies.",
+      "name": "Audit Team Schedule & Deadline Tracker",
+      "summary": "Coordinate team assignments, client deadlines, reviewer availability and dependencies throughout the engagement.",
       "iconObject": "pocket watch with flag symbol",
       "categoryIds": [
         "audit-firms"
@@ -4590,12 +4688,15 @@
       "art": {
         "object": "pocket-watch",
         "motif": "flag"
-      }
+      },
+      "aliases": [
+        "Engagement Milestone Tracker"
+      ]
     },
     {
       "id": "audit-file-completion-check",
-      "name": "Audit File Completion Check",
-      "summary": "Check the file against the team's approved completion checklist.",
+      "name": "Audit Completion Checklist & File Assembly",
+      "summary": "Track outstanding completion documents, required approvals and final file assembly against the firm’s checklist. Auditors approve the report and closure.",
       "iconObject": "ink stamp with check symbol",
       "categoryIds": [
         "audit-firms"
@@ -4606,7 +4707,10 @@
       "art": {
         "object": "ink-stamp",
         "motif": "check"
-      }
+      },
+      "aliases": [
+        "Audit File Completion Check"
+      ]
     },
     {
       "id": "party-details-check",
@@ -7034,8 +7138,8 @@
     },
     {
       "id": "due-diligence-review",
-      "name": "Due Diligence Review",
-      "summary": "Cross-check finance and contracts in one authorised transaction data room and log source-linked red flags and questions.",
+      "name": "Transaction Due Diligence: Financial & Contract Review",
+      "summary": "Cross-check finance and contracts in an authorised transaction data room and log source-linked red flags and questions. A separate advisory engagement from the financial statement audit.",
       "iconObject": "data-room folders with magnifier",
       "categoryIds": [
         "audit-firms",
@@ -7051,7 +7155,8 @@
       "aliases": [
         "due diligence",
         "transaction review",
-        "revisión de diligencia debida"
+        "revisión de diligencia debida",
+        "Due Diligence Review"
       ]
     },
     {
