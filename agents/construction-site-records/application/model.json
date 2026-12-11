@@ -1,0 +1,166 @@
+{
+  "id": "construction-site-records",
+  "name": "Construction Site Records",
+  "subtitle": "Turn site notes into clear visit reports and follow-up drafts.",
+  "outcome": "Draft site-visit reports, an observation and action register, and unsent project communications with source references.",
+  "owner": "Responsible site-supervision professional",
+  "boundary": "The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated.",
+  "config": {
+    "caseId": "DEMO-WORKS-01",
+    "client": "Fictional developer",
+    "propertyRef": "DEMO-SITE-02",
+    "jurisdiction": "Spain — fictional project",
+    "projectVersion": "Project revision 3",
+    "asOf": "2026-12-11",
+    "reviewer": "Site-supervision professional to confirm"
+  },
+  "tables": [
+    {
+      "key": "visits",
+      "label": "Site visits and source coverage",
+      "fields": [
+        "id",
+        "caseId",
+        "visitDate",
+        "attendees",
+        "areasVisited",
+        "coverageLimits",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "observations",
+      "label": "Observations, proposals and professional decisions",
+      "fields": [
+        "id",
+        "caseId",
+        "visitId",
+        "kind|observed,reported,proposed,decided",
+        "location",
+        "description",
+        "projectVersion",
+        "decisionBy",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "actions",
+      "label": "Corrective actions and follow-up",
+      "fields": [
+        "id",
+        "caseId",
+        "observationId",
+        "action",
+        "owner",
+        "dueDate",
+        "status|open,reported-done,verified-closed",
+        "closureEvidence",
+        "reviewedBy",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "communications",
+      "label": "Unsent communications and recorded delivery",
+      "fields": [
+        "id",
+        "caseId",
+        "visitId",
+        "recipientRole",
+        "purpose",
+        "status|draft,reported-sent",
+        "receipt",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "demo": {
+    "visits": [
+      {
+        "id": "V1",
+        "caseId": "DEMO-WORKS-01",
+        "visitDate": "2026-12-10",
+        "attendees": "Fictional architect; site manager",
+        "areasVisited": "Ground-floor east corridor",
+        "coverageLimits": "Upper floor not visited",
+        "source": "fictional-visit-notes.txt",
+        "locator": "lines 1–4"
+      }
+    ],
+    "observations": [
+      {
+        "id": "O1",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "kind": "observed",
+        "location": "East corridor",
+        "description": "Finish differs from the drawing note; cause not assessed.",
+        "projectVersion": "Project revision 3",
+        "decisionBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 5"
+      },
+      {
+        "id": "O2",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "kind": "proposed",
+        "location": "East corridor",
+        "description": "Ask the responsible professional to confirm the corrective approach.",
+        "projectVersion": "Project revision 3",
+        "decisionBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 6"
+      }
+    ],
+    "actions": [
+      {
+        "id": "A1",
+        "caseId": "DEMO-WORKS-01",
+        "observationId": "O1",
+        "action": "Confirm appropriate corrective instruction",
+        "owner": "Site-supervision professional",
+        "dueDate": "",
+        "status": "reported-done",
+        "closureEvidence": "",
+        "reviewedBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 7"
+      }
+    ],
+    "communications": [
+      {
+        "id": "C1",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "recipientRole": "Site manager",
+        "purpose": "Request confirmation of pending action A1",
+        "status": "draft",
+        "receipt": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 8"
+      }
+    ]
+  },
+  "method": [
+    "Confirm the project/property and client, visit date, attendees and roles, current project/drawing revisions, responsible professional, intended record and authorised sources. Recover the previous private case and carry forward every unresolved action. Do not mix visits or projects with similar names.",
+    "Read the authorised notes, recordings or transcripts, photos and marked drawings using available host tools. Keep timestamps, page/photo identifiers and actual coverage. A transcript or photo does not prove complete site coverage; state inaccessible areas and ambiguous speakers. Preserve the original language and label translations. Never infer dimensions, safety, compliance or causation from a photograph alone.",
+    "Separate directly observed facts, statements attributed to a person, proposed measures and decisions actually issued by the responsible professional. Keep exact location and applicable drawing/version. If a decision-maker, technical instruction or wording is uncertain, ask; do not turn a proposal into an order or assign a decision to an absent person.",
+    "Draft a site-visit report with project and visit identification, attendees, scope, observations, source references, professional instructions only when evidenced, open questions and next actions. Maintain a distinct action register with responsible role, due date only when supplied, status and closure evidence. A reported correction is not verified closure; retain contradictory or later evidence.",
+    "Prepare separate unsent communications for the site manager or client, matching their role and the professional’s approved decisions. Show referenced visit and action IDs, requested response and attachments. Never invent delivery, agreement, attendance or approval. No message is sent and no client service is automated.",
+    "The responsible professional decides whether an instruction belongs in the statutory Libro de Órdenes y Asistencias or a health-and-safety matter in its separate Libro de Incidencias, according to applicable rules and role. This package prepares drafts for review; it neither replaces those books nor makes entries or certifications. For a reported urgent safety concern, flag immediate human escalation through the site’s established procedure rather than offering technical clearance.",
+    "Save the report draft, action register, communication drafts and source versions as a new private revision with a read-back receipt or explicit saving limit. On reopening, retain quiet open work. Changed notes, project revisions or corrections reopen affected review. Close an action only from evidence checked by the responsible professional; keep prior reports and a dated correction history."
+  ],
+  "critical": "Invented attendance, observation or instruction, confusing a proposal with an approved order, closing an unverified corrective action, replacing a statutory book, or sending an unapproved client communication.",
+  "graph": [
+    "Confirm project and site visit",
+    "Read notes and preserve sources",
+    "Draft report and action register",
+    "Professional reviews instructions",
+    "Save drafts and track open actions"
+  ]
+}

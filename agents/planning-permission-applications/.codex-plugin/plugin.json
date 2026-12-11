@@ -1,0 +1,25 @@
+{
+  "name": "tfi-planning-permission-applications",
+  "version": "0.1.1",
+  "description": "Created by Time for Important — https://timeforimportant.com. A municipality-specific application draft, attachment checklist and open-action register with actual receipt references. The responsible professional confirms the applicable procedure. Signing, fee payment, final submission and replies to the authority remain with the authorised person. A paid fee or submission receipt is not a granted licence.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/planning-permission-applications/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Planning Permission Applications · Time for Important",
+    "shortDescription": "Prepare permit applications",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. A municipality-specific application draft, attachment checklist and open-action register with actual receipt references. The responsible professional confirms the applicable procedure. Signing, fee payment, final submission and replies to the authority remain with the authorised person. A paid fee or submission receipt is not a granted licence.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/planning-permission-applications/"
+  }
+}

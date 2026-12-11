@@ -1,0 +1,145 @@
+{
+  "appId": "construction-site-records",
+  "config": {
+    "caseId": "DEMO-WORKS-01",
+    "client": "Fictional developer",
+    "propertyRef": "DEMO-SITE-02",
+    "jurisdiction": "Spain — fictional project",
+    "projectVersion": "Project revision 3",
+    "asOf": "2026-12-11",
+    "reviewer": "Site-supervision professional to confirm"
+  },
+  "data": {
+    "visits": [
+      {
+        "id": "V1",
+        "caseId": "DEMO-WORKS-01",
+        "visitDate": "2026-12-10",
+        "attendees": "Fictional architect; site manager",
+        "areasVisited": "Ground-floor east corridor",
+        "coverageLimits": "Upper floor not visited",
+        "source": "fictional-visit-notes.txt",
+        "locator": "lines 1–4"
+      }
+    ],
+    "observations": [
+      {
+        "id": "O1",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "kind": "observed",
+        "location": "East corridor",
+        "description": "Finish differs from the drawing note; cause not assessed.",
+        "projectVersion": "Project revision 3",
+        "decisionBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 5"
+      },
+      {
+        "id": "O2",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "kind": "proposed",
+        "location": "East corridor",
+        "description": "Ask the responsible professional to confirm the corrective approach.",
+        "projectVersion": "Project revision 3",
+        "decisionBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 6"
+      }
+    ],
+    "actions": [
+      {
+        "id": "A1",
+        "caseId": "DEMO-WORKS-01",
+        "observationId": "O1",
+        "action": "Confirm appropriate corrective instruction",
+        "owner": "Site-supervision professional",
+        "dueDate": "",
+        "status": "reported-done",
+        "closureEvidence": "",
+        "reviewedBy": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 7"
+      }
+    ],
+    "communications": [
+      {
+        "id": "C1",
+        "caseId": "DEMO-WORKS-01",
+        "visitId": "V1",
+        "recipientRole": "Site manager",
+        "purpose": "Request confirmation of pending action A1",
+        "status": "draft",
+        "receipt": "",
+        "source": "fictional-visit-notes.txt",
+        "locator": "line 8"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "visits",
+      "label": "Site visits and source coverage",
+      "fields": [
+        "id",
+        "caseId",
+        "visitDate",
+        "attendees",
+        "areasVisited",
+        "coverageLimits",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "observations",
+      "label": "Observations, proposals and professional decisions",
+      "fields": [
+        "id",
+        "caseId",
+        "visitId",
+        "kind|observed,reported,proposed,decided",
+        "location",
+        "description",
+        "projectVersion",
+        "decisionBy",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "actions",
+      "label": "Corrective actions and follow-up",
+      "fields": [
+        "id",
+        "caseId",
+        "observationId",
+        "action",
+        "owner",
+        "dueDate",
+        "status|open,reported-done,verified-closed",
+        "closureEvidence",
+        "reviewedBy",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "communications",
+      "label": "Unsent communications and recorded delivery",
+      "fields": [
+        "id",
+        "caseId",
+        "visitId",
+        "recipientRole",
+        "purpose",
+        "status|draft,reported-sent",
+        "receipt",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-construction-site-records",
+  "version": "0.1.1",
+  "description": "Created by Time for Important — https://timeforimportant.com. Draft site-visit reports, an observation and action register, and unsent project communications with source references. The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/construction-site-records/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Construction Site Records · Time for Important",
+        "shortDescription": "Prepare site visit records",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. Draft site-visit reports, an observation and action register, and unsent project communications with source references. The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Use this procedure on my supplied records and show sources, uncertainties and the next human action.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/construction-site-records/"
+      }
+    }
+  }
+}

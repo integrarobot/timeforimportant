@@ -1,0 +1,1 @@
+Internal reusable work-record components. These are supporting source files, not a second application and not automatically connected to the case interface. Use the private templates for evaluation and correction review.

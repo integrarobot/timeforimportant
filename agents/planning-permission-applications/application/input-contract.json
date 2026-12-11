@@ -1,0 +1,128 @@
+{
+  "appId": "planning-permission-applications",
+  "config": {
+    "caseId": "DEMO-PERMIT-01",
+    "client": "Fictional property owner",
+    "municipality": "Fictional municipality",
+    "propertyRef": "DEMO-SITE-01",
+    "procedure": "Building-permit application — fictional example",
+    "procedureSource": "Fictional municipal instruction v1",
+    "procedureVersion": "1",
+    "asOf": "2026-12-11",
+    "reviewer": "Named applicant to confirm"
+  },
+  "data": {
+    "requirements": [
+      {
+        "id": "R1",
+        "caseId": "DEMO-PERMIT-01",
+        "title": "Current application form",
+        "applicability": "yes",
+        "reason": "Listed by the fictional municipal instruction",
+        "officialUrl": "https://example.invalid/municipality/application",
+        "checkedAt": "2026-12-11",
+        "source": "Fictional municipal instruction v1",
+        "locator": "Forms section"
+      },
+      {
+        "id": "R2",
+        "caseId": "DEMO-PERMIT-01",
+        "title": "Representation evidence",
+        "applicability": "unknown",
+        "reason": "Confirm whether a representative will submit",
+        "officialUrl": "https://example.invalid/municipality/application",
+        "checkedAt": "2026-12-11",
+        "source": "Fictional municipal instruction v1",
+        "locator": "Representation section"
+      }
+    ],
+    "documents": [
+      {
+        "id": "D1",
+        "caseId": "DEMO-PERMIT-01",
+        "requirementId": "R1",
+        "title": "Unsigned application draft",
+        "version": "1",
+        "status": "draft",
+        "reviewed": "no",
+        "source": "fictional-application-v1.pdf",
+        "locator": "p. 1"
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "caseId": "DEMO-PERMIT-01",
+        "action": "signature",
+        "status": "pending",
+        "owner": "Authorised signatory",
+        "dueDate": "",
+        "receipt": "",
+        "receiptVersion": "",
+        "source": "fictional-task-register.csv",
+        "locator": "row 1"
+      },
+      {
+        "id": "S2",
+        "caseId": "DEMO-PERMIT-01",
+        "action": "submission",
+        "status": "reported-complete",
+        "owner": "Authorised applicant",
+        "dueDate": "",
+        "receipt": "",
+        "receiptVersion": "",
+        "source": "fictional-task-register.csv",
+        "locator": "row 2"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "requirements",
+      "label": "Official requirements and forms",
+      "fields": [
+        "id",
+        "caseId",
+        "title",
+        "applicability|yes,no,unknown",
+        "reason",
+        "officialUrl",
+        "checkedAt",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "documents",
+      "label": "Forms and supporting documents",
+      "fields": [
+        "id",
+        "caseId",
+        "requirementId",
+        "title",
+        "version",
+        "status|draft,current,superseded,unreadable",
+        "reviewed|yes,no",
+        "source",
+        "locator"
+      ]
+    },
+    {
+      "key": "steps",
+      "label": "Signature, fees, submission and follow-up",
+      "fields": [
+        "id",
+        "caseId",
+        "action|signature,fee,submission,further-information,decision",
+        "status|pending,reported-complete",
+        "owner",
+        "dueDate",
+        "receipt",
+        "receiptVersion",
+        "source",
+        "locator"
+      ]
+    }
+  ],
+  "note": "Synthetic format example only. Values are strings; exact IDs, units, definitions and source locators must be preserved."
+}

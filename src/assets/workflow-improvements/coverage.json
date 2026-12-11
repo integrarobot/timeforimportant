@@ -30523,9 +30523,11 @@
     {
       "id": "planning-permission-applications",
       "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Prepare municipal building-permit applications: find official forms, draft application details, organise supporting documents and track fees, submission receipts and requests for further information. Signing, payment and submission require human review and authorisation.",
-      "review": [],
+      "listingOnly": false,
+      "finishLine": "A municipality-specific application draft, attachment checklist and open-action register with actual receipt references.",
+      "review": [
+        "The responsible professional confirms the applicable procedure. Signing, fee payment, final submission and replies to the authority remain with the authorised person. A paid fee or submission receipt is not a granted licence."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
@@ -30630,9 +30632,11 @@
     {
       "id": "construction-site-records",
       "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Turn site-visit notes into draft visit reports, observations, agreed corrective actions and communications to the site manager or client. Keep dates, responsibilities and follow-up actions linked for professional review; statutory site records remain under the responsible professional’s authority.",
-      "review": [],
+      "listingOnly": false,
+      "finishLine": "Draft site-visit reports, an observation and action register, and unsent project communications with source references.",
+      "review": [
+        "The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",

@@ -1,21 +1,24 @@
 # Construction Site Records — workflow improvement record1.0
 
-Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
+Implementation status: Existing supervised package/sample; use and installation remain separately pending.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
 ## Accepted result and first-use route
-Turn site-visit notes into draft visit reports, observations, agreed corrective actions and communications to the site manager or client. Keep dates, responsibilities and follow-up actions linked for professional review; statutory site records remain under the responsible professional’s authority.
+Draft site-visit reports, an observation and action register, and unsent project communications with source references.
 
 1. Confirm the exact case, authorised sources, applicable rules/version and expected result.
-2. This is a catalogue concept. Define and review its procedure before executing it.
-3. Inspect the evidence, open decisions and corrections; check the actual environment.
-4. Save/export the domain case and this private record separately; recover both in a new session.
+2. Confirm the project/property and client, visit date, attendees and roles, current project/drawing revisions, responsible professional, intended record and authorised sources. Recover the previous private case and carry forward every unresolved action. Do not mix visits or projects with similar names.
+3. Read the authorised notes, recordings or transcripts, photos and marked drawings using available host tools. Keep timestamps, page/photo identifiers and actual coverage. A transcript or photo does not prove complete site coverage; state inaccessible areas and ambiguous speakers. Preserve the original language and label translations. Never infer dimensions, safety, compliance or causation from a photograph alone.
+4. Separate directly observed facts, statements attributed to a person, proposed measures and decisions actually issued by the responsible professional. Keep exact location and applicable drawing/version. If a decision-maker, technical instruction or wording is uncertain, ask; do not turn a proposal into an order or assign a decision to an absent person.
+5. Draft a site-visit report with project and visit identification, attendees, scope, observations, source references, professional instructions only when evidenced, open questions and next actions. Maintain a distinct action register with responsible role, due date only when supplied, status and closure evidence. A reported correction is not verified closure; retain contradictory or later evidence.
+6. Inspect the evidence, open decisions and corrections; check the actual environment.
+7. Save/export the domain case and this private record separately; recover both in a new session.
 
 ## Acceptance examples (fictional, not observed passes)
-Acceptable draft: Fictional example: prepare turn site-visit notes into draft visit reports, observations, agreed corrective actions and communications to the site manager or client. keep dates, responsibilities and follow-up actions linked for professional review; statutory site records remain under the responsible professional’s authority. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A responsible person verifies sources, unresolved conditions and the final result.
+Acceptable draft: Fictional example: prepare draft site-visit reports, an observation and action register, and unsent project communications with source references. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated.
 
-Unacceptable: Claim Construction Site Records is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A responsible person verifies sources, unresolved conditions and the final result.
+Unacceptable: Claim Construction Site Records is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The site-supervision professional reviews observations, issues instructions and approves communications. Draft reports do not replace the statutory orders and attendance book or health-and-safety incident book. No technical decision, certification, signature or sending is delegated.
 
 ## Fourteen improvement obligations
 |ID|Improvement|Application / evidence boundary|
