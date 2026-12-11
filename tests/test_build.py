@@ -191,7 +191,8 @@ class SiteBuild(unittest.TestCase):
                 path = path.split("?")[0]
                 if not path:
                     continue
-                target = os.path.join(self.out, path.lstrip("/"))
+                asset_path = path.lstrip("/") if path.startswith("/") else os.path.normpath(os.path.join(os.path.dirname(rel), path))
+                target = os.path.join(self.out, asset_path)
                 if path.endswith("/"):
                     target = os.path.join(target, "index.html")
                 if not os.path.exists(target):

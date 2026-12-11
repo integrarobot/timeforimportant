@@ -1,0 +1,9 @@
+# 01 Requirements — shared case companion
+
+Owner request11 December2026: one artifact integrating all Audit Firms agents and a single case. The existing eleven agents and methodology boundaries remain authoritative. Four blocks: requirements, original100-criterion checklist, operating instructions, workflowSVG. Standard1.0/procedure1.1 remain internal requirements; no UI scoreboards or pilot claims.
+
+Current business workflow/owner readiness and firm baseline require private confirmation. Inputs: client/engagement/periods, explicit as-of date/timezone, authorised sources and versions, approved audit criteria/instructions, proposed owners/deadlines, attributable review evidence and existing private agent workspace if available. Transaction work needs its own authority. Outputs: shared case, stage registers, source-linked questions, task/return files, review queue and portable backup. Agent execution remains in the chosen AI host.
+
+Acceptance boundaries: exact prior module preservation; no lost quiet work/original due dates; wrong-case/stale tasks rejected; proposals never self-approve; originals survive backup/reopen; source/upstream changes invalidate affected review; no cross-transaction source leakage; actual save/read-back versus unavailable saving distinct. Complete-work baseline includes preparation, extraction review, correction, coordination/transfer, failed/abstained runs and maintenance. No independent reserved-case or firm threshold is prefilled.
+
+G0 bounded prototype implemented, firm feasibility/readiness unknown. G1 engineering criteria documented; business acceptance pending. G2 component/actual browser evidence recorded separately; independent reserved evaluation pending. G3 specific native host observations recorded separately, full C01-C09 pending. G4 firm pilot/owner decision pending. G5 maintenance/transition owner/cadence and manual return to agree before real use. No scope or autonomy expansion.

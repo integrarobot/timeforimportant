@@ -1,0 +1,13 @@
+# 03 Operating instructions
+
+1. Start or reopen one private engagement. Confirm client/periods/as-of/timezone. Back up before replacing the browser case.
+2. Add authorised originals, source IDs/versions/locators and actual reading limits. PDFs remain original bytes without extracted reading claims.
+3. Choose the stage. Record proposed work and source links; supplied criteria, materiality, selection methods, staffing and professional decisions stay human.
+4. Prepare an agent task. Take its downloaded JSON or complete text to the installed matching agent. Attach binary originals separately if the host cannot read encoded files. Check actual reading coverage. No AI call occurs inside this app.
+5. Import the returned draft file or paste its text. Identity/current task/source versions are checked; stale or wrong-case drafts stop. Review each proposal; adopt only as open work or decline with reason. A response never supplies professional clearance.
+6. Record attributable human review/evidence. Changed records, sources/upstream work, date/timezone or reopening require relevant review again. Retain prior dates/versions, quiet work and all decision history. Existing upstream agent modules remain unchanged in the backup; safely merge a supplement only through original tools and human review.
+7. Save a private backup. Browser saves are read back when available. Export uses native declared downloads where available, or standalone browser download; always retain complete file text as fallback. Cancellation is not retried. A delivered file is not proof of disk storage or receipt by another agent. Reopen using only the backup in a new execution and verify current originals/review.
+8. Keep one editing tab. After a conflict export your working copy and reopen the saved state; do not overwrite another writer. No firm authentication, encryption or shared store is implemented. No public client data, autonomous action, signing, dispatch, scheduling or paid service.
+9. Transaction review uses separate target, role/cutoff, authority/NDA/data-room scope and adviser. It shares the container, not audit access or assurance. Agent packet excludes audit sources unless an explicit new authorisation and appropriately scoped source record exists.
+
+Internal evaluation: independently reserve test cases before tuning; record actual source/model/host/tool/package versions, expected/observed results, failures, retries, human time/cost and expert review. Distinguish correction types (factual error, missing evidence, preference, procedure change), owner decision, actual application, regression and rollback. Templates/component checks do not advance firm acceptance. Stop dependent actions on missing effective controls.
