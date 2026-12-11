@@ -1,5 +1,8 @@
 # Changes
 
+## 0.1.3 — 2026-12-11
+Use the approved distinct activity illustrations as square512px PNGs for plugin and skill icons. Preserve the SVG originals, procedure, application0.1.0, permissions and assurance stages. Host rendering is verified separately.
+
 ## 0.1.2 — 2026-12-11
 Clarify private internal work records versus the companion case interface; no expanded authority.
 

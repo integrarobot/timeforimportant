@@ -2,8 +2,8 @@ interface:
   display_name: "Planning Permission Applications"
   short_description: "Prepare project administration"
   default_prompt: "Apply this procedure to my authorised records and show sources, uncertainty and next actions."
-  icon_small: ./assets/icon.svg
-  icon_large: ./assets/icon.svg
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.png
   brand_color: "#191914"
 policy:
   allow_implicit_invocation: true

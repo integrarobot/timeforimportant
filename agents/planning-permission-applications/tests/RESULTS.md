@@ -10,3 +10,5 @@ Date: 11 December 2026. Package author: Codex.
 These are public synthetic development checks and component/browser evidence. They are not independent acceptance tests, model regression evidence, full Claude/ChatGPT installation C01–C09, a professional compliance assessment or a real-firm pilot. Installation and use remain pending in validation.json. No time-saving claim.
 
 Specific process: Planning Permission Applications. Critical scenario: Wrong-property application, invented municipal requirement or fee, unapproved signature/payment/submission, duplicate submission after an uncertain result, or describing a receipt as a granted licence.
+
+Presentation-only0.1.3:512px PNG assets rendered from the approved original catalogue SVGs and visually inspected. Plugin and skill manifests reference contained PNGs. Method/application/permissions and pending installation/use assurance are unchanged. Actual host rendering is recorded separately in the delivery status.

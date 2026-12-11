@@ -16,8 +16,12 @@ for m in b.MODELS:
  b.dump(p/'.codex-plugin/plugin.json',{**{k:v for k,v in manifest.items()if k not in('$schema','extensions')},'interface':i})
  art=R/'dist/assets/art/agents'/f'{aid}.svg'
  for dest in [p/'assets/icon.svg',s/'assets/icon.svg']:shutil.copyfile(art,dest)
- for dest in [p/'assets/icon.png',s/'assets/icon.png']:dest.unlink(missing_ok=True)
- yaml=s/'agents/openai.yaml';yaml.write_text(yaml.read_text().replace('./assets/icon.png','./assets/icon.svg'))
+ png=R/'src/assets/plugin-icons'/f'{aid}.png'
+ if png.exists():
+  for dest in [p/'assets/icon.png',s/'assets/icon.png']:shutil.copyfile(png,dest)
+  for manifest_path in [p/'plugin.json',p/'.codex-plugin/plugin.json',p/'.claude-plugin/plugin.json']:
+   manifest_path.write_text(manifest_path.read_text().replace('./assets/icon.svg','./assets/icon.png'))
+ yaml=s/'agents/openai.yaml';yaml.write_text(yaml.read_text().replace('./assets/icon.png','./assets/icon.png'))
  skill=s/'SKILL.md';skill.write_text(skill.read_text().replace('# '+m['name']+'\n','# '+m['name']+'\n\nOn first use in a conversation, show once outside findings and client correspondence: Created by [time for important ...](https://timeforimportant.com).\n',1))
  shutil.copyfile(p/'templates/feedback.json',s/'templates/feedback.json')
  skill.write_text(skill.read_text()+'\nRead [workflow obligations](references/workflow-improvements.md) and record proposed corrections in [feedback](templates/feedback.json). A proposal never closes a case or changes an instruction automatically.\n')
