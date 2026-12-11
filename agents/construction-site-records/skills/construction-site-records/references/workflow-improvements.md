@@ -39,7 +39,7 @@ Unacceptable: Claim Construction Site Records is complete from a download or a c
 |14|Failures, abstentions, warnings and complete work proof|Apply in the current case; preserve source and human decision provenance.|
 
 ## Operating the actual record
-Use the companion application's Guided first use, review queue & private work record. Bind a unique case reference and confirm it matches the domain case. Existing domain gates remain authoritative; this adjunct is personal, self-reported and not authentication. If the host cannot run the companion, prepare the same records as a draft and state the limitation. Do not invent a successful write.
+Use templates/development-records.md, templates/evaluation-log.csv and templates/feedback.json as private internal records. The companion case application does not implement a separate guided evaluation interface. Bind a unique case reference and confirm it matches the domain case. Existing domain gates remain authoritative; this adjunct is personal, self-reported and not authentication. If the host cannot run the companion, prepare the same records as a draft and state the limitation. Do not invent a successful write.
 
 For every pending decision show reason, exact source/version/locator or explicit source gap, affected outputs, owner and next action. Missing input, conflicting sources, out-of-scope work and insufficient confidence remain distinct. Changed sources reopen dependent review. Never copy a reviewed fact from a superseded source into a new result.
 

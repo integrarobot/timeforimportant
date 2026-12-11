@@ -1,2 +1,2 @@
-# Planning Permission Applications application 0.1.1
+# Planning Permission Applications application 0.1.0
 Open index.html in a current browser. No installation or network request is required by the app. Work on structured records; it does not read PDFs or connect an LLM. Load the synthetic example to explore, then start blank. Enter case rules and source-linked records, run checks, record human review, explicitly save/read back or export a private checkpoint. Restore reopens review. Personal browser storage is not a shared case system. One editor at a time. Full host installation and business use remain pending.

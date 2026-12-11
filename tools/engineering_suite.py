@@ -10,8 +10,8 @@ SOURCE=ROOT/'prototypes/engineering-workbench/source'
 PROCEDURE='https://docs.google.com/document/d/1Eyygzqc6daPfbeg__yvQIBzojoYcvReVwrYcYBf4_nE/edit?usp=drivesdk'
 CHECKLIST='https://docs.google.com/document/d/1eftAk34qjTkBEJeZ4OrAY6yVs4M3Iiv172tRvbelsW8/edit'
 DATE='2026-12-11'
-VERSION='0.1.1'
-APP_VERSION='0.1.1'
+VERSION='0.1.2'
+APP_VERSION='0.1.0'
 
 def write(path,text):
     path.parent.mkdir(parents=True,exist_ok=True)

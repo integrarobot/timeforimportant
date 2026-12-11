@@ -1,4 +1,4 @@
-# Planning Permission Applications 0.1.1
+# Planning Permission Applications 0.1.2
 
 Supervised manual pilot package. Start with skills/planning-permission-applications/SKILL.md and its references. Supply authorised source files and the current private checkpoint. Establish the missing setup facts in requirements.md before rule-dependent conclusions. No automatic connector, OCR or scheduler is installed.
 
