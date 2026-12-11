@@ -1,0 +1,10 @@
+interface:
+  display_name: Audit Test Exceptions & Client Explanations
+  short_description: Track audit test exceptions
+  default_prompt: Use the audit-exception-register procedure on our authorised files.
+    Reopen the private handoff, preserve unresolved work, show evidence and coverage,
+    prepare the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/audit-exception-register.png
+  icon_large: ./assets/audit-exception-register.png
+policy:
+  allow_implicit_invocation: true

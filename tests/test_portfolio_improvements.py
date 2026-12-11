@@ -52,7 +52,7 @@ class PortfolioImprovements(unittest.TestCase):
             if not a.get('package'):continue
             with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
                 names=set(z.namelist())
-                for n in ([] if a['id'] in ('inbox-zero', 'roll-forward-checklist', 'audit-planning-pack', 'engagement-milestone-tracker') else ['core.mjs','ui.js','style.css','workflow.svg']):
+                for n in ([] if a['id'] in ('inbox-zero', 'roll-forward-checklist', 'audit-planning-pack', 'engagement-milestone-tracker', 'evidence-request-tracker', 'working-paper-index', 'audit-sample-preparation', 'confirmation-request-preparation', 'audit-exception-register', 'review-notes-tracker', 'audit-file-completion-check', 'due-diligence-review') else ['core.mjs','ui.js','style.css','workflow.svg']):
                     path='application/workflow-record/'+n
                     self.assertIn(path,names,a['id'])
                     self.assertEqual(z.read(path),(ROOT/'shared/workflow-record'/n).read_bytes(),a['id'])

@@ -1,0 +1,10 @@
+interface:
+  display_name: Client Document Requests & Follow-Up
+  short_description: Track client document requests
+  default_prompt: Use the evidence-request-tracker procedure on our authorised files.
+    Reopen the private handoff, preserve unresolved work, show evidence and coverage,
+    prepare the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/evidence-request-tracker.png
+  icon_large: ./assets/evidence-request-tracker.png
+policy:
+  allow_implicit_invocation: true

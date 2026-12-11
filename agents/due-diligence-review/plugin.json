@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-transaction-due-diligence",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/due-diligence-review/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Transaction Due Diligence: Financial & Contract Review · Time for Important",
+        "shortDescription": "Review transaction evidence",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "logo": "./assets/due-diligence-review.png",
+        "composerIcon": "./assets/due-diligence-review.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/due-diligence-review/",
+        "defaultPrompt": [
+          "Use the due-diligence-review procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+        ]
+      }
+    }
+  }
+}

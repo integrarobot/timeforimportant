@@ -1,0 +1,28 @@
+{
+  "name": "tfi-audit-document-requests",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Source-linked client request register. Unsent follow-ups and evidence gaps for auditor review. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/evidence-request-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Client Document Requests & Follow-Up · Time for Important",
+    "shortDescription": "Track client document requests",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Source-linked client request register. Unsent follow-ups and evidence gaps for auditor review. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/evidence-request-tracker.png",
+    "composerIcon": "./assets/evidence-request-tracker.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/evidence-request-tracker/",
+    "defaultPrompt": [
+      "Use the evidence-request-tracker procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+    ]
+  },
+  "skills": "./skills"
+}

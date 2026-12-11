@@ -1,0 +1,14 @@
+{
+  "name": "tfi-transaction-due-diligence",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/due-diligence-review/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "displayName": "Transaction Due Diligence: Financial & Contract Review · Time for Important",
+  "icon": "./.claude-plugin/icon.png"
+}

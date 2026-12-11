@@ -1,0 +1,28 @@
+{
+  "name": "tfi-audit-review-notes",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Review-note board with response and clearance separated. Response pack and overdue/reopened decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/review-notes-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Manager & Partner Review Notes Follow-Up · Time for Important",
+    "shortDescription": "Follow up audit review notes",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Review-note board with response and clearance separated. Response pack and overdue/reopened decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/review-notes-tracker.png",
+    "composerIcon": "./assets/review-notes-tracker.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/review-notes-tracker/",
+    "defaultPrompt": [
+      "Use the review-notes-tracker procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+    ]
+  },
+  "skills": "./skills"
+}

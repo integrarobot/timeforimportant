@@ -1,0 +1,14 @@
+{
+  "name": "tfi-audit-review-notes",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Review-note board with response and clearance separated. Response pack and overdue/reopened decision queue. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/review-notes-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "displayName": "Manager & Partner Review Notes Follow-Up · Time for Important",
+  "icon": "./.claude-plugin/icon.png"
+}

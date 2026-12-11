@@ -3716,108 +3716,108 @@
     },
     {
       "id": "evidence-request-tracker",
-      "status": "in-development",
+      "status": "available",
       "listingOnly": false,
-      "finishLine": "Tracker",
+      "finishLine": "Source-linked client request register",
       "review": [
-        "The engagement team reviews and sends follow-ups."
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
       ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/evidence-request-tracker.md"
         }
@@ -3825,108 +3825,108 @@
     },
     {
       "id": "working-paper-index",
-      "status": "in-development",
+      "status": "available",
       "listingOnly": false,
-      "finishLine": "Working paper index",
+      "finishLine": "Working-paper and evidence index",
       "review": [
-        "The audit team confirms the index."
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
       ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/working-paper-index.md"
         }
@@ -3934,108 +3934,108 @@
     },
     {
       "id": "review-notes-tracker",
-      "status": "in-development",
+      "status": "available",
       "listingOnly": false,
-      "finishLine": "Review notes tracker",
+      "finishLine": "Review-note board with response and clearance separated",
       "review": [
-        "Reviewers decide when a point is cleared."
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
       ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/review-notes-tracker.md"
         }
@@ -16989,106 +16989,108 @@
     },
     {
       "id": "confirmation-request-preparation",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Prepare the source details and tracking register for external confirmations.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Unsent confirmation drafts and control register",
+      "review": [
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/confirmation-request-preparation.md"
         }
@@ -17096,106 +17098,108 @@
     },
     {
       "id": "audit-sample-preparation",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Prepare a traceable population file and sample candidates under auditor-supplied rules.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Population reconciliation and data-quality exceptions",
+      "review": [
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-sample-preparation.md"
         }
@@ -17203,106 +17207,108 @@
     },
     {
       "id": "audit-exception-register",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Keep exceptions, source records and unresolved explanations organised.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Source-linked exception and explanation register",
+      "review": [
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-exception-register.md"
         }
@@ -17528,106 +17534,108 @@
     },
     {
       "id": "audit-file-completion-check",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Check the file against the team's approved completion checklist.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Evidence-linked completion gap list",
+      "review": [
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-file-completion-check.md"
         }
@@ -29643,108 +29651,108 @@
     },
     {
       "id": "due-diligence-review",
-      "status": "in-development",
+      "status": "available",
       "listingOnly": false,
-      "finishLine": "Source-linked review register",
+      "finishLine": "Question-led financial/contract evidence map",
       "review": [
-        "The deal lead and specialists judge materiality and decide. Unknown means unknown, not cleared."
+        "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
       ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/due-diligence-review.md"
         }

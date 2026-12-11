@@ -821,71 +821,124 @@
     ]
   },
   "evidence-request-tracker": {
-    "cadence": "During each engagement",
+    "cadence": "On request · supervised manual review",
     "workflow": [
-      "Load the evidence request list.",
-      "Match received files to requests.",
-      "Summarise outstanding items and draft follow-ups."
+      "Confirm the current audit plan, approved document requirements, applicable entities/periods, client contact authority and explicit review date. Reuse known answers; requirements not assessed for applicability remain unknown, not missing.",
+      "Map each requested item to the auditor-supplied procedure or requirement, owner, due date and authorised recipient. Preserve the original deadline and revisions with reasons. Use stable request IDs and distinguish not requested, draft, reported sent, overdue, received and auditor-reviewed.",
+      "Read authorised current files and correspondence. Record source/version, actual pages or sheets read and limitations. Match entity, period and exact requirement; a similarly named file or historical document does not fulfil the request. Partial delivery stays partial.",
+      "Separate receipt from readability, relevance and auditor acceptance. Record contradictions, missing schedules and unknown coverage. An upload or client statement never establishes sufficient appropriate audit evidence.",
+      "Prepare a prioritised request register and unsent follow-up drafts using supplied recipients/dates. Escalate overdue or blocking evidence to the manager and team schedule. Never send or mark sent without an actual authorised delivery receipt.",
+      "Return all unresolved requests, proposed next actions and the source-linked handoff to working papers. Auditor acceptance requires the actual current review record; do not close from silence or simply because a follow-up was drafted."
     ],
     "inputs": [
-      "Request list",
-      "Received files"
+      "Approved requirement list and current audit plan",
+      "Private file inventory, correspondence, recipients and due dates"
     ],
     "outputs": [
-      "Tracker",
-      "Follow-up drafts"
+      "Source-linked client request register",
+      "Unsent follow-ups and evidence gaps for auditor review",
+      "Private handoff to save and reopen next time"
     ],
     "connections": [
-      "Shared folder (read)",
-      "Email (draft only)"
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
     ],
     "review": [
-      "The engagement team reviews and sends follow-ups."
-    ]
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/evidence-request-tracker/evidence-request-tracker-workflow.svg",
+      "alt": "Client Document Requests & Follow-Up: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm the current audit plan, approved document requirements, applicable entities/periods, client contact authority and explicit review date. Reuse known answers; requirements not assessed for applicability remain unknown, not missing.",
+        "Map each requested item to the auditor-supplied procedure or requirement, owner, due date and authorised recipient. Preserve the original deadline and revisions with reasons. Use stable request IDs and distinguish not requested, draft, reported sent, overdue, received and auditor-reviewed.",
+        "Read authorised current files and correspondence. Record source/version, actual pages or sheets read and limitations. Match entity, period and exact requirement; a similarly named file or historical document does not fulfil the request. Partial delivery stays partial.",
+        "Separate receipt from readability, relevance and auditor acceptance. Record contradictions, missing schedules and unknown coverage. An upload or client statement never establishes sufficient appropriate audit evidence.",
+        "Prepare a prioritised request register and unsent follow-up drafts using supplied recipients/dates. Escalate overdue or blocking evidence to the manager and team schedule. Never send or mark sent without an actual authorised delivery receipt.",
+        "Return all unresolved requests, proposed next actions and the source-linked handoff to working papers. Auditor acceptance requires the actual current review record; do not close from silence or simply because a follow-up was drafted."
+      ]
+    }
   },
   "working-paper-index": {
-    "cadence": "During each engagement",
+    "cadence": "On request · supervised manual review",
     "workflow": [
-      "Read the working paper folder.",
-      "Index each paper with its references and sources.",
-      "Flag papers without a source reference."
+      "Confirm the firm reference convention, current audit plan, authorised repository and source scope. Keep the existing index as baseline; do not rename, move or delete originals.",
+      "Inventory each working paper and supporting source with stable ID, version, entity/period, location, preparer and supplied reviewer record. Read authorised originals and distinguish actual coverage from filename or user summary.",
+      "Map papers to supplied audit areas, risks, assertions and procedures. Do not invent a procedure performed, evidence obtained or conclusion; leave absent links unknown.",
+      "Check duplicate reference numbers, dangling evidence links, contradictory versions, unread attachments and unindexed sources. A current filename alone does not establish the latest approved version. Preserve superseded history and flag competing versions.",
+      "Prepare the evidence index and reference-repair proposals. Separate present, readable, linked and auditor-reviewed; an indexed paper is not a sufficient or completed procedure. Keep conclusions quoted with source and author, not agent approval.",
+      "Hand off unresolved references to the preparer/reviewer, source shortages to client requests and significant differences to the exception register. Re-index changed sources and invalidate affected review; no automatic renaming or archive modification."
     ],
     "inputs": [
-      "Working paper files",
-      "Indexing convention"
+      "Firm reference convention and existing index",
+      "Authorised working papers, source versions and review records"
     ],
     "outputs": [
-      "Working paper index",
-      "Missing-reference list"
+      "Working-paper and evidence index",
+      "Broken-link, duplicate-reference and version decision list",
+      "Private handoff to save and reopen next time"
     ],
     "connections": [
-      "Shared folder (read)"
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
     ],
     "review": [
-      "The audit team confirms the index."
-    ]
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/working-paper-index/working-paper-index-workflow.svg",
+      "alt": "Audit Working Papers & Evidence Index: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm the firm reference convention, current audit plan, authorised repository and source scope. Keep the existing index as baseline; do not rename, move or delete originals.",
+        "Inventory each working paper and supporting source with stable ID, version, entity/period, location, preparer and supplied reviewer record. Read authorised originals and distinguish actual coverage from filename or user summary.",
+        "Map papers to supplied audit areas, risks, assertions and procedures. Do not invent a procedure performed, evidence obtained or conclusion; leave absent links unknown.",
+        "Check duplicate reference numbers, dangling evidence links, contradictory versions, unread attachments and unindexed sources. A current filename alone does not establish the latest approved version. Preserve superseded history and flag competing versions.",
+        "Prepare the evidence index and reference-repair proposals. Separate present, readable, linked and auditor-reviewed; an indexed paper is not a sufficient or completed procedure. Keep conclusions quoted with source and author, not agent approval.",
+        "Hand off unresolved references to the preparer/reviewer, source shortages to client requests and significant differences to the exception register. Re-index changed sources and invalidate affected review; no automatic renaming or archive modification."
+      ]
+    }
   },
   "review-notes-tracker": {
-    "cadence": "During review",
+    "cadence": "On request · supervised manual review",
     "workflow": [
-      "Collect reviewer comments.",
-      "Track responses and status.",
-      "List unresolved points before sign-off."
+      "Confirm the current review scope, note sources, reviewer roles, version and explicit as-of date. Preserve original note IDs, wording, owners and baseline deadlines; do not merge separate reviewer decisions.",
+      "Read each review note and referenced working paper. Record the question, source location, reviewer, recipient, actual status evidence and due date. Distinguish unanswered, response drafted, response supplied, reviewer-cleared and reopened.",
+      "Link preparer replies to current evidence versions and actual changes. A reply, task tick or self-marked resolved flag does not equal reviewer clearance. Record partial answers and inaccessible support.",
+      "Check reopened or conflicting notes, missing owners, deadline changes, duplicate-looking notes and downstream dependencies. Propose links between related notes while retaining each ID and authority. Do not silently drop old or quiet notes.",
+      "Draft a review response pack and unsent follow-ups. Reviewer decisions require current attributable clearance records within the supplied role scope. Partner-only decisions cannot be cleared by a preparer/manager claim without required reviewer evidence.",
+      "Hand off the open-note board to team scheduling and completion. Changed evidence after clearance invalidates affected clearance pending reviewer reassessment. Keep old response/decision history; no edits to the firm system or messages are made."
     ],
     "inputs": [
-      "Review notes",
-      "Responses"
+      "Manager/partner notes and current working papers",
+      "Preparer replies, review authority and actual clearance evidence"
     ],
     "outputs": [
-      "Review notes tracker",
-      "Unresolved points list"
+      "Review-note board with response and clearance separated",
+      "Response pack and overdue/reopened decision queue",
+      "Private handoff to save and reopen next time"
     ],
     "connections": [
-      "Documents or spreadsheet (read and write)"
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
     ],
     "review": [
-      "Reviewers decide when a point is cleared."
-    ]
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/review-notes-tracker/review-notes-tracker-workflow.svg",
+      "alt": "Manager & Partner Review Notes Follow-Up: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm the current review scope, note sources, reviewer roles, version and explicit as-of date. Preserve original note IDs, wording, owners and baseline deadlines; do not merge separate reviewer decisions.",
+        "Read each review note and referenced working paper. Record the question, source location, reviewer, recipient, actual status evidence and due date. Distinguish unanswered, response drafted, response supplied, reviewer-cleared and reopened.",
+        "Link preparer replies to current evidence versions and actual changes. A reply, task tick or self-marked resolved flag does not equal reviewer clearance. Record partial answers and inaccessible support.",
+        "Check reopened or conflicting notes, missing owners, deadline changes, duplicate-looking notes and downstream dependencies. Propose links between related notes while retaining each ID and authority. Do not silently drop old or quiet notes.",
+        "Draft a review response pack and unsent follow-ups. Reviewer decisions require current attributable clearance records within the supplied role scope. Partner-only decisions cannot be cleared by a preparer/manager claim without required reviewer evidence.",
+        "Hand off the open-note board to team scheduling and completion. Changed evidence after clearance invalidates affected clearance pending reviewer reassessment. Keep old response/decision history; no edits to the firm system or messages are made."
+      ]
+    }
   },
   "deed-file-checklist": {
     "cadence": "Per file",
@@ -2666,13 +2719,124 @@
     }
   },
   "confirmation-request-preparation": {
-    "listingOnly": true
+    "cadence": "On request · supervised manual review",
+    "workflow": [
+      "Confirm auditor-approved confirmation objective, parties/balances/date, applicable jurisdiction and firm-approved forms/channel. Do not assume a universal form or that negative confirmations are permitted. Ask the auditor for the current applicable rules.",
+      "Read authorised ledger records and identify the intended independent confirming party. Record source versions and currency/date. Verify destination identity/contact through the firm-approved independent process; a client-provided email alone is unverified.",
+      "Prepare unsent request drafts with supplied scope and authorisation requirements, maintaining auditor control of selection, dispatch and direct receipt. Do not ask the client to collect replies as a substitute for direct auditor control.",
+      "Keep draft, approved-to-dispatch, reported-dispatched with receipt, direct response received, nonresponse and exception statuses distinct. A populated approval field or signed draft is not proof of actual dispatch. Never transmit, access a portal or pay a fee under this package.",
+      "Record actual response provenance, direct delivery evidence, date and source. Forwarded replies, suspicious addresses, partial replies and changed balances require auditor investigation. No response is not a zero balance or agreement.",
+      "Prepare the control register, unsent follow-ups and exception handoff. The auditor decides authenticity, alternative procedures, implications and final clearance. Preserve requests and superseded drafts without silently changing a previously issued amount."
+    ],
+    "inputs": [
+      "Approved confirmation scope, firm form and authorised balances",
+      "Independently verified recipient process and actual dispatch/reply records"
+    ],
+    "outputs": [
+      "Unsent confirmation drafts and control register",
+      "Nonresponse, provenance and difference follow-up list",
+      "Private handoff to save and reopen next time"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
+    ],
+    "review": [
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/confirmation-request-preparation/confirmation-request-preparation-workflow.svg",
+      "alt": "Bank, Customer & Supplier Confirmation Requests: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm auditor-approved confirmation objective, parties/balances/date, applicable jurisdiction and firm-approved forms/channel. Do not assume a universal form or that negative confirmations are permitted. Ask the auditor for the current applicable rules.",
+        "Read authorised ledger records and identify the intended independent confirming party. Record source versions and currency/date. Verify destination identity/contact through the firm-approved independent process; a client-provided email alone is unverified.",
+        "Prepare unsent request drafts with supplied scope and authorisation requirements, maintaining auditor control of selection, dispatch and direct receipt. Do not ask the client to collect replies as a substitute for direct auditor control.",
+        "Keep draft, approved-to-dispatch, reported-dispatched with receipt, direct response received, nonresponse and exception statuses distinct. A populated approval field or signed draft is not proof of actual dispatch. Never transmit, access a portal or pay a fee under this package.",
+        "Record actual response provenance, direct delivery evidence, date and source. Forwarded replies, suspicious addresses, partial replies and changed balances require auditor investigation. No response is not a zero balance or agreement.",
+        "Prepare the control register, unsent follow-ups and exception handoff. The auditor decides authenticity, alternative procedures, implications and final clearance. Preserve requests and superseded drafts without silently changing a previously issued amount."
+      ]
+    }
   },
   "audit-sample-preparation": {
-    "listingOnly": true
+    "cadence": "On request · supervised manual review",
+    "workflow": [
+      "Obtain the auditor-approved test objective, assertion, population definition, sampling unit, period, selection method, sample size or full-selection rule and precision criteria where applicable. Do not choose these professional judgements. If absent, prepare a question list and stop selection.",
+      "Read the authorised population and independent reconciliation source. Record export query/filters, date, entity, row count, unique item IDs, amount units and currencies. Expose unread rows or omitted fields. No silent truncation, deduplication or exclusion.",
+      "Reconcile counts and exact decimal totals within each supplied currency/unit. Report duplicates, blanks, credits, zero values and out-of-period items separately. Do not net currencies, round away discrepancies or treat a matching total as proof of population completeness.",
+      "Prepare a selection sheet only against the explicit auditor-approved rule. Preserve original item IDs and source row references; record stratification, seed/algorithm/order when the approved method needs them. If tools cannot reproduce the required method, stop and request a suitable approved tool; never substitute convenience selection or claim statistical representativeness.",
+      "Maintain previously selected items. Changed populations, exclusions or replacements need auditor decision with before/after record and reason. Missing evidence on a selected item remains a test exception, not permission to replace it.",
+      "Deliver population reconciliation, proposed selection records and evidence-request checklist for human review. No audit testing, statistical projection, materiality judgement or sample approval is performed by this procedure. Label unexecuted selection and unverified reconciliation explicitly."
+    ],
+    "inputs": [
+      "Auditor-approved population, objective and selection instructions",
+      "Authorised export and independent reconciliation source"
+    ],
+    "outputs": [
+      "Population reconciliation and data-quality exceptions",
+      "Traceable proposed sample sheet or explicit blocked-selection questions",
+      "Private handoff to save and reopen next time"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
+    ],
+    "review": [
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/audit-sample-preparation/audit-sample-preparation-workflow.svg",
+      "alt": "Audit Test Population & Sample Preparation: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Obtain the auditor-approved test objective, assertion, population definition, sampling unit, period, selection method, sample size or full-selection rule and precision criteria where applicable. Do not choose these professional judgements. If absent, prepare a question list and stop selection.",
+        "Read the authorised population and independent reconciliation source. Record export query/filters, date, entity, row count, unique item IDs, amount units and currencies. Expose unread rows or omitted fields. No silent truncation, deduplication or exclusion.",
+        "Reconcile counts and exact decimal totals within each supplied currency/unit. Report duplicates, blanks, credits, zero values and out-of-period items separately. Do not net currencies, round away discrepancies or treat a matching total as proof of population completeness.",
+        "Prepare a selection sheet only against the explicit auditor-approved rule. Preserve original item IDs and source row references; record stratification, seed/algorithm/order when the approved method needs them. If tools cannot reproduce the required method, stop and request a suitable approved tool; never substitute convenience selection or claim statistical representativeness.",
+        "Maintain previously selected items. Changed populations, exclusions or replacements need auditor decision with before/after record and reason. Missing evidence on a selected item remains a test exception, not permission to replace it.",
+        "Deliver population reconciliation, proposed selection records and evidence-request checklist for human review. No audit testing, statistical projection, materiality judgement or sample approval is performed by this procedure. Label unexecuted selection and unverified reconciliation explicitly."
+      ]
+    }
   },
   "audit-exception-register": {
-    "listingOnly": true
+    "cadence": "On request · supervised manual review",
+    "workflow": [
+      "Confirm the current test scope and auditor-supplied thresholds/classification policy. Do not set materiality, tolerable error or a reporting threshold. Preserve all supplied exceptions pending auditor decisions.",
+      "Read each test result and underlying evidence. Record what was observed, expected criterion, item/population ID, version, test performer and exact source location. Separate factual deviation, possible misstatement and question; inference must be labelled.",
+      "Capture client explanations verbatim or labelled paraphrase with author/date/source. An explanation is a claim requiring evaluation, not resolution. Conflicting documents and unavailable evidence remain visible.",
+      "Track proposed adjustment, client-recorded adjustment and auditor-verified correction separately. Preserve original and proposed amounts with currency, sign, period and units. Any arithmetic is within compatible groups; do not offset unrelated errors or project to a population without an auditor-approved method.",
+      "Prepare follow-up evidence requests and a review queue. The auditor decides misstatement classification, extrapolation, qualitative importance, aggregate implications and escalation; do not infer immateriality from amount alone.",
+      "Close administratively only with a current source-linked auditor disposition and reviewer record, still labelled reported disposition rather than agent assurance. Reopen after changed evidence. Retain disputed, uncorrected and quiet cases in the handoff to review/completion."
+    ],
+    "inputs": [
+      "Test results, criteria and original supporting evidence",
+      "Client explanations and actual correction/reviewer records"
+    ],
+    "outputs": [
+      "Source-linked exception and explanation register",
+      "Open evidence requests, adjustment distinctions and auditor decision queue",
+      "Private handoff to save and reopen next time"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
+    ],
+    "review": [
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/audit-exception-register/audit-exception-register-workflow.svg",
+      "alt": "Audit Test Exceptions & Client Explanations: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm the current test scope and auditor-supplied thresholds/classification policy. Do not set materiality, tolerable error or a reporting threshold. Preserve all supplied exceptions pending auditor decisions.",
+        "Read each test result and underlying evidence. Record what was observed, expected criterion, item/population ID, version, test performer and exact source location. Separate factual deviation, possible misstatement and question; inference must be labelled.",
+        "Capture client explanations verbatim or labelled paraphrase with author/date/source. An explanation is a claim requiring evaluation, not resolution. Conflicting documents and unavailable evidence remain visible.",
+        "Track proposed adjustment, client-recorded adjustment and auditor-verified correction separately. Preserve original and proposed amounts with currency, sign, period and units. Any arithmetic is within compatible groups; do not offset unrelated errors or project to a population without an auditor-approved method.",
+        "Prepare follow-up evidence requests and a review queue. The auditor decides misstatement classification, extrapolation, qualitative importance, aggregate implications and escalation; do not infer immateriality from amount alone.",
+        "Close administratively only with a current source-linked auditor disposition and reviewer record, still labelled reported disposition rather than agent assurance. Reopen after changed evidence. Retain disputed, uncorrected and quiet cases in the handoff to review/completion."
+      ]
+    }
   },
   "roll-forward-checklist": {
     "cadence": "On request · supervised manual batch",
@@ -2757,7 +2921,44 @@
     }
   },
   "audit-file-completion-check": {
-    "listingOnly": true
+    "cadence": "On request · supervised manual review",
+    "workflow": [
+      "Confirm the current firm-approved completion checklist, applicable engagement/jurisdiction, responsible partner, report and assembly dates, retention rules and authorised repository. Do not substitute a generic checklist or infer a universal assembly deadline.",
+      "Map every applicable checklist item to an actual source/version and responsible reviewer. Unknown applicability is unresolved. A checkbox, filename or prior-year approval is not current evidence of completion.",
+      "Reconcile the current working-paper index, requests, sample records, confirmations, exceptions and review notes. Preserve unresolved sources, nonresponses, uncorrected matters and partner-only decisions; state which modules were not supplied or not read.",
+      "Prepare a gap list and proposed assembly index. Distinguish document present, read, preparer-reported complete, reviewer-cleared and partner decision pending. Management representations, subsequent-events work and other firm-required items need actual current records; no automatic professional sign-off.",
+      "The engagement partner/relevant reviewer decides whether work is sufficient and whether reporting can proceed. Never sign, date, issue or approve an audit report, imply standards compliance, or let a completeness score override missing evidence.",
+      "Prepare an administrative handoff for authorised human assembly. No deletion, overwriting, lock/unlock or archive changes. After assembly, keep any later additions/corrections with reason, author/date and required approval under firm policy; do not recreate or backdate audit evidence."
+    ],
+    "inputs": [
+      "Current firm completion/retention policy and checklist",
+      "Current index, open registers, review records and reporting/assembly dates"
+    ],
+    "outputs": [
+      "Evidence-linked completion gap list",
+      "Proposed file assembly index and partner decision handoff",
+      "Private handoff to save and reopen next time"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
+    ],
+    "review": [
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/audit-file-completion-check/audit-file-completion-check-workflow.svg",
+      "alt": "Audit Completion Checklist & File Assembly: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Confirm the current firm-approved completion checklist, applicable engagement/jurisdiction, responsible partner, report and assembly dates, retention rules and authorised repository. Do not substitute a generic checklist or infer a universal assembly deadline.",
+        "Map every applicable checklist item to an actual source/version and responsible reviewer. Unknown applicability is unresolved. A checkbox, filename or prior-year approval is not current evidence of completion.",
+        "Reconcile the current working-paper index, requests, sample records, confirmations, exceptions and review notes. Preserve unresolved sources, nonresponses, uncorrected matters and partner-only decisions; state which modules were not supplied or not read.",
+        "Prepare a gap list and proposed assembly index. Distinguish document present, read, preparer-reported complete, reviewer-cleared and partner decision pending. Management representations, subsequent-events work and other firm-required items need actual current records; no automatic professional sign-off.",
+        "The engagement partner/relevant reviewer decides whether work is sufficient and whether reporting can proceed. Never sign, date, issue or approve an audit report, imply standards compliance, or let a completeness score override missing evidence.",
+        "Prepare an administrative handoff for authorised human assembly. No deletion, overwriting, lock/unlock or archive changes. After assembly, keep any later additions/corrections with reason, author/date and required approval under firm policy; do not recreate or backdate audit evidence."
+      ]
+    }
   },
   "party-details-check": {
     "listingOnly": true
@@ -3564,41 +3765,44 @@
     "relatedWorkflows": []
   },
   "due-diligence-review": {
-    "cadence": "Per selected case · intended supervised workflow",
-    "conceptScope": {
-      "users": "Deal leads, audit teams and legal or finance specialists.",
-      "trigger": "An authorised transaction has an agreed review scope and data-room snapshot.",
-      "boundary": "Start with finance and contracts. This review tests evidence and gaps; it does not supply approved valuation assumptions.",
-      "evidence": "Record transaction, entity, data-room snapshot/version, document and page/cell, reporting period, checked date, finding and reviewer. Unknown or unread sections remain unknown.",
-      "limits": [
-        "Never clears a deal, decides materiality, recommends an investment or turns an unknown into a passed check.",
-        "No confidential data-room uploads to public demonstrations or third-party hosts without authorisation and isolation. Unreviewed conclusions cannot feed valuation scenarios."
-      ]
-    },
+    "cadence": "On request · supervised manual review",
     "workflow": [
-      "Confirm transaction scope, authorised snapshot, reviewers and access limits.",
-      "Inventory finance records and contracts with entity, period and exact source locations.",
-      "Cross-check periods, figures and counterparty obligations; keep conflicts visible.",
-      "Record red flags, coverage gaps and questions without assuming missing evidence is clear.",
-      "The deal lead and specialists review materiality and next steps; only approved inputs may pass to valuation."
+      "Open a separate transaction scope: transaction ID, buyer/seller/client role, target entities, cut-off date, approved questions/materiality policy, financial periods, NDA/data-room access and responsible financial/legal advisers. Do not inherit audit access or assurance from the shared engagement.",
+      "Inventory only authorised data-room originals, versions and permitted sections. Record actual read coverage and redactions. Preserve attribution, confidentiality and data-room restrictions. No external sharing, crawling beyond permission or use of unrelated audit evidence without explicit authority.",
+      "Reconcile supplied financial statements, management accounts and schedules within compatible periods/currencies/units. Distinguish source fact, management claim, analyst adjustment proposal and unknown. Report conflicts, missing debt/working-capital definitions and incomplete trends without inventing normalised earnings or a price adjustment.",
+      "Extract relevant contract terms with exact clause/page, parties, effective dates, amendments and supplied transaction question. Flag change-of-control, consent, termination, liabilities or commitments only when actually supported; missing full contracts/amendments and legal meaning require counsel.",
+      "Build a question-led issue list with source evidence, coverage, uncertainty, proposed follow-up owner and business implication labelled inference. No legal opinion, tax clearance, valuation, solvency opinion or assurance is supplied. Qualified advisers assess significance and any adjustment.",
+      "Deliver an evidence map, unresolved questions and draft findings for the transaction team. The authorised client/advisers decide next steps and any deal recommendation. Do not recommend buy/sell, contact counterparties, change the data room or reuse this review as an audit opinion."
     ],
     "inputs": [
-      "Authorised transaction snapshot and agreed review scope",
-      "Accounts, management schedules and contracts"
+      "Separate transaction brief, authority and permitted data-room scope",
+      "Authorised financial records, complete contracts/amendments and adviser questions"
     ],
     "outputs": [
-      "Source-linked review register",
-      "Red flags, coverage gaps and specialist questions"
+      "Question-led financial/contract evidence map",
+      "Draft red flags, coverage limits and adviser follow-up questions",
+      "Private handoff to save and reopen next time"
     ],
     "connections": [
-      "Proposed use of authorised documents or selected public sources only. No live connector, monitoring service or operational agent has been built for this concept."
+      "Uses authorised file tools in your chosen AI host. No data-room, mail or audit-system connector is bundled.",
+      "Preserves a private module handoff; no individual application is supplied."
     ],
     "review": [
-      "The deal lead and specialists judge materiality and decide. Unknown means unknown, not cleared."
+      "The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance."
     ],
-    "relatedWorkflows": [
-      "business-valuation-scenarios"
-    ]
+    "workflowDiagram": {
+      "src": "/assets/packages/due-diligence-review/due-diligence-review-workflow.svg",
+      "alt": "Transaction Due Diligence: Financial & Contract Review: confirm scope, read authorised evidence, prepare the review, human decision, save and hand off; stop on identity/access gaps and review changed sources.",
+      "summary": "Prepare source-linked records, keep unresolved work visible and leave decisions with the responsible reviewer.",
+      "textSteps": [
+        "Open a separate transaction scope: transaction ID, buyer/seller/client role, target entities, cut-off date, approved questions/materiality policy, financial periods, NDA/data-room access and responsible financial/legal advisers. Do not inherit audit access or assurance from the shared engagement.",
+        "Inventory only authorised data-room originals, versions and permitted sections. Record actual read coverage and redactions. Preserve attribution, confidentiality and data-room restrictions. No external sharing, crawling beyond permission or use of unrelated audit evidence without explicit authority.",
+        "Reconcile supplied financial statements, management accounts and schedules within compatible periods/currencies/units. Distinguish source fact, management claim, analyst adjustment proposal and unknown. Report conflicts, missing debt/working-capital definitions and incomplete trends without inventing normalised earnings or a price adjustment.",
+        "Extract relevant contract terms with exact clause/page, parties, effective dates, amendments and supplied transaction question. Flag change-of-control, consent, termination, liabilities or commitments only when actually supported; missing full contracts/amendments and legal meaning require counsel.",
+        "Build a question-led issue list with source evidence, coverage, uncertainty, proposed follow-up owner and business implication labelled inference. No legal opinion, tax clearance, valuation, solvency opinion or assurance is supplied. Qualified advisers assess significance and any adjustment.",
+        "Deliver an evidence map, unresolved questions and draft findings for the transaction team. The authorised client/advisers decide next steps and any deal recommendation. Do not recommend buy/sell, contact counterparties, change the data room or reuse this review as an audit opinion."
+      ]
+    }
   },
   "business-valuation-scenarios": {
     "cadence": "Per supported case · supervised synthetic scenario",

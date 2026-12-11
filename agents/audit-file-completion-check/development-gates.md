@@ -1,0 +1,3 @@
+# Internal G0–G5 record
+
+G0: bounded procedure and feasibility assumptions documented; actual firm readiness/owner unknown. G1: acceptance design only; owner thresholds pending. G2: package structural review only; model interpretation and reserved evaluation pending. G3: upload/install receipts recorded separately; C01-C09 pending. G4: representative parallel pilot and owner decision pending. G5: maintenance design, cadence/owner/transition pending. No documentary update advances a gate. See procedure-1.1.md and templates/development-records.md; retain the 84 original plus 16 checklist criteria.

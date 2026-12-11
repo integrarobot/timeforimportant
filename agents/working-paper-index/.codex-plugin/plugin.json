@@ -1,0 +1,28 @@
+{
+  "name": "tfi-audit-working-papers",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Working-paper and evidence index. Broken-link, duplicate-reference and version decision list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/working-paper-index/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Audit Working Papers & Evidence Index · Time for Important",
+    "shortDescription": "Index audit working papers",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Working-paper and evidence index. Broken-link, duplicate-reference and version decision list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/working-paper-index.png",
+    "composerIcon": "./assets/working-paper-index.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/working-paper-index/",
+    "defaultPrompt": [
+      "Use the working-paper-index procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+    ]
+  },
+  "skills": "./skills"
+}

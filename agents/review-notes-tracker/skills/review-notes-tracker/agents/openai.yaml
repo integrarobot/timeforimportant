@@ -1,0 +1,10 @@
+interface:
+  display_name: Manager & Partner Review Notes Follow-Up
+  short_description: Follow up audit review notes
+  default_prompt: Use the review-notes-tracker procedure on our authorised files.
+    Reopen the private handoff, preserve unresolved work, show evidence and coverage,
+    prepare the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/review-notes-tracker.png
+  icon_large: ./assets/review-notes-tracker.png
+policy:
+  allow_implicit_invocation: true

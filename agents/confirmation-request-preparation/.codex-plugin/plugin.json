@@ -1,0 +1,28 @@
+{
+  "name": "tfi-audit-confirmation-requests",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Unsent confirmation drafts and control register. Nonresponse, provenance and difference follow-up list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/confirmation-request-preparation/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Bank, Customer & Supplier Confirmation Requests · Time for Important",
+    "shortDescription": "Prepare confirmation requests",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Unsent confirmation drafts and control register. Nonresponse, provenance and difference follow-up list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/confirmation-request-preparation.png",
+    "composerIcon": "./assets/confirmation-request-preparation.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/confirmation-request-preparation/",
+    "defaultPrompt": [
+      "Use the confirmation-request-preparation procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+    ]
+  },
+  "skills": "./skills"
+}

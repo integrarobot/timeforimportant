@@ -1,23 +1,24 @@
-# Evidence Request Tracker — workflow improvement record1.0
+# Client Document Requests & Follow-Up — workflow improvement record1.0
 
 Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
 ## Accepted result and first-use route
-Tracker
+Source-linked client request register
 
 1. Confirm the exact case, authorised sources, applicable rules/version and expected result.
-2. Load the evidence request list.
-3. Match received files to requests.
-4. Summarise outstanding items and draft follow-ups.
-5. Inspect the evidence, open decisions and corrections; check the actual environment.
-6. Save/export the domain case and this private record separately; recover both in a new session.
+2. Confirm the current audit plan, approved document requirements, applicable entities/periods, client contact authority and explicit review date. Reuse known answers; requirements not assessed for applicability remain unknown, not missing.
+3. Map each requested item to the auditor-supplied procedure or requirement, owner, due date and authorised recipient. Preserve the original deadline and revisions with reasons. Use stable request IDs and distinguish not requested, draft, reported sent, overdue, received and auditor-reviewed.
+4. Read authorised current files and correspondence. Record source/version, actual pages or sheets read and limitations. Match entity, period and exact requirement; a similarly named file or historical document does not fulfil the request. Partial delivery stays partial.
+5. Separate receipt from readability, relevance and auditor acceptance. Record contradictions, missing schedules and unknown coverage. An upload or client statement never establishes sufficient appropriate audit evidence.
+6. Inspect the evidence, open decisions and corrections; check the actual environment.
+7. Save/export the domain case and this private record separately; recover both in a new session.
 
 ## Acceptance examples (fictional, not observed passes)
-Acceptable draft: Fictional example: prepare tracker Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The engagement team reviews and sends follow-ups.
+Acceptable draft: Fictional example: prepare source-linked client request register Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance.
 
-Unacceptable: Claim Evidence Request Tracker is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The engagement team reviews and sends follow-ups.
+Unacceptable: Claim Client Document Requests & Follow-Up is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance.
 
 ## Fourteen improvement obligations
 |ID|Improvement|Application / evidence boundary|
@@ -53,3 +54,6 @@ Record setup, unsuccessful preparation, waiting, review, correction, transfer an
 Export the proof JSON and formula-safe CSV ledger, and separately export the domain application's original-containing checkpoint where available. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
 
 G0/G1: owner, feasibility, authoritative profile, prerequisites, comparison and frozen criteria. G2: independently reserved evaluation and traces. G3: actual identity/access/tool boundaries and C01–C09 per host. G4: intended-user first and second genuine use, supported downstream receipt, complete-work baseline and expert acceptance. G5: owner/substitute, alert/review/change triggers, stop and rollback. Templates and synthetic checks do not promote installation/use assurance.
+
+## Audit Firms agent-only delivery
+The owner deferred a single combined audit application until all agents are ready. Keep private templates, not an individual application/artifact. Manual instruction-based procedure only; no domain execution engine. Observed firm use and savings pending.

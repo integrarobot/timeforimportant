@@ -1,0 +1,3 @@
+# Sources and scope
+
+Original Time for Important procedure. Firm supplies current jurisdiction/methodology and approved scope. FRC auditing standards library consulted 11 December 2026 as jurisdiction-specific context for evidence, documentation and auditor decisions; not a universal compliance checklist: https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/auditing-standards/ . No standard text redistributed. Due diligence is a separate transaction advisory procedure, not an audit or legal opinion. Standard: https://github.com/integrarobot/timeforimportant/blob/main/AGENT-STANDARD.md . Common development procedure referenced in procedure-1.1.md.

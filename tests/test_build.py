@@ -112,7 +112,7 @@ class SiteBuild(unittest.TestCase):
         self.assertIn('claude.ai/artifact/Ji7TjMFRNTaBkQgdPB83Ji', case)
         self.assertNotIn('data-label="Installation"', text)
         self.assertNotIn('data-label="Validated use"', text)
-        concept = text.split('data-panel-agent="evidence-request-tracker"', 1)[1].split('</tr>', 1)[0]
+        concept = text.split('data-panel-agent="okr"', 1)[1].split('</tr>', 1)[0]
         self.assertIn('In development', concept)
         self.assertNotIn('Pilot ', concept)
         self.assertNotIn('Pending verification', concept)

@@ -1,0 +1,10 @@
+interface:
+  display_name: Audit Test Population & Sample Preparation
+  short_description: Prepare audit sample records
+  default_prompt: Use the audit-sample-preparation procedure on our authorised files.
+    Reopen the private handoff, preserve unresolved work, show evidence and coverage,
+    prepare the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/audit-sample-preparation.png
+  icon_large: ./assets/audit-sample-preparation.png
+policy:
+  allow_implicit_invocation: true

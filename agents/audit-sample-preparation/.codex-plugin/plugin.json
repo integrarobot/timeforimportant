@@ -1,0 +1,28 @@
+{
+  "name": "tfi-audit-sample-preparation",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Population reconciliation and data-quality exceptions. Traceable proposed sample sheet or explicit blocked-selection questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/audit-sample-preparation/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Audit Test Population & Sample Preparation · Time for Important",
+    "shortDescription": "Prepare audit sample records",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Population reconciliation and data-quality exceptions. Traceable proposed sample sheet or explicit blocked-selection questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/audit-sample-preparation.png",
+    "composerIcon": "./assets/audit-sample-preparation.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/audit-sample-preparation/",
+    "defaultPrompt": [
+      "Use the audit-sample-preparation procedure on our authorised files. Reopen the private handoff, preserve unresolved work, show evidence and coverage, prepare the review outputs and save a new private copy or explain the saving limit."
+    ]
+  },
+  "skills": "./skills"
+}

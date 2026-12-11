@@ -1,0 +1,11 @@
+interface:
+  display_name: Bank, Customer & Supplier Confirmation Requests
+  short_description: Prepare confirmation requests
+  default_prompt: Use the confirmation-request-preparation procedure on our authorised
+    files. Reopen the private handoff, preserve unresolved work, show evidence and
+    coverage, prepare the review outputs and save a new private copy or explain the
+    saving limit.
+  icon_small: ./assets/confirmation-request-preparation.png
+  icon_large: ./assets/confirmation-request-preparation.png
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,10 @@
+interface:
+  display_name: 'Transaction Due Diligence: Financial & Contract Review'
+  short_description: Review transaction evidence
+  default_prompt: Use the due-diligence-review procedure on our authorised files.
+    Reopen the private handoff, preserve unresolved work, show evidence and coverage,
+    prepare the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/due-diligence-review.png
+  icon_large: ./assets/due-diligence-review.png
+policy:
+  allow_implicit_invocation: true

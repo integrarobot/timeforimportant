@@ -1,0 +1,10 @@
+interface:
+  display_name: Audit Working Papers & Evidence Index
+  short_description: Index audit working papers
+  default_prompt: Use the working-paper-index procedure on our authorised files. Reopen
+    the private handoff, preserve unresolved work, show evidence and coverage, prepare
+    the review outputs and save a new private copy or explain the saving limit.
+  icon_small: ./assets/working-paper-index.png
+  icon_large: ./assets/working-paper-index.png
+policy:
+  allow_implicit_invocation: true

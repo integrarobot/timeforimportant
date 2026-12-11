@@ -1,0 +1,14 @@
+{
+  "name": "tfi-audit-file-completion",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Evidence-linked completion gap list. Proposed file assembly index and partner decision handoff. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/audit-file-completion-check/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "displayName": "Audit Completion Checklist & File Assembly · Time for Important",
+  "icon": "./.claude-plugin/icon.png"
+}

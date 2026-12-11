@@ -1,21 +1,24 @@
-# Audit File Completion Check — workflow improvement record1.0
+# Audit Completion Checklist & File Assembly — workflow improvement record1.0
 
 Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
 ## Accepted result and first-use route
-Check the file against the team's approved completion checklist.
+Evidence-linked completion gap list
 
 1. Confirm the exact case, authorised sources, applicable rules/version and expected result.
-2. This is a catalogue concept. Define and review its procedure before executing it.
-3. Inspect the evidence, open decisions and corrections; check the actual environment.
-4. Save/export the domain case and this private record separately; recover both in a new session.
+2. Confirm the current firm-approved completion checklist, applicable engagement/jurisdiction, responsible partner, report and assembly dates, retention rules and authorised repository. Do not substitute a generic checklist or infer a universal assembly deadline.
+3. Map every applicable checklist item to an actual source/version and responsible reviewer. Unknown applicability is unresolved. A checkbox, filename or prior-year approval is not current evidence of completion.
+4. Reconcile the current working-paper index, requests, sample records, confirmations, exceptions and review notes. Preserve unresolved sources, nonresponses, uncorrected matters and partner-only decisions; state which modules were not supplied or not read.
+5. Prepare a gap list and proposed assembly index. Distinguish document present, read, preparer-reported complete, reviewer-cleared and partner decision pending. Management representations, subsequent-events work and other firm-required items need actual current records; no automatic professional sign-off.
+6. Inspect the evidence, open decisions and corrections; check the actual environment.
+7. Save/export the domain case and this private record separately; recover both in a new session.
 
 ## Acceptance examples (fictional, not observed passes)
-Acceptable draft: Fictional example: prepare check the file against the team's approved completion checklist. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A responsible person verifies sources, unresolved conditions and the final result.
+Acceptable draft: Fictional example: prepare evidence-linked completion gap list Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance.
 
-Unacceptable: Claim Audit File Completion Check is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A responsible person verifies sources, unresolved conditions and the final result.
+Unacceptable: Claim Audit Completion Checklist & File Assembly is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The responsible auditor or transaction adviser checks evidence, interpretation and all professional decisions. Receipt, response and administrative completeness do not establish audit clearance.
 
 ## Fourteen improvement obligations
 |ID|Improvement|Application / evidence boundary|
@@ -51,3 +54,6 @@ Record setup, unsuccessful preparation, waiting, review, correction, transfer an
 Export the proof JSON and formula-safe CSV ledger, and separately export the domain application's original-containing checkpoint where available. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
 
 G0/G1: owner, feasibility, authoritative profile, prerequisites, comparison and frozen criteria. G2: independently reserved evaluation and traces. G3: actual identity/access/tool boundaries and C01–C09 per host. G4: intended-user first and second genuine use, supported downstream receipt, complete-work baseline and expert acceptance. G5: owner/substitute, alert/review/change triggers, stop and rollback. Templates and synthetic checks do not promote installation/use assurance.
+
+## Audit Firms agent-only delivery
+The owner deferred a single combined audit application until all agents are ready. Keep private templates, not an individual application/artifact. Manual instruction-based procedure only; no domain execution engine. Observed firm use and savings pending.
