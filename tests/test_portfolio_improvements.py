@@ -81,7 +81,7 @@ class PortfolioImprovements(unittest.TestCase):
 
     def test_inbox_zero_remains_agent_only(self):
         details=json.loads((ROOT/'content/agent-details.json').read_text())['inbox-zero']
-        self.assertNotIn('interactivePrototype',details)
+        self.assertEqual(details['interactivePrototype']['webUrl'],'https://timeforimportant.com/assets/apps/audit-workspace/index.html')
         self.assertNotIn('workflowCompanion',details)
         for path in ['src/assets/apps/inbox-zero','prototypes/inbox-zero','agents/inbox-zero/application']:
             self.assertFalse((ROOT/path).exists(),path)
@@ -92,10 +92,10 @@ class PortfolioImprovements(unittest.TestCase):
                 self.assertIn(name,z.namelist())
             self.assertEqual(len([n for n in z.namelist() if n.startswith('skills/') and n.endswith('/SKILL.md')]),5)
 
-    def test_audit_roll_forward_defers_one_combined_application(self):
+    def test_audit_roll_forward_uses_one_shared_application_without_repacking(self):
         agent=next(a for a in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if a['id']=='roll-forward-checklist')
         details=json.loads((ROOT/'content/agent-details.json').read_text())[agent['id']]
-        self.assertNotIn('interactivePrototype',details)
+        self.assertEqual(details['interactivePrototype']['webUrl'],'https://timeforimportant.com/assets/apps/audit-workspace/index.html')
         self.assertNotIn('workflowCompanion',details)
         self.assertFalse((ROOT/'src/assets/apps/roll-forward-checklist').exists())
         with zipfile.ZipFile(ROOT/'content'/agent['package']['file']) as z:
@@ -103,11 +103,11 @@ class PortfolioImprovements(unittest.TestCase):
             self.assertIn('scripts/roll_forward.py',z.namelist())
             self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())
 
-    def test_audit_planning_defers_combined_application(self):
+    def test_audit_planning_uses_one_shared_application_without_repacking(self):
         a=next(x for x in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if x['id']=='audit-planning-pack')
         d=json.loads((ROOT/'content/agent-details.json').read_text())[a['id']]
-        for field in ['interactivePrototype','workflowCompanion']:
-            self.assertNotIn(field,d)
+        self.assertEqual(d['interactivePrototype']['webUrl'],'https://timeforimportant.com/assets/apps/audit-workspace/index.html')
+        self.assertNotIn('workflowCompanion',d)
         self.assertFalse((ROOT/'src/assets/apps/audit-planning-pack').exists())
         with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
             self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
@@ -115,11 +115,11 @@ class PortfolioImprovements(unittest.TestCase):
                 self.assertIn(path,z.namelist())
             self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())
 
-    def test_audit_team_schedule_defers_combined_application(self):
+    def test_audit_team_schedule_uses_one_shared_application_without_repacking(self):
         a=next(x for x in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if x['id']=='engagement-milestone-tracker')
         d=json.loads((ROOT/'content/agent-details.json').read_text())[a['id']]
-        for field in ['interactivePrototype','workflowCompanion']:
-            self.assertNotIn(field,d)
+        self.assertEqual(d['interactivePrototype']['webUrl'],'https://timeforimportant.com/assets/apps/audit-workspace/index.html')
+        self.assertNotIn('workflowCompanion',d)
         self.assertFalse((ROOT/'src/assets/apps/engagement-milestone-tracker').exists())
         with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
             self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
@@ -151,3 +151,14 @@ class PortfolioImprovements(unittest.TestCase):
                 self.assertNotIn("domain application's original-containing checkpoint",root)
                 self.assertNotIn('Development criteria only',root)
                 self.assertEqual(root,z.read('skills/'+a['id']+'/references/workflow-improvements.md').decode())
+
+    def test_all_eleven_audit_agents_use_one_shared_application(self):
+        catalog=json.loads((ROOT/'content/catalog.json').read_text())
+        category=next(c for c in catalog['categories'] if c['id']=='audit-firms')
+        details=json.loads((ROOT/'content/agent-details.json').read_text())
+        ids=['roll-forward-checklist', 'audit-planning-pack', 'engagement-milestone-tracker', 'evidence-request-tracker', 'working-paper-index', 'audit-sample-preparation', 'confirmation-request-preparation', 'audit-exception-register', 'review-notes-tracker', 'audit-file-completion-check', 'due-diligence-review']
+        self.assertEqual(len(ids),11)
+        self.assertEqual({details[id]['interactivePrototype']['url'] for id in ids},{category['sharedApplication']['url']})
+        self.assertEqual({details[id]['interactivePrototype']['webUrl'] for id in ids},{category['sharedApplication']['webUrl']})
+        for id in ids:self.assertFalse((ROOT/'src/assets/apps'/id).exists(),id)
+        self.assertTrue((ROOT/'src/assets/apps/audit-workspace/index.html').exists())

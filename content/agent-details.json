@@ -858,6 +858,14 @@
         "Prepare a prioritised request register and unsent follow-up drafts using supplied recipients/dates. Escalate overdue or blocking evidence to the manager and team schedule. Never send or mark sent without an actual authorised delivery receipt.",
         "Return all unresolved requests, proposed next actions and the source-linked handoff to working papers. Auditor acceptance requires the actual current review record; do not close from silence or simply because a follow-up was drafted."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "working-paper-index": {
@@ -898,6 +906,14 @@
         "Prepare the evidence index and reference-repair proposals. Separate present, readable, linked and auditor-reviewed; an indexed paper is not a sufficient or completed procedure. Keep conclusions quoted with source and author, not agent approval.",
         "Hand off unresolved references to the preparer/reviewer, source shortages to client requests and significant differences to the exception register. Re-index changed sources and invalidate affected review; no automatic renaming or archive modification."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "review-notes-tracker": {
@@ -938,6 +954,14 @@
         "Draft a review response pack and unsent follow-ups. Reviewer decisions require current attributable clearance records within the supplied role scope. Partner-only decisions cannot be cleared by a preparer/manager claim without required reviewer evidence.",
         "Hand off the open-note board to team scheduling and completion. Changed evidence after clearance invalidates affected clearance pending reviewer reassessment. Keep old response/decision history; no edits to the firm system or messages are made."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "deed-file-checklist": {
@@ -2716,6 +2740,14 @@
         "Give the auditor a planning brief, meeting agenda and decision list. The auditor assesses risks, chooses procedures and approves the plan.",
         "Save a private copy and reopen it next time. Changed evidence triggers review, and pending questions stay visible."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "confirmation-request-preparation": {
@@ -2756,6 +2788,14 @@
         "Record actual response provenance, direct delivery evidence, date and source. Forwarded replies, suspicious addresses, partial replies and changed balances require auditor investigation. No response is not a zero balance or agreement.",
         "Prepare the control register, unsent follow-ups and exception handoff. The auditor decides authenticity, alternative procedures, implications and final clearance. Preserve requests and superseded drafts without silently changing a previously issued amount."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "audit-sample-preparation": {
@@ -2796,6 +2836,14 @@
         "Maintain previously selected items. Changed populations, exclusions or replacements need auditor decision with before/after record and reason. Missing evidence on a selected item remains a test exception, not permission to replace it.",
         "Deliver population reconciliation, proposed selection records and evidence-request checklist for human review. No audit testing, statistical projection, materiality judgement or sample approval is performed by this procedure. Label unexecuted selection and unverified reconciliation explicitly."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "audit-exception-register": {
@@ -2836,6 +2884,14 @@
         "Prepare follow-up evidence requests and a review queue. The auditor decides misstatement classification, extrapolation, qualitative importance, aggregate implications and escalation; do not infer immateriality from amount alone.",
         "Close administratively only with a current source-linked auditor disposition and reviewer record, still labelled reported disposition rather than agent assurance. Reopen after changed evidence. Retain disputed, uncorrected and quiet cases in the handoff to review/completion."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "roll-forward-checklist": {
@@ -2879,6 +2935,14 @@
         "Give the auditor a source-linked register, current-evidence requests and a planning handoff. The auditor decides what may be reused.",
         "Save a private copy of the work and reopen it next time. Keep pending questions visible; if saving cannot be checked, say so."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "engagement-milestone-tracker": {
@@ -2918,6 +2982,14 @@
         "Prepare a team/deadline board and decision list. The manager confirms assignments, progress and date changes.",
         "Save a private copy and reopen it next time. Changed planning triggers review; pending tasks stay visible. No reminders or calendar changes are made."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "audit-file-completion-check": {
@@ -2958,6 +3030,14 @@
         "The engagement partner/relevant reviewer decides whether work is sufficient and whether reporting can proceed. Never sign, date, issue or approve an audit report, imply standards compliance, or let a completeness score override missing evidence.",
         "Prepare an administrative handoff for authorised human assembly. No deletion, overwriting, lock/unlock or archive changes. After assembly, keep any later additions/corrections with reason, author/date and required approval under firm policy; do not recreate or backdate audit evidence."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "One shared case for all eleven audit workflows: keep originals, work records and open questions together. Prepare a task for your installed agent, import its draft and review each proposal. Save a private backup to continue later.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "party-details-check": {
@@ -3802,6 +3882,14 @@
         "Build a question-led issue list with source evidence, coverage, uncertainty, proposed follow-up owner and business implication labelled inference. No legal opinion, tax clearance, valuation, solvency opinion or assurance is supplied. Qualified advisers assess significance and any adjustment.",
         "Deliver an evidence map, unresolved questions and draft findings for the transaction team. The authorised client/advisers decide next steps and any deal recommendation. Do not recommend buy/sell, contact counterparties, change the data room or reuse this review as an audit opinion."
       ]
+    },
+    "interactivePrototype": {
+      "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+      "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+      "version": "0.1.0",
+      "buttonLabel": "Open shared Audit Workspace",
+      "summary": "The same shared case container, with separate transaction authority and source scope. Review financial and contract questions without inheriting audit access or assurance. Prepare an agent task, review its draft and save a private backup.",
+      "exampleNote": "Fictional example included. AI work runs in your chosen AI app; this browser application does not run agents automatically. Public Claude views may require copying export text; the standalone application supports browser file downloads."
     }
   },
   "business-valuation-scenarios": {

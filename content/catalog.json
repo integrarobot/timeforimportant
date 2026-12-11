@@ -376,7 +376,12 @@
           "name": "Client Renewal & Next-Year Handover",
           "summary": "Prepare renewal reminders, updated contacts, outstanding administrative actions and a handover for the next engagement."
         }
-      ]
+      ],
+      "sharedApplication": {
+        "url": "https://claude.ai/artifact/HYqT9sTcJsugZiykGFgJoq",
+        "webUrl": "https://timeforimportant.com/assets/apps/audit-workspace/index.html",
+        "version": "0.1.0"
+      }
     },
     {
       "id": "notary-offices",

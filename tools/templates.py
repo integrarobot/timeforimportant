@@ -380,6 +380,15 @@ def how_it_works(ctx):
 def category(ctx, c):
     g = ctx.groups[c["group"]]
     rows = []
+    shared_audit_start = ""
+    if c.get("sharedApplication"):
+        shared = c["sharedApplication"]
+        shared_audit_start = ('<section class="valuation-start" aria-labelledby="audit-workspace-title">'
+            '<p class="eyebrow">One workspace for all eleven agents</p><h2 id="audit-workspace-title">One engagement. One case to save and reopen.</h2>'
+            '<p>Keep source originals, planning, document requests, proposed tests, review notes and open questions together. Take a task file to your installed agent, bring its draft back and review it before adding work. Transaction review needs its own access authority.</p>'
+            '<p><a class="text-link" href="%s" target="_blank" rel="noopener noreferrer">Open shared Audit Workspace in Claude →</a></p>'
+            '<p><a href="%s" target="_blank" rel="noopener noreferrer">Open standalone application</a></p>'
+            '<p class="muted small">Start with the fictional example. Keep private backups in your approved storage. This application does not run AI agents automatically or approve audit work. Public Claude views may require copying export text; standalone supports browser downloads.</p></section>') % (e(shared["url"]), e(shared["webUrl"]))
     group_starts = {group["agentIds"][0]: group["title"] for group in c.get("workflowGroups", []) if group["agentIds"]}
     for aid in c["_members"]:
         if aid in group_starts:
@@ -412,6 +421,7 @@ def category(ctx, c):
 </div>
 <div class="wrap">
   {valuation_start}
+  {shared_audit_start}
   {workflow_intro}
   <ul class="agent-list">{rows}</ul>
   {administrative_proposals}
@@ -422,7 +432,7 @@ def category(ctx, c):
 </div>
 """.format(img=cat_img(c, 150, "cat-art cat-art--lg"), group=e(g["name"]), name=e(c["name"]),
            desc=e(c["description"]), n=n, agents="agent" if n == 1 else "agents", availability_note=("includes a downloadable pilot" if any(ctx.agents[x].get("package") for x in c["_members"]) else "all in development"), rows="".join(rows), siblings=siblings,
-           workflow_intro=('<p>%s</p>' % e(c['workflowIntroduction']) if c.get('workflowIntroduction') else ''),
+           shared_audit_start=shared_audit_start, workflow_intro=('<p>%s</p>' % e(c['workflowIntroduction']) if c.get('workflowIntroduction') else ''),
            administrative_proposals=('<section aria-labelledby="admin-proposals"><h2 id="admin-proposals">Firm administration: proposed activities</h2><p>Ideas for future development, not available agents.</p><ul>' + ''.join('<li><h3>%s</h3><p>%s</p></li>' % (e(x['name']), e(x['summary'])) for x in c['administrativeProposals']) + '</ul></section>' if c.get('administrativeProposals') else ''), valuation_start=('<section class="valuation-start" aria-labelledby="valuation-start-title"><p class="eyebrow">A practical place to start</p><h2 id="valuation-start-title">Less retyping. One recoverable case.</h2><p>Start with <a href="/agents/case-preparation/">Case Preparation</a> to keep documents, missing evidence and eight daily processes together. Preview and map CSV from Excel or your current system; copy checked records back when your existing tools require manual entry.</p><p><a class="text-link" href="/assets/apps/case-preparation/">Try the fictional case demonstration →</a></p><p class="muted small">The private application keeps original documents and gives each user access to their cases. Ask your administrator to set it up; exchange files with your AI when needed.</p></section>' if c['id']=='valuation-firms' else ''))
     crumbs = [("Home", "/"), ("The library", "/library/")]
     if not is_primary:
