@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tfi-transaction-due-diligence",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
   "author": {
     "name": "Time for Important",
@@ -13,7 +13,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Transaction Due Diligence: Financial & Contract Review · Time for Important",
+        "displayName": "Transaction Due Diligence · Time for Important",
         "shortDescription": "Review transaction evidence",
         "longDescription": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
         "developerName": "Time for Important",

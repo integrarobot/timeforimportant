@@ -1,6 +1,6 @@
 {
   "name": "tfi-audit-confirmation-requests",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Created by Time for Important — https://timeforimportant.com. Unsent confirmation drafts and control register. Nonresponse, provenance and difference follow-up list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
   "author": {
     "name": "Time for Important",
@@ -9,6 +9,6 @@
   "homepage": "https://timeforimportant.com/agents/confirmation-request-preparation/",
   "repository": "https://github.com/integrarobot/timeforimportant",
   "license": "MIT AND CC-BY-4.0",
-  "displayName": "Bank, Customer & Supplier Confirmation Requests · Time for Important",
+  "displayName": "Audit Confirmation Requests · Time for Important",
   "icon": "./.claude-plugin/icon.png"
 }

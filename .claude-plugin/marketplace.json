@@ -189,7 +189,7 @@
       "name": "tfi-audit-confirmation-requests",
       "source": "./agents/confirmation-request-preparation",
       "description": "Created by Time for Important — https://timeforimportant.com. Unsent confirmation drafts and control register. Nonresponse, provenance and difference follow-up list. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tfi-audit-exception-register",
@@ -213,7 +213,7 @@
       "name": "tfi-transaction-due-diligence",
       "source": "./agents/due-diligence-review",
       "description": "Created by Time for Important — https://timeforimportant.com. Question-led financial/contract evidence map. Draft red flags, coverage limits and adviser follow-up questions. Supervised procedure using authorised files; responsible human decisions remain required. No external execution or individual application is bundled.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
