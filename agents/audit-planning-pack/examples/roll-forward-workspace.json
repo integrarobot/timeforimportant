@@ -1,0 +1,166 @@
+{
+  "schema": "tfi.audit-workspace/1",
+  "engagement": {
+    "engagement_id": "DEMO-AUDIT-2026",
+    "client_id": "FICTIONAL-ACME",
+    "prior_period": "2025-12-31",
+    "current_period": "2026-12-31"
+  },
+  "revision": 1,
+  "modules": {
+    "roll-forward": {
+      "input": {
+        "engagement": {
+          "engagement_id": "DEMO-AUDIT-2026",
+          "client_id": "FICTIONAL-ACME",
+          "prior_period": "2025-12-31",
+          "current_period": "2026-12-31"
+        },
+        "acceptance_status": "unknown",
+        "changes": [
+          {
+            "description": "Fictional client reports a new finance system; independent review pending.",
+            "source": "current-changes-demo.txt",
+            "locator": "paragraph 1"
+          }
+        ],
+        "documents": [
+          {
+            "id": "D1",
+            "client_id": "FICTIONAL-ACME",
+            "engagement_id": "DEMO-AUDIT-2026",
+            "period": "2025-12-31",
+            "source": "fictional-prior-D1.txt",
+            "version": "1",
+            "locator": "paragraph 1",
+            "kind": "permanent",
+            "coverage": "read",
+            "open_issue": false
+          },
+          {
+            "id": "D2",
+            "client_id": "FICTIONAL-ACME",
+            "engagement_id": "DEMO-AUDIT-2026",
+            "period": "2025-12-31",
+            "source": "fictional-prior-D2.txt",
+            "version": "1",
+            "locator": "paragraph 2",
+            "kind": "annual-template",
+            "coverage": "read",
+            "open_issue": false
+          },
+          {
+            "id": "D3",
+            "client_id": "FICTIONAL-ACME",
+            "engagement_id": "DEMO-AUDIT-2026",
+            "period": "2025-12-31",
+            "source": "fictional-prior-D3.txt",
+            "version": "1",
+            "locator": "paragraph 3",
+            "kind": "annual-evidence",
+            "coverage": "read",
+            "open_issue": false
+          },
+          {
+            "id": "D4",
+            "client_id": "FICTIONAL-ACME",
+            "engagement_id": "DEMO-AUDIT-2026",
+            "period": "2025-12-31",
+            "source": "fictional-prior-D4.txt",
+            "version": "1",
+            "locator": "paragraph 4",
+            "kind": "prior-issue",
+            "coverage": "read",
+            "open_issue": true
+          },
+          {
+            "id": "D5",
+            "client_id": "FICTIONAL-ACME",
+            "engagement_id": "DEMO-AUDIT-2026",
+            "period": "2025-12-31",
+            "source": "fictional-prior-D5.txt",
+            "version": "1",
+            "locator": "paragraph 5",
+            "kind": "unknown",
+            "coverage": "unread",
+            "open_issue": false
+          }
+        ]
+      },
+      "input_hash": "cb5f23975c9b4c1dbed01fa5c3364dc77739f6933ad321ee9db4313a819585b5",
+      "rows": [
+        {
+          "document_id": "D1",
+          "source": "fictional-prior-D1.txt",
+          "version": "1",
+          "locator": "paragraph 1",
+          "coverage": "read",
+          "proposed_action": "refresh-before-reuse",
+          "reason": "Auditor must check current relevance; document age alone proves neither validity nor expiry.",
+          "review_status": "proposed",
+          "open_issue": false,
+          "current_evidence_required": true
+        },
+        {
+          "document_id": "D2",
+          "source": "fictional-prior-D2.txt",
+          "version": "1",
+          "locator": "paragraph 2",
+          "coverage": "read",
+          "proposed_action": "blank-current-year-template",
+          "reason": "Only structure may be reused after review; remove prior values, results, approvals and conclusions in a separate draft.",
+          "review_status": "proposed",
+          "open_issue": false,
+          "current_evidence_required": true
+        },
+        {
+          "document_id": "D3",
+          "source": "fictional-prior-D3.txt",
+          "version": "1",
+          "locator": "paragraph 3",
+          "coverage": "read",
+          "proposed_action": "historical-context-only",
+          "reason": "Prior-year evidence, results and sign-offs do not establish current-year evidence.",
+          "review_status": "proposed",
+          "open_issue": false,
+          "current_evidence_required": true
+        },
+        {
+          "document_id": "D4",
+          "source": "fictional-prior-D4.txt",
+          "version": "1",
+          "locator": "paragraph 4",
+          "coverage": "read",
+          "proposed_action": "follow-up-required",
+          "reason": "Prior issue remains for current review; do not infer resolution.",
+          "review_status": "proposed",
+          "open_issue": true,
+          "current_evidence_required": true
+        },
+        {
+          "document_id": "D5",
+          "source": "fictional-prior-D5.txt",
+          "version": "1",
+          "locator": "paragraph 5",
+          "coverage": "unread",
+          "proposed_action": "hold-for-clarification",
+          "reason": "Original source coverage incomplete; no reuse recommendation.",
+          "review_status": "proposed",
+          "open_issue": false,
+          "current_evidence_required": true
+        }
+      ],
+      "changes_status": "supplied-not-independently-verified",
+      "ready_for_use": false,
+      "acceptance_status": "unknown",
+      "open_queue": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "human_notes": []
+    }
+  }
+}

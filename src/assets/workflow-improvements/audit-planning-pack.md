@@ -1,21 +1,24 @@
-# Audit Planning Pack — workflow improvement record1.0
+# Audit Scope, Risks & Planning Brief — workflow improvement record1.0
 
-Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
+Implementation status: Existing supervised package/sample; use and installation remain separately pending.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
 ## Accepted result and first-use route
-Organise engagement context and source records for the audit planning meeting.
+Draft strategy, risk/procedure matrix and planning meeting agenda
 
 1. Confirm the exact case, authorised sources, applicable rules/version and expected result.
-2. This is a catalogue concept. Define and review its procedure before executing it.
-3. Inspect the evidence, open decisions and corrections; check the actual environment.
-4. Save/export the domain case and this private record separately; recover both in a new session.
+2. Confirm the engagement, reporting framework, responsible auditor and firm planning rules. Reopen the saved audit work if available.
+3. Review the current documents and changes, carrying forward the previous agent’s unresolved issues. Show missing or unreadable evidence.
+4. Draft the audit scope and strategy, then link risk questions to proposed procedures, resources and deadlines.
+5. Organise the materiality information supplied by the auditor. Show missing decisions and inconsistent figures without selecting thresholds.
+6. Inspect the evidence, open decisions and corrections; check the actual environment.
+7. Save/export the domain case and this private record separately; recover both in a new session.
 
 ## Acceptance examples (fictional, not observed passes)
-Acceptable draft: Fictional example: prepare organise engagement context and source records for the audit planning meeting. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A responsible person verifies sources, unresolved conditions and the final result.
+Acceptable draft: Fictional example: prepare draft strategy, risk/procedure matrix and planning meeting agenda Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The responsible auditor assesses risks, sets materiality and approves actual procedures and the plan. Previous conclusions are historical.
 
-Unacceptable: Claim Audit Planning Pack is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A responsible person verifies sources, unresolved conditions and the final result.
+Unacceptable: Claim Audit Scope, Risks & Planning Brief is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The responsible auditor assesses risks, sets materiality and approves actual procedures and the plan. Previous conclusions are historical.
 
 ## Fourteen improvement obligations
 |ID|Improvement|Application / evidence boundary|
@@ -51,3 +54,6 @@ Record setup, unsuccessful preparation, waiting, review, correction, transfer an
 Export the proof JSON and formula-safe CSV ledger, and separately export the domain application's original-containing checkpoint where available. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
 
 G0/G1: owner, feasibility, authoritative profile, prerequisites, comparison and frozen criteria. G2: independently reserved evaluation and traces. G3: actual identity/access/tool boundaries and C01–C09 per host. G4: intended-user first and second genuine use, supported downstream receipt, complete-work baseline and expert acceptance. G5: owner/substitute, alert/review/change triggers, stop and rollback. Templates and synthetic checks do not promote installation/use assurance.
+
+## Audit Firms agent-only delivery
+The owner deferred a single combined audit application until all agents are ready. Keep private records as templates; no individual application/artifact. Handoff receipts, environment, claims, failures/abstentions and full-work comparisons need actual evidence. No firm use or savings observed.

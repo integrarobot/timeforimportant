@@ -1,0 +1,9 @@
+interface:
+  display_name: Audit Scope, Risks & Planning Brief
+  short_description: Prepare the audit plan draft
+  default_prompt: Prepare an evidence-linked draft audit strategy and plan, preserving
+    prior issues and leaving materiality, risk assessment and approval with the auditor.
+  icon_small: ./assets/audit-planning-pack.png
+  icon_large: ./assets/audit-planning-pack.png
+policy:
+  allow_implicit_invocation: true

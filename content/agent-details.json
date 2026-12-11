@@ -2625,7 +2625,45 @@
     "listingOnly": true
   },
   "audit-planning-pack": {
-    "listingOnly": true
+    "cadence": "On request and when evidence changes · supervised manual batch",
+    "workflow": [
+      "Confirm the engagement, reporting framework, responsible auditor and firm planning rules. Reopen the saved audit work if available.",
+      "Review the current documents and changes, carrying forward the previous agent’s unresolved issues. Show missing or unreadable evidence.",
+      "Draft the audit scope and strategy, then link risk questions to proposed procedures, resources and deadlines.",
+      "Organise the materiality information supplied by the auditor. Show missing decisions and inconsistent figures without selecting thresholds.",
+      "Give the auditor a planning brief, meeting agenda and decision list. The auditor assesses risks, chooses procedures and approves the plan.",
+      "Save a private copy and reopen it next time. Changed evidence triggers review, and pending questions stay visible."
+    ],
+    "inputs": [
+      "Engagement details, reporting framework, firm rules and responsible auditor",
+      "Current financial/context documents, changes and supplied materiality decisions",
+      "Saved audit workspace and prior roll-forward if available"
+    ],
+    "outputs": [
+      "Draft strategy, risk/procedure matrix and planning meeting agenda",
+      "Materiality questions, evidence requests and resource/deadline dependencies",
+      "Decision list and private audit workspace to save and reopen"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host; no connector is bundled.",
+      "Retains the prior roll-forward in the shared audit workspace. No individual application/artifact is supplied."
+    ],
+    "review": [
+      "The responsible auditor assesses risks, sets materiality and approves actual procedures and the plan. Previous conclusions are historical."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/audit-planning-pack/audit-planning-pack-workflow.svg",
+      "alt": "Confirm the engagement, review current and prior evidence, draft strategy and procedures, obtain auditor decisions, hand off and save; missing evidence and source changes keep review open.",
+      "summary": "Prepare an evidence-linked audit planning draft while leaving professional decisions with the auditor.",
+      "textSteps": [
+        "Confirm the engagement, reporting framework, responsible auditor and firm planning rules. Reopen the saved audit work if available.",
+        "Review the current documents and changes, carrying forward the previous agent’s unresolved issues. Show missing or unreadable evidence.",
+        "Draft the audit scope and strategy, then link risk questions to proposed procedures, resources and deadlines.",
+        "Organise the materiality information supplied by the auditor. Show missing decisions and inconsistent figures without selecting thresholds.",
+        "Give the auditor a planning brief, meeting agenda and decision list. The auditor assesses risks, chooses procedures and approves the plan.",
+        "Save a private copy and reopen it next time. Changed evidence triggers review, and pending questions stay visible."
+      ]
+    }
   },
   "confirmation-request-preparation": {
     "listingOnly": true

@@ -52,7 +52,7 @@ class PortfolioImprovements(unittest.TestCase):
             if not a.get('package'):continue
             with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
                 names=set(z.namelist())
-                for n in ([] if a['id'] in ('inbox-zero', 'roll-forward-checklist') else ['core.mjs','ui.js','style.css','workflow.svg']):
+                for n in ([] if a['id'] in ('inbox-zero', 'roll-forward-checklist', 'audit-planning-pack') else ['core.mjs','ui.js','style.css','workflow.svg']):
                     path='application/workflow-record/'+n
                     self.assertIn(path,names,a['id'])
                     self.assertEqual(z.read(path),(ROOT/'shared/workflow-record'/n).read_bytes(),a['id'])
@@ -101,4 +101,16 @@ class PortfolioImprovements(unittest.TestCase):
         with zipfile.ZipFile(ROOT/'content'/agent['package']['file']) as z:
             self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
             self.assertIn('scripts/roll_forward.py',z.namelist())
+            self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())
+
+    def test_audit_planning_defers_combined_application(self):
+        a=next(x for x in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if x['id']=='audit-planning-pack')
+        d=json.loads((ROOT/'content/agent-details.json').read_text())[a['id']]
+        for field in ['interactivePrototype','workflowCompanion']:
+            self.assertNotIn(field,d)
+        self.assertFalse((ROOT/'src/assets/apps/audit-planning-pack').exists())
+        with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
+            self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
+            for path in ['scripts/planning.py','scripts/roll_forward.py','skills/audit-planning-pack/templates/strategy-and-plan.md']:
+                self.assertIn(path,z.namelist())
             self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())

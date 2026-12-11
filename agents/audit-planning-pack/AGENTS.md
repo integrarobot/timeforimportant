@@ -1,0 +1,2 @@
+# Bounded audit planning contract
+Read START.md and skills/audit-planning-pack/SKILL.md. Outcome: source-linked draft strategy, risk/procedure matrix, materiality questions and planning handoff. Owner: responsible audit partner/manager, named privately. Preserve upstream roll-forward and other modules. Never approve engagement/independence, assess final risk significance, select materiality/samples, perform tests, book/send/assign or sign the plan. All helper output remains proposed. No individual application.

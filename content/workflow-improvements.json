@@ -16880,106 +16880,108 @@
     },
     {
       "id": "audit-planning-pack",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Organise engagement context and source records for the audit planning meeting.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Draft strategy, risk/procedure matrix and planning meeting agenda",
+      "review": [
+        "The responsible auditor assesses risks, sets materiality and approves actual procedures and the plan. Previous conclusions are historical."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/audit-planning-pack.md"
         }

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-audit-planning",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Prepare an evidence-linked audit strategy and planning brief, risk questions and proposed procedures, materiality questions, resources and deadlines. Reopen the shared audit workspace and retain prior roll-forward issues. The auditor assesses risks, sets materiality and approves the plan. No sending, booking, audit-software write or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/audit-planning-pack/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Audit Planning · Time for Important",
+        "shortDescription": "Prepare the audit plan draft",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. Prepare an evidence-linked audit strategy and planning brief, risk questions and proposed procedures, materiality questions, resources and deadlines. Reopen the shared audit workspace and retain prior roll-forward issues. The auditor assesses risks, sets materiality and approves the plan. No sending, booking, audit-software write or individual application is bundled.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "logo": "./assets/audit-planning-pack.png",
+        "composerIcon": "./assets/audit-planning-pack.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/audit-planning-pack/",
+        "defaultPrompt": [
+          "Prepare the audit strategy and planning brief from these records. Link risks to proposed procedures and show the auditor’s pending decisions.",
+          "Resume our saved audit workspace, retain prior issues and revise planning for these new sources."
+        ]
+      }
+    }
+  }
+}

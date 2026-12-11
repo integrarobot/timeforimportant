@@ -154,6 +154,12 @@
       "source": "./agents/roll-forward-checklist",
       "description": "Read START.md and use the roll-forward-checklist skill. Confirm my engagement and periods, inspect the authorised prior-year files and changes, prepare a source-linked proposed roll-forward register and current-evidence requests, retain unresolved issues, and save/read back a private workspace or explain the saving limit. Leave reuse and audit conclusions for the auditor.",
       "version": "0.1.1"
+    },
+    {
+      "name": "tfi-audit-planning",
+      "source": "./agents/audit-planning-pack",
+      "description": "Created by Time for Important — https://timeforimportant.com. Prepare an evidence-linked audit strategy and planning brief, risk questions and proposed procedures, materiality questions, resources and deadlines. Reopen the shared audit workspace and retain prior roll-forward issues. The auditor assesses risks, sets materiality and approves the plan. No sending, booking, audit-software write or individual application is bundled.",
+      "version": "0.1.0"
     }
   ]
 }

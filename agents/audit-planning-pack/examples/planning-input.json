@@ -1,0 +1,164 @@
+{
+  "engagement": {
+    "engagement_id": "DEMO-AUDIT-2026",
+    "client_id": "FICTIONAL-ACME",
+    "prior_period": "2025-12-31",
+    "current_period": "2026-12-31"
+  },
+  "jurisdiction": null,
+  "framework": null,
+  "firm_rules_ref": "S1",
+  "scope": "Fictional financial statement audit; scope boundaries await partner review.",
+  "preliminary": {
+    "acceptance": {
+      "status": "confirmed-by-user",
+      "source_id": "S4"
+    },
+    "independence": {
+      "status": "unknown",
+      "source_id": null
+    },
+    "terms": {
+      "status": "confirmed-by-user",
+      "source_id": "S4"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "firm-rules-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "S2",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "entity-changes-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "S3",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "location": "prior-materiality-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "historical"
+    },
+    {
+      "id": "S4",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "engagement-terms-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "S5",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "financial-draft-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    }
+  ],
+  "context": [
+    {
+      "id": "C1",
+      "topic": "System change",
+      "summary": "Fictional management reports a newERP; operational impact not assessed.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "area": "Inventory and newERP",
+      "assertions": [
+        "accuracy",
+        "completeness"
+      ],
+      "description": "Question: may the ERP change affect reconciliation and completeness? Auditor assessment pending.",
+      "source_ids": [
+        "S2"
+      ],
+      "prior_document_ids": [
+        "D4"
+      ]
+    }
+  ],
+  "procedures": [
+    {
+      "id": "P1",
+      "risk_ids": [
+        "R1"
+      ],
+      "purpose": "risk-assessment",
+      "nature": "Proposed enquiry and walkthrough of inventory reconciliation; auditor to determine details.",
+      "timing": null,
+      "extent": null,
+      "owner": null,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "materiality": {
+    "currency": "EUR",
+    "overall": null,
+    "performance": null,
+    "benchmark": "1000000",
+    "percentage": null,
+    "rationale": null,
+    "source_ids": [
+      "S5"
+    ]
+  },
+  "resources": [
+    {
+      "id": "T1",
+      "role": "Audit manager",
+      "person": null,
+      "availability": null,
+      "source_ids": []
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "deliverable": "Fictional fieldwork finish",
+      "due_date": "2027-02-10",
+      "owner": null,
+      "depends_on": []
+    },
+    {
+      "id": "M2",
+      "deliverable": "Fictional partner review",
+      "due_date": "2027-02-05",
+      "owner": null,
+      "depends_on": [
+        "M1"
+      ]
+    }
+  ]
+}
