@@ -91,7 +91,7 @@ class SiteBuild(unittest.TestCase):
         self.assertEqual(self.stats["categories"], len(self.catalog["categories"]))
         self.assertEqual(self.stats["agents"], len(self.catalog["agents"]))
         self.assertEqual(self.stats["available"], sum(a["status"] == "available" for a in self.catalog["agents"]))
-        self.assertEqual(self.stats["pages"], 10 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
+        self.assertEqual(self.stats["pages"], 11 + len(self.catalog["categories"]) + len(self.catalog["agents"]))
 
     def test_panel_groups_firms_before_departments_and_shared_topics(self):
         text = self.pages['panel/index.html']

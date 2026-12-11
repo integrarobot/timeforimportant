@@ -215,7 +215,7 @@ def group_section(ctx, g, heading="h2", hide_heading=False, secondary=False):
 
 # ------------------------------------------------------------------ pages
 
-def home(ctx):
+def home(ctx, *, path="/", title=None, description=None):
     s = ctx.site
     h = s["hero"]
     words = h["words"]
@@ -271,8 +271,8 @@ def home(ctx):
            search=search_form("home-search", compact=True), firms=firms,
            steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
            relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
-    return page(ctx, path="/", title=s["brand"],
-                description=s["defaultDescription"],
+    return page(ctx, path=path, title=title or s["brand"],
+                description=description or s["defaultDescription"],
                 body=body, page_class="page-home")
 
 
