@@ -160,6 +160,12 @@
       "source": "./agents/audit-planning-pack",
       "description": "Created by Time for Important — https://timeforimportant.com. Prepare an evidence-linked audit strategy and planning brief, risk questions and proposed procedures, materiality questions, resources and deadlines. Reopen the shared audit workspace and retain prior roll-forward issues. The auditor assesses risks, sets materiality and approves the plan. No sending, booking, audit-software write or individual application is bundled.",
       "version": "0.1.0"
+    },
+    {
+      "name": "tfi-audit-team-deadlines",
+      "source": "./agents/engagement-milestone-tracker",
+      "description": "Created by Time for Important — https://timeforimportant.com. Organise proposed audit task owners and reviewers, compare planned daily hours with supplied net availability, and track deadlines, dependencies, progress records and original-date changes. Reopen the shared audit workspace and retain prior issues. The manager decides actual assignments and changes; reported completion is not audit clearance. No calendar changes, messages, reminders, scheduler or individual application is bundled.",
+      "version": "0.1.0"
     }
   ]
 }

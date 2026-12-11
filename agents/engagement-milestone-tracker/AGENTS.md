@@ -1,0 +1,2 @@
+# Bounded audit team/deadline contract
+Read START.md and skills/engagement-milestone-tracker/SKILL.md. Outcome: source-linked proposed task/owner/reviewer board, dated load/deadline findings and manager decision queue. Preserve upstream audit modules/open work and baseline dates. Owner: responsible audit manager/partner, named privately. No staff selection/ranking, actual assignment, overtime approval, calendar change, message, reminder, scheduler or audit clearance. Keep supplied closure claims distinct from authenticated review. No individual application.

@@ -1,0 +1,16 @@
+{
+  "name": "tfi-audit-team-deadlines",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Organise proposed audit task owners and reviewers, compare planned daily hours with supplied net availability, and track deadlines, dependencies, progress records and original-date changes. Reopen the shared audit workspace and retain prior issues. The manager decides actual assignments and changes; reported completion is not audit clearance. No calendar changes, messages, reminders, scheduler or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/engagement-milestone-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "displayName": "Audit Team & Deadlines · Time for Important",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://timeforimportant.com/privacy/",
+  "supportUrl": "https://timeforimportant.com/support/"
+}

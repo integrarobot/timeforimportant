@@ -1,0 +1,230 @@
+{
+  "engagement": {
+    "engagement_id": "DEMO-AUDIT-2026",
+    "client_id": "FICTIONAL-ACME",
+    "prior_period": "2025-12-31",
+    "current_period": "2026-12-31"
+  },
+  "as_of": "2027-02-11",
+  "timezone": "Europe/Madrid",
+  "planning_decision_source_id": null,
+  "sources": [
+    {
+      "id": "SC1",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "schedule-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "SC2",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "roster-capacity-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "SC3",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "progress-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    },
+    {
+      "id": "SC4",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2026-12-31",
+      "location": "manager-record-demo.txt",
+      "version": "1",
+      "locator": "paragraph1",
+      "coverage": "read",
+      "evidence_class": "current"
+    }
+  ],
+  "team": [
+    {
+      "id": "P1",
+      "label": "Fictional associate A",
+      "role_tags": [
+        "associate"
+      ],
+      "eligibility": "confirmed-by-manager",
+      "source_ids": [
+        "SC2"
+      ]
+    },
+    {
+      "id": "P2",
+      "label": "Fictional manager B",
+      "role_tags": [
+        "manager"
+      ],
+      "eligibility": "confirmed-by-manager",
+      "source_ids": [
+        "SC2"
+      ]
+    },
+    {
+      "id": "P3",
+      "label": "Fictional partner C",
+      "role_tags": [
+        "partner"
+      ],
+      "eligibility": "unknown",
+      "source_ids": [
+        "SC2"
+      ]
+    }
+  ],
+  "availability": [
+    {
+      "id": "V1",
+      "person_id": "P1",
+      "date": "2027-02-11",
+      "available_hours": "4",
+      "source_ids": [
+        "SC2"
+      ]
+    },
+    {
+      "id": "V2",
+      "person_id": "P2",
+      "date": "2027-02-11",
+      "available_hours": null,
+      "source_ids": [
+        "SC2"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "label": "Inventory fieldwork",
+      "planning_ref": "M1",
+      "required_role": "associate",
+      "owner_id": "P1",
+      "reviewer_id": "P2",
+      "review_required": true,
+      "separate_reviewer_required": true,
+      "start_date": "2027-02-08",
+      "due_date": "2027-02-10",
+      "depends_on": [],
+      "remaining_hours": "8",
+      "status": "in-progress",
+      "progress_source_ids": [],
+      "manager_confirmation_source_id": null,
+      "source_ids": [
+        "SC1"
+      ]
+    },
+    {
+      "id": "T2",
+      "label": "Manager review",
+      "planning_ref": "M2",
+      "required_role": "manager",
+      "owner_id": "P2",
+      "reviewer_id": "P2",
+      "review_required": true,
+      "separate_reviewer_required": true,
+      "start_date": "2027-02-05",
+      "due_date": "2027-02-05",
+      "depends_on": [
+        "T1"
+      ],
+      "remaining_hours": "2",
+      "status": "not-started",
+      "progress_source_ids": [],
+      "manager_confirmation_source_id": null,
+      "source_ids": [
+        "SC1"
+      ]
+    },
+    {
+      "id": "T3",
+      "label": "Client evidence follow-up",
+      "planning_ref": null,
+      "required_role": null,
+      "owner_id": null,
+      "reviewer_id": null,
+      "review_required": false,
+      "separate_reviewer_required": false,
+      "start_date": "2027-02-11",
+      "due_date": "2027-02-11",
+      "depends_on": [],
+      "remaining_hours": null,
+      "status": "blocked",
+      "progress_source_ids": [],
+      "manager_confirmation_source_id": null,
+      "source_ids": [
+        "SC1"
+      ]
+    },
+    {
+      "id": "T4",
+      "label": "Reporting preparation",
+      "planning_ref": null,
+      "required_role": "partner",
+      "owner_id": "P3",
+      "reviewer_id": "P2",
+      "review_required": true,
+      "separate_reviewer_required": true,
+      "start_date": "2027-02-11",
+      "due_date": "2027-02-12",
+      "depends_on": [
+        "T2"
+      ],
+      "remaining_hours": "2",
+      "status": "complete-reported",
+      "progress_source_ids": [],
+      "manager_confirmation_source_id": null,
+      "source_ids": [
+        "SC1"
+      ]
+    }
+  ],
+  "allocations": [
+    {
+      "id": "A1",
+      "task_id": "T1",
+      "person_id": "P1",
+      "date": "2027-02-11",
+      "hours": "5",
+      "source_ids": [
+        "SC1"
+      ]
+    },
+    {
+      "id": "A2",
+      "task_id": "T3",
+      "person_id": "P1",
+      "date": "2027-02-11",
+      "hours": "2",
+      "source_ids": [
+        "SC1"
+      ]
+    },
+    {
+      "id": "A3",
+      "task_id": "T2",
+      "person_id": "P2",
+      "date": "2027-02-11",
+      "hours": "2",
+      "source_ids": [
+        "SC1"
+      ]
+    }
+  ]
+}

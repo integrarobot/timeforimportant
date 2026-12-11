@@ -2718,7 +2718,43 @@
     }
   },
   "engagement-milestone-tracker": {
-    "listingOnly": true
+    "cadence": "On request and when plans or progress change · supervised manual review",
+    "workflow": [
+      "Reopen the audit workspace and confirm the current plan, responsible manager, review date and timezone.",
+      "Gather tasks, owner/reviewer proposals, progress evidence and dated net team availability. Keep prior issues visible.",
+      "Compare planned hours with supplied capacity and check deadlines, dependencies, missing reviewers and changes from original dates.",
+      "Prepare a team/deadline board and decision list. The manager confirms assignments, progress and date changes.",
+      "Save a private copy and reopen it next time. Changed planning triggers review; pending tasks stay visible. No reminders or calendar changes are made."
+    ],
+    "inputs": [
+      "Saved audit workspace/current plan and responsible manager",
+      "Task list, baseline/current deadlines, dependencies and progress evidence",
+      "Job-role records, dated net availability and proposed hours; explicit review date/timezone"
+    ],
+    "outputs": [
+      "Proposed owner/reviewer board and task/deadline status",
+      "Daily load, unknown capacity, overdue/dependency flags and retained date changes",
+      "Manager decision queue, handoff and private workspace to save/reopen"
+    ],
+    "connections": [
+      "Uses authorised file tools in your chosen AI host; no calendar/mail connector or reminder service is bundled.",
+      "Preserves planning and prior-file work in the shared audit workspace. No individual application/artifact is supplied."
+    ],
+    "review": [
+      "The audit manager confirms staffing, reviewer requirements, date changes and progress. Reported completion is not audit clearance."
+    ],
+    "workflowDiagram": {
+      "src": "/assets/packages/engagement-milestone-tracker/engagement-milestone-tracker-workflow.svg",
+      "alt": "Confirm review date and scope, gather planning/tasks/capacity, check load and deadlines, manager decides, hand off and save; source changes require review and original dates remain visible.",
+      "summary": "Review audit team workload and deadlines without making assignments, changing calendars or approving audit work.",
+      "textSteps": [
+        "Reopen the audit workspace and confirm the current plan, responsible manager, review date and timezone.",
+        "Gather tasks, owner/reviewer proposals, progress evidence and dated net team availability. Keep prior issues visible.",
+        "Compare planned hours with supplied capacity and check deadlines, dependencies, missing reviewers and changes from original dates.",
+        "Prepare a team/deadline board and decision list. The manager confirms assignments, progress and date changes.",
+        "Save a private copy and reopen it next time. Changed planning triggers review; pending tasks stay visible. No reminders or calendar changes are made."
+      ]
+    }
   },
   "audit-file-completion-check": {
     "listingOnly": true

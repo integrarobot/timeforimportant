@@ -1,0 +1,29 @@
+{
+  "name": "tfi-audit-team-deadlines",
+  "version": "0.1.0",
+  "description": "Created by Time for Important — https://timeforimportant.com. Organise proposed audit task owners and reviewers, compare planned daily hours with supplied net availability, and track deadlines, dependencies, progress records and original-date changes. Reopen the shared audit workspace and retain prior issues. The manager decides actual assignments and changes; reported completion is not audit clearance. No calendar changes, messages, reminders, scheduler or individual application is bundled.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/engagement-milestone-tracker/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "interface": {
+    "displayName": "Audit Team & Deadlines · Time for Important",
+    "shortDescription": "Review audit team & deadlines",
+    "longDescription": "Created by Time for Important — https://timeforimportant.com. Organise proposed audit task owners and reviewers, compare planned daily hours with supplied net availability, and track deadlines, dependencies, progress records and original-date changes. Reopen the shared audit workspace and retain prior issues. The manager decides actual assignments and changes; reported completion is not audit clearance. No calendar changes, messages, reminders, scheduler or individual application is bundled.",
+    "developerName": "Time for Important",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "logo": "./assets/engagement-milestone-tracker.png",
+    "composerIcon": "./assets/engagement-milestone-tracker.png",
+    "brandColor": "#191914",
+    "websiteURL": "https://timeforimportant.com/agents/engagement-milestone-tracker/",
+    "defaultPrompt": [
+      "Review our audit team schedule and deadlines as of this date and timezone. Show missing owners/reviewers, overloads and dependencies for manager review.",
+      "Resume our shared audit workspace and update the deadline board from these progress records, retaining original dates and unresolved work."
+    ]
+  },
+  "skills": "./skills"
+}

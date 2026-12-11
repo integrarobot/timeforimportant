@@ -1,0 +1,10 @@
+interface:
+  display_name: Audit Team Schedule & Deadline Tracker
+  short_description: Review audit team & deadlines
+  default_prompt: Review the audit task board, proposed owners/reviewers, dated net
+    capacity, dependencies and deadlines as of the supplied date. Keep manager decisions
+    and audit clearance human.
+  icon_small: ./assets/engagement-milestone-tracker.png
+  icon_large: ./assets/engagement-milestone-tracker.png
+policy:
+  allow_implicit_invocation: true

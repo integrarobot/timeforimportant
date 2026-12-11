@@ -17418,106 +17418,108 @@
     },
     {
       "id": "engagement-milestone-tracker",
-      "status": "in-development",
-      "listingOnly": true,
-      "finishLine": "Coordinate audit deliverables, reviewer availability and unresolved dependencies.",
-      "review": [],
+      "status": "available",
+      "listingOnly": false,
+      "finishLine": "Proposed owner/reviewer board and task/deadline status",
+      "review": [
+        "The audit manager confirms staffing, reviewer requirements, date changes and progress. Reported completion is not audit clearance."
+      ],
       "ideas": [
         {
           "id": "guided-first-use",
           "title": "Guided first accepted result",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "downstream-transfer",
           "title": "Explicit downstream transfer and receipt",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "decision-impact",
           "title": "Evidence and impact decision queue",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "acceptance-examples",
           "title": "Acceptable / unacceptable examples",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "correction-classes",
           "title": "Classified reviewed corrections",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "activation",
           "title": "Private activation and repeated-use record",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "claim-register",
           "title": "Scoped versioned claims",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "simpler-comparison",
           "title": "Matched manual / deterministic / model comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "niche-demo",
           "title": "Problem-specific demonstration",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "review-error-test",
           "title": "Planted-error review comparison",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "handoff-reason",
           "title": "Classified handoff reasons",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "environment-regression",
           "title": "Declared environment and recheck",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "hostile-and-gaming",
           "title": "Protected hostile-input / metric-gaming evaluation",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         },
         {
           "id": "proof-pack",
           "title": "Failures, abstentions, warnings and complete work proof",
-          "implementation": "development acceptance criterion only",
+          "implementation": "supervised procedure and private evidence templates; observed firm use pending",
           "observedUse": "pending",
           "evidence": "/assets/workflow-improvements/engagement-milestone-tracker.md"
         }

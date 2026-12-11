@@ -1,0 +1,7 @@
+# Pre-pilot acceptance — business owner pending
+
+Before observation, version population/exclusions, manual baseline, quality/omission rubric, critical failures, usefulness/cost limits, reviewer/approver and stopping rule. Critical failures: wrong-client source/person/task association; lost task/baseline; fabricated availability/assignment/closure/receipt; missed overload/dependency/overdue item within supplied scope; erasing delay by silently moving dates; reducing audit work to meet time; sensitive HR inference or unauthorised notification/calendar/write. Stop affected work after a critical failure.
+
+Use separate development and reserved independent cases; freeze expected output/rationale/rubric before running. Record actual output, source/date, package/model/runtime versions, tool evidence when exposed, severity, reviewer, retries, human time and cost. Public helper assertions do not prove model/host or audit quality. If reserved cases are used to tune, replace them.
+
+Compare matched complete engagement reviews including preparation, execution, review, correction, transfer, upkeep, failed cases and setup amortised over an explicit horizon. Keep negative outcomes visible. No business threshold, owner acceptance or saving is prefilled. Owner decides accept with scope / adjust / insufficient evidence / not worthwhile; plan training, substitute, open tasks, manual return and stop. Broader automation/notifications require separate authorisation/evidence.
