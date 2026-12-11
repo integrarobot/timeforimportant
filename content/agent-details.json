@@ -4228,5 +4228,11 @@
       "coverage": "Spain · Fictional partial closure of one site while another continues. Review the steps and continuing obligations for each site.",
       "procedureUrl": "/assets/apps/procedure-families/procedure.html?family=business-cessation-deregistration"
     }
+  },
+  "planning-permission-applications": {
+    "listingOnly": true
+  },
+  "construction-site-records": {
+    "listingOnly": true
   }
 }

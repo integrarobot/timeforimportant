@@ -514,7 +514,9 @@
         "design-fee-preparation",
         "project-submission-pack",
         "tender-pack-checklist",
-        "licence-permit-transfers"
+        "licence-permit-transfers",
+        "planning-permission-applications",
+        "construction-site-records"
       ],
       "art": {
         "object": "drafting-compass"
@@ -8058,6 +8060,40 @@
       "status": "in-development",
       "package": null,
       "verifiedCompatibility": []
+    },
+    {
+      "id": "planning-permission-applications",
+      "name": "Planning Permission Applications",
+      "summary": "Prepare municipal building-permit applications: find official forms, draft application details, organise supporting documents and track fees, submission receipts and requests for further information. Signing, payment and submission require human review and authorisation.",
+      "iconObject": "drafting-compass",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "listingOnly": true,
+      "art": {
+        "object": "drafting-compass",
+        "motif": "check"
+      }
+    },
+    {
+      "id": "construction-site-records",
+      "name": "Construction Site Records",
+      "summary": "Turn site-visit notes into draft visit reports, observations, agreed corrective actions and communications to the site manager or client. Keep dates, responsibilities and follow-up actions linked for professional review; statutory site records remain under the responsible professional’s authority.",
+      "iconObject": "rolled-blueprint",
+      "categoryIds": [
+        "architecture-engineering"
+      ],
+      "status": "in-development",
+      "package": null,
+      "verifiedCompatibility": [],
+      "listingOnly": true,
+      "art": {
+        "object": "rolled-blueprint",
+        "motif": "check"
+      }
     }
   ],
   "primaryCategoryIds": [
