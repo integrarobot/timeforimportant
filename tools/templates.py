@@ -60,6 +60,17 @@ def page(ctx, *, path, title, description, body, crumbs=None, page_class="", ext
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{share_image}">
+<meta property="og:image:secure_url" content="{share_image}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="{share_alt}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{share_image}">
+<meta name="twitter:image:alt" content="{share_alt}">
 <meta name="theme-color" content="#f3f1ec">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Average-Regular.woff" as="font" type="font/woff" crossorigin>
@@ -78,6 +89,8 @@ def page(ctx, *, path, title, description, body, crumbs=None, page_class="", ext
 </body>
 </html>
 """.format(title=e(full_title), desc=e(description), canonical=e(canonical), brand=e(site["brand"]),
+           share_image=e(site["baseUrl"] + "/assets/social/time-for-important-20261211.png"),
+           share_alt=e("time for important ... — Less admin. More time for what matters."),
            v=v, ld=ld, extra_head=extra_head, pc=e(page_class), header=header(ctx, path),
            crumbs_html=breadcrumbs(crumbs) if crumbs else "", body=body, footer=footer(ctx))
 
@@ -258,20 +271,9 @@ def home(ctx):
            search=search_form("home-search", compact=True), firms=firms,
            steps=steps, how_intro=e(s["howIntro"]), purpose_title=e(s["purpose"]["title"]), purpose_body=e(s["purpose"]["body"]),
            relationship_title=e(s["relationships"]["title"]), relationship_body=e(s["relationships"]["body"]))
-    share_image = e(s["baseUrl"] + "/assets/social/time-for-important.png")
-    share_image_alt = "time for important ... — Less admin. More time for what matters."
-    share_metadata = f'''<meta property="og:image" content="{share_image}">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="628">
-<meta property="og:image:alt" content="{share_image_alt}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{share_image}">
-<meta name="twitter:image:alt" content="{share_image_alt}">
-'''
     return page(ctx, path="/", title=s["brand"],
                 description=s["defaultDescription"],
-                body=body, page_class="page-home", extra_head=share_metadata)
+                body=body, page_class="page-home")
 
 
 def library(ctx):
