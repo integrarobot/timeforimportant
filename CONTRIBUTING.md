@@ -40,3 +40,6 @@ Keep installation and use pending until scoped, dated, reviewed evidence support
 ## Customer-facing language
 
 By Javier’s explicit correction of 10 December 2026, write website copy for a nontechnical client who wants to use a ready-made agent. Explain the job, what to provide, how to start, what the client receives and what they must review. Prefer concrete actions and familiar language. Explain unavoidable technical terms at first use. Describe saving and reopening progress instead of checkpoints or state recovery. Keep implementation details in technical documentation. Apply this review to diagrams, application descriptions and start messages too. State availability and testing limits plainly; planned behaviour is not a proven capability.
+
+### Audit Firms application delivery
+Owner instruction11 December2026: create agents first, then one combined audit artifact after all agents are ready. Do not generate per-task Audit Firms applications. Preserve shared engagement context and module handoff; report the combined application as deferred.

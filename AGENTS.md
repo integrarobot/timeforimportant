@@ -41,3 +41,6 @@ Keep release bookkeeping, test counts, assurance scoreboards, internal evaluatio
 
 ## Inbox 0: agent only
 By Javier’s explicit instruction of 10 December 2026, Inbox 0 has no companion application. Preserve its agent and documentation. Do not generate or publish an Inbox 0 application or add application links to its catalogue entry. This specific exception overrides the general two-piece delivery rule for Inbox 0.
+
+## Audit Firms: one combined application deferred
+By Javier’s explicit instruction of11 December2026, build the Audit Firms agents first. Do not create a separate companion application/artifact per task. The single combined audit artifact is deferred until all agents are ready. Keep a portable engagement/module handoff and private save/reopen instructions in each agent. This exception does not remove documentation, workflow graphics, package checks or separate platform/use assurance.
