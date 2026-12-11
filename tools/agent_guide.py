@@ -18,16 +18,12 @@ def render_feature(agent, details):
     <p>{summary}</p>
   </div>
   <div class="workflow-controls" aria-label="Diagram controls">
-    <button type="button" class="button button--quiet" data-workflow-zoom="in" aria-label="Zoom in on the workflow">Zoom in</button>
-    <button type="button" class="button button--quiet" data-workflow-zoom="out" aria-label="Zoom out of the workflow">Zoom out</button>
-    <button type="button" class="button button--quiet" data-workflow-zoom="fit">Fit diagram</button>
-    <button type="button" class="button button--quiet" data-workflow-fullscreen>Full screen</button>
     <a href="{src}" target="_blank" rel="noopener">Open full size</a>
   </div>
-  <p class="workflow-hint small muted">Follow the numbered main path. Shapes distinguish documents, analysis, decisions and human review. Read the full procedure below or zoom for details.</p>
-  <div class="workflow-canvas" tabindex="0" aria-label="Complete workflow. Zoom to explore details." data-workflow-canvas>
+  <p class="workflow-hint small muted">Follow the numbered main path. Shapes distinguish documents, analysis, decisions and human review. Click the diagram to open it at full size, or read the full procedure below.</p>
+  <a class="workflow-canvas" href="{src}" target="_blank" rel="noopener" aria-label="Open workflow diagram at full size (new tab)" data-workflow-canvas>
     <img class="workflow-art" data-workflow-image src="{src}" width="{width}" height="{height}" fetchpriority="high" alt="{alt}">
-  </div>
+  </a>
   <p class="resource-links small">{resources}<a href="{src}" download>Download diagram (SVG)</a></p>
   <details class="workflow-text"><summary>Read the workflow as text</summary><ol class="numbered">{steps}</ol>{note}</details>
 </section>'''.format(title=e(title), summary=e(diagram['summary']), src=e(diagram['src'], quote=True), width=int(diagram['width']), height=int(diagram['height']), alt=e(diagram['alt'], quote=True), resources=resources, steps=steps, note=note)

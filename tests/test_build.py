@@ -249,8 +249,9 @@ class SiteBuild(unittest.TestCase):
                 self.assertNotIn('data-workflow-feature', page)
                 continue
             self.assertIn('data-workflow-feature', page)
-            self.assertIn('data-workflow-fullscreen', page)
-            self.assertIn('data-workflow-zoom="fit"', page)
+            self.assertNotIn('data-workflow-fullscreen', page)
+            self.assertNotIn('data-workflow-zoom', page)
+            self.assertIn('<a class="workflow-canvas" href="', page)
             self.assertIn('Read the workflow as text', page)
             parser = LinkParser()
             parser.feed(page)

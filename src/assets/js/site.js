@@ -249,35 +249,5 @@
   function ready(fn) {
     if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn);
   }
-  function initWorkflowDiagram() {
-    document.querySelectorAll('[data-workflow-feature]').forEach(function (feature) {
-      var viewport = feature.querySelector('[data-workflow-canvas]');
-      var image = feature.querySelector('[data-workflow-image]');
-      function fitDiagram() {
-        image.style.width = '100%';
-        image.style.height = document.fullscreenElement === feature ? '100%' : 'auto';
-        feature.classList.remove('is-zoomed');
-        viewport.scrollLeft = 0; viewport.scrollTop = 0;
-      }
-      feature.querySelectorAll('[data-workflow-zoom]').forEach(function (button) {
-        button.addEventListener('click', function () {
-          var mode = button.getAttribute('data-workflow-zoom');
-          if (mode === 'fit') { fitDiagram(); return; }
-          var previous = image.getBoundingClientRect().width;
-          var centre = (viewport.scrollLeft + viewport.clientWidth / 2) / previous;
-          var width = Math.max(320, Math.min(4000, previous * (mode === 'in' ? 1.25 : 0.8)));
-          image.style.width = width + 'px'; image.style.height = 'auto'; feature.classList.add('is-zoomed');
-          viewport.scrollLeft = Math.max(0, centre * width - viewport.clientWidth / 2);
-        });
-      });
-      var full = feature.querySelector('[data-workflow-fullscreen]');
-      if (!feature.requestFullscreen) full.hidden = true;
-      full.addEventListener('click', function () {
-        var request = document.fullscreenElement ? document.exitFullscreen() : feature.requestFullscreen();
-        if (request && request.catch) request.catch(function () { full.textContent = 'Open full size above'; });
-      });
-      document.addEventListener('fullscreenchange', function () { full.textContent = document.fullscreenElement === feature ? 'Exit full screen' : 'Full screen'; fitDiagram(); });
-    });
-  }
-  ready(function () { initRotor(); initTabs(); initSearch(); initCopy(); initWorkflowDiagram(); });
+  ready(function () { initRotor(); initTabs(); initSearch(); initCopy(); });
 })();
