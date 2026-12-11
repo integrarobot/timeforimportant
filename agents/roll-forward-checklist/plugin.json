@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tfi-audit-roll-forward",
+  "version": "0.1.1",
+  "description": "Created by Time for Important — https://timeforimportant.com. Prepare a source-linked register from authorised prior-year audit papers, identify evidence needing refresh, retain unresolved issues and draft the planning handoff. A supervised skills plugin: the auditor approves reuse and all professional conclusions. No automatic document copying, external sending or audit-software connection. A single combined audit application is deferred until the agents are ready.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/roll-forward-checklist/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Audit File Roll-Forward · Time for Important",
+        "shortDescription": "Prepare next year’s audit file",
+        "longDescription": "Created by Time for Important — https://timeforimportant.com. Prepare a source-linked register from authorised prior-year audit papers, identify evidence needing refresh, retain unresolved issues and draft the planning handoff. A supervised skills plugin: the auditor approves reuse and all professional conclusions. No automatic document copying, external sending or audit-software connection. A single combined audit application is deferred until the agents are ready.",
+        "developerName": "Time for Important",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "logo": "./assets/roll-forward-checklist.png",
+        "composerIcon": "./assets/roll-forward-checklist.png",
+        "brandColor": "#191914",
+        "websiteURL": "https://timeforimportant.com/agents/roll-forward-checklist/",
+        "defaultPrompt": [
+          "Prepare this engagement’s prior-year file roll-forward. Show sources, current-evidence gaps and unresolved issues for auditor review.",
+          "Resume my saved audit workspace and retain the pending roll-forward decisions."
+        ]
+      }
+    }
+  }
+}

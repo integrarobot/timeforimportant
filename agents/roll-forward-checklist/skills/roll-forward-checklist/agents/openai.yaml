@@ -1,0 +1,9 @@
+interface:
+  display_name: Prior-Year Audit File Roll-Forward
+  short_description: Prepare next year’s audit file
+  default_prompt: Prepare the prior-year audit file roll-forward for this engagement,
+    with source-linked refresh needs and open decisions for the auditor.
+  icon_small: ./assets/roll-forward-checklist.png
+  icon_large: ./assets/roll-forward-checklist.png
+policy:
+  allow_implicit_invocation: true

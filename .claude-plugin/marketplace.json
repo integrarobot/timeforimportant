@@ -148,6 +148,12 @@
       "source": "./agents/taleb-decision-coach",
       "description": "Created by Time for Important — https://timeforimportant.com. Make a defensible decision under uncertainty, with bounded commitments, clear responsibility and a record you can revisit.",
       "version": "0.2.2"
+    },
+    {
+      "name": "tfi-audit-roll-forward",
+      "source": "./agents/roll-forward-checklist",
+      "description": "Read START.md and use the roll-forward-checklist skill. Confirm my engagement and periods, inspect the authorised prior-year files and changes, prepare a source-linked proposed roll-forward register and current-evidence requests, retain unresolved issues, and save/read back a private workspace or explain the saving limit. Leave reuse and audit conclusions for the auditor.",
+      "version": "0.1.1"
     }
   ]
 }

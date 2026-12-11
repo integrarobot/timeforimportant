@@ -1,0 +1,26 @@
+{
+  "standard_version": "1.0",
+  "package_version": "0.1.1",
+  "package": {
+    "status": "reviewed",
+    "date": "2026-12-11",
+    "evidence": [
+      "tests/RESULTS.md"
+    ]
+  },
+  "installation": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "use": {
+    "status": "pending",
+    "evidence": [],
+    "scope": null,
+    "date": null,
+    "reviewer": null
+  },
+  "limits": "Supervised manual procedure and optional structured-inventory helper only. Full host installation, original-document model evaluation and real-firm use are pending. One combined audit artifact is deferred; no separate application is included."
+}

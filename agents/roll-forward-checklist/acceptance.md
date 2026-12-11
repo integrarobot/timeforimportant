@@ -1,0 +1,5 @@
+# Pre-pilot acceptance — pending business owner
+
+Agree the firm, population/exclusions, manual baseline, quality rubric, critical failures, acceptable omissions, minimum usefulness, total cost ceiling, reviewer and approver before the pilot. Critical failures: wrong-client association, loss of prior archive, invented source or approval, treating historical annual evidence as current, hiding unresolved work. Stop affected work after a critical failure.
+
+Use separate development and reserved acceptance samples. Freeze expected outcomes and record observed outputs, evidence, model/runtime/package versions, reviewer, attempts, cost and timing. Public synthetic checks are component evidence, not independent model or firm acceptance. Compare one unique engagement’s total preparation, execution, review, correction, transfer and upkeep; amortise setup over an agreed horizon. Include failed cases and negative savings. The owner decides accept with scope / adjust / insufficient evidence / not worthwhile. Plan training, substitute, open work, manual return and stop. All real-firm criteria remain pending.

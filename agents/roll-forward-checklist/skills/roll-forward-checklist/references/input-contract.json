@@ -1,0 +1,78 @@
+{
+  "engagement": {
+    "engagement_id": "DEMO-AUDIT-2026",
+    "client_id": "FICTIONAL-ACME",
+    "prior_period": "2025-12-31",
+    "current_period": "2026-12-31"
+  },
+  "acceptance_status": "unknown",
+  "changes": [
+    {
+      "description": "Fictional client reports a new finance system; independent review pending.",
+      "source": "current-changes-demo.txt",
+      "locator": "paragraph 1"
+    }
+  ],
+  "documents": [
+    {
+      "id": "D1",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "source": "fictional-prior-D1.txt",
+      "version": "1",
+      "locator": "paragraph 1",
+      "kind": "permanent",
+      "coverage": "read",
+      "open_issue": false
+    },
+    {
+      "id": "D2",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "source": "fictional-prior-D2.txt",
+      "version": "1",
+      "locator": "paragraph 2",
+      "kind": "annual-template",
+      "coverage": "read",
+      "open_issue": false
+    },
+    {
+      "id": "D3",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "source": "fictional-prior-D3.txt",
+      "version": "1",
+      "locator": "paragraph 3",
+      "kind": "annual-evidence",
+      "coverage": "read",
+      "open_issue": false
+    },
+    {
+      "id": "D4",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "source": "fictional-prior-D4.txt",
+      "version": "1",
+      "locator": "paragraph 4",
+      "kind": "prior-issue",
+      "coverage": "read",
+      "open_issue": true
+    },
+    {
+      "id": "D5",
+      "client_id": "FICTIONAL-ACME",
+      "engagement_id": "DEMO-AUDIT-2026",
+      "period": "2025-12-31",
+      "source": "fictional-prior-D5.txt",
+      "version": "1",
+      "locator": "paragraph 5",
+      "kind": "unknown",
+      "coverage": "unread",
+      "open_issue": false
+    }
+  ]
+}

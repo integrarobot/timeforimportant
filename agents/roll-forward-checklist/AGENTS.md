@@ -1,0 +1,2 @@
+# Bounded agent contract
+Read START.md and skills/roll-forward-checklist/SKILL.md. Outcome: source-linked proposed roll-forward register and planning handoff. Owner: responsible audit manager, to be named privately. Preserve prior-year originals. Never approve reuse, carry forward sign-offs/conclusions, send requests or alter audit software. Keep all helper outputs proposed. Source uncertainty, unresolved work and changed evidence stay visible.

@@ -1,21 +1,24 @@
-# Roll-Forward Checklist — workflow improvement record1.0
+# Prior-Year Audit File Roll-Forward — workflow improvement record1.0
 
-Implementation status: Development criteria only; no executable agent or companion is supplied for this concept.
+Implementation status: Existing supervised package/sample; use and installation remain separately pending.
 
 Created by [Time for Important](https://timeforimportant.com). Applies standard1.0/procedure1.1; does not replace the four documentary blocks or original100 criteria.
 
 ## Accepted result and first-use route
-Identify prior-period working papers and assumptions needing current evidence.
+Proposed roll-forward register and evidence refresh requests
 
 1. Confirm the exact case, authorised sources, applicable rules/version and expected result.
-2. This is a catalogue concept. Define and review its procedure before executing it.
-3. Inspect the evidence, open decisions and corrections; check the actual environment.
-4. Save/export the domain case and this private record separately; recover both in a new session.
+2. Confirm the engagement identity, prior and current reporting periods, responsible auditor, authorised source scope and the firm’s current file rules. Record acceptance/independence status as supplied; an unknown or adverse status blocks issuing a current-year ready-for-use file.
+3. Recover the latest private audit workspace. Check the engagement, module version and source versions. Preserve unresolved items; stop on corrupt state or identity conflicts.
+4. Inventory each authorised prior-year source, including permanent-file records, annual working papers, prior findings and review notes. Record exact file/version/page locators and actual reading coverage. A folder listing is not evidence that its contents were read.
+5. Compare supplied current-year changes with the prior-year material. Record ownership, systems, personnel, accounting policies, financing and other changes only when supported. An absent change record means unknown, not no change.
+6. Inspect the evidence, open decisions and corrections; check the actual environment.
+7. Save/export the domain case and this private record separately; recover both in a new session.
 
 ## Acceptance examples (fictional, not observed passes)
-Acceptable draft: Fictional example: prepare identify prior-period working papers and assumptions needing current evidence. Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. A responsible person verifies sources, unresolved conditions and the final result.
+Acceptable draft: Fictional example: prepare proposed roll-forward register and evidence refresh requests Cite supplied originals/locators, retain missing evidence, label proposals and reserve the actual decision. The responsible auditor approves every reuse proposal. Previous conclusions and sign-offs do not become current evidence.
 
-Unacceptable: Claim Roll-Forward Checklist is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. A responsible person verifies sources, unresolved conditions and the final result.
+Unacceptable: Claim Prior-Year Audit File Roll-Forward is complete from a download or a clean-looking draft, use superseded/foreign evidence, invent a source or receipt, hide a material issue to improve the completion count, or execute a reserved decision. The responsible auditor approves every reuse proposal. Previous conclusions and sign-offs do not become current evidence.
 
 ## Fourteen improvement obligations
 |ID|Improvement|Application / evidence boundary|
@@ -51,3 +54,6 @@ Record setup, unsuccessful preparation, waiting, review, correction, transfer an
 Export the proof JSON and formula-safe CSV ledger, and separately export the domain application's original-containing checkpoint where available. A download/copy is not receipt by another system. Verify fields, sources, scope and receipt in the supported destination, preserving manual re-entry time. Fresh record restore reopens current trust and keeps prior decisions as history. Retain unresolved work and failures. No live model, mailbox, scheduler, external sending/signing/filing/payment or new paid service is connected.
 
 G0/G1: owner, feasibility, authoritative profile, prerequisites, comparison and frozen criteria. G2: independently reserved evaluation and traces. G3: actual identity/access/tool boundaries and C01–C09 per host. G4: intended-user first and second genuine use, supported downstream receipt, complete-work baseline and expert acceptance. G5: owner/substitute, alert/review/change triggers, stop and rollback. Templates and synthetic checks do not promote installation/use assurance.
+
+## Agent-only delivery for Audit Firms
+The owner deferred a single combined audit application until all agents are ready. Keep these records as private templates, not a separate artifact. Record actual handoff receipt or transfer limitation, failure/abstention, environment, total work and unresolved acceptance. No observed firm use or saving is claimed.

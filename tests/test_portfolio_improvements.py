@@ -52,7 +52,7 @@ class PortfolioImprovements(unittest.TestCase):
             if not a.get('package'):continue
             with zipfile.ZipFile(ROOT/'content'/a['package']['file']) as z:
                 names=set(z.namelist())
-                for n in ([] if a['id'] == 'inbox-zero' else ['core.mjs','ui.js','style.css','workflow.svg']):
+                for n in ([] if a['id'] in ('inbox-zero', 'roll-forward-checklist') else ['core.mjs','ui.js','style.css','workflow.svg']):
                     path='application/workflow-record/'+n
                     self.assertIn(path,names,a['id'])
                     self.assertEqual(z.read(path),(ROOT/'shared/workflow-record'/n).read_bytes(),a['id'])
@@ -91,3 +91,14 @@ class PortfolioImprovements(unittest.TestCase):
             for name in ['START.md','Inbox-0.pdf','Inbox-0-workflow.svg','scripts/state.py','templates/report.md']:
                 self.assertIn(name,z.namelist())
             self.assertEqual(len([n for n in z.namelist() if n.startswith('skills/') and n.endswith('/SKILL.md')]),5)
+
+    def test_audit_roll_forward_defers_one_combined_application(self):
+        agent=next(a for a in json.loads((ROOT/'content/catalog.json').read_text())['agents'] if a['id']=='roll-forward-checklist')
+        details=json.loads((ROOT/'content/agent-details.json').read_text())[agent['id']]
+        self.assertNotIn('interactivePrototype',details)
+        self.assertNotIn('workflowCompanion',details)
+        self.assertFalse((ROOT/'src/assets/apps/roll-forward-checklist').exists())
+        with zipfile.ZipFile(ROOT/'content'/agent['package']['file']) as z:
+            self.assertFalse(any(n.startswith('application/') for n in z.namelist()))
+            self.assertIn('scripts/roll_forward.py',z.namelist())
+            self.assertIn('single combined audit application',z.read('workflow-improvements.md').decode())

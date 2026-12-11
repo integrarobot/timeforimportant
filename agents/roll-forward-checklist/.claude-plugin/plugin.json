@@ -1,0 +1,13 @@
+{
+  "name": "tfi-audit-roll-forward",
+  "version": "0.1.1",
+  "description": "Created by Time for Important — https://timeforimportant.com. Prepare a source-linked register from authorised prior-year audit papers, identify evidence needing refresh, retain unresolved issues and draft the planning handoff. A supervised skills plugin: the auditor approves reuse and all professional conclusions. No automatic document copying, external sending or audit-software connection. A single combined audit application is deferred until the agents are ready.",
+  "author": {
+    "name": "Time for Important",
+    "url": "https://timeforimportant.com"
+  },
+  "homepage": "https://timeforimportant.com/agents/roll-forward-checklist/",
+  "repository": "https://github.com/integrarobot/timeforimportant",
+  "license": "MIT AND CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png"
+}
