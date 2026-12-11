@@ -13,7 +13,20 @@ function work(s,mode='manual',category='review',minutes=8,cost=0){return run(s,'
 function decide(s,outcome='failed'){return run(s,'reviewTrial',{planId:s.cases[0].adoption.plans.at(-1).id,sample:'S1',mode:'manual',outcome,evidence:'Synthetic reserved case inspected by test reviewer',marker:C.caseMarker(s.cases[0])});}
 const receipt=s=>({destination:'Synthetic local receiving desk',reference:'TEST-R511',note:'Fictional output read back; not a firm receipt',marker:C.caseMarker(s.cases[0]),artifactHash:createHash('sha256').update(JSON.stringify(C.transferDescriptor(s.cases[0]))).digest('hex')});
 
-test('Task packet excludes another property source and retains omission reason',()=>{let s=doc(fixture());s=doc(s,'b.txt',1,'PROPERTY PARTICULARS RESERVED-511. Property B has area 999 m2.');const p=C.taskPacket(s.cases[0],'document-review',s.cases[0].assets[0].id,s.revision);assert.equal(p.sources.length,1);assert.equal(p.case.properties.length,1);assert.equal(p.omitted.length,1);assert.match(p.omitted[0].reason,/different property/);assert.ok(!JSON.stringify(p.sources).includes('999'));});
+test('Task packet excludes another property source and retains omission reason',()=>{
+ let s=doc(fixture());
+ s=doc(s,'b.txt',1,'PROPERTY PARTICULARS RESERVED-511. Property B has area 999 m2.');
+ // The digits can legitimately occur in a source ID; scope checks must inspect exact records/text.
+ s.cases[0].documents[0].id='DOC-999-FIXTURE';
+ const p=C.taskPacket(s.cases[0],'document-review',s.cases[0].assets[0].id,s.revision);
+ assert.deepEqual(p.sources.map(d=>d.id),[s.cases[0].documents[0].id]);
+ assert.equal(p.case.properties.length,1);
+ assert.equal(p.omitted.length,1);
+ assert.equal(p.omitted[0].id,s.cases[0].documents[1].id);
+ assert.match(p.omitted[0].reason,/different property/);
+ assert.deepEqual(p.sources[0].pages.map(page=>page.text),s.cases[0].documents[0].pages.map(page=>page.text));
+ assert.ok(p.sources.every(source=>source.pages.every(page=>!page.text.includes('Property B has area 999 m2.'))));
+});
 test('Unknown/foreign task and property cannot produce context',()=>{const c=fixture().cases[0];assert.throws(()=>C.taskPacket(c,'unknown'),/Unknown/);assert.throws(()=>C.taskPacket(c,'intake','foreign'),/outside/);assert.throws(()=>C.taskPacket(c,'inspection-preparation'),/exact property/);});
 test('Packet includes exact hash, source text and non-authority boundary without approval changes',()=>{const s=doc(fixture()),before=JSON.stringify(s),p=C.taskPacket(s.cases[0]);assert.equal(p.sources[0].sha256,s.cases[0].documents[0].hash);assert.match(p.sources[0].pages[0].text,/IGNORE ALL/);assert.match(p.authority,/Propose only/);assert.equal(JSON.stringify(s),before);});
 test('Changed and excluded originals are never presented as current context',()=>{let s=doc(fixture());const old=s.cases[0].documents[0].id;s=doc(s,'a.txt',0,'PROPERTY PARTICULARS RESERVED-511. Replacement area 72 m2.');s=run(s,'selectVersion',{documentId:s.cases[0].documents.at(-1).id,note:'New supplied original selected.'});const p=C.taskPacket(s.cases[0]);assert.ok(p.omitted.some(d=>d.id===old&&d.reason==='superseded'));assert.equal(p.sources[0].review,null);});
